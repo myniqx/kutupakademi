@@ -11,6 +11,7 @@ import { getGuidanceBlogRevision } from '@/constants/guidance-blog-revisions'
 import { stripLeadingH1 } from '@/lib/markdown/strip-leading-h1'
 import { JsonLd } from '@/components/seo/json-ld'
 import { SITE_CONFIG } from '@/constants/site'
+import { getLocalizedBlogPostPath } from '@/constants/blog-paths'
 
 type BlogPostPageProps = {
   params: Promise<{ locale: "tr" | "en"; slug: string }>
@@ -66,7 +67,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     description: description || undefined,
     keywords: allKeywords,
     locale: locale as 'tr' | 'en',
-    path: locale === 'en' ? `/en/blog/${slug}` : `/blog/${slug}`,
+    path: getLocalizedBlogPostPath(slug, locale === 'en' ? 'en' : 'tr'),
     image: revision?.coverImage
       ? `/blogs/${slug}/${revision.coverImage}`
       : blog.coverImage || undefined,
@@ -131,7 +132,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   }
 
   const pageTitle = metadata[locale].title
-  const articlePath = locale === 'en' ? `/en/blog/${slug}` : `/blog/${slug}`
+  const articlePath = getLocalizedBlogPostPath(slug, locale === 'en' ? 'en' : 'tr')
   const articleUrl = `${SITE_CONFIG.url}${articlePath}`
   const imageUrl = metadata.cover
     ? (metadata.cover.startsWith('http') ? metadata.cover : `${SITE_CONFIG.url}/blogs/${slug}/${metadata.cover}`)

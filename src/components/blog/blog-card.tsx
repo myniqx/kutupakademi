@@ -1,4 +1,5 @@
 import { Link } from '@/i18n/routing'
+import { getBlogPostPath } from '@/constants/blog-paths'
 import Image from 'next/image'
 import { Calendar, ArrowRight } from 'lucide-react'
 import { GlowCard } from '@/components/ui/glow-card'
@@ -22,7 +23,7 @@ export function BlogCard({ blog, locale }: BlogCardProps) {
   const isTurkish = locale === 'tr'
 
   return (
-    <Link href={`/blog/${blog.slug}`} className="block h-full group">
+    <Link href={getBlogPostPath(blog.slug)} className="block h-full group">
       <GlowCard
         mode="border"
         intensity="medium"

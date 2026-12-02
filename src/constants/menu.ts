@@ -43,7 +43,7 @@ export const MAIN_MENU: MenuItem[] = [
               tr: 'SPSS Analiz Ücretleri',
               en: 'SPSS Analysis Prices',
             },
-            href: '/spss-analiz-ucretleri',
+            href: '/blog/spss-analiz-ucretleri',
           },
           {
             label: {
