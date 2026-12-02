@@ -86,6 +86,35 @@ export const SERVICE_CATEGORIES = {
 
 export type ServiceCategoryId = keyof typeof SERVICE_CATEGORIES;
 
+/**
+ * Service pages listed in the footer that are not part of SERVICES (they are
+ * parent pages in the main menu). Appended to the matching footer category.
+ */
+export const FOOTER_EXTRA_SERVICES: Record<
+  ServiceCategoryId,
+  ReadonlyArray<{ href: string; title: { tr: string; en: string } }>
+> = {
+  quantitative: [
+    {
+      href: '/spss-danismanlik-hizmeti',
+      title: { tr: 'SPSS Danışmanlık Hizmeti', en: 'SPSS Consulting Service' },
+    },
+  ],
+  qualitative: [
+    {
+      href: '/nitel-veri-analizi-yaptirma',
+      title: { tr: 'Nitel Veri Analizi Danışmanlığı', en: 'Qualitative Data Analysis Consulting' },
+    },
+  ],
+  literature: [],
+  consulting: [
+    {
+      href: '/akademik-danismanlik',
+      title: { tr: 'Akademik Danışmanlık', en: 'Academic Consulting' },
+    },
+  ],
+};
+
 export type ServiceData = {
   title: {
     tr: string;

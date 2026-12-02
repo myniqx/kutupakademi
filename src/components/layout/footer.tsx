@@ -5,7 +5,7 @@ import { useLocale } from 'next-intl';
 import { Link } from '@/i18n/routing';
 import { SITE_CONFIG } from '@/constants/site';
 import { FOOTER_MENU } from '@/constants/menu';
-import { SERVICE_CATEGORIES, SERVICES } from '@/constants/services';
+import { FOOTER_EXTRA_SERVICES, SERVICE_CATEGORIES, SERVICES } from '@/constants/services';
 import type { ServiceCategoryId } from '@/constants/services';
 import { Mail, Phone, MapPin, ChevronDown } from 'lucide-react';
 import * as PhosphorIcons from '@phosphor-icons/react';
@@ -62,11 +62,24 @@ export function Footer() {
               {Object.values(SERVICE_CATEGORIES).map((category) => {
                 const Icon = PhosphorIcons[category.icon as keyof typeof PhosphorIcons] as React.ComponentType<{ size?: number; className?: string }>;
                 const isExpanded = expandedCategory === category.id;
+                const listId = `footer-services-${category.id}`;
+                // Lists stay in the HTML (hidden with CSS when collapsed) so the
+                // service links are visible to search engines on every page.
+                const links = [
+                  ...category.services.map((serviceSlug) => ({
+                    href: `/${serviceSlug}`,
+                    title: SERVICES[serviceSlug].title,
+                  })),
+                  ...FOOTER_EXTRA_SERVICES[category.id as ServiceCategoryId],
+                ];
 
                 return (
                   <div key={category.id} className="space-y-2">
                     <button
+                      type="button"
                       onClick={() => toggleCategory(category.id as ServiceCategoryId)}
+                      aria-expanded={isExpanded}
+                      aria-controls={listId}
                       className="flex items-center justify-between w-full text-left group"
                     >
                       <div className="flex items-center gap-2">
@@ -80,23 +93,21 @@ export function Footer() {
                       />
                     </button>
 
-                    {isExpanded && (
-                      <ul className="space-y-1.5 pl-6 border-l-2 border-primary/20">
-                        {category.services.map((serviceSlug) => {
-                          const service = SERVICES[serviceSlug];
-                          return (
-                            <li key={serviceSlug}>
-                              <Link
-                                href={`/${serviceSlug}`}
-                                className="text-xs text-muted-foreground hover:text-primary transition-colors block"
-                              >
-                                {service.title[locale]}
-                              </Link>
-                            </li>
-                          );
-                        })}
-                      </ul>
-                    )}
+                    <ul
+                      id={listId}
+                      className={`space-y-1.5 pl-6 border-l-2 border-primary/20${isExpanded ? '' : ' hidden'}`}
+                    >
+                      {links.map((link) => (
+                        <li key={link.href}>
+                          <Link
+                            href={link.href}
+                            className="text-xs text-muted-foreground hover:text-primary transition-colors block"
+                          >
+                            {link.title[locale]}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
                 );
               })}
@@ -179,12 +190,6 @@ export function Footer() {
                   </a>
                 )}
               </div>
-              <Link
-                href="/dashboard"
-                className="text-sm text-muted-foreground hover:text-primary transition-colors"
-              >
-                Dashboard
-              </Link>
               <Link
                 href="/gizlilik-politikasi"
                 className="text-sm text-muted-foreground hover:text-primary transition-colors"
