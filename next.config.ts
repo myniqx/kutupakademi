@@ -1,32 +1,11 @@
 import type { NextConfig } from "next";
 import createNextIntlPlugin from 'next-intl/plugin';
+import { PERMANENT_REDIRECTS } from './src/constants/redirect-map';
 
 const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const supabaseHostname = supabaseUrl ? new URL(supabaseUrl).hostname : '';
-
-const legacyRedirects = [
-  ['/araci-degisken-analizi', '/blog/aracilik-etkisi-analizi-yaptirma'],
-  ['/duzenleyici-degisken-analizi', '/blog/duzenleyici-degisken-analizi'],
-  ['/hizmetlerimiz-spss-danismanlik-hizmeti', '/spss-danismanlik-hizmeti'],
-  ['/spss-danismanlik-hizmetleri', '/spss-danismanlik-hizmeti'],
-  ['/spss-egitimi', '/spss-egitimi-ile-veri-analizi'],
-  ['/spss-veri-analizi-yaptirma-hizmeti', '/spss-veri-analizi-yaptirma-2'],
-  ['/spss-ile-psikolojide-benlik-algisi-testi-veri-analizi', '/blog/spss-ile-psikolojide-benlik-algisi-testi-veri-analizi'],
-  ['/spss-ile-saglik-psikolojisi-testleri-analizleri', '/blog/spss-ile-saglik-psikolojisi-testleri-analizleri'],
-  ['/piyasa-arastirmasi-icin-spss-analizi', '/blog/piyasa-arastirmasi-icin-spss-analizi'],
-  ['/spss-ile-duygularin-analizi', '/blog/spss-ile-duygularin-analizi'],
-  ['/spss-ile-egitimde-ogrenme-duzeylerini-analiz-etme', '/blog/spss-ile-egitimde-ogrenme-duzeylerini-analiz-etme'],
-  ['/spss-ile-firmanizin-verimlilik-analizleri', '/blog/spss-ile-firmanizin-verimlilik-analizleri'],
-  ['/spss-ile-isletmeniz-uzerine-analizler', '/blog/spss-ile-isletmeniz-uzerine-analizler'],
-  ['/spss-ile-rakip-firma-analizleri', '/blog/spss-ile-rakip-firma-analizleri'],
-  ['/spss-ile-stres-ve-basa-cikma-stratejileri-analizi', '/blog/spss-ile-stres-ve-basa-cikma-stratejileri-analizi'],
-  ['/spss-odevi-yapanlar', '/blog/spss-odevi-yapanlar'],
-  ['/tuketici-arastirmalari-icin-spss-analizi', '/blog/tuketici-arastirmalari-icin-spss-analizi'],
-  ['/yapisal-esitlik-modellemesi', '/yapisal-esitlik-modellemesi-analizi'],
-  ['/yuksek-lisans-odev-yaptirma', '/blog/yuksek-lisans-odev-yaptirma'],
-] as const;
 
 const nextConfig: NextConfig = {
   reactCompiler: true,
@@ -68,18 +47,11 @@ const nextConfig: NextConfig = {
     ];
   },
   async redirects() {
-    return [
-      ...legacyRedirects.map(([source, destination]) => ({
-        source,
-        destination,
-        permanent: true,
-      })),
-      {
-        source: '/blog/instagram.com/kutupakademi',
-        destination: 'https://instagram.com/kutupakademi',
-        permanent: true,
-      },
-    ];
+    return PERMANENT_REDIRECTS.map(([source, destination]) => ({
+      source,
+      destination,
+      permanent: true,
+    }));
   },
 };
 

@@ -5,6 +5,7 @@ import { blogs } from '@/db/schema';
 import { eq } from 'drizzle-orm';
 import { getGuidanceBlogRevision } from '@/constants/guidance-blog-revisions';
 import { SITE_CONFIG } from '@/constants/site';
+import { getLocalizedBlogPostPath } from '@/constants/blog-paths';
 
 function getAllRoutes(items: RouteItem[]): string[] {
   const routes: string[] = [];
@@ -76,29 +77,31 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     .flatMap((post) => {
       const revision = getGuidanceBlogRevision(post.slug);
       const lastModified = revision ? new Date(revision.lastModified) : post.updatedAt;
+      const trUrl = `${baseUrl}${getLocalizedBlogPostPath(post.slug, 'tr')}`;
+      const enUrl = `${baseUrl}${getLocalizedBlogPostPath(post.slug, 'en')}`;
 
       return [
         {
-          url: `${baseUrl}/blog/${post.slug}`,
+          url: trUrl,
           lastModified,
           changeFrequency: 'monthly' as const,
           priority: 0.6,
           alternates: {
             languages: {
-              tr: `${baseUrl}/blog/${post.slug}`,
-              en: `${baseUrl}/en/blog/${post.slug}`,
+              tr: trUrl,
+              en: enUrl,
             },
           },
         },
         {
-          url: `${baseUrl}/en/blog/${post.slug}`,
+          url: enUrl,
           lastModified,
           changeFrequency: 'monthly' as const,
           priority: 0.6,
           alternates: {
             languages: {
-              tr: `${baseUrl}/blog/${post.slug}`,
-              en: `${baseUrl}/en/blog/${post.slug}`,
+              tr: trUrl,
+              en: enUrl,
             },
           },
         },

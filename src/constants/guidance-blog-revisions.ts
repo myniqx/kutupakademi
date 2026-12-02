@@ -80,7 +80,7 @@ SPSS analizi yaptırma fiyatları, Türkiye’de farklı hizmet sağlayıcılard
 - Bazı hizmetlerde **basit analizler** (betimsel istatistik, temel testler) daha düşük aralıklarda ücretlendirilirken, **orta ve ileri düzey analizler** (regresyon, çoklu analizler, faktör, SEM vb.) daha yüksek ücretlere sahiptir.
 - Farklı sitelerde, 500 TL’den başlayan küçük analizlerden 20.000 TL’ye kadar çıkan kapsamlı paketlere kadar geniş bir fiyat yelpazesi görülebilmektedir.
 
-Bu makalenin amacı net bir fiyat listesi vermekten ziyade, “SPSS analizi yaptırma” sürecini anlamanıza yardımcı olmaktır; çalışmanız için en uygun ücret aralığını görmek istiyorsanız, Kutup Akademi’deki [SPSS Analiz Ücretleri](/spss-analiz-ucretleri) içeriğini ve tez/makale odaklı hizmet sayfalarını inceleyerek daha somut fikir edinebilirsiniz.
+Bu makalenin amacı net bir fiyat listesi vermekten ziyade, “SPSS analizi yaptırma” sürecini anlamanıza yardımcı olmaktır; çalışmanız için en uygun ücret aralığını görmek istiyorsanız, Kutup Akademi’deki [SPSS Analiz Ücretleri](/blog/spss-analiz-ucretleri) içeriğini ve tez/makale odaklı hizmet sayfalarını inceleyerek daha somut fikir edinebilirsiniz.
 
 ## SPSS Analizi Yaptırma Hizmetini Seçerken Nelere Dikkat Etmelisiniz?
 
@@ -165,7 +165,7 @@ Example trends:
 - In some services, **basic analyses** (descriptive statistics, basic tests) are priced at lower levels, while **intermediate and advanced analyses** (regression, multivariate analyses, factor analysis, SEM, etc.) have higher fees.
 - Across different websites, a broad price range can be seen, from small analyses starting at TRY 500 to comprehensive packages costing as much as TRY 20,000.
 
-Rather than providing a clear price list, the purpose of this article is to help you understand the process of “having SPSS analysis performed”; if you want to see the most suitable price range for your study, you can gain a more concrete idea by reviewing Kutup Akademi's [SPSS Analysis Pricing](/en/spss-analiz-ucretleri) content and its thesis- and article-focused service pages.
+Rather than providing a clear price list, the purpose of this article is to help you understand the process of “having SPSS analysis performed”; if you want to see the most suitable price range for your study, you can gain a more concrete idea by reviewing Kutup Akademi's [SPSS Analysis Pricing](/en/blog/spss-analiz-ucretleri) content and its thesis- and article-focused service pages.
 
 ## What Should You Consider When Choosing a Service for Having SPSS Analysis Performed?
 
@@ -178,7 +178,7 @@ Important criteria:
 - **Data confidentiality and ethics:** Storing your data securely and using it in accordance with ethical principles are important from both academic and legal perspectives.
 - **Delivery time and communication:** During the process of having SPSS analysis performed, delivery dates that fit your study schedule and clear communication channels (email, WhatsApp, telephone, etc.) play a critical role.
 
-This article presents, in general terms, the points you should consider when choosing the right service; if your study requires more comprehensive consulting, Kutup Akademi's [SPSS Consulting Service](/en/spss-consulting-service) content can serve as an additional reference for planning your thesis process step by step.
+This article presents, in general terms, the points you should consider when choosing the right service; if your study requires more comprehensive consulting, Kutup Akademi's [SPSS Consulting Service](/en/spss-danismanlik-hizmeti) content can serve as an additional reference for planning your thesis process step by step.
 
 ## Should You Have SPSS Analysis Performed or Learn SPSS Yourself?
 
