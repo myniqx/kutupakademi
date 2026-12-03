@@ -9,10 +9,14 @@ export interface ContentMetaData {
   headings: Heading[];
   tr: {
     title: string;
+    /** Yalnızca <title> için; yoksa title kullanılır. H1'i etkilemez. */
+    seoTitle?: string;
     "description": string;
   };
   en: {
     title: string;
+    /** Yalnızca <title> için; yoksa title kullanılır. H1'i etkilemez. */
+    seoTitle?: string;
     "description": string;
   };
 }

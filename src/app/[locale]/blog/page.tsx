@@ -19,6 +19,39 @@ function resolvePage(pageParam: string | undefined) {
   return Number.isFinite(parsed) && parsed > 0 ? parsed : 1
 }
 
+const MAX_DESCRIPTION_LENGTH = 155
+
+// Sayfalama sayfalarına (2, 3, 4...) kendine özgü açıklama üretir:
+// sayfa numarası + o sayfada listelenen ilk yazıların başlıkları.
+async function getPaginatedBlogDescription(locale: string, currentPage: number) {
+  const isTurkish = locale === 'tr'
+  const publishedBlogs = await getBlogCards({ locale })
+  const totalPages = Math.max(1, Math.ceil(publishedBlogs.length / ITEMS_PER_PAGE))
+  const pageOffset = (currentPage - 1) * ITEMS_PER_PAGE
+  const pageTitles = publishedBlogs
+    .slice(pageOffset, pageOffset + ITEMS_PER_PAGE)
+    .map((blog) => blog.title)
+    .filter(Boolean)
+
+  const prefix = isTurkish
+    ? `Blog sayfa ${currentPage}/${totalPages}: `
+    : `Blog page ${currentPage}/${totalPages}: `
+  const suffix = isTurkish
+    ? ' ve diğer SPSS, veri analizi ve tez rehberleri.'
+    : ' and more guides on SPSS, data analysis and theses.'
+
+  for (const count of [2, 1]) {
+    const titles = pageTitles.slice(0, count)
+    if (titles.length === 0) break
+    const candidate = `${prefix}${titles.join(', ')}${suffix}`
+    if (candidate.length <= MAX_DESCRIPTION_LENGTH) return candidate
+  }
+
+  return isTurkish
+    ? `${prefix}SPSS, veri analizi, ölçek geliştirme ve tez sürecine dair rehber yazılar.`
+    : `${prefix}guides on SPSS, data analysis, scale development and the thesis process.`
+}
+
 export async function generateMetadata({
   params,
   searchParams,
@@ -30,14 +63,22 @@ export async function generateMetadata({
   const basePath = locale === 'en' ? '/en/blog' : '/blog';
   const isTurkish = locale === 'tr';
   const title = currentPage > 1
-    ? (isTurkish ? `Blog - Sayfa ${currentPage}` : `Blog - Page ${currentPage}`)
-    : 'Blog';
+    ? (isTurkish
+      ? `Blog: SPSS ve Veri Analizi Rehberleri - Sayfa ${currentPage}`
+      : `Blog: SPSS and Data Analysis Guides - Page ${currentPage}`)
+    : (isTurkish
+      ? 'Blog: SPSS, Veri Analizi ve Tez Rehberleri | Kutup Akademi'
+      : 'Blog: SPSS, Data Analysis and Thesis Guides | Kutup Akademi');
+
+  const description = currentPage > 1
+    ? await getPaginatedBlogDescription(locale, currentPage)
+    : (isTurkish
+      ? 'SPSS, veri analizi, ölçek geliştirme ve tez sürecine dair uygulamalı rehberler. Test seçimi, varsayımlar ve raporlama için yazılarımızı inceleyin.'
+      : 'Practical guides on SPSS, data analysis, scale development and the thesis process. Explore test selection, assumptions and reporting in our articles.');
 
   const meta = generateMeta({
     title,
-    description: isTurkish
-      ? 'Veri analizi, SPSS, akademik yazı ve tez danışmanlığı konularında yazılarımızı okuyun.'
-      : 'Read our articles on data analysis, SPSS, academic writing, and thesis consulting.',
+    description,
     locale: locale as 'tr' | 'en',
     path: basePath,
   });

@@ -5,11 +5,13 @@
 	"slug": "akademik-danismanlik",
 	"tr": {
 		"title": "Akademik Danışmanlık",
+		"seoTitle": "Akademik Danışmanlık: Araştırma ve Yöntem | Kutup Akademi",
 		"description": "Araştırma planlama, literatür tarama stratejisi, yöntem seçimi ve araştırmacının kendi metnini geliştirmesine yönelik akademik danışmanlık.",
 		"url": "https://www.kutupakademi.com/akademik-danismanlik/"
 	},
 	"en": {
 		"title": "Academic Consulting",
+		"seoTitle": "Academic Consulting for Research Design | Kutup Akademi",
 		"description": "Academic consulting for research planning, literature review strategy, method selection, and improving the researcher’s own writing.",
 		"url": "https://www.kutupakademi.com/en/academic-consulting/"
 	}

@@ -3,6 +3,7 @@ import { blogs } from '@/db/schema'
 import { eq, desc, ne, and, sql } from 'drizzle-orm'
 import type { BlogCardData } from '@/components/blog/blog-card'
 import { getGuidanceBlogRevision } from '@/constants/guidance-blog-revisions'
+import { getBlogDisplayTitleOverride } from '@/constants/blog-seo-overrides'
 
 type GetBlogCardsParams = {
   locale: string
@@ -55,13 +56,14 @@ export async function getBlogCards({
   const rows = await query
 
   return rows.map((row) => {
+    const titleOverride = getBlogDisplayTitleOverride(row.slug, locale)
     const revision = getGuidanceBlogRevision(row.slug)
-    if (!revision) return row
+    if (!revision) return titleOverride ? { ...row, title: titleOverride } : row
 
     const localized = isTurkish ? revision.tr : revision.en
     return {
       ...row,
-      title: localized.title,
+      title: titleOverride || localized.title,
       description: localized.description,
       summary: localized.summary,
     }
