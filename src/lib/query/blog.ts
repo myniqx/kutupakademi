@@ -3,7 +3,7 @@ import { blogs } from '@/db/schema'
 import { eq, desc, ne, and, sql } from 'drizzle-orm'
 import type { BlogCardData } from '@/components/blog/blog-card'
 import { getGuidanceBlogRevision } from '@/constants/guidance-blog-revisions'
-import { getBlogDescriptionOverride, getBlogDisplayTitleOverride } from '@/constants/blog-seo-overrides'
+import { applyBlogSummaryOverrides, getBlogDescriptionOverride, getBlogDisplayTitleOverride } from '@/constants/blog-seo-overrides'
 
 type GetBlogCardsParams = {
   locale: string
@@ -64,6 +64,7 @@ export async function getBlogCards({
         ...row,
         title: titleOverride || row.title,
         description: descriptionOverride || row.description,
+        summary: applyBlogSummaryOverrides(row.slug, locale, row.summary),
       }
     }
 
@@ -72,7 +73,7 @@ export async function getBlogCards({
       ...row,
       title: titleOverride || localized.title,
       description: descriptionOverride || localized.description,
-      summary: localized.summary,
+      summary: applyBlogSummaryOverrides(row.slug, locale, localized.summary),
     }
   })
 }
