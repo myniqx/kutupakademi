@@ -56,7 +56,7 @@ export async function generateMetadata({
   }
 
   return generateMeta({
-    title: metadata[locale].title,
+    title: metadata[locale].seoTitle || metadata[locale].title,
     description: metadata[locale].description || '',
     locale: locale as 'tr' | 'en',
     path: locale === 'en' ? `/en/${service}` : `/${service}`,

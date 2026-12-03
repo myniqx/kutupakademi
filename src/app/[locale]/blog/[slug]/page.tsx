@@ -7,6 +7,7 @@ import type { Metadata } from 'next'
 import { extractHeadings } from '@/lib/markdown/extract-headings'
 import { getBlogCards } from '@/lib/query/blog'
 import { generateMeta, DEFAULT_SEO } from '@/constants/seo'
+import { getBlogDisplayTitleOverride, getBlogSeoTitleOverride } from '@/constants/blog-seo-overrides'
 import { getGuidanceBlogRevision } from '@/constants/guidance-blog-revisions'
 import { stripLeadingH1 } from '@/lib/markdown/strip-leading-h1'
 import { JsonLd } from '@/components/seo/json-ld'
@@ -44,7 +45,9 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   const isTurkish = locale === 'tr'
   const revision = getGuidanceBlogRevision(slug)
   const localizedRevision = revision ? (isTurkish ? revision.tr : revision.en) : null
-  const title = localizedRevision?.title || (isTurkish ? blog.title_tr : blog.title_en || blog.title_tr)
+  const title = getBlogSeoTitleOverride(slug, locale)
+    || localizedRevision?.title
+    || (isTurkish ? blog.title_tr : blog.title_en || blog.title_tr)
   const description = localizedRevision?.description || (isTurkish
     ? blog.description_tr
     : blog.description_en || blog.description_tr)
@@ -122,11 +125,11 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     readingTime,
     headings,
     tr: {
-      title: revision?.tr.title || blog.title_tr,
+      title: getBlogDisplayTitleOverride(slug, 'tr') || revision?.tr.title || blog.title_tr,
       description: revision?.tr.description || blog.description_tr || '',
     },
     en: {
-      title: revision?.en.title || blog.title_en || blog.title_tr,
+      title: getBlogDisplayTitleOverride(slug, 'en') || revision?.en.title || blog.title_en || blog.title_tr,
       description: revision?.en.description || blog.description_en || blog.description_tr || '',
     },
   }

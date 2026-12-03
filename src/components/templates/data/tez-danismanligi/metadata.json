@@ -4,10 +4,12 @@
 	"slug": "tez-danismanligi",
 	"tr": {
 		"title": "Tez Danışmanlığı",
+		"seoTitle": "Tez Danışmanlığı: Yöntem ve Analiz Rehberliği",
 		"description": "Kendi tezinizi yürütürken araştırma planlama, literatür tarama stratejisi, yöntem seçimi ve akademik yazım geri bildirimi alın."
 	},
 	"en": {
 		"title": "Thesis Consulting",
+		"seoTitle": "Thesis Consulting: Method and Analysis Guidance",
 		"description": "Get research planning, literature review strategy, method selection, and academic writing feedback while conducting your own thesis."
 	}
 }
