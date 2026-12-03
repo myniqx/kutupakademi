@@ -14,6 +14,10 @@ export type BlogSeoLocale = 'tr' | 'en'
 type LocalizedBlogSeoOverride = {
   seoTitle?: string
   title?: string
+  /** Hatalı açıklamayı düzeltir: meta açıklama, sayfadaki giriş metni ve blog kartı. */
+  description?: string
+  /** Yazı metninde birebir metin değişimi (yalnızca hatalı terimler için). */
+  contentReplacements?: Array<[string, string]>
 }
 
 type BlogSeoOverride = Partial<Record<BlogSeoLocale, LocalizedBlogSeoOverride>>
@@ -29,7 +33,13 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
   },
   'duzenleyici-degisken-analizi': {
     tr: { seoTitle: 'Düzenleyici Değişken Analizi: SPSS ile Moderasyon Rehberi' },
-    en: { seoTitle: 'Moderator Variable Analysis: A Guide to Moderation in SPSS' },
+    en: {
+      seoTitle: 'Moderator Variable Analysis: A Guide to Moderation in SPSS',
+      // Çeviri hatası: "düzenleyici değişken" = moderator variable (regulatory değil).
+      title: 'Moderator Variable Analysis',
+      description: 'Explore the interactions between variables in your research model with moderator variable analysis. Contact us for professional support.',
+      contentReplacements: [['regulatory variable', 'moderator variable']],
+    },
   },
   'spss-anket-verisi-analizi': {
     tr: { seoTitle: 'SPSS Anket Verisi Analizi: Veri Girişi, Analiz ve Yorum' },
@@ -44,22 +54,53 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
   },
   'spss-odevi-yapanlar': {
     tr: { seoTitle: 'SPSS Ödevi Yapanlar: Doğru Destek Nasıl Seçilir?' },
-    en: { seoTitle: 'SPSS Assignment Help: How to Choose the Right Support' },
+    en: {
+      seoTitle: 'SPSS Assignment Help: How to Choose the Right Support',
+      description: 'Students working on SPSS assignments can get professional support from specialists in statistical data analysis.',
+    },
   },
   'spss-process-makro-odev': {
     tr: { seoTitle: 'SPSS PROCESS Makro: Aracılık ve Düzenleyicilik Rehberi' },
     en: { seoTitle: 'SPSS PROCESS Macro: Mediation and Moderation Guide' },
   },
   'spss-ile-rakip-firma-analizleri': {
-    en: { seoTitle: 'Competitor Analysis with SPSS: A Data-Driven Guide' },
+    en: {
+      seoTitle: 'Competitor Analysis with SPSS: A Data-Driven Guide',
+      // Çeviri hatası: "rakip firma analizi" = competitor analysis.
+      title: 'Competitor Analysis with SPSS',
+      description: "Competitor analysis with SPSS helps businesses examine their competitors' strengths and weaknesses with data and make informed decisions.",
+    },
   },
   'spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir': {
     tr: { seoTitle: 'SPSS ile Zeka ve Yetenek Testi Verisi Nasıl Analiz Edilir?' },
-    en: { seoTitle: 'How to Analyze Intelligence and Aptitude Test Data in SPSS' },
+    en: {
+      seoTitle: 'How to Analyze Intelligence and Aptitude Test Data in SPSS',
+      // Çeviri hatası: "yetenek testi" = aptitude test; "Zeka" çevrilmemişti.
+      title: 'How to Perform Data Analysis in Intelligence and Aptitude Test Research Using SPSS',
+      description: 'Learn how to analyze data from intelligence and aptitude test research using SPSS. Contact us for detailed information.',
+      contentReplacements: [
+        ['intelligence and talent', 'intelligence and aptitude'],
+        ['Intelligence and Talent', 'Intelligence and Aptitude'],
+      ],
+    },
   },
   // Veritabanındaki İngilizce başlık bu yazıya ait değil ("Order to Cash ...").
   'aracilik-etkisi-analizi-yaptirma': {
-    en: { title: 'Mediation Analysis in SPSS and AMOS: A Practical Guide' },
+    en: {
+      title: 'Mediation Analysis in SPSS and AMOS: A Practical Guide',
+      description: 'Get support for mediation effect analysis. Test the effect of a mediator variable with tools such as SPSS and AMOS.',
+    },
+  },
+  'norolojik-rehabilitasyon-arastirmalarinda-spss-analizi-yaptirmak': {
+    en: {
+      description: 'In neurological rehabilitation research, evaluate your data reliably with SPSS analysis support and reach meaningful results.',
+    },
+  },
+  'spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir': {
+    en: {
+      // Marka adı yanlış çevrilmişti ("Kutup Academy").
+      description: 'SPSS psychological motivation test data analysis: a detailed academic guide from Kutup Akademi on validity, reliability, factor and regression tests.',
+    },
   },
 }
 
@@ -71,6 +112,18 @@ function getLocalizedOverride(slug: string, locale: string): LocalizedBlogSeoOve
 /** Görünen başlık düzeltmesi (H1, kartlar, JSON-LD). Yoksa undefined. */
 export function getBlogDisplayTitleOverride(slug: string, locale: string): string | undefined {
   return getLocalizedOverride(slug, locale)?.title
+}
+
+/** Açıklama düzeltmesi (meta açıklama, giriş metni, blog kartı). Yoksa undefined. */
+export function getBlogDescriptionOverride(slug: string, locale: string): string | undefined {
+  return getLocalizedOverride(slug, locale)?.description
+}
+
+/** Yazı metnindeki hatalı terimleri düzeltir. Düzeltme yoksa metni aynen döndürür. */
+export function applyBlogContentOverrides(slug: string, locale: string, content: string): string {
+  const replacements = getLocalizedOverride(slug, locale)?.contentReplacements
+  if (!content || !replacements?.length) return content
+  return replacements.reduce((text, [from, to]) => text.split(from).join(to), content)
 }
 
 /** Arama sonucu başlığı (<title>). Yoksa görünen başlık düzeltmesine düşer. */
