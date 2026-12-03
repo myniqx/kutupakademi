@@ -18,6 +18,8 @@ type LocalizedBlogSeoOverride = {
   description?: string
   /** Yazı metninde birebir metin değişimi (yalnızca hatalı terimler için). */
   contentReplacements?: Array<[string, string]>
+  /** Yazı özetinde (özet kutusu ve blog kartları) birebir metin değişimi. */
+  summaryReplacements?: Array<[string, string]>
 }
 
 type BlogSeoOverride = Partial<Record<BlogSeoLocale, LocalizedBlogSeoOverride>>
@@ -39,6 +41,13 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
       title: 'Moderator Variable Analysis',
       description: 'Explore the interactions between variables in your research model with moderator variable analysis. Contact us for professional support.',
       contentReplacements: [['regulatory variable', 'moderator variable']],
+      summaryReplacements: [
+        ['Variable analysis of the regulator, tests', 'Moderator variable analysis tests'],
+        ['Regulator variables', 'Moderator variables'],
+        ['regulator variable', 'moderator variable'],
+        ['Regulatory analysis', 'Moderation analysis'],
+        ['regulatory analysis', 'moderation analysis'],
+      ],
     },
   },
   'spss-anket-verisi-analizi': {
@@ -47,7 +56,11 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
   },
   'spss-ile-duygularin-analizi': {
     tr: { seoTitle: 'SPSS ile Duyguların Analizi: Ölçek ve Test Seçimi' },
-    en: { seoTitle: 'Emotion Analysis with SPSS: Scales and Test Selection' },
+    en: {
+      seoTitle: 'Emotion Analysis with SPSS: Scales and Test Selection',
+      // Marka adı yanlış çevrilmişti ("Kutup Academy").
+      summaryReplacements: [['Kutup Academy', 'Kutup Akademi']],
+    },
   },
   'spss-ile-kaygi-duzeyi-analizi': {
     tr: { seoTitle: 'SPSS ile Kaygı Düzeyi Analizi: Ölçekler ve Testler' },
@@ -89,11 +102,24 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
     en: {
       title: 'Mediation Analysis in SPSS and AMOS: A Practical Guide',
       description: 'Get support for mediation effect analysis. Test the effect of a mediator variable with tools such as SPSS and AMOS.',
+      // Çeviri hatası: "düzenleyici" = moderator / moderation.
+      contentReplacements: [['mediation, regulator, and interaction models', 'mediation, moderation, and interaction models']],
+      summaryReplacements: [['regulatory variable analysis', 'moderator variable analysis']],
     },
   },
   'norolojik-rehabilitasyon-arastirmalarinda-spss-analizi-yaptirmak': {
     en: {
       description: 'In neurological rehabilitation research, evaluate your data reliably with SPSS analysis support and reach meaningful results.',
+      summaryReplacements: [['Kutup Academy', 'Kutup Akademi']],
+    },
+  },
+  'spss-ile-saglik-psikolojisi-testleri-analizleri': {
+    en: {
+      // Çeviri hatası: "düzenleyici etki" = moderation effect.
+      contentReplacements: [
+        ['Mediation / Regulatory Effect Analysis', 'Mediation / Moderation Effect Analysis'],
+        ['mediation and regulatory effect analyses', 'mediation and moderation effect analyses'],
+      ],
     },
   },
   'spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir': {
@@ -124,6 +150,13 @@ export function applyBlogContentOverrides(slug: string, locale: string, content:
   const replacements = getLocalizedOverride(slug, locale)?.contentReplacements
   if (!content || !replacements?.length) return content
   return replacements.reduce((text, [from, to]) => text.split(from).join(to), content)
+}
+
+/** Yazı özetindeki hatalı terimleri düzeltir. Düzeltme yoksa özeti aynen döndürür. */
+export function applyBlogSummaryOverrides<T extends string | null | undefined>(slug: string, locale: string, summary: T): T {
+  const replacements = getLocalizedOverride(slug, locale)?.summaryReplacements
+  if (!summary || !replacements?.length) return summary
+  return replacements.reduce((text, [from, to]) => text.split(from).join(to), summary as string) as T
 }
 
 /** Arama sonucu başlığı (<title>). Yoksa görünen başlık düzeltmesine düşer. */

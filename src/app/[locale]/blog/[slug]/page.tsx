@@ -9,6 +9,7 @@ import { getBlogCards } from '@/lib/query/blog'
 import { generateMeta, DEFAULT_SEO } from '@/constants/seo'
 import {
   applyBlogContentOverrides,
+  applyBlogSummaryOverrides,
   getBlogDescriptionOverride,
   getBlogDisplayTitleOverride,
   getBlogSeoTitleOverride,
@@ -116,7 +117,11 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     localizedRevision?.content || (isTurkish ? blog.content_tr : blog.content_en || blog.content_tr),
   )
   const content = stripLeadingH1(rawContent)
-  const summary = localizedRevision?.summary || (isTurkish ? blog.summary_tr : blog.summary_en)
+  const summary = applyBlogSummaryOverrides(
+    slug,
+    locale,
+    localizedRevision?.summary || (isTurkish ? blog.summary_tr : blog.summary_en),
+  )
 
   // Calculate reading time from raw content
   const wordsPerMinute = 200
@@ -162,7 +167,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             '@type': 'BlogPosting',
             '@id': `${articleUrl}#article`,
             headline: pageTitle,
-            description: localizedRevision?.description || (isTurkish ? blog.description_tr : blog.description_en || blog.description_tr),
+            description: metadata[locale].description || undefined,
             image: imageUrl,
             datePublished: blog.createdAt.toISOString(),
             dateModified: metadata.lastModified,
