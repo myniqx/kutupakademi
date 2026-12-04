@@ -6,6 +6,7 @@ import { eq } from 'drizzle-orm';
 import { getGuidanceBlogRevision } from '@/constants/guidance-blog-revisions';
 import { SITE_CONFIG } from '@/constants/site';
 import { getLocalizedBlogPostPath } from '@/constants/blog-paths';
+import { getRouteLastModified } from '@/constants/page-last-modified';
 
 function getAllRoutes(items: RouteItem[]): string[] {
   const routes: string[] = [];
@@ -34,9 +35,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const routes = getAllRoutes(ROUTES);
   const publishedBlogs = await db
-    .select({ slug: blogs.slug, updatedAt: blogs.updatedAt })
+    .select({ slug: blogs.slug, createdAt: blogs.createdAt, updatedAt: blogs.updatedAt })
     .from(blogs)
     .where(eq(blogs.published, true));
+
+  const blogDates = {
+    created: publishedBlogs.reduce<Date | undefined>(
+      (max, post) => (!max || post.createdAt > max ? post.createdAt : max),
+      undefined,
+    ),
+    updated: publishedBlogs.reduce<Date | undefined>(
+      (max, post) => (!max || post.updatedAt > max ? post.updatedAt : max),
+      undefined,
+    ),
+  };
 
     const excludedServiceRoutes = new Set([
     '/spss-danismanlik',
@@ -47,7 +59,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     .filter((route) => !excludedServiceRoutes.has(route))
     .map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(),
+    lastModified: getRouteLastModified(route, blogDates),
     changeFrequency: 'weekly' as const,
     priority: route === '/' ? 1 : 0.8,
     alternates: {
@@ -62,7 +74,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   .filter((route) => !excludedServiceRoutes.has(route))
   .map((route) => ({
     url: `${baseUrl}${englishPath(route)}`,
-    lastModified: new Date(),
+    lastModified: getRouteLastModified(route, blogDates),
     changeFrequency: 'weekly' as const,
     priority: route === '/' ? 1 : 0.8,
     alternates: {
