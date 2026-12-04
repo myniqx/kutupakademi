@@ -4,10 +4,11 @@ import Link from 'next/link';
 import { GlowCard } from '@/components/ui/glow-card';
 import { CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
-import * as PhosphorIcons from '@phosphor-icons/react';
+import { ArrowRight } from '@phosphor-icons/react';
+import { PHOSPHOR_ICONS, type PhosphorIconName } from '@/components/icons/phosphor-icon-map';
 
 interface ServiceCardProps {
-  icon: keyof typeof PhosphorIcons;
+  icon: PhosphorIconName;
   title: string;
   description: string;
   details: string;
@@ -23,7 +24,7 @@ export function ServiceCard({
   href = '#',
   className,
 }: ServiceCardProps) {
-  const Icon = PhosphorIcons[icon] as React.ComponentType<{ size?: number; weight?: string; className?: string }>;
+  const Icon = PHOSPHOR_ICONS[icon] as React.ComponentType<{ size?: number; weight?: string; className?: string }>;
 
   return (
     <GlowCard
@@ -53,7 +54,7 @@ export function ServiceCard({
             className="inline-flex items-center text-sm font-medium text-primary hover:text-primary/80 transition-colors group"
           >
             Daha Fazla Bilgi
-            <PhosphorIcons.ArrowRight
+            <ArrowRight
               size={16}
               className="ml-1 transition-transform group-hover:translate-x-1"
             />

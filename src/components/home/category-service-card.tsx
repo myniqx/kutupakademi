@@ -4,12 +4,13 @@ import Link from 'next/link';
 import { GlowCard } from '@/components/ui/glow-card';
 import { CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { cn } from '@/lib/utils';
-import * as PhosphorIcons from '@phosphor-icons/react';
+import { ArrowRight } from '@phosphor-icons/react';
+import { PHOSPHOR_ICONS, type PhosphorIconName } from '@/components/icons/phosphor-icon-map';
 import { SERVICES } from '@/constants/services';
 import type { ServiceSlug } from '@/constants/services';
 
 interface CategoryServiceCardProps {
-  icon: keyof typeof PhosphorIcons;
+  icon: PhosphorIconName;
   title: string;
   description: string;
   services: ServiceSlug[];
@@ -25,7 +26,7 @@ export function CategoryServiceCard({
   locale,
   className,
 }: CategoryServiceCardProps) {
-  const Icon = PhosphorIcons[icon] as React.ComponentType<{
+  const Icon = PHOSPHOR_ICONS[icon] as React.ComponentType<{
     size?: number;
     weight?: string;
     className?: string;
@@ -62,7 +63,7 @@ export function CategoryServiceCard({
                   href={`/${serviceSlug}`}
                   className="group flex items-start gap-2 text-sm hover:text-primary transition-colors"
                 >
-                  <PhosphorIcons.ArrowRight
+                  <ArrowRight
                     size={16}
                     className="mt-0.5 shrink-0 transition-transform group-hover:translate-x-1"
                   />

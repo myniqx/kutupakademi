@@ -3,7 +3,7 @@
 import { useTranslations } from 'next-intl';
 import { cn } from '@/lib/utils';
 import { STATS } from '@/constants/stats';
-import * as PhosphorIcons from '@phosphor-icons/react';
+import { PHOSPHOR_ICONS } from '@/components/icons/phosphor-icon-map';
 import { GlowCard } from '@/components/ui/glow-card';
 import { CardContent } from '@/components/ui/card';
 
@@ -26,7 +26,7 @@ export function StatsSection({ className }: StatsSectionProps) {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
           {STATS.items.map((stat, index) => {
-            const Icon = PhosphorIcons[stat.icon] as React.ComponentType<{
+            const Icon = PHOSPHOR_ICONS[stat.icon] as React.ComponentType<{
               size?: number;
               weight?: string;
               className?: string
