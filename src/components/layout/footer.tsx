@@ -8,7 +8,7 @@ import { FOOTER_MENU } from '@/constants/menu';
 import { FOOTER_EXTRA_SERVICES, SERVICE_CATEGORIES, SERVICES } from '@/constants/services';
 import type { ServiceCategoryId } from '@/constants/services';
 import { Mail, Phone, MapPin, ChevronDown } from 'lucide-react';
-import * as PhosphorIcons from '@phosphor-icons/react';
+import { PHOSPHOR_ICONS } from '@/components/icons/phosphor-icon-map';
 
 export function Footer() {
   const locale = useLocale() as 'tr' | 'en';
@@ -60,7 +60,7 @@ export function Footer() {
             </h3>
             <div className="space-y-3">
               {Object.values(SERVICE_CATEGORIES).map((category) => {
-                const Icon = PhosphorIcons[category.icon as keyof typeof PhosphorIcons] as React.ComponentType<{ size?: number; className?: string }>;
+                const Icon = PHOSPHOR_ICONS[category.icon] as React.ComponentType<{ size?: number; className?: string }>;
                 const isExpanded = expandedCategory === category.id;
                 const listId = `footer-services-${category.id}`;
                 // Lists stay in the HTML (hidden with CSS when collapsed) so the

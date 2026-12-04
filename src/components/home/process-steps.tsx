@@ -4,7 +4,8 @@ import { useTranslations } from 'next-intl';
 import { useLocale } from 'next-intl';
 import { cn } from '@/lib/utils';
 import { HOMEPAGE } from '@/constants/homepage';
-import * as PhosphorIcons from '@phosphor-icons/react';
+import { ArrowRight } from '@phosphor-icons/react';
+import { PHOSPHOR_ICONS } from '@/components/icons/phosphor-icon-map';
 
 interface ProcessStepsProps {
   className?: string;
@@ -29,7 +30,7 @@ export function ProcessSteps({ className }: ProcessStepsProps) {
           <div className="hidden lg:block absolute top-20 left-0 right-0 h-0.5 bg-linear-to-r from-transparent via-primary/30 to-transparent" />
 
           {HOMEPAGE.process.steps.map((step, index) => {
-            const Icon = PhosphorIcons[step.icon] as React.ComponentType<{
+            const Icon = PHOSPHOR_ICONS[step.icon] as React.ComponentType<{
               size?: number;
               weight?: string;
               className?: string
@@ -62,7 +63,7 @@ export function ProcessSteps({ className }: ProcessStepsProps) {
                 {/* Arrow between steps (desktop only) */}
                 {index < HOMEPAGE.process.steps.length - 1 && (
                   <div className="hidden lg:block absolute top-20 -right-4 transform translate-x-1/2 text-primary/30">
-                    <PhosphorIcons.ArrowRight size={24} weight="bold" />
+                    <ArrowRight size={24} weight="bold" />
                   </div>
                 )}
               </div>

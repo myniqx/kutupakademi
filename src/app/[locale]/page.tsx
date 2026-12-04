@@ -90,7 +90,7 @@ export default async function Home({ params }: HomeProps) {
             {Object.values(SERVICE_CATEGORIES).map((category) => (
               <CategoryServiceCard
                 key={category.id}
-                icon={category.icon as keyof typeof import("@phosphor-icons/react")}
+                icon={category.icon}
                 title={category.title[locale as "tr" | "en"]}
                 description={category.description[locale as "tr" | "en"]}
                 services={category.services}
