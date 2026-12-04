@@ -6,9 +6,10 @@ interface BlogPreviewTemplateProps {
   content: string
   headings: Heading[]
   slug: string
+  locale?: 'tr' | 'en'
 }
 
-export function BlogPreviewTemplate({ content, headings, slug }: BlogPreviewTemplateProps) {
+export function BlogPreviewTemplate({ content, headings, slug, locale = 'tr' }: BlogPreviewTemplateProps) {
 
   return (
     <div className="bg-background">
@@ -22,7 +23,7 @@ export function BlogPreviewTemplate({ content, headings, slug }: BlogPreviewTemp
 
             {/* Main Article Content */}
             <article className="lg:col-span-9">
-              <MDXContent source={content} slug={slug} />
+              <MDXContent source={content} slug={slug} locale={locale} />
             </article>
           </div>
         </div>

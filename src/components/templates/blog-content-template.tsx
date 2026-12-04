@@ -129,7 +129,7 @@ export async function BlogContentTemplate({
       </section>
 
       {/* Content Section */}
-      <BlogPreviewTemplate content={content} headings={metadata.headings} slug={metadata.slug} />
+      <BlogPreviewTemplate content={content} headings={metadata.headings} slug={metadata.slug} locale={locale} />
 
       {/* Premium CTA Section */}
       {!preview && <>

@@ -134,7 +134,7 @@ export async function ServiceContentTemplate({
       </section>
 
       {/* Content Section */}
-      <BlogPreviewTemplate content={articleContent} headings={headings} slug={metadata.slug} />
+      <BlogPreviewTemplate content={articleContent} headings={headings} slug={metadata.slug} locale={locale} />
 
       {/* Premium CTA Section */}
       <CTASection locale={locale} />

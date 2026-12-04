@@ -1,7 +1,7 @@
 import type { MDXComponents } from 'mdx/types'
 import Image from 'next/image'
 import { slugify } from '@/lib/utils/slugify'
-import { normalizeContentHref } from '@/lib/utils/normalize-content-href'
+import { normalizeContentHref, type ContentLocale } from '@/lib/utils/normalize-content-href'
 import { Children } from 'react'
 
 function getTextFromChildren(children: React.ReactNode): string {
@@ -16,6 +16,21 @@ function getTextFromChildren(children: React.ReactNode): string {
     }
   })
   return text
+}
+
+/** Link inside blog and service content; `locale` is the language of the page. */
+export function createContentLink(locale: ContentLocale): NonNullable<MDXComponents['a']> {
+  return function ContentLink({ children, href, ...props }) {
+    const normalized = normalizeContentHref(href, locale)
+    if (normalized.kind === 'text') {
+      return <span>{children}</span>
+    }
+    return (
+      <a className="text-primary hover:underline" {...props} href={normalized.href}>
+        {children}
+      </a>
+    )
+  }
 }
 
 export const mdxComponents: MDXComponents = {
@@ -66,17 +81,7 @@ export const mdxComponents: MDXComponents = {
       {children}
     </li>
   ),
-  a: ({ children, href, ...props }) => {
-    const normalized = normalizeContentHref(href)
-    if (normalized.kind === 'text') {
-      return <span>{children}</span>
-    }
-    return (
-      <a className="text-primary hover:underline" {...props} href={normalized.href}>
-        {children}
-      </a>
-    )
-  },
+  a: createContentLink('tr'),
   blockquote: ({ children, ...props }) => (
     <blockquote
       className="border-l-4 border-primary pl-4 italic my-4 text-muted-foreground"
