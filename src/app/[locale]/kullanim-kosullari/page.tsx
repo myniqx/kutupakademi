@@ -1,4 +1,4 @@
-import { MarkdownPreview } from '@/components/blog/markdown-preview';
+import { LegalDocument } from '@/components/legal/legal-document';
 import { LEGAL_CONTENT } from '@/constants/legal';
 import { replacePlaceholders } from '@/lib/utils/replace-placeholders';
 import { generateMeta } from '@/constants/seo';
@@ -35,7 +35,7 @@ export default async function TermsOfServicePage({ params }: TermsOfServicePageP
 
   return (
     <div className="min-h-screen bg-background">
-      <MarkdownPreview content={content} slug="terms-of-service" />
+      <LegalDocument content={content} slug="terms-of-service" />
     </div>
   );
 }
