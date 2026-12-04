@@ -1,4 +1,6 @@
 import { EXTERNAL_REDIRECTS, INTERNAL_REDIRECTS } from '@/constants/redirect-map'
+import { ROUTES, type RouteItem } from '@/constants/routes'
+import { ROOT_LEVEL_BLOG_SLUGS } from '@/constants/blog-paths'
 
 /**
  * Normalizes links inside blog and service content (rendered through the MDX
@@ -21,6 +23,43 @@ const SCHEMELESS_EXTERNAL = /^(?:www\.)?(instagram\.com|linkedin\.com|x\.com|twi
 const UNLINKED_PATHS = new Set(['/high-school-assignment-help'])
 
 const REDIRECTS = new Map<string, string>([...INTERNAL_REDIRECTS, ...EXTERNAL_REDIRECTS])
+
+export type ContentLocale = 'tr' | 'en'
+
+function collectRoutes(items: RouteItem[]): string[] {
+  return items.flatMap((item) => [
+    ...(item.href ? [item.href] : []),
+    ...(item.children ? collectRoutes(item.children) : []),
+  ])
+}
+
+/**
+ * Turkish paths that have an English version at `/en<path>`: every page in the
+ * menu, posts served at the top level, the blog list and the legal pages.
+ * Blog posts (`/blog/<slug>`) are handled separately; every published post has
+ * an English version.
+ */
+const PATHS_WITH_ENGLISH_VERSION = new Set([
+  ...collectRoutes(ROUTES),
+  ...ROOT_LEVEL_BLOG_SLUGS.map((slug) => `/${slug}`),
+  '/blog',
+  '/gizlilik-politikasi',
+  '/kullanim-kosullari',
+])
+
+/**
+ * On English pages, points a link to a Turkish page at its English version.
+ * English content in the database often links to the Turkish address, which
+ * sends English readers to a Turkish page. Unknown paths are left unchanged.
+ */
+function toEnglishPath(path: string): string {
+  if (path === '/en' || path.startsWith('/en/')) return path
+  if (path === '/') return '/en'
+  if (PATHS_WITH_ENGLISH_VERSION.has(path) || /^\/blog\/[^/]+$/.test(path)) {
+    return resolveRedirects(`/en${path}`)
+  }
+  return path
+}
 
 export type NormalizedHref =
   | { kind: 'link'; href: string | undefined }
@@ -49,7 +88,10 @@ function resolveRedirects(path: string): string {
   return current
 }
 
-export function normalizeContentHref(href: string | undefined): NormalizedHref {
+export function normalizeContentHref(
+  href: string | undefined,
+  locale: ContentLocale = 'tr',
+): NormalizedHref {
   if (!href) return { kind: 'link', href }
 
   const raw = href.trim()
@@ -93,5 +135,6 @@ export function normalizeContentHref(href: string | undefined): NormalizedHref {
     return { kind: 'link', href: `${destination}${query}` }
   }
 
-  return { kind: 'link', href: `${destination}${suffix}` }
+  const finalPath = locale === 'en' ? toEnglishPath(destination) : destination
+  return { kind: 'link', href: `${finalPath}${suffix}` }
 }
