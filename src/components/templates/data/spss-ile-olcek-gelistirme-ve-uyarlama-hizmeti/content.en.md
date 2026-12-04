@@ -1,3 +1,10 @@
+**Scale development** is the process of creating a new measurement tool for a construct that cannot be observed directly (e.g., anxiety, attitude, satisfaction) through item pool generation, expert review, pilot testing and validity and reliability analyses. **Scale adaptation** is the process of making a scale developed in another language or culture suitable for a new target group through translation, cultural adaptation and psychometric testing.
+
+**Which one should you choose?**
+
+- No valid scale exists for the construct you want to measure: scale development
+- A scale with validity evidence exists in another language: scale adaptation (with permission from the original authors)
+
 Collecting data with the right tools is of great importance to increase the validity and reliability of scientific research. At this point, **scale development** has become one of the cornerstones of research, especially in the fields of social sciences and educational sciences. So, do you need a special scale development process for your thesis or academic study? By getting professional support, you can carry out this process both saving time and in accordance with scientific ethical principles.
 
 ## What are the Stages of Scale Development with SPSS?

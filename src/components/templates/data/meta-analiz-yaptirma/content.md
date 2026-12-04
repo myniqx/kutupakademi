@@ -2,7 +2,16 @@
 
 ![](./featured-image.webp)
 
-Meta analiz; çok sayıda bağımsız bilimsel çalışmanın istatistiksel bulgularını belirli kriterlere göre bir araya getirerek genel bir etki büyüklüğü hesaplayan güçlü bir analiz yöntemidir. nicel verilerini bir araya getirerek istatistiksel olarak birleştiren bir analiz yöntemidir. Bu sayede tek tek çalışmaların ötesine geçerek daha güçlü, güvenilir ve genellenebilir sonuçlara ulaşılır. Klinik deneylerden eğitim araştırmalarına kadar birçok alanda kullanılan bu yöntem, bilimsel kanıtları sentezlemek ve karar verme süreçlerine ışık tutmak için tercih edilir.
+**Meta-analiz**, aynı araştırma sorusunu inceleyen iki veya daha fazla bağımsız çalışmanın sonuçlarını istatistiksel olarak birleştirip ortak bir etki büyüklüğü hesaplayan yöntemdir. Tek tek çalışmaların ötesine geçerek daha kesin ve genellenebilir bir kanıt özeti sunar. Klinik deneylerden eğitim araştırmalarına kadar birçok alanda bilimsel kanıtları sentezlemek için kullanılır.
+
+**Meta-analiz ne zaman kullanılır?**
+
+- Aynı soruyu inceleyen birden çok nicel çalışma varsa ve bulguları birbirinden farklıysa
+- Bir müdahalenin ya da ilişkinin genel etkisini tek bir özet değerle göstermek istediğinizde
+- Çalışmalar arasındaki farklılığın (heterojenlik) kaynağını moderatör analiziyle incelemek istediğinizde
+- Sistematik derlemenizde nicel bir sentez yapmanız gerektiğinde
+
+Bunun için çalışmaların, etki büyüklüğü hesaplamaya yetecek istatistikleri raporlamış olması gerekir.
 
 Diğer analiz türlerinden farkı, bireysel verilerle değil, yayımlanmış çalışmaların istatistiksel çıktılarıyla çalışmasıdır. Bu nedenle, meta analiz hem akademik yayınlarda daha yüksek etki yaratır hem de literatürdeki bilgi yığınını sistemli biçimde anlamlandırır.
 
@@ -19,7 +28,7 @@ Meta analiz genellikle sistematik inceleme ile birlikte anılır. Ancak bu iki y
 
 Örnek: Öğretmenlerin dijital okuryazarlığı ile öğrenci başarısı arasındaki ilişkiyi inceleyen 30 çalışmayı sistematik olarak tarayıp özetlersiniz (sistematik inceleme). Ancak bunların istatistiksel çıktıları üzerinden genel bir korelasyon katsayısı hesaplıyorsanız, bu bir meta analizdir.
 
-Dahil Etme ve Dışlama Kriterleri​
+### Dahil Etme ve Dışlama Kriterleri
 
 Dahil etme ve dışlama kriterleri, analizde kullanılacak çalışmaların belirlenmesinde rehberlik eder. Bu kriterler şunları içerebilir:
 

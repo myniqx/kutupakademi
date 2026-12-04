@@ -2,7 +2,14 @@
 
 ![](./featured-image.webp)
 
-Nitel veri analizi, araştırmalarda derinlemesine içgörüler elde etmek için kullanılan önemli bir yöntemdir. Özellikle **MAXQDA ile tematik analiz**, verileri sistematik olarak organize etmek ve yorumlamak için güçlü araçlar sunar. Bu makalede, [MAXQDA](https://www.maxqda.com/tr) kullanarak tematik analizin nasıl yapılacağını, kodlama süreçlerini ve raporlama tekniklerini detaylı bir şekilde ele alacağız.
+**Tematik analiz**, nitel verilerdeki anlam örüntülerini (temaları) belirlemeye, çözümlemeye ve raporlamaya dayanan bir nitel analiz yöntemidir; bu sayfadaki altı aşama Braun ve Clarke'ın (2006) yaklaşımını izler. **[MAXQDA](https://www.maxqda.com/tr)** ise görüşme dökümü, odak grup, PDF, görsel ve ses-video kaydı gibi verileri kodlamak ve görselleştirmek için kullanılan bir nitel ve karma yöntem analiz yazılımıdır.
+
+**Tematik analiz ne zaman kullanılır?**
+
+- Görüşme, odak grup veya açık uçlu yanıtlarda katılımcıların ortak görüş ve deneyimlerini ortaya çıkarmak istediğinizde
+- Araştırma sorunuz “katılımcılar bu konuyu nasıl deneyimliyor, nasıl anlamlandırıyor?” türündeyse
+- Belirli bir kurama bağlı kalmadan esnek bir nitel analiz yaklaşımına ihtiyaç duyduğunuzda
+- Çok sayıda dökümü tek projede kodlayıp temaları görsel olarak raporlamak istediğinizde
 
 Uygulamalı danışmanlık; araştırmacının kendi verisini MAXQDA'ya aktarması, kod kitabı oluşturması, analitik notlar tutması ve geliştirdiği temaları kanıtlarla ilişkilendirmesi için rehberlik sağlar.
 
@@ -40,19 +47,19 @@ Analiz sürecinin ilk adımı, kullanılacak veri setinin dikkatlice hazırlanma
 
 ### 2. Tematik Analiz için Kodlama Süreci
 
-Kodlama, verilerdeki anlamlı bölümlerin belirli kavramlar veya temalar altında gruplandırılması işlemidir. Bu süreç, verilerin derinlemesine analiz edilmesini ve yorumlanmasını kolaylaştırır. Kodlama süreci genellikle üç aşamada gerçekleştirilir:​
+Kodlama, verilerdeki anlamlı bölümlerin belirli kavramlar veya temalar altında gruplandırılması işlemidir. Bu süreç, verilerin derinlemesine analiz edilmesini ve yorumlanmasını kolaylaştırır. Kodlama süreci genellikle üç aşamada gerçekleştirilir:
 
-- **Açık Kodlama:** Veri seti satır satır incelenerek, önemli görülen ifadeler veya kavramlar belirlenir ve bunlara uygun kodlar atanır. Bu aşamada, veriler parçalarına ayrılır ve her bir parça için açıklayıcı etiketler oluşturulur. Bu işlem, araştırmacının veriyi daha küçük ve yönetilebilir bileşenlere ayırmasına yardımcı olur. ​
+- **Açık Kodlama:** Veri seti satır satır incelenerek, önemli görülen ifadeler veya kavramlar belirlenir ve bunlara uygun kodlar atanır. Bu aşamada, veriler parçalarına ayrılır ve her bir parça için açıklayıcı etiketler oluşturulur. Bu işlem, araştırmacının veriyi daha küçük ve yönetilebilir bileşenlere ayırmasına yardımcı olur. 
 
-- **Eksenel Kodlama:** Açık kodlama sırasında oluşturulan kodlar arasındaki ilişkiler incelenir ve benzer kodlar bir araya getirilerek alt kategoriler oluşturulur. Bu aşama, veriler arasındaki bağlantıların ve örüntülerin daha iyi anlaşılmasını sağlar. Örneğin, farklı kodlar arasındaki nedensel ilişkiler veya koşullar belirlenebilir. ​
+- **Eksenel Kodlama:** Açık kodlama sırasında oluşturulan kodlar arasındaki ilişkiler incelenir ve benzer kodlar bir araya getirilerek alt kategoriler oluşturulur. Bu aşama, veriler arasındaki bağlantıların ve örüntülerin daha iyi anlaşılmasını sağlar. Örneğin, farklı kodlar arasındaki nedensel ilişkiler veya koşullar belirlenebilir. 
 
 - **Seçici Kodlama:** Eksenel kodlama ile belirlenen alt kategoriler, daha geniş temalar altında toplanarak ana kategoriler oluşturulur. Bu aşamada, araştırmanın temel bulguları ve ana temaları belirginleşir. Seçici kodlama, araştırmacının verilerden yola çıkarak teorik bir çerçeve oluşturmasına yardımcı olur.
 
 ### 3. MAXQDA ile Kodlama Teknikleri
 
-MAXQDA, kodlama sürecini kolaylaştıran ve hızlandıran çeşitli araçlar sunar:​
+MAXQDA, kodlama sürecini kolaylaştıran ve hızlandıran çeşitli araçlar sunar:
 
-- **Otomatik Kodlama:** Belirli anahtar kelimeler veya ifadeler için yazılımın otomatik olarak kod atamasını sağlar. Bu özellik, büyük veri setlerinde zaman tasarrufu sağlar ve tutarlılığı artırır. Ancak, otomatik kodlama sonrasında manuel bir kontrol yaparak, atanan kodların doğruluğunu ve uygunluğunu değerlendirmek önemlidir. ​
+- **Otomatik Kodlama:** Belirli anahtar kelimeler veya ifadeler için yazılımın otomatik olarak kod atamasını sağlar. Bu özellik, büyük veri setlerinde zaman tasarrufu sağlar ve tutarlılığı artırır. Ancak, otomatik kodlama sonrasında manuel bir kontrol yaparak, atanan kodların doğruluğunu ve uygunluğunu değerlendirmek önemlidir. 
 
 - **Serbest Kodlama:** Araştırmacının veriyi okurken, önemli bulduğu bölümleri manuel olarak kodlamasına imkân tanır. Bu yöntem, araştırmacının sezgisel ve esnek bir şekilde çalışmasına olanak sağlar. Serbest kodlama sırasında, yeni kodlar oluşturulabilir veya mevcut kodlar kullanılabilir.
 

@@ -2,13 +2,22 @@
 
 ![](./featured-image.webp)
 
-**Bibliyometrik analiz**, akademik literatürün yapısını sayısal göstergeler ve ağlar üzerinden inceleyen bir araştırma yöntemidir. VOSviewer danışmanlığı, araştırmacının kendi veri setini doğru biçimde dışa aktarması, temizlemesi, haritalaması ve görsellerin sınırlarını değerlendirmesi için uygulamalı rehberlik sunar.
+**Bibliyometrik analiz**, bir alandaki yayınları yayın sayısı, atıf, ortak yazarlık ve anahtar kelime gibi göstergeler üzerinden sayısal olarak inceleyen bir araştırma yöntemidir. **VOSviewer** ise Leiden Üniversitesi'ndeki CWTS (Centre for Science and Technology Studies) tarafından sunulan, bibliyometrik ağları oluşturmaya ve görselleştirmeye yarayan bir yazılımdır.
+
+**Bibliyometrik analiz ne zaman kullanılır?**
+
+- Bir alanın yıllara göre yayın eğilimini görmek istediğinizde
+- En etkili yazarları, dergileri, kurumları veya ülkeleri belirlemek istediğinizde
+- Atıf, ortak atıf, bibliyografik eşleşme veya ortak yazarlık ağlarını haritalamak istediğinizde
+- Anahtar kelimelerin birlikte geçişiyle (co-occurrence) konu kümelerini ve az çalışılmış alanları görmek istediğinizde
+
+VOSviewer danışmanlığı, araştırmacının kendi veri setini doğru biçimde dışa aktarması, temizlemesi, haritalaması ve görsellerin sınırlarını değerlendirmesi için uygulamalı rehberlik sunar.
 
 > **Hizmet sınırı:** Veri tabanı seçimi, arama stratejisi, eleme kararları, akademik yorum ve nihai metin araştırmacıya aittir. Araştırmacı adına tez, makale veya yayına hazır rapor hazırlanmaz.
 
-## Bibliyometrik Analiz Nedir?​
+## Bibliyometrik Analiz Nedir?
 
-Bilimsel üretimin kapsamını, yönünü ve yapısını anlamak isteyen araştırmacılar, bu analiz türünden çok yönlü biçimde faydalanabilir. Aşağıda bu yöntemin sunduğu temel kazanımlar yer almaktadır:
+Bibliyometrik analiz, literatürü sayısal göstergelerle haritalayarak bilimsel üretimin kapsamını, yönünü ve yapısını görmeyi sağlar. Aşağıda bu yöntemin sunduğu temel kazanımlar yer almaktadır:
 
 ### Konu Yoğunluğu Haritalama
 
@@ -42,7 +51,7 @@ Bilimsel üretimin kapsamını, yönünü ve yapısını anlamak isteyen araşt�
 - Ulusal ve uluslararası yayın politikalarının analizini
 - Alan analizine dayalı tez, makale ya da proje planlamasını kolaylaştırır
 
-## Bibliyometrik Analiz Nasıl Yapılır?​
+## Bibliyometrik Analiz Nasıl Yapılır?
 
 **Bibliyometrik analiz nasıl yapılır?** sorusu, bu alana yeni giren birçok araştırmacının merak ettiği temel sorudur. Süreç genel olarak şu adımları içerir:
 
@@ -80,7 +89,7 @@ Bu dört temel adım, akademik araştırmalarda derinlemesine literatür taramas
 
 Bu süreci sizin için profesyonel olarak biz yürütüyoruz.
 
-## Bibliyometrik Analiz Yöntemleri ve VOSviewer Kullanımı​
+## Bibliyometrik Analiz Yöntemleri ve VOSviewer Kullanımı
 
 Bibliyometrik analiz; literatürün yapısını anlamak, bilimsel üretimin yönünü görmek ve gelecekteki araştırmalara yön vermek için kullanılan çeşitli yöntemler içerir. İşte en yaygın bibliyometrik analiz yöntemleri ve VOSviewer ile nasıl uygulandıkları:
 
@@ -90,15 +99,15 @@ Bibliyometrik analiz; literatürün yapısını anlamak, bilimsel üretimin yön
 
 Bu yöntem, bir çalışmanın diğer çalışmalar tarafından ne sıklıkta atıf aldığını inceleyerek, o çalışmanın bilimsel etkisini ve önemini belirler. Atıf analizi, hangi makalelerin veya araştırmaların bir alanda en etkili olduğunu anlamak için kullanılır. Eski çalışmalar genellikle daha fazla atıf alır çünkü daha uzun süredir erişilebilir durumdadır.
 
-## Ortak Atıf Analizi (Co-citation Analysis)​
+## Ortak Atıf Analizi (Co-citation Analysis)
 
 Ortak atıf analizi, iki farklı çalışmanın aynı üçüncü bir çalışma tarafından birlikte atıf almasını inceler. İki çalışmanın sık sık birlikte atıf alması, bu çalışmaların içerik açısından birbirine benzer veya ilişkili olduğunu gösterebilir. Bu yöntem, bir araştırma alanındaki entelektüel yapıyı ve tematik kümeleri ortaya çıkarmak için kullanılır.
 
-## Anahtar Kelime Eşleşmesi (Keyword Co-occurrence Analysis)​
+## Anahtar Kelime Eşleşmesi (Keyword Co-occurrence Analysis)
 
 Anahtar kelime eşleşmesi analizi, bilimsel yayınlarda birlikte geçen anahtar kelimeleri inceler. Bu yöntem, belirli bir araştırma alanındaki konuları veya kavramları haritalamak için kullanılır. Anahtar kelimelerin birlikte görünme sıklığı, ilgili temaların yoğunluğunu ve ilişkisini ortaya koyar.
 
-## Ortak Yazar Analizi (Co-authorship Analysis)​
+## Ortak Yazar Analizi (Co-authorship Analysis)
 
 Ortak yazar analizi, bilimsel makalelerde birden fazla yazarın birlikte çalışmasını inceleyerek işbirliği ağlarını anlamaya odaklanır. Bu yöntem, araştırmacılar arasındaki işbirliği dinamiklerini ve bilimsel toplulukların yapısını anlamak için kullanılır. Ayrıca, uluslararası veya kurumlar arası işbirliklerini değerlendirmek için de yararlıdır.
 
@@ -110,7 +119,7 @@ Ortak yazar analizi, bilimsel makalelerde birden fazla yazarın birlikte çalı�
 
 Akademik üretiminizin görünürlüğünü artırmak için doğru yoldasınız.
 
-## Bibliyometrik Analiz Danışmanlığının Kapsamı​
+## Bibliyometrik Analiz Danışmanlığının Kapsamı
 
 - Arama stratejisi ile veri dışa aktarma ayarlarının gözden geçirilmesi
 - Yazar, kurum ve anahtar kelime adlarının temizlenmesi için eş anlamlılar dosyası kullanımı
@@ -120,15 +129,15 @@ Akademik üretiminizin görünürlüğünü artırmak için doğru yoldasınız.
 
 ## Sık Sorulan Sorular (SSS)
 
-** Bibliyometrik analiz nitel mi, nicel mi?​**
+**Bibliyometrik analiz nitel mi, nicel mi?**
 
 Bibliyometrik analiz, temelde **nicel bir araştırma yöntemidir**. Yayın sayıları, atıf frekansları, anahtar kelime sıklığı gibi sayısal veriler üzerinden analiz yapılır. Ancak sonuçlar nitel analizlerle desteklenebilir.
 
-## Bibliyometrik analiz hangi programlarla yapılır?​
+## Bibliyometrik analiz hangi programlarla yapılır?
 
 En yaygın kullanılan programlar arasında [**VOSviewer**](https://www.vosviewer.com/), **CiteSpace**, **BibExcel**, **R (bibliometrix paketi)** ve **Gephi** bulunur. VOSviewer, kullanıcı dostu arayüzü ve görsel haritalama özellikleriyle özellikle tercih edilir.
 
-## Bibliyometrik analiz örnekleri nelerdir?​
+## Bibliyometrik analiz örnekleri nelerdir?
 
 Örnek olarak:
 

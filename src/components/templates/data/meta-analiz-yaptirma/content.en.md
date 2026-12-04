@@ -2,7 +2,16 @@
 
 ![](./featured-image.webp)
 
-Meta-analysis is a powerful analysis method that calculates a general effect size by bringing together the statistical findings of numerous independent scientific studies according to specific criteria. It is an analysis method that statistically combines quantitative data from multiple studies. In this way, stronger, more reliable and more generalizable results are achieved beyond individual studies. This method, which is used in many fields from clinical trials to educational research, is preferred to synthesize scientific evidence and shed light on decision-making processes.
+**Meta-analysis** is a method that statistically combines the results of two or more independent studies on the same research question to estimate an overall effect size. It goes beyond single studies to provide a more precise and generalizable summary of evidence. It is used in many fields, from clinical trials to educational research, to synthesize scientific evidence.
+
+**When is meta-analysis used?**
+
+- Several quantitative studies address the same question and their findings differ
+- You want to summarize the overall effect of an intervention or relationship in a single estimate
+- You want to explore the sources of between-study differences (heterogeneity) with moderator analysis
+- Your systematic review needs a quantitative synthesis
+
+The included studies must report enough statistics to calculate effect sizes.
 
 What distinguishes it from other analysis types is that it works not with individual data but with statistical outputs of published studies. For this reason, meta-analysis both creates a higher impact in academic publications and systematically makes sense of the pile of information in the literature.
 
@@ -19,7 +28,7 @@ Meta-analysis is usually mentioned together with systematic review. However, the
 
 Example: You systematically scan and summarize 30 studies examining the relationship between teachers' digital literacy and student achievement (systematic review). However, if you calculate a general correlation coefficient from their statistical outputs, this is a meta-analysis.
 
-Inclusion and Exclusion Criteria
+### Inclusion and Exclusion Criteria
 
 Inclusion and exclusion criteria guide the determination of studies to be used in the analysis. These criteria may include:
 
