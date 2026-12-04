@@ -13,6 +13,8 @@
 
 VOSviewer consulting provides applied guidance as researchers export, clean, map, and assess the limits of their own data.
 
+If your goal is to combine the numerical findings (effect sizes) of studies rather than map publications, [meta-analysis](/en/meta-analiz-yaptirma) is the more suitable method.
+
 > **Service boundary:** Database selection, search strategy, screening decisions, academic interpretation, and the final text belong to the researcher. We do not prepare a thesis, article, or publication-ready report on behalf of a researcher.
 
 ## What is Bibliometric Analysis?
@@ -148,4 +150,4 @@ As examples:
 
 ## Applied VOSviewer Guidance
 
-You can receive applied consulting on VOSviewer setup, data cleaning, mapping, and output interpretation while conducting your own bibliometric analysis. Share your need and learning objective through the [price request form](https://www.kutupakademi.com/fiyat-talebi/).
+You can receive applied consulting on VOSviewer setup, data cleaning, mapping, and output interpretation while conducting your own bibliometric analysis. Share your need and learning objective through the [price request form](/en/fiyat-talebi).

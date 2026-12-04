@@ -95,8 +95,12 @@ The groups that can benefit most from this service are:
 
 On the other hand, for users who only want the analyses to be professionally applied and delivered, the Having SPSS Data Analysis Performed page offers a more suitable service structure. This distinction is very important in terms of directing the right user to the right service.
 
+If you want to learn to run the analyses yourself, [SPSS training](/en/spss-egitimi-ile-veri-analizi) is a better fit; if you need to justify your sample size before collecting data, see [sample size calculation with G\*Power](/en/g-power-ile-orneklem-buyuklugu-hesaplama-analizi).
+
 ## Conclusion: Do Not Leave the Process to Chance with SPSS Consulting
 
 Using SPSS during the thesis or article process is not sufficient on its own; what matters is knowing why you selected a particular analysis, how you assessed the assumptions of that analysis, and how you interpreted the results obtained. For exactly this reason, SPSS consulting provides not only technical support but also methodological assurance. Kutup Akademi’s definition of this service as a special system that provides guidance during the data analysis process takes consulting beyond ordinary operational support.
 
 If you also do not want to leave statistical decisions in your thesis or article to chance, and if you want to move forward not only with a result-oriented approach but also by understanding and defending the process, receiving SPSS consulting support is the right step. You can start the process by submitting a short summary of your study and the scope of consulting you need through Kutup Akademi’s [Free Quote](/en/fiyat-talebi) form. Receiving professional consulting support without delay, particularly at critical stages such as thesis submission, article revision, or defense preparation, directly affects the quality of your study.
+
+You can read how the fee is determined in our [SPSS analysis fees](/en/blog/spss-analiz-ucretleri) article.

@@ -28,6 +28,8 @@ Meta analiz genellikle sistematik inceleme ile birlikte anılır. Ancak bu iki y
 
 Örnek: Öğretmenlerin dijital okuryazarlığı ile öğrenci başarısı arasındaki ilişkiyi inceleyen 30 çalışmayı sistematik olarak tarayıp özetlersiniz (sistematik inceleme). Ancak bunların istatistiksel çıktıları üzerinden genel bir korelasyon katsayısı hesaplıyorsanız, bu bir meta analizdir.
 
+Bir alandaki yayın, atıf ve ortak yazarlık ağlarını haritalamak ise ayrı bir yöntemdir; bunun için [VOSviewer ile bibliyometrik analiz](/vosviewer-ile-bibliyometrik-analiz-yaptirma) sayfasına bakabilirsiniz.
+
 ### Dahil Etme ve Dışlama Kriterleri
 
 Dahil etme ve dışlama kriterleri, analizde kullanılacak çalışmaların belirlenmesinde rehberlik eder. Bu kriterler şunları içerebilir:

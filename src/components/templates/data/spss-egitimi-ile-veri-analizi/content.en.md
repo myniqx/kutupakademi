@@ -88,6 +88,6 @@ SPSS training is one of the most important tools for doing data analysis in the 
 
 If you need methodological support during SPSS data analysis, visit our [SPSS Data Analysis Support](/en/spss-veri-analizi-yaptirma-2) page.
 
-If you have an assignment to prepare, visit our [SPSS Assignment Service](https://www.kutupakademi.com/spss-odevi-yaptirma/) page to get affordable and quality service or call immediately.
+If you have an assignment to prepare, visit our [SPSS Assignment Service](/en/spss-odevi-yaptirma) page to get affordable and quality service or call immediately.
 
 For broader guidance, visit our [SPSS Consulting Service](/en/spss-danismanlik-hizmeti) page.

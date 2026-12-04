@@ -17,7 +17,7 @@ Bu rehberde, yapısal eşitlik modellemesi kavramını detaylıca ele alacak, SE
 
 ### SEM hangi alanlarda kullanılır?
 
-- **Sosyal Bilimler**: Anket verileri, ölçek geliştirme ve psikolojik modellerin test edilmesi için kullanılır.
+- **Sosyal Bilimler**: Anket verileri, [ölçek geliştirme](/spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti) ve psikolojik modellerin test edilmesi için kullanılır.
 - **Pazarlama ve İşletme**: Müşteri memnuniyeti, marka değeri ve tüketici davranışı modellerinin oluşturulmasında tercih edilir.
 - **Sağlık Bilimleri**: Hastaların sağlık hizmetlerinden memnuniyetini veya tedavi süreçlerinin etkisini analiz etmek için kullanılır.
 - **Finans ve Ekonomi**: Yatırım modelleri, ekonomik büyüme tahminleri ve piyasa analizleri için ideal bir yöntemdir.

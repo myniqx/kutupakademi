@@ -315,6 +315,8 @@ Hazır tutulması gereken başlıca bilgiler:
 
 Kutup Akademi’nin fiyat talebi sayfasında da kullanıcıya özel fiyat teklifi almak için form doldurulması istendiği açıkça görülmektedir. Ne kadar net bilgi paylaşırsanız, size verilecek SPSS analiz ücreti de o kadar isabetli olur. 
 
+Hangi desteğin size uygun olduğuna karar vermek için [SPSS analizi yaptırma rehberine](/spss-analizi-yaptirma), analizin adım adım nasıl ilerlediğini görmek için [SPSS veri analizi yaptırma](/spss-veri-analizi-yaptirma-2) sayfasına bakabilirsiniz.
+
 ## SPSS Analiz Ücretleri İçin Net Teklif Nasıl Alınır?
 
 SPSS analiz ücretleri hakkında genel aralıklar fikir verebilir; ancak sizin çalışmanız için gerçekçi ve net ücret ancak verinizin, değişken yapınızın ve ihtiyaç duyduğunuz analiz seviyesinin incelenmesiyle belirlenebilir.
@@ -434,6 +436,8 @@ The main information that should be available is:
 
 Kutup Akademi's price request page also clearly asks users to complete a form to receive a personalized price quote. The clearer the information you provide, the more accurate the SPSS analysis fee offered to you will be.
 
+To decide which type of support suits you, see the [SPSS analysis guide](/en/spss-analizi-yaptirma); to see how the analysis proceeds step by step, see [SPSS data analysis](/en/spss-veri-analizi-yaptirma-2).
+
 ## How Can You Get a Clear Quote for SPSS Analysis Pricing?
 
 General price ranges for SPSS analyses can provide an idea; however, a realistic and clear fee for your study can only be determined by examining your data, variable structure, and the level of analysis you require.
@@ -446,13 +450,13 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'spss-ile-stres-ve-basa-cikma-stratejileri-analizi',
     keywords: 'stres ölçeği analizi, başa çıkma stratejileri, SPSS veri analizi, psikoloji araştırmaları, stress and coping analysis',
-    lastModified: LAST_MODIFIED,
+    lastModified: '2026-12-04T00:00:00.000Z',
     tr: {
       title: 'SPSS ile Stres ve Başa Çıkma Stratejileri Analizi',
       description: 'Stres ve başa çıkma verilerini SPSS ile değerlendirirken ölçek yapısı, varsayımlar, test seçimi ve sonuç yorumlama ilkelerini öğrenin.',
       summary: '- Ölçek puanları araştırma sorusuna göre yapılandırılır.\n- Test seçimi veri yapısı ve varsayımlarla gerekçelendirilir.\n- Akademik yorum ve nihai metin araştırmacıya aittir.',
       introduction: 'Stres ve başa çıkma stratejilerini inceleyen araştırmalarda yalnızca toplam puanları karşılaştırmak yeterli değildir. Ölçeklerin yönü, alt boyutları, güvenirliği ve araştırma tasarımı birlikte değerlendirilmelidir.',
-      goal: 'Amaç, araştırmacının veri yapısını tanıması, uygun analiz seçeneklerini gerekçelendirmesi ve çıktıları araştırma sorusunun sınırları içinde yorumlayabilmesidir.',
+      goal: 'Amaç, araştırmacının veri yapısını tanıması, uygun analiz seçeneklerini gerekçelendirmesi ve çıktıları araştırma sorusunun sınırları içinde yorumlayabilmesidir. Test seçimi ve varsayım kararlarında destek almak isterseniz [SPSS danışmanlık](/spss-danismanlik-hizmeti) sayfasına bakabilirsiniz.',
       steps: [
         'Ölçekteki ters maddeleri, alt boyutları ve puanlama yönergesini doğrulayın.',
         'Eksik veri, aykırı değer ve dağılım özelliklerini analizden önce inceleyin.',
@@ -472,7 +476,7 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       description: 'Learn how scale structure, assumptions, test selection, and interpretation should be handled when analyzing stress and coping data in SPSS.',
       summary: '- Scale scores are structured around the research question.\n- Test selection is justified by the data and assumptions.\n- Academic interpretation and the final text remain the researcher’s responsibility.',
       introduction: 'Comparing total scores alone is not enough in research on stress and coping strategies. Scale direction, subscales, reliability, and study design need to be evaluated together.',
-      goal: 'The goal is to help researchers understand their data, justify appropriate analysis options, and interpret output within the limits of the research question.',
+      goal: 'The goal is to help researchers understand their data, justify appropriate analysis options, and interpret output within the limits of the research question. If you would like support with test selection and assumption decisions, see [SPSS consulting](/en/spss-danismanlik-hizmeti).',
       steps: [
         'Verify reverse-coded items, subscales, and scoring instructions.',
         'Review missing data, outliers, and distributional properties before analysis.',
@@ -491,13 +495,13 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'ingilizce-tez-yazma',
     keywords: 'İngilizce tez yazımı, akademik İngilizce, tez danışmanlığı, akademik dil, English thesis writing',
-    lastModified: LAST_MODIFIED,
+    lastModified: '2026-12-04T00:00:00.000Z',
     tr: {
       title: 'İngilizce Tez Yazımında Akademik Dil Rehberi',
       description: 'Kendi İngilizce tezinizi yazarken akademik dil, bölüm yapısı, kaynak kullanımı ve etik editoryal destek ilkelerini öğrenin.',
       summary: '- İngilizce tez araştırmacı tarafından yazılır.\n- Danışmanlık, akademik dil ve yapı hakkında gerekçeli geri bildirim sunar.\n- Kaynaklar, yorumlar ve nihai metin araştırmacının sorumluluğundadır.',
       introduction: 'İngilizce tez yazmak yalnızca bir metni başka dile çevirmek değildir. Araştırma sorusunu açık kurmak, yöntem tercihlerini gerekçelendirmek ve kanıt ile yorum arasındaki sınırı korumak gerekir.',
-      goal: 'Amaç, araştırmacının kendi tezini alanının akademik söylemine uygun, tutarlı ve denetlenebilir biçimde geliştirebilmesidir.',
+      goal: 'Amaç, araştırmacının kendi tezini alanının akademik söylemine uygun, tutarlı ve denetlenebilir biçimde geliştirebilmesidir. Tezin yapısı ve yöntemi için [tez danışmanlığı](/tez-danismanligi), biçim ve dil kontrolü için [tez biçim ve dil incelemesi](/tez-duzenleme-hizmetleri) sayfasına bakabilirsiniz.',
       steps: [
         'Üniversitenizin tez kılavuzunu ve kullanmanız gereken İngilizce çeşidini belirleyin.',
         'Araştırma sorusu, temel kavramlar ve yöntem için tutarlı bir terim listesi oluşturun.',
@@ -517,7 +521,7 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       description: 'Learn academic language, section structure, source use, and ethical editorial support principles while writing your own thesis in English.',
       summary: '- The thesis is written by the researcher.\n- Consulting provides reasoned feedback on language and structure.\n- Sources, interpretations, and the final text remain the researcher’s responsibility.',
       introduction: 'Writing a thesis in English is more than translating a text. It requires a clear research question, justified methodological choices, and a visible distinction between evidence and interpretation.',
-      goal: 'The goal is to help researchers develop their own thesis in a consistent, auditable form that fits the academic discourse of their field.',
+      goal: 'The goal is to help researchers develop their own thesis in a consistent, auditable form that fits the academic discourse of their field. For thesis structure and method, see [thesis consulting](/en/tez-danismanligi); for formatting and language checks, see [thesis formatting and language review](/en/tez-duzenleme-hizmetleri).',
       steps: ['Identify the institutional thesis guide and required variety of English.', 'Create a consistent terminology list for the question, concepts, and methods.', 'Check alignment across the introduction, literature, methods, findings, and discussion.', 'Match the strength of each claim to the evidence and design.', 'Review sources, language, formatting, and institutional rules in separate passes.'],
       checks: ['Sources and the researcher’s interpretation are clearly distinguished.', 'Terminology and tense remain consistent.', 'Quotations and paraphrases are cited correctly.', 'Final decisions and authorship remain with the researcher.'],
       mistakes: ['Concealing a source through word substitution or translation.', 'Making claims stronger than the method or findings support.', 'Accepting editorial suggestions without understanding them.'],
@@ -530,13 +534,13 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'intihal-dusurme',
     keywords: 'benzerlik raporu, Turnitin raporu yorumlama, akademik dürüstlük, etik kaynak kullanımı, similarity report',
-    lastModified: LAST_MODIFIED,
+    lastModified: '2026-12-04T00:00:00.000Z',
     tr: {
       title: 'Benzerlik Raporunu Etik Biçimde Yorumlama',
       description: 'Benzerlik yüzdesinin ne anlama geldiğini, eşleşmelerin nasıl inceleneceğini ve kaynak kullanımının etik biçimde nasıl geliştirileceğini öğrenin.',
       summary: '- Benzerlik yüzdesi tek başına intihal kararı değildir.\n- Evrensel bir kabul oranı veya oran düşürme garantisi yoktur.\n- Amaç sistemi atlatmak değil, kaynak kullanımını düzeltmektir.',
       introduction: 'Benzerlik raporu, metindeki ifadeleri erişebildiği kaynaklarla karşılaştırır. Doğru alıntılar, kaynakça kayıtları ve yaygın yöntem ifadeleri de eşleşebileceği için yüzdelik değer tek başına intihal kanıtı değildir.',
-      goal: 'Amaç belirli bir yüzdeye ulaşmak değil, her eşleşmenin bağlamını incelemek ve kaynak kullanımını akademik dürüstlük ilkelerine göre düzeltmektir.',
+      goal: 'Amaç belirli bir yüzdeye ulaşmak değil, her eşleşmenin bağlamını incelemek ve kaynak kullanımını akademik dürüstlük ilkelerine göre düzeltmektir. Benzerlik raporunun hangi ilkelerle yorumlandığını [tez biçim ve dil incelemesi](/tez-duzenleme-hizmetleri) sayfasındaki benzerlik raporu bölümünde de bulabilirsiniz.',
       steps: ['Kurumunuzun güncel benzerlik ve kaynak kullanımı kurallarını okuyun.', 'Her eşleşmeyi doğrudan alıntı, parafraz, ortak ifade veya kaynakça kaydı olarak sınıflandırın.', 'Atıf, sayfa bilgisi ve tırnak işaretlerinin eksiksiz olduğunu kontrol edin.', 'Kaynağa çok yakın cümleleri fikri yeniden anlayarak kendi araştırma bağlamınızda kurun.', 'Metin içi atıflarla kaynakça listesinin birbirini karşıladığını doğrulayın.'],
       checks: ['Her eşleşme bağlam içinde değerlendirildi.', 'Parafraz yalnızca eş anlamlı kelime değişiminden oluşmuyor.', 'Öz-intihal ve metin geri dönüşümü kuralları kontrol edildi.', 'Kurumun resmî ölçütleri esas alındı.'],
       mistakes: ['Evrensel bir kabul yüzdesi olduğunu varsaymak.', 'Kaynağı çeviri veya otomatik kelime değişimiyle gizlemek.', 'Tespit sistemini yanıltmaya yönelik araçlara başvurmak.'],
@@ -550,7 +554,7 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       description: 'Learn what a similarity percentage means, how to review matches, and how to improve source use ethically.',
       summary: '- A percentage alone is not a plagiarism decision.\n- There is no universal acceptable rate or reduction guarantee.\n- The goal is to correct source use, not bypass detection.',
       introduction: 'A similarity report compares expressions with sources available to the system. Correct quotations, reference entries, and common methodological language can also match, so the percentage alone is not proof of plagiarism.',
-      goal: 'The goal is not a target percentage but a contextual review of each match and correction of source use under academic integrity principles.',
+      goal: 'The goal is not a target percentage but a contextual review of each match and correction of source use under academic integrity principles. You can also find the principles for interpreting a similarity report in the similarity report section of [thesis formatting and language review](/en/tez-duzenleme-hizmetleri).',
       steps: ['Read the current rules of your institution.', 'Classify each match as a quotation, paraphrase, common phrase, or reference entry.', 'Check citations, page details, and quotation marks.', 'Reconstruct overly close wording after understanding the idea in your own research context.', 'Verify that in-text citations and the reference list match.'],
       checks: ['Each match was reviewed in context.', 'Paraphrasing goes beyond synonym replacement.', 'Rules on self-plagiarism and text recycling were checked.', 'Official institutional criteria were followed.'],
       mistakes: ['Assuming a universal acceptable percentage.', 'Concealing a source through translation or automated substitution.', 'Using tools intended to mislead detection systems.'],
@@ -563,13 +567,13 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'yapay-zeka-bypass',
     keywords: 'akademik yapay zeka kullanımı, yapay zeka beyanı, akademik dürüstlük, AI disclosure, responsible AI',
-    lastModified: LAST_MODIFIED,
+    lastModified: '2026-12-04T00:00:00.000Z',
     tr: {
       title: 'Akademik Çalışmalarda Yapay Zekâ Kullanımını Şeffaf Beyan Etme',
       description: 'Yapay zekâyı tespit sistemlerini atlatmak için değil; kurum kurallarına uygun, doğrulanabilir ve şeffaf biçimde kullanmayı öğrenin.',
       summary: '- Yapay zekâ tespitini atlatmaya yönelik yöntem sunulmaz.\n- Kurum politikaları kullanımdan önce kontrol edilmelidir.\n- Her çıktı doğrulanmalı ve gerekli kullanım beyanı yapılmalıdır.',
       introduction: 'Üretken yapay zekâ araçları fikir düzenleme, kavram açıklama ve dil kontrolünde yardımcı olabilir. Kabul edilebilir kullanım sınırı ise üniversiteye, dergiye, derse ve çalışma türüne göre değişir.',
-      goal: 'Amaç, yapay zekâ kullanımını gizlemek değil; izin verilen kullanımı doğrulanabilir, sınırlı ve şeffaf biçimde belgelemektir.',
+      goal: 'Amaç, yapay zekâ kullanımını gizlemek değil; izin verilen kullanımı doğrulanabilir, sınırlı ve şeffaf biçimde belgelemektir. Tez sürecinde yöntem ve yazım kararlarınıza geri bildirim almak isterseniz [tez danışmanlığı](/tez-danismanligi) sayfasına bakabilirsiniz.',
       steps: ['Kurumunuzun veya hedef derginin güncel politikasını okuyun.', 'Aracı hangi sınırlı amaçla kullanacağınızı önceden belirleyin.', 'Kişisel veri, katılımcı bilgisi ve yayımlanmamış bulgu yüklemeyin.', 'Her bilgi, kaynak ve hesaplamayı güvenilir kaynaklardan doğrulayın.', 'Gerekli kullanım beyanına araç, amaç, tarih ve doğrulama sürecini ekleyin.'],
       checks: ['Nihai argüman ve yorum araştırmacıya ait.', 'Yapay zekânın önerdiği kaynaklar okunarak doğrulandı.', 'Kurumun istediği kullanım beyanı eklendi.', 'Çalışma notları ve sürümler saklandı.'],
       mistakes: ['Yapay zekâ çıktısını insan tarafından yazılmış gibi sunmak.', 'Tespit sistemini atlatmaya çalışmak.', 'Gizli veya kişisel verileri üçüncü taraf araçlara yüklemek.'],
@@ -583,7 +587,7 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       description: 'Learn to use AI transparently, verifiably, and under institutional rules rather than attempting to bypass detection systems.',
       summary: '- No AI-detection bypass methods are provided.\n- Institutional policies must be checked first.\n- Every output must be verified and required use disclosed.',
       introduction: 'Generative AI can support idea organization, concept explanation, and language checks. Acceptable use varies by university, journal, course, and type of work.',
-      goal: 'The goal is not to conceal AI use but to document permitted use in a limited, verifiable, and transparent way.',
+      goal: 'The goal is not to conceal AI use but to document permitted use in a limited, verifiable, and transparent way. If you would like feedback on method and writing decisions during your thesis, see [thesis consulting](/en/tez-danismanligi).',
       steps: ['Read the current institutional or journal policy.', 'Define the limited purpose of the tool in advance.', 'Do not upload personal data, participant information, or unpublished findings.', 'Verify every fact, reference, and calculation.', 'Disclose the tool, purpose, date, and verification process when required.'],
       checks: ['The final argument and interpretation belong to the researcher.', 'AI-suggested sources were read and verified.', 'The required disclosure was included.', 'Working notes and versions were retained.'],
       mistakes: ['Presenting AI output as human-authored.', 'Attempting to bypass detection systems.', 'Uploading confidential or personal data to third-party tools.'],
@@ -596,13 +600,13 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'tez-sunumu-hazirlama',
     keywords: 'tez sunumu, tez savunması, sunum provası, akademik sunum, thesis defense presentation',
-    lastModified: LAST_MODIFIED,
+    lastModified: '2026-12-04T00:00:00.000Z',
     tr: {
       title: 'Tez Sunumunu Geliştirme ve Savunma Provası',
       description: 'Kendi tez sunumunuzu açık bir akışla geliştirin; süre yönetimi, görsel sadelik ve jüri sorularına hazırlık için uygulanabilir öneriler alın.',
       summary: '- Sunum ve konuşma notları araştırmacı tarafından hazırlanır.\n- Danışmanlık akış, süre, görsel tasarım ve prova geri bildirimi sağlar.\n- Araştırmacı yöntem ve bulgularını kendi sözleriyle savunur.',
       introduction: 'Etkili bir tez sunumu, çalışmanın tamamını slaytlara taşımak yerine araştırma problemini, yöntemi, temel bulguları ve katkıyı anlaşılır bir anlatı içinde sunar.',
-      goal: 'Amaç, araştırmacının kendi çalışmasına hâkimiyetini açık bir sunum ve gerçekçi savunma provasıyla gösterebilmesidir.',
+      goal: 'Amaç, araştırmacının kendi çalışmasına hâkimiyetini açık bir sunum ve gerçekçi savunma provasıyla gösterebilmesidir. Savunma öncesinde tezin bütününü gözden geçirmek isterseniz [tez danışmanlığı](/tez-danismanligi) sayfasına bakabilirsiniz.',
       steps: ['Problem ve araştırma gerekçesini tek bir ana mesajla açıklayın.', 'Amaç, yöntem, temel bulgular, tartışma ve sınırlılıklar için dengeli bir akış kurun.', 'Her slaytı tek bir ana fikre hizmet edecek biçimde sadeleştirin.', 'Tam süreli prova yaparak zor geçişleri ve uzayan açıklamaları belirleyin.', 'Örneklem, varsayımlar, alternatif yöntemler ve sınırlılıklar için dürüst yanıtlar hazırlayın.'],
       checks: ['Slaytlar araştırmacı tarafından hazırlandı.', 'Tablo ve grafiklerin eksen, birim ve örneklem bilgileri görünür.', 'Sunum belirlenen süre içinde tamamlanıyor.', 'Araştırmacı her yöntemi ve bulguyu kendi sözleriyle açıklayabiliyor.'],
       mistakes: ['Tezin tamamını küçük yazıyla slaytlara aktarmak.', 'Sınırlılıkları gizlemek veya bilmediği konuda tahmin yürütmek.', 'Konuşma metnini başkasına hazırlatıp ezberlemek.'],
@@ -616,7 +620,7 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       description: 'Improve your own thesis presentation with guidance on flow, timing, visual simplicity, and committee questions.',
       summary: '- Slides and speaking notes are prepared by the researcher.\n- Consulting provides feedback on flow, timing, visuals, and rehearsal.\n- Researchers defend their methods and findings in their own words.',
       introduction: 'An effective thesis presentation does not copy the entire document onto slides. It presents the research problem, method, key findings, and contribution as a clear narrative.',
-      goal: 'The goal is to demonstrate command of one’s own research through a clear presentation and realistic defense rehearsal.',
+      goal: 'The goal is to demonstrate command of one’s own research through a clear presentation and realistic defense rehearsal. If you would like to review your thesis as a whole before the defense, see [thesis consulting](/en/tez-danismanligi).',
       steps: ['Explain the problem and rationale with one main message.', 'Balance the purpose, method, findings, discussion, and limitations.', 'Simplify each slide around a single idea.', 'Run a full timed rehearsal and identify difficult transitions.', 'Prepare honest answers about the sample, assumptions, alternatives, and limitations.'],
       checks: ['Slides were prepared by the researcher.', 'Tables and charts show axes, units, and sample details.', 'The presentation fits the allotted time.', 'The researcher can explain every method and finding in their own words.'],
       mistakes: ['Copying the thesis onto slides in small text.', 'Hiding limitations or guessing when an answer is unknown.', 'Having someone else prepare and script the defense.'],
@@ -629,13 +633,13 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'ingilizce-odev-yaptirma',
     keywords: 'İngilizce akademik ödev, akademik İngilizce, yazım rehberi, kaynak kullanımı, English academic writing',
-    lastModified: LAST_MODIFIED,
+    lastModified: '2026-12-04T00:00:00.000Z',
     tr: {
       title: 'İngilizce Akademik Ödevlerde Yazım ve Dil Rehberi',
       description: 'Kendi İngilizce ödevinizi planlama, kaynaklandırma ve akademik dil bakımından geliştirme yollarını öğrenin.',
       summary: '- Ödev öğrenci tarafından hazırlanır.\n- Destek; planlama, dil öğrenimi ve taslağa geri bildirimle sınırlıdır.\n- Teslim edilen metnin yazarlığı ve sorumluluğu öğrenciye aittir.',
       introduction: 'İngilizce akademik ödev, yalnızca doğru dil bilgisi değil; açık bir soru, kaynaklara dayalı gerekçelendirme ve tutarlı bir bölüm yapısı gerektirir.',
-      goal: 'Amaç, öğrencinin kendi düşüncesini akademik İngilizceyle açıkça ifade etme ve kaynakları etik biçimde kullanma becerisini geliştirmektir.',
+      goal: 'Amaç, öğrencinin kendi düşüncesini akademik İngilizceyle açıkça ifade etme ve kaynakları etik biçimde kullanma becerisini geliştirmektir. Kendi metninize dil, yapı ve kaynak kullanımı açısından geri bildirim almak isterseniz [akademik danışmanlık](/akademik-danismanlik) sayfasına bakabilirsiniz.',
       steps: ['Ödev yönergesindeki görev fiillerini ve değerlendirme ölçütlerini belirleyin.', 'Soruyu yanıtlayan kısa bir tez cümlesi ve bölüm planı oluşturun.', 'Güvenilir kaynakları okuyup her kaynağın katkısını kendi notlarınızla özetleyin.', 'İlk taslağı kaynaklara bakmadan kendi cümlelerinizle yazın ve gerekli atıfları ekleyin.', 'Dil, akış, kaynakça ve yönerge uyumunu ayrı kontrol turlarında değerlendirin.'],
       checks: ['Ana iddia soruyu doğrudan yanıtlıyor.', 'Her paragraf tek bir işlev taşıyor.', 'Kaynaklar doğru biçimde atfediliyor.', 'Öğrenci metindeki her cümleyi açıklayabiliyor.'],
       mistakes: ['Hazır bir metni teslim etmek veya çeviriyle yazarlığı gizlemek.', 'Kaynak okumadan yapay zekâ çıktısını kullanmak.', 'Dil düzeltmesini yeni içerik üretimiyle karıştırmak.'],
@@ -649,7 +653,7 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       description: 'Learn how to plan, reference, and improve your own English assignment in an academically responsible way.',
       summary: '- The student prepares the assignment.\n- Support is limited to planning, language learning, and draft feedback.\n- Authorship and responsibility remain with the student.',
       introduction: 'An English academic assignment requires more than correct grammar. It needs a clear question, source-based reasoning, and a coherent structure.',
-      goal: 'The goal is to develop the student’s ability to express their own reasoning in academic English and use sources ethically.',
+      goal: 'The goal is to develop the student’s ability to express their own reasoning in academic English and use sources ethically. If you would like feedback on the language, structure and source use of your own text, see [academic consulting](/en/akademik-danismanlik).',
       steps: ['Identify the task verbs and assessment criteria.', 'Create a short thesis statement and section plan.', 'Read reliable sources and summarize each contribution in your own notes.', 'Write the first draft in your own words and add citations.', 'Review language, flow, references, and compliance in separate passes.'],
       checks: ['The central claim answers the question.', 'Each paragraph has one function.', 'Sources are attributed correctly.', 'The student can explain every sentence.'],
       mistakes: ['Submitting ready-made text or concealing authorship through translation.', 'Using AI output without reading the sources.', 'Confusing language correction with content production.'],
@@ -662,13 +666,13 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'biyoistatistik-odevi-yapma',
     keywords: 'biyoistatistik ödevi, istatistik öğrenme, analiz planı, sonuç yorumlama, biostatistics assignment',
-    lastModified: LAST_MODIFIED,
+    lastModified: '2026-12-04T00:00:00.000Z',
     tr: {
       title: 'Biyoistatistik Ödevleri İçin Uygulamalı Öğrenme Rehberi',
       description: 'Biyoistatistik ödevinizde araştırma sorusunu, değişkenleri, uygun testi ve sonuç yorumunu kendi başınıza geliştirmek için bir yol haritası.',
       summary: '- Çözüm ve rapor öğrenci tarafından oluşturulur.\n- Danışmanlık test seçiminin mantığını ve uygulama adımlarını öğretir.\n- Hazır cevap veya teslim edilecek ödev sunulmaz.',
       introduction: 'Biyoistatistik ödevleri, formül ezberlemekten çok araştırma sorusunu veri yapısıyla eşleştirme ve sonucu doğru sınırlar içinde yorumlama becerisini ölçer.',
-      goal: 'Amaç, öğrencinin hangi yöntemin neden seçildiğini açıklayabilmesi, analizi yeniden üretebilmesi ve çıktıyı kendi cümleleriyle raporlayabilmesidir.',
+      goal: 'Amaç, öğrencinin hangi yöntemin neden seçildiğini açıklayabilmesi, analizi yeniden üretebilmesi ve çıktıyı kendi cümleleriyle raporlayabilmesidir. Analizi kendi verinizle adım adım öğrenmek isterseniz [SPSS eğitimi](/spss-egitimi-ile-veri-analizi) sayfasına bakabilirsiniz.',
       steps: ['Araştırma sorusunu ve ölçüm düzeylerini açıkça yazın.', 'Bağımlı, bağımsız ve olası karıştırıcı değişkenleri belirleyin.', 'Örneklem yapısı ve varsayımlara göre aday testleri karşılaştırın.', 'Analizi adım adım uygulayıp işlem kaydını saklayın.', 'Etki büyüklüğü, belirsizlik ve sınırlılıkları sonuçla birlikte yorumlayın.'],
       checks: ['Test seçimi araştırma sorusuyla uyumlu.', 'Varsayımlar kontrol edilip raporlandı.', 'Çıktı tabloları körü körüne kopyalanmadı.', 'Öğrenci her adımı ve sonucu açıklayabiliyor.'],
       mistakes: ['Yalnızca p-değerine bakarak karar vermek.', 'Örneklem ve değişken yapısını incelemeden test seçmek.', 'Hazır analiz çıktısını anlamadan teslim etmek.'],
@@ -682,7 +686,7 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       description: 'A roadmap for developing your own research question, variable map, test choice, and interpretation in a biostatistics assignment.',
       summary: '- The student creates the solution and report.\n- Consulting teaches the logic of test selection and application.\n- No ready-made answer or submission is provided.',
       introduction: 'Biostatistics assignments assess more than formula recall. They test the ability to align a research question with the data structure and interpret results within appropriate limits.',
-      goal: 'The goal is for students to explain why a method was selected, reproduce the analysis, and report the output in their own words.',
+      goal: 'The goal is for students to explain why a method was selected, reproduce the analysis, and report the output in their own words. If you would like to learn the analysis step by step with your own data, see [SPSS training](/en/spss-egitimi-ile-veri-analizi).',
       steps: ['State the research question and measurement levels.', 'Identify dependent, independent, and possible confounding variables.', 'Compare candidate tests under the sample structure and assumptions.', 'Run the analysis step by step and retain an audit trail.', 'Interpret effect size, uncertainty, and limitations with the result.'],
       checks: ['The test matches the research question.', 'Assumptions were checked and reported.', 'Software output was not copied blindly.', 'The student can explain every step and result.'],
       mistakes: ['Making a decision from the p-value alone.', 'Choosing a test before examining the sample and variables.', 'Submitting ready-made output without understanding it.'],
@@ -695,13 +699,13 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'seminer-odevi-yaptirma',
     keywords: 'seminer çalışması, literatür taraması, akademik sunum, seminer ödevi planlama, seminar paper',
-    lastModified: LAST_MODIFIED,
+    lastModified: '2026-12-04T00:00:00.000Z',
     tr: {
       title: 'Seminer Çalışmasını Planlama ve Geliştirme Rehberi',
       description: 'Kendi seminer çalışmanızı araştırma sorusu, literatür taraması, bölüm yapısı ve sunum bakımından geliştirin.',
       summary: '- Seminer metni ve sunumu öğrenci tarafından hazırlanır.\n- Danışmanlık plan, kaynak stratejisi ve taslak geri bildirimi sağlar.\n- Hazır çalışma veya teslim garantisi sunulmaz.',
       introduction: 'Seminer çalışması, bir konuyu özetlemekten çok literatürdeki yaklaşımları karşılaştırmayı, tutarlı bir soru etrafında sentez yapmayı ve sonucu sözlü olarak savunmayı gerektirir.',
-      goal: 'Amaç, öğrencinin kendi literatür taramasını yürütebilmesi, kaynakları eleştirel biçimde sentezleyebilmesi ve çalışmasını açıkça sunabilmesidir.',
+      goal: 'Amaç, öğrencinin kendi literatür taramasını yürütebilmesi, kaynakları eleştirel biçimde sentezleyebilmesi ve çalışmasını açıkça sunabilmesidir. Literatür taraması stratejiniz ve çalışma planınız için geri bildirim almak isterseniz [akademik danışmanlık](/akademik-danismanlik) sayfasına bakabilirsiniz.',
       steps: ['Konuyu tek bir yönetilebilir soruya daraltın.', 'Anahtar kavramlar, eş anlamlılar ve veri tabanları için tarama planı oluşturun.', 'Kaynakları yöntem, bulgu, güçlü yön ve sınırlılık bakımından notlayın.', 'Kaynakları listelemek yerine ortak temalar ve ayrımlar etrafında sentezleyin.', 'Metin ile sunumun aynı ana mesajı taşıdığını prova ederek doğrulayın.'],
       checks: ['Kapsam ve dışlama ölçütleri açık.', 'Kaynaklar güvenilir ve izlenebilir.', 'Her bölüm araştırma sorusuna katkı sağlıyor.', 'Öğrenci kaynak seçimlerini ve yorumlarını açıklayabiliyor.'],
       mistakes: ['Kaynak özetlerini arka arkaya dizmek.', 'Doğrulanmamış veya okunmamış kaynak kullanmak.', 'Başkasının hazırladığı metni veya sunumu teslim etmek.'],
@@ -715,7 +719,7 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       description: 'Develop your own seminar paper through a clear question, literature strategy, structure, and presentation plan.',
       summary: '- The student prepares the paper and presentation.\n- Consulting supports planning, source strategy, and draft feedback.\n- No ready-made work or delivery guarantee is offered.',
       introduction: 'A seminar paper requires more than summarizing a topic. It compares approaches in the literature, synthesizes them around a coherent question, and presents the conclusion orally.',
-      goal: 'The goal is for students to run their own literature review, synthesize sources critically, and present their work clearly.',
+      goal: 'The goal is for students to run their own literature review, synthesize sources critically, and present their work clearly. If you would like feedback on your literature search strategy and work plan, see [academic consulting](/en/akademik-danismanlik).',
       steps: ['Narrow the topic to one manageable question.', 'Build a search plan using concepts, synonyms, and databases.', 'Record each source’s method, findings, strengths, and limitations.', 'Synthesize around themes and differences instead of listing summaries.', 'Rehearse to ensure the paper and presentation carry the same message.'],
       checks: ['Scope and exclusion criteria are explicit.', 'Sources are reliable and traceable.', 'Every section contributes to the question.', 'The student can explain source choices and interpretations.'],
       mistakes: ['Placing source summaries one after another.', 'Using unverified or unread references.', 'Submitting a paper or presentation prepared by someone else.'],
@@ -728,13 +732,13 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'yapay-zeka-ile-odev-yaptirma',
     keywords: 'ödevlerde yapay zeka, etik yapay zeka kullanımı, AI beyanı, akademik dürüstlük, AI in assignments',
-    lastModified: LAST_MODIFIED,
+    lastModified: '2026-12-04T00:00:00.000Z',
     tr: {
       title: 'Ödevlerde Yapay Zekâyı Etik ve Şeffaf Kullanma',
       description: 'Yapay zekâ araçlarını ödevin yazarlığını devretmeden, kurum kurallarına uygun ve doğrulanabilir biçimde kullanın.',
       summary: '- Yapay zekâ ödevi öğrenci yerine üretmemelidir.\n- Kullanım sınırı kurum politikasına göre belirlenir.\n- Çıktılar doğrulanır ve gerekiyorsa açıkça beyan edilir.',
       introduction: 'Yapay zekâ; kavram açıklama, çalışma planı ve dil kontrolünde yardımcı olabilir. Ancak aracın ürettiği metni kendi çalışmasıymış gibi teslim etmek akademik sorumluluğu ortadan kaldırmaz.',
-      goal: 'Amaç, öğrencinin kendi düşünme ve yazma sürecini koruyarak yapay zekâyı sınırlı, doğrulanabilir ve şeffaf bir öğrenme aracı olarak kullanmasıdır.',
+      goal: 'Amaç, öğrencinin kendi düşünme ve yazma sürecini koruyarak yapay zekâyı sınırlı, doğrulanabilir ve şeffaf bir öğrenme aracı olarak kullanmasıdır. Ödev veya projenizi planlarken gerekçeli geri bildirim almak isterseniz [akademik danışmanlık](/akademik-danismanlik) sayfasına bakabilirsiniz.',
       steps: ['Dersin ve kurumun yapay zekâ politikasını okuyun.', 'İzin verilen kullanım amacını önceden yazın.', 'Aracı cevap üretmek yerine kavramı açıklama veya kendi taslağınızı sorgulama için kullanın.', 'Her iddia, hesaplama ve kaynağı bağımsız olarak doğrulayın.', 'Gerekliyse araç, tarih, amaç ve kullanılan yöntemi beyan edin.'],
       checks: ['Ana fikir, analiz ve nihai metin öğrenciye ait.', 'Hiçbir kişisel veya gizli veri paylaşılmadı.', 'Kaynaklar öğrenci tarafından okunup doğrulandı.', 'Öğrenci teslim ettiği her bölümü açıklayabiliyor.'],
       mistakes: ['Tam ödevi üretip olduğu gibi teslim etmek.', 'Sahte veya okunmamış kaynakları kullanmak.', 'Kullanımı gizlemek ya da tespit sistemini aşmaya çalışmak.'],
@@ -748,7 +752,7 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       description: 'Use AI tools under institutional rules without transferring authorship of your assignment and with verifiable, transparent practice.',
       summary: '- AI must not produce the assignment in place of the student.\n- Institutional policy defines the permitted scope.\n- Outputs are verified and disclosed when required.',
       introduction: 'AI can support concept explanation, study planning, and language checks. Submitting generated text as one’s own does not remove academic responsibility.',
-      goal: 'The goal is to preserve the student’s own thinking and writing while using AI as a limited, verifiable, and transparent learning tool.',
+      goal: 'The goal is to preserve the student’s own thinking and writing while using AI as a limited, verifiable, and transparent learning tool. If you would like reasoned feedback while planning your assignment or project, see [academic consulting](/en/akademik-danismanlik).',
       steps: ['Read the course and institutional AI policy.', 'Write down the permitted purpose before using the tool.', 'Use it to explain concepts or question your own draft rather than generate an answer.', 'Verify every claim, calculation, and reference independently.', 'Disclose the tool, date, purpose, and method when required.'],
       checks: ['The central idea, analysis, and final text belong to the student.', 'No personal or confidential data was shared.', 'Sources were read and verified by the student.', 'The student can explain every submitted section.'],
       mistakes: ['Generating the entire assignment and submitting it unchanged.', 'Using fabricated or unread references.', 'Concealing use or attempting to bypass detection.'],
@@ -761,13 +765,13 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'yuksek-lisans-odev-yaptirma',
     keywords: 'yüksek lisans ödevi, lisansüstü çalışma planı, akademik yazım, literatür sentezi, graduate assignment',
-    lastModified: LAST_MODIFIED,
+    lastModified: '2026-12-04T00:00:00.000Z',
     tr: {
       title: 'Yüksek Lisans Ödevlerini Planlama ve Geliştirme Rehberi',
       description: 'Kendi yüksek lisans ödevinizi araştırma sorusu, literatür, yöntem ve akademik yazım bakımından sistemli biçimde geliştirin.',
       summary: '- Yüksek lisans ödevi öğrenci tarafından hazırlanır.\n- Danışmanlık planlama, yöntem öğrenimi ve taslak geri bildirimi sağlar.\n- Hazır metin, teslim veya özgünlük garantisi sunulmaz.',
       introduction: 'Yüksek lisans ödevi, öğrencinin bir problemi tanımlama, bilimsel kaynakları eleştirel biçimde değerlendirme ve gerekçeli bir sonuç oluşturma becerisini göstermelidir.',
-      goal: 'Amaç, öğrencinin kendi akademik çalışmasını planlaması, kaynak kararlarını açıklaması ve yazdığı metni savunabilecek düzeyde konuya hâkim olmasıdır.',
+      goal: 'Amaç, öğrencinin kendi akademik çalışmasını planlaması, kaynak kararlarını açıklaması ve yazdığı metni savunabilecek düzeyde konuya hâkim olmasıdır. Lisansüstü çalışmanızın planı ve kaynak kararları için geri bildirim almak isterseniz [akademik danışmanlık](/akademik-danismanlik) sayfasına bakabilirsiniz.',
       steps: ['Ödev yönergesini değerlendirme ölçütleriyle birlikte çözümleyin.', 'Kapsamı yönetilebilir bir araştırma sorusuna daraltın.', 'Kaynak tarama ve eleme ölçütlerini önceden belirleyin.', 'İddia, kanıt ve yorum ilişkisini gösteren ayrıntılı bir taslak oluşturun.', 'Metni içerik, kaynak kullanımı, yöntem, dil ve biçim bakımından ayrı ayrı gözden geçirin.'],
       checks: ['Araştırma sorusu açık ve yönetilebilir.', 'Kaynak seçimi izlenebilir ölçütlere dayanıyor.', 'Her iddia uygun kanıt ve atıfla destekleniyor.', 'Öğrenci tüm kararları ve metni kendi sözleriyle açıklayabiliyor.'],
       mistakes: ['Başkasının hazırladığı metni kendi çalışması olarak teslim etmek.', 'Kaynakları yalnızca özetleyip eleştirel sentez yapmamak.', 'Teslim tarihini planlamadan son anda hazır içerik aramak.'],
@@ -782,7 +786,7 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       description: 'Develop your own graduate assignment systematically through a clear question, literature strategy, method, and academic writing process.',
       summary: '- The graduate assignment is prepared by the student.\n- Consulting supports planning, method learning, and draft feedback.\n- No ready-made text, delivery, or originality guarantee is offered.',
       introduction: 'A graduate assignment should demonstrate the student’s ability to define a problem, evaluate scientific sources critically, and form a reasoned conclusion.',
-      goal: 'The goal is for students to plan their own academic work, explain source decisions, and understand the topic well enough to defend the text they wrote.',
+      goal: 'The goal is for students to plan their own academic work, explain source decisions, and understand the topic well enough to defend the text they wrote. If you would like feedback on the plan and source decisions of your graduate work, see [academic consulting](/en/akademik-danismanlik).',
       steps: ['Analyze the brief together with the assessment criteria.', 'Narrow the scope to one manageable research question.', 'Define search and screening criteria in advance.', 'Create a detailed outline linking claims, evidence, and interpretation.', 'Review content, sources, methods, language, and formatting in separate passes.'],
       checks: ['The research question is clear and manageable.', 'Source selection follows traceable criteria.', 'Each claim is supported by appropriate evidence and citation.', 'The student can explain every decision and passage in their own words.'],
       mistakes: ['Submitting text prepared by someone else as one’s own.', 'Listing source summaries without critical synthesis.', 'Seeking ready-made content at the last moment instead of planning.'],

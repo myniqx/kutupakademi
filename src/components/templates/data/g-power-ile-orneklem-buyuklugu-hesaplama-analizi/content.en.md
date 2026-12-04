@@ -84,7 +84,7 @@ So how is power analysis performed? During the analysis process, basic parameter
 ## How to Perform Power Analysis with GPower? (Step by Step)
 
 1. **Installation and Start:** After downloading GPower from the official website and completing the installation, the software is opened. The main screen consists of multiple selection menus where you can select the analysis type.
-2. **Determining the Test Type:** You select the appropriate analysis method (t-test, ANOVA, regression, etc.) according to the structure of the study you will conduct. Making the right choice at this stage will determine the significance of the results.
+2. **Determining the Test Type:** You select the appropriate analysis method (t-test, ANOVA, regression, etc.) according to the structure of the study you will conduct. Making the right choice at this stage will determine the significance of the results. If you are unsure which test fits your study, see [SPSS consulting](/en/spss-danismanlik-hizmeti) for support with test selection.
 3. **Parameter Entry:** Data such as effect size, error rate (alpha), predetermined power level and analysis direction are entered. The software automatically performs calculations based on the entered information.
 4. **Interpretation of Results:** The calculated minimum sample size is presented together with tables and graphs. This information is used to interpret the statistical power of your study.
 5. **Visual Outputs:** The software can present analysis results graphically. These graphs are suitable for use in presentations and reports.
@@ -135,6 +135,6 @@ Power (statistical power) is the probability that a study will detect a real dif
 
 Although GPower may appear technically simple, selecting the correct test, tail, effect size, and error rates requires methodological justification. In applied consulting, researchers learn the software using their own design, justify each input, and document the calculation so it can be reproduced.
 
-Use the [contact form](https://www.kutupakademi.com/iletisim/) to share the test family you want to learn and your research design.
+Use the [contact form](/en/iletisim) to share the test family you want to learn and your research design.
 
 Quick Contact Line

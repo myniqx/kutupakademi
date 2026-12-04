@@ -77,6 +77,10 @@ If your question focuses on a specific method, the related page offers more deta
 - [Meta-Analysis Consulting](/en/meta-analiz-yaptirma) for statistically combining study results
 - [Bibliometric Analysis with VOSviewer](/en/vosviewer-ile-bibliyometrik-analiz-yaptirma) for publication and citation networks
 - [Sample Size Calculation with G Power](/en/g-power-ile-orneklem-buyuklugu-hesaplama-analizi) for justifying your sample size
+- [Thematic Analysis Consulting with MAXQDA](/en/maxqda-ile-tematik-analiz-hizmeti) for thematic analysis of interview and document data
+- [Structural Equation Modeling Analysis](/en/yapisal-esitlik-modellemesi-analizi) for testing relationships among variables in a single model
+- [Scale Development and Adaptation](/en/spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti) for developing a new scale or adapting an existing one
+- [Thesis Formatting and Language Review](/en/tez-duzenleme-hizmetleri) for formatting and language checks on a completed thesis
 
 ## Researcher Responsibility
 

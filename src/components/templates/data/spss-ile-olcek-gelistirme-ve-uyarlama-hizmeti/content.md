@@ -64,7 +64,7 @@ Pilot çalışmadan elde edilen geri bildirimler doğrultusunda madde revizyonla
 
 ### 5. SPSS ile Faktör Analizi (AFA ve DFA)
 
-Verilerin toplanmasının ardından önce **Açımlayıcı Faktör Analizi (AFA)** ile ölçeğin hangi faktörlerden (boyutlardan) oluştuğu belirlenir. Ardından, farklı bir örneklemle **Doğrulayıcı Faktör Analizi (DFA)** yapılarak bu yapının doğruluğu test edilir.
+Verilerin toplanmasının ardından önce **Açımlayıcı Faktör Analizi (AFA)** ile ölçeğin hangi faktörlerden (boyutlardan) oluştuğu belirlenir. Ardından, farklı bir örneklemle **Doğrulayıcı Faktör Analizi (DFA)** yapılarak bu yapının doğruluğu test edilir. DFA, [yapısal eşitlik modellemesi](/yapisal-esitlik-modellemesi-analizi) içindeki ölçüm modelinin sınanmasıdır.
 
 Bu aşamada araştırma verileri genellikle SPSS, AMOS veya Jamovi gibi istatistik yazılımları ile analiz edilir. Yüksek faktör yükleri ve model uyum indeksleri (CFI, RMSEA, SRMR vb.) elde edilmesi, ölçeğin yapısal geçerliğini gösterir.
 

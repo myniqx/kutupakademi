@@ -4,7 +4,7 @@ Every study has a different data structure, set of hypotheses, and methodologica
 
 > Tell us which stage of the data analysis process you need support with, and together we can clarify the consulting scope that suits your study.
 
-> To quickly assess the scope of your study, [contact us via WhatsApp](https://wa.me/905078334417) or [request a free quote](https://www.kutupakademi.com/fiyat-talebi).
+> To quickly assess the scope of your study, [contact us via WhatsApp](https://wa.me/905078334417) or [request a free quote](/en/fiyat-talebi).
 
 ## What Is Data Analysis Consulting for an SPSS Assignment?
 
@@ -89,6 +89,6 @@ The right decisions in the SPSS data analysis process affect every stage, from h
 
 Our team, experienced in psychometrics and biostatistics, assesses the structure of your study and the stage where you need support to help you create an appropriate roadmap. We are here to make a complex analysis process more understandable, structured, and manageable.
 
-Share your research topic, data structure, and the stage where you need support. To discuss data analysis consulting for your SPSS assignment, [contact us via WhatsApp](https://wa.me/905078334417) or [request a free quote](https://www.kutupakademi.com/fiyat-talebi).
+Share your research topic, data structure, and the stage where you need support. To discuss data analysis consulting for your SPSS assignment, [contact us via WhatsApp](https://wa.me/905078334417) or [request a free quote](/en/fiyat-talebi).
 
-To better understand analysis methods in your thesis research, you can review our [SPSS Data Analysis guide](/spss-veri-analizi-yaptirma-2).
+To better understand analysis methods in your thesis research, you can review our [SPSS Data Analysis guide](/en/spss-veri-analizi-yaptirma-2).

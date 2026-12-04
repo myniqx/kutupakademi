@@ -28,6 +28,8 @@ Meta-analysis is usually mentioned together with systematic review. However, the
 
 Example: You systematically scan and summarize 30 studies examining the relationship between teachers' digital literacy and student achievement (systematic review). However, if you calculate a general correlation coefficient from their statistical outputs, this is a meta-analysis.
 
+Mapping the publication, citation and co-authorship networks of a field is a separate method; see [bibliometric analysis with VOSviewer](/en/vosviewer-ile-bibliyometrik-analiz-yaptirma).
+
 ### Inclusion and Exclusion Criteria
 
 Inclusion and exclusion criteria guide the determination of studies to be used in the analysis. These criteria may include:
@@ -144,4 +146,4 @@ Consulting can cover:
 
 we provide support.
 
-You can reach us through the **[contact](https://www.kutupakademi.com/iletisim/)** page for methodological guidance while conducting your own meta-analysis.
+You can reach us through the **[contact](/en/iletisim)** page for methodological guidance while conducting your own meta-analysis.

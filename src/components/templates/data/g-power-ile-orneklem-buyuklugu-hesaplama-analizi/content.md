@@ -84,7 +84,7 @@ Peki power analizi nasıl yapılır? Analiz sürecinde etki büyüklüğü, alfa
 ## GPower ile Güç Analizi Nasıl Yapılır? (Adım Adım)
 
 1.  **Kurulum ve Başlangıç:** GPower’ı resmi web sitesinden indirip kurulum tamamlandıktan sonra yazılım açılır. Ana ekran, analiz türünü seçebileceğiniz çoklu seçim menülerinden oluşur.
-2.  **Test Türünü Belirleme:** Yapacağınız çalışmanın yapısına göre (t-testi, ANOVA, regresyon vb.) uygun analiz yöntemini seçersiniz. Bu adımda doğru seçim yapmak sonuçların anlamlılığını belirleyecektir.
+2.  **Test Türünü Belirleme:** Yapacağınız çalışmanın yapısına göre (t-testi, ANOVA, regresyon vb.) uygun analiz yöntemini seçersiniz. Bu adımda doğru seçim yapmak sonuçların anlamlılığını belirleyecektir. Hangi testin uygun olduğundan emin değilseniz test seçimi desteği için [SPSS danışmanlık](/spss-danismanlik-hizmeti) sayfasına bakabilirsiniz.
 3.  **Parametre Girişi:** Etki büyüklüğü, hata oranı (alfa), önceden belirlenen güç seviyesi ve analiz yönü gibi veriler girilir. Yazılım, girilen bilgilere göre hesaplamaları otomatik olarak yapar.
 4.  **Sonuçların Yorumlanması:** Hesaplanan minimum örneklem sayısı, tablolar ve grafiklerle birlikte sunulur. Bu bilgiler, çalışmanızın istatistiksel gücü̈nü yorumlamak için kullanılır.
 5.  **Görsel Çıktılar:** Yazılım, analiz sonuçlarını grafiksel olarak sunabilir. Bu grafikler sunum ve raporlarda kullanmak için uygundur.

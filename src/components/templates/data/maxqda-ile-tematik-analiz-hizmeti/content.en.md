@@ -252,4 +252,4 @@ Thematic analysis, content analysis, discourse analysis and narrative analysis c
 
 MAXQDA offers powerful tools for **qualitative data analysis and thematic analysis**. Systematic use of the software helps researchers trace coding decisions and document the analysis process transparently.
 
-To receive method and software guidance while conducting your own thematic analysis, see our [qualitative data analysis consulting](https://kutupakademi.com/nitel-veri-analizi-yaptirma/) page or contact us.
+To receive method and software guidance while conducting your own thematic analysis, see our [qualitative data analysis consulting](/en/nitel-veri-analizi-yaptirma) page or contact us.

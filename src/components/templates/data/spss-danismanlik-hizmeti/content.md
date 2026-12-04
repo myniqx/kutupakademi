@@ -95,8 +95,12 @@ Bu hizmetten en çok yararlanabilecek gruplar şunlardır:
 
 Buna karşılık yalnızca analizlerin profesyonelce uygulanıp teslim edilmesini isteyen kullanıcılar için SPSS Veri Analizi Yaptırma sayfası daha uygun bir hizmet yapısı sunar. Bu ayrım, doğru kullanıcıyı doğru hizmete yönlendirmek açısından oldukça önemlidir. 
 
+Analizleri kendiniz yapmayı öğrenmek istiyorsanız [SPSS eğitimi](/spss-egitimi-ile-veri-analizi), veri toplamadan önce örneklem büyüklüğünü gerekçelendirmeniz gerekiyorsa [G\*Power ile örneklem büyüklüğü hesaplama](/g-power-ile-orneklem-buyuklugu-hesaplama-analizi) sayfası daha uygundur.
+
 ## Sonuç: SPSS Danışmanlık ile Süreci Şansa Bırakmayın
 
 Tez ya da makale sürecinde SPSS kullanmak, tek başına yeterli değildir; önemli olan hangi analizi neden seçtiğinizi, bu analizin varsayımlarını nasıl değerlendirdiğinizi ve elde ettiğiniz sonuçları nasıl yorumladığınızı bilmektir. SPSS danışmanlık, tam da bu nedenle sadece teknik destek değil, aynı zamanda yöntemsel güvence sunar. Kutup Akademi’nin bu hizmeti veri analizi sürecinde rehberlik sağlayan özel bir sistem olarak tanımlaması, danışmanlığı sıradan bir işlem desteğinin ötesine taşımaktadır. 
 
 Eğer siz de tezinizde veya makalenizde istatistiksel kararları şansa bırakmak istemiyorsanız, süreci yalnızca sonuç odaklı değil, anlayarak ve savunarak ilerletmek istiyorsanız, SPSS danışmanlık desteği almak doğru bir adımdır. Kutup Akademi’nin [Ücretsiz Fiyat Teklifi](/fiyat-talebi) formu üzerinden çalışmanızın kısa özetini ve ihtiyaç duyduğunuz danışmanlık kapsamını ileterek süreci başlatabilirsiniz. Özellikle tez teslimi, makale revizyonu veya savunma hazırlığı gibi kritik aşamalarda, gecikmeden profesyonel danışmanlık desteği almak çalışmanızın kalitesine doğrudan etki eder.
+
+Ücretin hangi ölçütlere göre belirlendiğini [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazısında okuyabilirsiniz.

@@ -77,6 +77,10 @@ Sorunuz belirli bir yönteme odaklanıyorsa, ilgili sayfa daha ayrıntılı bilg
 - Çalışma sonuçlarını istatistiksel olarak birleştirmek için [Meta-Analiz Danışmanlığı](/meta-analiz-yaptirma)
 - Yayın ve atıf ağlarını incelemek için [VOSviewer ile Bibliyometrik Analiz](/vosviewer-ile-bibliyometrik-analiz-yaptirma)
 - Örneklem büyüklüğünü gerekçelendirmek için [G Power ile Örneklem Büyüklüğü Hesaplama](/g-power-ile-orneklem-buyuklugu-hesaplama-analizi)
+- Görüşme ve belge verilerinde tematik analiz için [MAXQDA ile Tematik Analiz Danışmanlığı](/maxqda-ile-tematik-analiz-hizmeti)
+- Değişkenler arasındaki ilişkileri tek modelde sınamak için [Yapısal Eşitlik Modellemesi Analizi](/yapisal-esitlik-modellemesi-analizi)
+- Yeni bir ölçek geliştirmek veya mevcut bir ölçeği uyarlamak için [Ölçek Geliştirme ve Uyarlama](/spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti)
+- Tamamlanmış tezin biçim ve dil kontrolü için [Tez Biçim ve Dil İncelemesi](/tez-duzenleme-hizmetleri)
 
 ## Araştırmacının Sorumluluğu
 

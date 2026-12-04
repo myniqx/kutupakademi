@@ -13,6 +13,8 @@
 
 VOSviewer danışmanlığı, araştırmacının kendi veri setini doğru biçimde dışa aktarması, temizlemesi, haritalaması ve görsellerin sınırlarını değerlendirmesi için uygulamalı rehberlik sunar.
 
+Amacınız yayınları haritalamak değil, çalışmaların sayısal bulgularını (etki büyüklüklerini) birleştirmekse [meta-analiz](/meta-analiz-yaptirma) daha uygun bir yöntemdir.
+
 > **Hizmet sınırı:** Veri tabanı seçimi, arama stratejisi, eleme kararları, akademik yorum ve nihai metin araştırmacıya aittir. Araştırmacı adına tez, makale veya yayına hazır rapor hazırlanmaz.
 
 ## Bibliyometrik Analiz Nedir?

@@ -171,4 +171,6 @@ Collecting data for your thesis or article takes a great deal of effort. Do not 
 
 If your data set is ready, your hypotheses are clear, or you do not know where to start in the analysis stage, do not lose time with more trial and error. Share your data, your research questions, and your delivery expectations; we will assess the intensity of the analysis and the methods you need, and prepare an SPSS data analysis plan specific to you.
 
+You can see how the fee changes with the number of variables and the level of analysis in our [SPSS analysis fees](/en/blog/spss-analiz-ucretleri) article.
+
 As thesis delivery, article revisions, or committee preparation draw closer, it becomes harder to make up for analysis errors. Instead of postponing the process, **[get a free price quote](https://www.kutupakademi.com/en/fiyat-talebi)** now and clarify the scope of professional SPSS data analysis support for your thesis or article.
