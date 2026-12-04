@@ -71,6 +71,10 @@ export const INTERNAL_REDIRECTS: ReadonlyArray<readonly [source: string, destina
   ['/en/spss-consulting-service', '/en/spss-danismanlik-hizmeti'],
   ['/spss-assignment-experts', '/en/spss-odevi-yaptirma'],
   ['/spss-with-health-psychology-test-data-analysis', '/en/blog/spss-ile-saglik-psikolojisi-testleri-analizleri'],
+
+  // Targets of broken links on external sites (backlinks).
+  // bolgegazetesi.com links "SPSS tez analizi" and "SPSS analizi yapan yerler" here.
+  ['/spss-analizi-yaptirma-hizmeti', '/spss-analizi-yaptirma'],
 ];
 
 /** Relative Instagram links in blog content resolve under /blog; send them to Instagram. */

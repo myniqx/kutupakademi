@@ -19,6 +19,7 @@ import { stripLeadingH1 } from '@/lib/markdown/strip-leading-h1'
 import { JsonLd } from '@/components/seo/json-ld'
 import { SITE_CONFIG } from '@/constants/site'
 import { getLocalizedBlogPostPath } from '@/constants/blog-paths'
+import { getBlogAuthorName } from '@/constants/blog-author'
 
 type BlogPostPageProps = {
   params: Promise<{ locale: "tr" | "en"; slug: string }>
@@ -84,7 +85,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     type: 'article',
     publishedTime: blog.createdAt.toISOString(),
     modifiedTime: revision?.lastModified || blog.updatedAt.toISOString(),
-    authors: blog.author ? [blog.author] : ['KutupAkademi'],
+    authors: [getBlogAuthorName(blog.author, locale)],
   })
 }
 
@@ -173,7 +174,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             dateModified: metadata.lastModified,
             inLanguage: locale,
             mainEntityOfPage: articleUrl,
-            author: { '@type': 'Organization', name: blog.author || SITE_CONFIG.name[locale], url: SITE_CONFIG.url },
+            author: { '@type': 'Organization', name: getBlogAuthorName(blog.author, locale), url: SITE_CONFIG.url },
             publisher: { '@id': `${SITE_CONFIG.url}/#organization` },
           },
           {
@@ -192,7 +193,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         content={content}
         summary={summary}
         locale={locale as 'tr' | 'en'}
-        author={blog.author}
+        author={getBlogAuthorName(blog.author, locale)}
         relatedBlogs={relatedBlogs}
       />
     </>
