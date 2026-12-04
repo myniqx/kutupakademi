@@ -3,6 +3,7 @@ import { HeroMiddle } from '@/components/sections/hero-middle';
 import { GlowCard } from '@/components/ui/glow-card';
 import { Users, CheckCircle2, TrendingUp } from 'lucide-react';
 import { generateMeta } from '@/constants/seo';
+import Link from 'next/link';
 import type { Metadata } from 'next';
 
 type AboutPageProps = {
@@ -41,6 +42,34 @@ export default async function AboutPage({ params }: AboutPageProps) {
           'Kendisine kutup yıldızı gibi olmayı ilke edinen ekibimiz, bu isim altında sizlere akademik alanda hizmet sunmak için sabırsızlanmaktadır. Sizlere istatistik analizi ve İngilizce yabancı dil eğitiminde hizmet sunarken tıpkı kutup yıldızı gibi güvenilir ve yol gösterici olmayı hedefliyoruz. Dinamik ve donanımlı kadromuzla on yılı aşkın süredir sizlerin ihtiyaç duyduğu eğitimleri ve akademik desteği, bilimsel ilkeler ışığında sizlere sunmaktan büyük bir mutluluk duymaktayız.',
           'Kutup Akademi, bünyesinde barındırdığı nitelikli kadroyla yurt içinde ve yurt dışında pek çok akademisyen ve öğrenciye veri analizi, eğitim danışmanlık hizmeti sağlamaktadır. Sunduğu kaliteli eğitim hizmeti ile, tanınırlığını uluslararası boyuta taşımıştır.',
           'Kurulduğu andan itibaren tıpkı kutup yıldızı gibi bilimsel ilkeler üzerindeki yerini değiştirmeyen, bilimsel gelişmeler doğrultusunda kendini yenileyerek her zaman parlaklığını koruyan kurumumuz, her zaman alanında sizlere yol gösterici olmaya devam edecektir.',
+        ],
+      },
+      team: {
+        title: 'Ekibimiz',
+        intro:
+          'Kutup Akademi ekibinin tamamı doktora derecesine sahip uzmanlardan oluşur. Ekibimizde psikometri alanından mezun araştırmacılar, test geliştirme ve uygulama uzmanları ve biyoistatistik uzmanları birlikte çalışır.',
+        linksLabel: 'İlgili hizmetler:',
+        areas: [
+          {
+            title: 'Psikometri',
+            description: 'Ölçek geliştirme ve uyarlama, geçerlik ve güvenirlik analizleri.',
+            links: [
+              { label: 'Ölçek geliştirme ve uyarlama hizmeti', href: '/spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti' },
+            ],
+          },
+          {
+            title: 'Test geliştirme ve uygulama',
+            description: 'Testlerin planlanması, uygulanması ve sonuçlarının yorumlanması.',
+            links: [],
+          },
+          {
+            title: 'Biyoistatistik',
+            description: 'Sağlık bilimleri araştırmalarında örneklem büyüklüğü hesabı ve istatistiksel analiz.',
+            links: [
+              { label: 'G*Power ile örneklem büyüklüğü hesaplama', href: '/g-power-ile-orneklem-buyuklugu-hesaplama-analizi' },
+              { label: 'SPSS veri analizi', href: '/spss-veri-analizi-yaptirma-2' },
+            ],
+          },
         ],
       },
       stats: {
@@ -86,6 +115,34 @@ export default async function AboutPage({ params }: AboutPageProps) {
           'Our team, which has adopted the principle of being like the Polaris star, is eager to serve you in the academic field under this name. While providing services in statistical analysis and English language education, we aim to be reliable and guiding just like the Polaris star. With our dynamic and equipped team, we are delighted to provide you with the training and academic support you need for over a decade, in the light of scientific principles.',
           'Kutup Akademi provides data analysis and educational consultancy services to many academics and students at home and abroad with its qualified staff. With its high-quality educational services, it has taken its recognition to an international level.',
           'From the moment it was founded, our institution, which does not change its place on scientific principles like the Polaris star, renews itself in line with scientific developments and always maintains its brightness, will continue to guide you in its field at all times.',
+        ],
+      },
+      team: {
+        title: 'Our Team',
+        intro:
+          'Every member of the Kutup Akademi team holds a doctoral degree. Our team brings together researchers trained in psychometrics, test development and administration specialists, and biostatistics specialists.',
+        linksLabel: 'Related services:',
+        areas: [
+          {
+            title: 'Psychometrics',
+            description: 'Scale development and adaptation, validity and reliability analyses.',
+            links: [
+              { label: 'Scale development and adaptation service', href: '/spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti' },
+            ],
+          },
+          {
+            title: 'Test development and administration',
+            description: 'Planning and administering tests and interpreting their results.',
+            links: [],
+          },
+          {
+            title: 'Biostatistics',
+            description: 'Sample size calculation and statistical analysis in health sciences research.',
+            links: [
+              { label: 'Sample size calculation with G*Power', href: '/g-power-ile-orneklem-buyuklugu-hesaplama-analizi' },
+              { label: 'SPSS data analysis', href: '/spss-veri-analizi-yaptirma-2' },
+            ],
+          },
         ],
       },
       stats: {
@@ -145,6 +202,42 @@ export default async function AboutPage({ params }: AboutPageProps) {
               <p key={index}>{paragraph}</p>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Team Section */}
+      <section className="container mx-auto px-4 pb-20 md:pb-28">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6 text-foreground border-b border-border/50 pb-4">
+            {t.team.title}
+          </h2>
+
+          <p className="text-lg text-foreground/80 leading-relaxed mb-8">{t.team.intro}</p>
+
+          <ul className="space-y-6">
+            {t.team.areas.map((area) => (
+              <li key={area.title} className="border-l-2 border-primary/60 pl-5">
+                <h3 className="text-xl font-semibold text-foreground">{area.title}</h3>
+                <p className="mt-1 text-foreground/80 leading-relaxed">{area.description}</p>
+                {area.links.length > 0 && (
+                  <p className="mt-2 text-foreground/80">
+                    <span className="text-muted-foreground">{t.team.linksLabel} </span>
+                    {area.links.map((link, index) => (
+                      <span key={link.href}>
+                        {index > 0 && ', '}
+                        <Link
+                          href={locale === 'en' ? `/en${link.href}` : link.href}
+                          className="text-primary underline underline-offset-4 hover:text-primary/80"
+                        >
+                          {link.label}
+                        </Link>
+                      </span>
+                    ))}
+                  </p>
+                )}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
