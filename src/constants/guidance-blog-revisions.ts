@@ -8,6 +8,8 @@ export type LocalizedGuidanceArticle = {
   checks: string[]
   mistakes: string[]
   faq: Array<{ question: string; answer: string }>
+  /** Amaç bölümünden sonra eklenen yazıya özgü bölümler (Markdown). */
+  extraSections?: string
   customContent?: string
 }
 
@@ -633,19 +635,88 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'ingilizce-odev-yaptirma',
     keywords: 'İngilizce akademik ödev, akademik İngilizce, yazım rehberi, kaynak kullanımı, English academic writing',
-    lastModified: '2026-12-04T00:00:00.000Z',
+    lastModified: '2026-12-04T12:00:00.000Z',
     tr: {
       title: 'İngilizce Akademik Ödevlerde Yazım ve Dil Rehberi',
       description: 'Kendi İngilizce ödevinizi planlama, kaynaklandırma ve akademik dil bakımından geliştirme yollarını öğrenin.',
       summary: '- Ödev öğrenci tarafından hazırlanır.\n- Destek; planlama, dil öğrenimi ve taslağa geri bildirimle sınırlıdır.\n- Teslim edilen metnin yazarlığı ve sorumluluğu öğrenciye aittir.',
       introduction: 'İngilizce akademik ödev, yalnızca doğru dil bilgisi değil; açık bir soru, kaynaklara dayalı gerekçelendirme ve tutarlı bir bölüm yapısı gerektirir.',
       goal: 'Amaç, öğrencinin kendi düşüncesini akademik İngilizceyle açıkça ifade etme ve kaynakları etik biçimde kullanma becerisini geliştirmektir. Kendi metninize dil, yapı ve kaynak kullanımı açısından geri bildirim almak isterseniz [akademik danışmanlık](/akademik-danismanlik) sayfasına bakabilirsiniz.',
+      extraSections: `## Ödev Türünü Tanıyın
+
+İngilizce ödevlerde yapı, ödev türüne göre değişir. Yönergede başka bir yapı isteniyorsa her zaman yönerge esas alınır.
+
+| Ödev türü | Temel görev | Sık kullanılan yapı |
+| --- | --- | --- |
+| Essay | Bir soruya gerekçeli bir yanıt vermek | Giriş ve tez cümlesi, gelişme paragrafları, sonuç |
+| Report | Bir durumu veya veriyi incelemek, bulguya dayalı öneri sunmak | Giriş, yöntem veya arka plan, bulgular, tartışma, öneriler |
+| Literature review | Kaynakları temalar etrafında karşılaştırmak | Tema başlıkları, kaynaklar arası benzerlik ve ayrılıklar, açık kalan sorular |
+| Reflective writing | Bir deneyimi kuram ve ders içeriğiyle ilişkilendirmek | Deneyim, çözümleme, öğrenilenler, sonraki adım |
+| Case study | Bir vakayı ders kavramlarıyla çözümlemek | Vaka özeti, sorun, çözümleme, öneriler |
+
+## Görev Fiilleri Ne İster?
+
+Soru cümlesindeki fiil, metnin ne yapması gerektiğini söyler.
+
+| Fiil | Beklenen |
+| --- | --- |
+| Describe | Neyin olduğunu ve özelliklerini anlatmak |
+| Explain | Bir şeyin neden veya nasıl olduğunu açıklamak |
+| Compare / Contrast | Benzerlikleri veya farkları belirli ölçütlere göre göstermek |
+| Analyse | Konuyu parçalarına ayırıp aralarındaki ilişkileri incelemek |
+| Discuss | Farklı görüşleri kanıtla tartıp bir sonuca varmak |
+| Evaluate / Assess | Güçlü ve zayıf yönleri ölçütlere göre tartıp yargıya varmak |
+| To what extent | Bir iddianın ne ölçüde geçerli olduğuna dair dengeli ve derecelendirilmiş bir yanıt vermek |
+
+Sık yapılan hata, "discuss" veya "evaluate" isteyen bir soruya yalnızca betimlemeyle yanıt vermektir. Bu durumda metin dil bakımından doğru olsa bile görevi karşılamaz.
+
+## Örnek Senaryo: Bir Paragrafı Güçlendirmek
+
+Bu senaryo yöntemi göstermek için kurgulanmıştır.
+
+Soru: "To what extent does remote work improve employee well-being?"
+
+İlk taslaktaki cümle: "Remote work is very good for employees because they are happier at home."
+
+Bu cümlede üç sorun var: aşırı genelleme ("very good"), kanıt yok ve sorunun "ne ölçüde" kısmına yanıt verilmiyor.
+
+Gözden geçirilmiş paragrafın iskeleti:
+
+1. **Konu cümlesi:** "Remote work may improve well-being, but mainly when employees have control over their schedules."
+2. **Kanıt:** Okuduğunuz bir kaynaktaki bulguyu kendi cümlenizle aktarın ve atıf verin, örneğin "(Author, Year)".
+3. **Yorum:** Bu bulgunun soruya ne kattığını ve hangi koşulda geçerli olmadığını açıklayın.
+4. **Bağlantı:** Bir sonraki paragrafa geçişi hazırlayın, örneğin iş ve özel yaşam sınırlarının bulanıklaşması.
+
+"(Author, Year)" yalnızca yer tutucudur; gerçekten okuduğunuz kaynakla değiştirilmelidir.
+
+## Kaynak Kullanımı: Alıntı, Özet ve Yeniden İfade
+
+- **Doğrudan alıntı:** Kaynağın cümlesi tırnak içinde verilir; APA gibi biçimlerde sayfa numarası da eklenir. Kısa ve gerçekten gerekli olduğunda kullanılır.
+- **Yeniden ifade (paraphrase):** Kaynağı okuyup kapatın, notlarınızdan kendi cümle yapınızla yazın, sonra özgün metinle karşılaştırıp atıf ekleyin.
+- **Özet:** Bir bölümün ana fikrini çok daha kısa biçimde aktarın ve atıf verin.
+- **Kaçının:** Kaynağın cümle yapısını koruyup yalnızca kelimeleri eş anlamlılarıyla değiştirmek. Birçok kurum bunu atıf verilse bile intihal kapsamında değerlendirir.
+
+Akademik kalıp ifadeler için [Manchester Üniversitesi'nin Academic Phrasebank kaynağı](https://www.phrasebank.manchester.ac.uk/) yararlıdır. Sitenin kendi açıklamasına göre buradaki genel kalıplar içerikten bağımsızdır ve kullanılmaları intihal sayılmaz; yine de cümledeki fikir size ait olmalıdır. Benzerlik raporuyla ilgili sorular için [benzerlik raporunu etik biçimde yorumlama](/blog/intihal-dusurme) yazımıza bakabilirsiniz.
+
+## Türkçe Düşünüp İngilizce Yazarken Sık Görülen Noktalar
+
+- **Çok uzun cümleler:** Türkçedeki uzun ve yan cümleli yapıları İngilizceye taşımak okunurluğu düşürür. Bir cümlede tek ana fikir hedefleyin.
+- **Article kullanımı (a, an, the):** Türkçede karşılığı olmadığı için sık atlanır. Son okumada ayrıca kontrol edin.
+- **Aşırı kesin dil:** "prove" veya "always" yerine kanıtın gücüne uygun "suggest", "indicate" veya "may" gibi temkinli ifadeler kullanın.
+- **Gündelik dil:** "don't", "a lot of" veya "thing" yerine akademik karşılıklarını seçin.
+- **Zaman tutarlılığı:** Kaynak aktarırken seçtiğiniz zaman kipini (örneğin "argues" ya da "found") metin boyunca tutarlı kullanın.
+
+## Çeviri ve Yapay Zekâ Araçları
+
+Metni Türkçe yazıp makine çevirisiyle İngilizceye aktarmak, birçok derste ölçülen yazma becerisini devre dışı bırakır. İzin verilip verilmediği dersin kuralına bağlıdır; izin yoksa çeviri aracı yalnızca tek tek kelime veya kalıp kontrolü için kullanılmalıdır. Yapay zekâ kullanımının çerçevesi için [ödevlerde yapay zekâyı etik ve şeffaf kullanma](/blog/yapay-zeka-ile-odev-yaptirma) yazımıza, tez düzeyinde İngilizce yazım için [İngilizce tez yazımında akademik dil rehberimize](/blog/ingilizce-tez-yazma) bakabilirsiniz.`,
       steps: ['Ödev yönergesindeki görev fiillerini ve değerlendirme ölçütlerini belirleyin.', 'Soruyu yanıtlayan kısa bir tez cümlesi ve bölüm planı oluşturun.', 'Güvenilir kaynakları okuyup her kaynağın katkısını kendi notlarınızla özetleyin.', 'İlk taslağı kaynaklara bakmadan kendi cümlelerinizle yazın ve gerekli atıfları ekleyin.', 'Dil, akış, kaynakça ve yönerge uyumunu ayrı kontrol turlarında değerlendirin.'],
       checks: ['Ana iddia soruyu doğrudan yanıtlıyor.', 'Her paragraf tek bir işlev taşıyor.', 'Kaynaklar doğru biçimde atfediliyor.', 'Öğrenci metindeki her cümleyi açıklayabiliyor.'],
       mistakes: ['Hazır bir metni teslim etmek veya çeviriyle yazarlığı gizlemek.', 'Kaynak okumadan yapay zekâ çıktısını kullanmak.', 'Dil düzeltmesini yeni içerik üretimiyle karıştırmak.'],
       faq: [
         { question: 'İngilizce ödev benim adıma hazırlanır mı?', answer: 'Hayır. Öğrenci adına teslim edilecek ödev hazırlanmaz; öğrencinin kendi taslağına öğretici geri bildirim verilir.' },
         { question: 'Hangi destekler alınabilir?', answer: 'Yönergeyi anlama, çalışma planı, akademik dil açıklamaları, kaynak kullanımı ve taslak geri bildirimi alınabilir.' },
+        { question: 'Ödevimin dilini kontrol ettirebilir miyim?', answer: 'Kurumunuz izin veriyorsa, kendi metninizdeki dil sorunları örneklerle gösterilir ve nedenleri açıklanır. Metin sizin adınıza yeniden yazılmaz; düzeltmeyi siz yaparsınız.' },
+        { question: 'Academic Phrasebank gibi kalıpları kullanmak intihal mi?', answer: '"This study aims to..." gibi genel ve içerikten bağımsız kalıplar kullanılabilir. Bir yazarın özgün fikrini veya ayırt edici cümlesini kullanıyorsanız atıf gerekir.' },
       ],
     },
     en: {
@@ -654,12 +725,81 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       summary: '- The student prepares the assignment.\n- Support is limited to planning, language learning, and draft feedback.\n- Authorship and responsibility remain with the student.',
       introduction: 'An English academic assignment requires more than correct grammar. It needs a clear question, source-based reasoning, and a coherent structure.',
       goal: 'The goal is to develop the student’s ability to express their own reasoning in academic English and use sources ethically. If you would like feedback on the language, structure and source use of your own text, see [academic consulting](/en/akademik-danismanlik).',
+      extraSections: `## Know Your Assignment Type
+
+In English assignments, the structure depends on the assignment type. If the brief asks for a different structure, always follow the brief.
+
+| Assignment type | Core task | Common structure |
+| --- | --- | --- |
+| Essay | Give a reasoned answer to a question | Introduction and thesis statement, body paragraphs, conclusion |
+| Report | Examine a situation or data and make evidence-based recommendations | Introduction, method or background, findings, discussion, recommendations |
+| Literature review | Compare sources around themes | Theme headings, similarities and differences between sources, open questions |
+| Reflective writing | Relate an experience to theory and course content | Experience, analysis, what was learned, next step |
+| Case study | Analyse a case using course concepts | Case summary, problem, analysis, recommendations |
+
+## What Do Task Verbs Ask For?
+
+The verb in the question tells you what the text needs to do.
+
+| Verb | What is expected |
+| --- | --- |
+| Describe | Say what something is and what its features are |
+| Explain | Explain why or how something happens |
+| Compare / Contrast | Show similarities or differences against set criteria |
+| Analyse | Break the topic into parts and examine how they relate |
+| Discuss | Weigh different views with evidence and reach a conclusion |
+| Evaluate / Assess | Weigh strengths and weaknesses against criteria and reach a judgement |
+| To what extent | Give a balanced, graded answer on how far a claim holds |
+
+A common mistake is answering a question that asks you to "discuss" or "evaluate" with description alone. In that case the text does not meet the task, even if the language is correct.
+
+## Example Scenario: Strengthening a Paragraph
+
+This scenario was constructed to illustrate the method.
+
+Question: "To what extent does remote work improve employee well-being?"
+
+Sentence in the first draft: "Remote work is very good for employees because they are happier at home."
+
+This sentence has three problems: overgeneralisation ("very good"), no evidence, and no answer to the "to what extent" part of the question.
+
+Outline of the revised paragraph:
+
+1. **Topic sentence:** "Remote work may improve well-being, but mainly when employees have control over their schedules."
+2. **Evidence:** Report a finding from a source you have read in your own words and cite it, for example "(Author, Year)".
+3. **Interpretation:** Explain what this finding adds to the question and under which conditions it does not hold.
+4. **Link:** Prepare the move to the next paragraph, for example the blurring of boundaries between work and private life.
+
+"(Author, Year)" is only a placeholder; replace it with a source you have actually read.
+
+## Using Sources: Quotation, Summary and Paraphrase
+
+- **Direct quotation:** The source’s sentence is given in quotation marks; in styles such as APA, the page number is added. Use it when it is short and genuinely necessary.
+- **Paraphrase:** Read the source, close it, write from your notes using your own sentence structure, then compare with the original and add a citation.
+- **Summary:** Give the main idea of a section in a much shorter form and cite it.
+- **Avoid:** Keeping the source’s sentence structure and only swapping words for synonyms. Many institutions treat this as plagiarism even when a citation is given.
+
+[The University of Manchester’s Academic Phrasebank](https://www.phrasebank.manchester.ac.uk/) is useful for academic phrases. According to the site’s own explanation, its generic phrases are content-neutral and using them does not constitute plagiarism; the idea in the sentence must still be yours. For questions about similarity reports, see our guide on [interpreting a similarity report ethically](/en/blog/intihal-dusurme).
+
+## Common Issues When Thinking in Turkish and Writing in English
+
+- **Very long sentences:** Carrying long Turkish structures with many subordinate clauses into English reduces readability. Aim for one main idea per sentence.
+- **Articles (a, an, the):** Often omitted because Turkish has no equivalent. Check them separately in the final read-through.
+- **Overly certain language:** Instead of "prove" or "always", use cautious wording that matches the strength of the evidence, such as "suggest", "indicate" or "may".
+- **Informal language:** Choose academic equivalents instead of "don't", "a lot of" or "thing".
+- **Tense consistency:** Use the tense you choose for reporting sources (for example "argues" or "found") consistently throughout the text.
+
+## Translation and AI Tools
+
+Writing the text in Turkish and converting it into English with machine translation bypasses the writing skill that many courses assess. Whether it is allowed depends on the course rule; if it is not allowed, a translation tool should only be used to check individual words or phrases. For the framework of AI use, see our guide on [using AI ethically and transparently in assignments](/en/blog/yapay-zeka-ile-odev-yaptirma); for thesis-level English writing, see our [academic language guide for writing a thesis in English](/en/blog/ingilizce-tez-yazma).`,
       steps: ['Identify the task verbs and assessment criteria.', 'Create a short thesis statement and section plan.', 'Read reliable sources and summarize each contribution in your own notes.', 'Write the first draft in your own words and add citations.', 'Review language, flow, references, and compliance in separate passes.'],
       checks: ['The central claim answers the question.', 'Each paragraph has one function.', 'Sources are attributed correctly.', 'The student can explain every sentence.'],
       mistakes: ['Submitting ready-made text or concealing authorship through translation.', 'Using AI output without reading the sources.', 'Confusing language correction with content production.'],
       faq: [
         { question: 'Will you prepare my English assignment?', answer: 'No. No submission-ready assignment is prepared on behalf of a student; teaching-focused feedback is provided on the student’s own draft.' },
         { question: 'What support is available?', answer: 'Support can cover understanding the brief, planning, academic language, source use, and feedback on a draft.' },
+        { question: 'Can I have the language of my assignment checked?', answer: 'If your institution allows it, language problems in your own text are shown with examples and their causes are explained. The text is not rewritten on your behalf; you make the corrections yourself.' },
+        { question: 'Is it plagiarism to use phrases from the Academic Phrasebank?', answer: 'Generic, content-neutral phrases such as "This study aims to..." can be used. If you use an author’s original idea or distinctive sentence, a citation is required.' },
       ],
     },
   },
@@ -732,19 +872,75 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
   {
     slug: 'yapay-zeka-ile-odev-yaptirma',
     keywords: 'ödevlerde yapay zeka, etik yapay zeka kullanımı, AI beyanı, akademik dürüstlük, AI in assignments',
-    lastModified: '2026-12-04T00:00:00.000Z',
+    lastModified: '2026-12-04T12:00:00.000Z',
     tr: {
       title: 'Ödevlerde Yapay Zekâyı Etik ve Şeffaf Kullanma',
       description: 'Yapay zekâ araçlarını ödevin yazarlığını devretmeden, kurum kurallarına uygun ve doğrulanabilir biçimde kullanın.',
       summary: '- Yapay zekâ ödevi öğrenci yerine üretmemelidir.\n- Kullanım sınırı kurum politikasına göre belirlenir.\n- Çıktılar doğrulanır ve gerekiyorsa açıkça beyan edilir.',
       introduction: 'Yapay zekâ; kavram açıklama, çalışma planı ve dil kontrolünde yardımcı olabilir. Ancak aracın ürettiği metni kendi çalışmasıymış gibi teslim etmek akademik sorumluluğu ortadan kaldırmaz.',
       goal: 'Amaç, öğrencinin kendi düşünme ve yazma sürecini koruyarak yapay zekâyı sınırlı, doğrulanabilir ve şeffaf bir öğrenme aracı olarak kullanmasıdır. Ödev veya projenizi planlarken gerekçeli geri bildirim almak isterseniz [akademik danışmanlık](/akademik-danismanlik) sayfasına bakabilirsiniz.',
+      extraSections: `## Hangi Kullanım Nereye Düşer?
+
+Aynı araç, kullanım biçimine göre öğrenmeyi destekleyebilir ya da yazarlığı başkasına devretmeye dönüşebilir. Aşağıdaki tablo genel bir çerçevedir; son karar her zaman dersin ve kurumun kuralıdır.
+
+| Kullanım biçimi | Ne zaman işe yarar | Dikkat edilecek nokta |
+| --- | --- | --- |
+| Kavram açıklatma | Derste anlaşılmayan bir terimi farklı bir anlatımla görmek | Açıklamayı ders notu veya ders kitabıyla karşılaştırın |
+| Çalışma takvimi çıkarma | Büyük bir ödevi haftalık adımlara bölmek | Takvim ve öncelikler sizin kararınızdır |
+| Kendi taslağınızı sorgulatma | "Bu iddiaya hangi itirazlar getirilebilir?" gibi sorularla eksikleri görmek | Gelen önerileri kendi gerekçenizle kabul ya da reddedin |
+| Yazım ve noktalama kontrolü | Son okumada dil hatalarını yakalamak | Anlamı değiştiren önerileri almayın; kurum bu kullanımı beyan konusu sayabilir |
+| Kaynak önerisi isteme | Arama için anahtar kelime fikri almak | Araçlar gerçekte olmayan kaynak üretebilir; her kaynağı veri tabanında bulup okuyun |
+| Paragraf veya bölüm yazdırıp teslim etme | Ödevin amacıyla bağdaşmaz | Yazarlığın devridir; çoğu kurumda akademik dürüstlük ihlali sayılır |
+
+## Kurum Kuralını Okurken Nelere Bakılır?
+
+Ödevler için asıl kural, dersin izlencesi ve öğretim elemanının duyurusudur. Bunlarda bir hüküm yoksa fakülte veya enstitü yönergesine bakılır. Türkiye'de [YÖK'ün üretken yapay zekâ etik rehberi](https://www.yok.gov.tr/Sayfalar/Haberler/2024/yuksekogretim-kurumlari-bilimsel-arastirma-ve-yayin-faaliyetlerinde-uretken-yapay-zeka-kullanimina-dair-etik-rehber.aspx), bilimsel araştırma ve yayın faaliyetleri için şeffaflık, dürüstlük, özen, gizlilik ve hesap verebilirlik gibi ilkeleri öne çıkarır. Bu ilkeler ders ödevleri için de iyi bir başlangıç noktasıdır.
+
+Kuralı okurken şu dört soruya yanıt arayın:
+
+- Yapay zekâ kullanımına izin veriliyor mu, hangi aşamalarda?
+- Kullanım beyan edilmeli mi, hangi biçimde?
+- Hangi kullanımlar açıkça yasak (örneğin metin üretimi veya çeviri)?
+- Kuraldan emin değilseniz kime, nasıl soracaksınız?
+
+Kural belirsizse öğretim elemanına yazılı olarak sormak ve yanıtı saklamak en güvenli yoldur.
+
+## Örnek Senaryo: Rapor Ödevinde Sınırlı Kullanım
+
+Bu senaryo gerçek bir danışan öyküsü değildir; yöntemi göstermek için kurgulanmıştır.
+
+Bir öğrenci, "Üniversite öğrencilerinde sosyal medya kullanımı ve uyku" konulu 1.500 kelimelik bir rapor hazırlıyor. Ders izlencesi yapay zekâyı yalnızca fikir geliştirme ve dil kontrolü için serbest bırakıyor ve kullanımın beyan edilmesini istiyor.
+
+1. Öğrenci önce aracı açmadan kendi planını yazar: giriş, üç alt başlık ve sonuç.
+2. Araca planı verip "Bu plana bir öğretim elemanı hangi itirazları getirebilir?" diye sorar. Gelen beş itirazdan ikisini gerekçesiyle planına ekler, diğerlerini neden almadığını not eder.
+3. Kaynakları kütüphane veri tabanında kendisi tarar. Aracın önerdiği iki kaynak hiçbir veri tabanında çıkmadığı için kullanılmaz.
+4. Metni kendisi yazar. Son okumada aracı yalnızca yazım ve noktalama için kullanır; cümlenin anlamını değiştiren önerileri reddeder.
+5. Ödevin sonuna kısa bir beyan ekler ve kullandığı istemleri bir dosyada saklar.
+
+Örnek beyan metni (kurumunuzun istediği biçime göre uyarlayın):
+
+"Bu ödevde ChatGPT (OpenAI), [tarih] tarihinde yalnızca taslak planıma yönelik olası itirazları listelemek ve son metnin yazım denetimi için kullanılmıştır. Ödevin içeriği, kaynak seçimi ve yorumları bana aittir."
+
+Beyanın ayrıntıları için [yapay zekâ kullanımını şeffaf beyan etme](/blog/yapay-zeka-bypass) yazımıza bakabilirsiniz. APA biçimini kullanıyorsanız [APA Style'ın üretken yapay zekâ atıf rehberi](https://apastyle.apa.org/blog/cite-generative-ai-references) güncel örnekleri gösterir.
+
+## Çıktıyı Doğrulamanın Üç Yolu
+
+- **Kaynak kontrolü:** Her kaynağı DOI, dergi adı veya kütüphane kaydıyla bulun. Atfettiğiniz bilginin gerçekten o kaynakta geçtiğini okuyarak görün.
+- **Hesap kontrolü:** Sayısal sonuçları elle ya da istatistik programıyla yeniden hesaplayın.
+- **Anlam kontrolü:** Aracın açıklamasını ders kitabındaki tanımla karşılaştırın. Farklıysa ders kaynağını esas alın.
+
+## Gizlilik: Araca Ne Yazılmamalı?
+
+Katılımcı verileri, kimlik bilgileri, yayımlanmamış araştırma verisi, sınav soruları ve başkasına ait taslaklar araca girilmemelidir. Girilen metnin nasıl saklandığı ve kullanıldığı araçtan araca değişir. Bu nedenle emin olmadığınız durumda paylaşmamak en güvenli seçenektir. Benzerlik raporuyla ilgili sorularınız varsa [benzerlik raporunu etik biçimde yorumlama](/blog/intihal-dusurme) yazımız yardımcı olabilir.`,
       steps: ['Dersin ve kurumun yapay zekâ politikasını okuyun.', 'İzin verilen kullanım amacını önceden yazın.', 'Aracı cevap üretmek yerine kavramı açıklama veya kendi taslağınızı sorgulama için kullanın.', 'Her iddia, hesaplama ve kaynağı bağımsız olarak doğrulayın.', 'Gerekliyse araç, tarih, amaç ve kullanılan yöntemi beyan edin.'],
       checks: ['Ana fikir, analiz ve nihai metin öğrenciye ait.', 'Hiçbir kişisel veya gizli veri paylaşılmadı.', 'Kaynaklar öğrenci tarafından okunup doğrulandı.', 'Öğrenci teslim ettiği her bölümü açıklayabiliyor.'],
       mistakes: ['Tam ödevi üretip olduğu gibi teslim etmek.', 'Sahte veya okunmamış kaynakları kullanmak.', 'Kullanımı gizlemek ya da tespit sistemini aşmaya çalışmak.'],
       faq: [
         { question: 'Yapay zekâyla ödev hazırlama hizmeti veriliyor mu?', answer: 'Hayır. Öğrenci adına ödev üretilmez; etik kullanım planı ve öğrencinin kendi taslağı hakkında öğretici geri bildirim sunulabilir.' },
         { question: 'Her yapay zekâ kullanımı beyan edilmeli mi?', answer: 'Kesin kural kurumunuza bağlıdır. Dersin veya kurumun güncel politikasını izlemelisiniz.' },
+        { question: 'Yapay zekânın önerdiği kaynakları kullanabilir miyim?', answer: 'Ancak kaynağı veri tabanında bulup okuduktan sonra. Araçlar gerçekte olmayan yazar, başlık veya DOI üretebilir. Okunmamış bir kaynağı kaynakçaya eklemek akademik dürüstlük sorunudur.' },
+        { question: 'Yapay zekâ tespit aracına takılmamak için ne yapmalıyım?', answer: 'Amaç tespit aracını aşmak değil, kurala uymaktır. Kullanımı kuralın izin verdiği sınırda tutar, açıkça beyan eder ve her bölümü açıklayabilirseniz, olası bir soruyu öğretim elemanıyla şeffaf biçimde konuşabilirsiniz.' },
+        { question: 'Danışmanlıkta yapay zekâ konusu nasıl ele alınır?', answer: 'Kurumunuzun kuralı birlikte okunur, ödeviniz için izinli kullanım listesi çıkarılır ve kendi taslağınıza geri bildirim verilir. Ödev metni sizin adınıza yazılmaz.' },
       ],
     },
     en: {
@@ -753,12 +949,68 @@ If you want to learn the SPSS analysis fee for your thesis or article clearly, c
       summary: '- AI must not produce the assignment in place of the student.\n- Institutional policy defines the permitted scope.\n- Outputs are verified and disclosed when required.',
       introduction: 'AI can support concept explanation, study planning, and language checks. Submitting generated text as one’s own does not remove academic responsibility.',
       goal: 'The goal is to preserve the student’s own thinking and writing while using AI as a limited, verifiable, and transparent learning tool. If you would like reasoned feedback while planning your assignment or project, see [academic consulting](/en/akademik-danismanlik).',
+      extraSections: `## Which Use Falls Where?
+
+The same tool can either support learning or turn into handing authorship to someone else, depending on how it is used. The table below is a general framework; the final word always belongs to the course and institutional rules.
+
+| Type of use | When it helps | What to watch |
+| --- | --- | --- |
+| Explaining a concept | Seeing a term you did not understand in class explained in another way | Compare the explanation with your lecture notes or textbook |
+| Drafting a study schedule | Breaking a large assignment into weekly steps | The schedule and priorities are your decision |
+| Questioning your own draft | Spotting gaps with questions such as "What objections could be raised against this claim?" | Accept or reject suggestions with your own reasoning |
+| Spelling and punctuation check | Catching language errors in the final read-through | Do not accept suggestions that change the meaning; your institution may treat this use as something to disclose |
+| Asking for source suggestions | Getting keyword ideas for a search | Tools can produce sources that do not exist; find and read every source in a database |
+| Generating a paragraph or section and submitting it | Incompatible with the purpose of the assignment | This transfers authorship; most institutions treat it as an academic integrity violation |
+
+## What to Look for in the Institutional Rules
+
+For assignments, the main rule is the course syllabus and the instructor’s announcements. If these say nothing, check the faculty or graduate school regulations. In Turkey, the [Council of Higher Education (YÖK) ethical guide on generative AI](https://www.yok.gov.tr/Sayfalar/Haberler/2024/yuksekogretim-kurumlari-bilimsel-arastirma-ve-yayin-faaliyetlerinde-uretken-yapay-zeka-kullanimina-dair-etik-rehber.aspx) highlights principles such as transparency, honesty, diligence, confidentiality and accountability for scientific research and publication. These principles are also a good starting point for coursework.
+
+When reading the rules, look for answers to these four questions:
+
+- Is AI use permitted, and at which stages?
+- Must the use be disclosed, and in what form?
+- Which uses are explicitly prohibited (for example, text generation or translation)?
+- If you are unsure about the rule, whom will you ask, and how?
+
+If the rule is unclear, the safest route is to ask the instructor in writing and keep the reply.
+
+## Example Scenario: Limited Use in a Report Assignment
+
+This scenario is not a real client story; it was constructed to illustrate the method.
+
+A student is preparing a 1,500-word report on "Social media use and sleep among university students". The syllabus allows AI only for developing ideas and checking language, and it requires the use to be disclosed.
+
+1. The student first writes their own plan without opening the tool: an introduction, three subheadings and a conclusion.
+2. They give the plan to the tool and ask, "What objections might an instructor raise against this plan?" Of the five objections returned, they add two to the plan with their reasons and note why they did not take the others.
+3. They search for sources in the library database themselves. Two sources suggested by the tool do not appear in any database, so they are not used.
+4. They write the text themselves. In the final read-through, they use the tool only for spelling and punctuation and reject suggestions that change the meaning of a sentence.
+5. They add a short disclosure at the end of the assignment and keep the prompts they used in a file.
+
+Example disclosure (adapt it to the format your institution requires):
+
+"In this assignment, ChatGPT (OpenAI) was used on [date] only to list possible objections to my draft plan and to check the spelling of the final text. The content, choice of sources and interpretations in the assignment are my own."
+
+For details on disclosure, see our guide on [disclosing AI use transparently](/en/blog/yapay-zeka-bypass). If you use APA style, [APA Style’s guidance on citing generative AI](https://apastyle.apa.org/blog/cite-generative-ai-references) shows current examples.
+
+## Three Ways to Verify the Output
+
+- **Source check:** Find every source through its DOI, journal title or library record. Read it to confirm that the information you attribute to it actually appears there.
+- **Calculation check:** Recalculate numerical results by hand or with statistical software.
+- **Meaning check:** Compare the tool’s explanation with the definition in your textbook. If they differ, rely on the course source.
+
+## Privacy: What Should Not Be Entered into the Tool?
+
+Participant data, personal identification details, unpublished research data, exam questions and drafts that belong to others should not be entered into the tool. How entered text is stored and used varies from tool to tool, so when in doubt, not sharing is the safest option. If you have questions about a similarity report, our guide on [interpreting a similarity report ethically](/en/blog/intihal-dusurme) may help.`,
       steps: ['Read the course and institutional AI policy.', 'Write down the permitted purpose before using the tool.', 'Use it to explain concepts or question your own draft rather than generate an answer.', 'Verify every claim, calculation, and reference independently.', 'Disclose the tool, date, purpose, and method when required.'],
       checks: ['The central idea, analysis, and final text belong to the student.', 'No personal or confidential data was shared.', 'Sources were read and verified by the student.', 'The student can explain every submitted section.'],
       mistakes: ['Generating the entire assignment and submitting it unchanged.', 'Using fabricated or unread references.', 'Concealing use or attempting to bypass detection.'],
       faq: [
         { question: 'Do you provide AI-generated assignments?', answer: 'No. No assignment is produced on behalf of a student; ethical-use planning and teaching-focused feedback on the student’s own draft may be provided.' },
         { question: 'Must every use of AI be disclosed?', answer: 'The exact rule depends on your institution. Follow the current course or institutional policy.' },
+        { question: 'Can I use sources suggested by AI?', answer: 'Only after you have found and read the source in a database. Tools can produce authors, titles or DOIs that do not exist. Adding an unread source to your reference list is an academic integrity problem.' },
+        { question: 'What should I do to avoid being flagged by an AI detector?', answer: 'The aim is not to get past the detector but to follow the rule. If you keep your use within what the rule allows, disclose it openly and can explain every section, you can discuss any question transparently with your instructor.' },
+        { question: 'How is AI addressed in consulting?', answer: 'Your institution’s rule is read together, a list of permitted uses for your assignment is drawn up, and feedback is given on your own draft. The assignment text is not written on your behalf.' },
       ],
     },
   },
@@ -827,11 +1079,12 @@ function buildContent(article: LocalizedGuidanceArticle, locale: 'tr' | 'en'): s
   const numberedSteps = article.steps.map((step, index) => `${index + 1}. ${step}`).join('\n')
   const checkItems = article.checks.map((item) => `- ${item}`).join('\n')
   const mistakeItems = article.mistakes.map((item) => `- ${item}`).join('\n')
+  const extraSections = article.extraSections ? `${article.extraSections.trim()}\n\n` : ''
   const faqItems = article.faq
     .map(({ question, answer }) => `### ${question}\n\n${answer}`)
     .join('\n\n')
 
-  return `# ${article.title}\n\n${article.introduction}\n\n${labels.boundary}\n\n## ${labels.goal}\n\n${article.goal}\n\n## ${labels.steps}\n\n${numberedSteps}\n\n## ${labels.checks}\n\n${checkItems}\n\n## ${labels.mistakes}\n\n${mistakeItems}\n\n## ${labels.consulting}\n\n${labels.consultingText}\n\n## ${labels.faq}\n\n${faqItems}`
+  return `# ${article.title}\n\n${article.introduction}\n\n${labels.boundary}\n\n## ${labels.goal}\n\n${article.goal}\n\n${extraSections}## ${labels.steps}\n\n${numberedSteps}\n\n## ${labels.checks}\n\n${checkItems}\n\n## ${labels.mistakes}\n\n${mistakeItems}\n\n## ${labels.consulting}\n\n${labels.consultingText}\n\n## ${labels.faq}\n\n${faqItems}`
 }
 
 export function getGuidanceBlogRevision(slug: string) {
