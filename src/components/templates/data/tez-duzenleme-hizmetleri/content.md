@@ -59,7 +59,7 @@ Benzerlik yüzdesi tek başına intihal kararı değildir. Varsa kurum tarafınd
 
 ### Metnimin içeriği yeniden yazılır mı?
 
-Hayır. İçerik ve akademik yorum araştırmacıya aittir. Dil önerileri anlamı koruyacak şekilde sunulur; yeni tez bölümü veya argüman üretilmez.
+Hayır. İçerik ve akademik yorum araştırmacıya aittir. Dil önerileri anlamı koruyacak şekilde sunulur; yeni tez bölümü veya argüman üretilmez. Yöntem veya içerik konusunda gerekçeli geri bildirim istiyorsanız [tez danışmanlığı](/tez-danismanligi) daha uygun hizmettir.
 
 ### Benzerlik oranı için garanti veriliyor mu?
 

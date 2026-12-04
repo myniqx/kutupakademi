@@ -64,7 +64,7 @@ Item revisions are made in line with the feedback obtained from the pilot study 
 
 ### 5. Factor Analysis with SPSS (EFA and CFA)
 
-After the data is collected, first **Exploratory Factor Analysis (EFA)** is performed to determine which factors (dimensions) the scale consists of. Then, the accuracy of this structure is tested by performing **Confirmatory Factor Analysis (CFA)** with a different sample.
+After the data is collected, first **Exploratory Factor Analysis (EFA)** is performed to determine which factors (dimensions) the scale consists of. Then, the accuracy of this structure is tested by performing **Confirmatory Factor Analysis (CFA)** with a different sample. CFA tests the measurement model within [structural equation modeling](/en/yapisal-esitlik-modellemesi-analizi).
 
 At this stage, research data is usually analyzed with statistical software such as SPSS, AMOS or Jamovi. Obtaining high factor loadings and model fit indices (CFI, RMSEA, SRMR, etc.) shows the structural validity of the scale.
 

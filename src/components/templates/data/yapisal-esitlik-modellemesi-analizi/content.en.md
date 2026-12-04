@@ -17,7 +17,7 @@ In this guide, we will discuss the concept of structural equation modeling in de
 
 ### In which fields is SEM used?
 
-- **Social Sciences**: It is used for survey data, scale development, and testing psychological models.
+- **Social Sciences**: It is used for survey data, [scale development](/en/spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti), and testing psychological models.
 - **Marketing and Business**: It is preferred in creating models of customer satisfaction, brand value, and consumer behavior.
 - **Health Sciences**: It is used to analyze patients’ satisfaction with health services or the effects of treatment processes.
 - **Finance and Economics**: It is an ideal method for investment models, economic growth forecasts, and market analyses.

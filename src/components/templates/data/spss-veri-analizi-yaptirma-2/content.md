@@ -165,4 +165,6 @@ Teziniz ya da makaleniz için veri toplamak büyük bir emek ister. Bu emeğin; 
   
 Eğer veri setiniz hazırsa, hipotezleriniz belirliyse veya analiz aşamasında nereden başlayacağınızı bilmiyorsanız; daha fazla deneme-yanılma ile zaman kaybetmeyin. Çalışmanızın verisini, araştırma sorularını ve teslim beklentinizi paylaşın; analiz yoğunluğu ve ihtiyaç duyduğunuz yöntemler değerlendirilsin, size özel SPSS veri analizi planı oluşturulsun.
   
+Ücretin değişken sayısı ve analiz düzeyine göre nasıl değiştiğini [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazısında görebilirsiniz.
+
 Tez teslimi, makale revizyonu veya jüri hazırlığı yaklaştıkça analiz hatalarını telafi etmek daha zor hâle gelir. Bu nedenle süreci ertelemek yerine, şimdi **[Ücretsiz Fiyat Teklifi Alın](https://www.kutupakademi.com/fiyat-talebi)** ve teziniz veya makaleniz için profesyonel SPSS veri analizi desteğinin kapsamını netleştirin. 

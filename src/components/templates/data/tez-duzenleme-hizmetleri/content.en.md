@@ -59,7 +59,7 @@ A similarity percentage alone is not a plagiarism decision. If the institution p
 
 ### Will my content be rewritten?
 
-No. Content and academic interpretation belong to the researcher. Language suggestions preserve meaning; no new thesis chapter or argument is produced.
+No. Content and academic interpretation belong to the researcher. Language suggestions preserve meaning; no new thesis chapter or argument is produced. If you want reasoned feedback on method or content, [thesis consulting](/en/tez-danismanligi) is the more suitable service.
 
 ### Is a similarity percentage guaranteed?
 
