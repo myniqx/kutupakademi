@@ -2,13 +2,20 @@
 
 ![Structural equation modeling analysis screen](./featured-image.webp "compact")
 
-**Structural equation modeling (SEM)** is one of the multivariate statistical techniques and is used to model complex relationships between variables. It includes techniques such as **latent variable modeling, confirmatory factor analysis (CFA), and path analysis**. SEM is widely used particularly in social sciences, marketing, psychometrics, finance, and health sciences.
+**Structural equation modeling (SEM)** is a multivariate statistical method that tests relationships among observed and latent variables within a single model. It combines a measurement model, based on confirmatory factor analysis, with a structural model, based on path analysis. It is widely used in the social sciences, psychometrics, marketing and health sciences.
+
+**When is structural equation modeling used?**
+
+- You want to test relationships among concepts that cannot be measured directly (e.g., attitudes, motivation, satisfaction)
+- You want to evaluate how well a theoretical model fits the data using fit indices
+- You want to examine several relationships at once, including mediators and moderators
+- You want to test the construct validity of a scale with confirmatory factor analysis
 
 In this guide, we will discuss the concept of structural equation modeling in detail and examine the advantages of SEM, the methods used, and its areas of application.
 
 ## Why Is Structural Equation Modeling Used?
 
-In which fields is SEM used?
+### In which fields is SEM used?
 
 - **Social Sciences**: It is used for survey data, scale development, and testing psychological models.
 - **Marketing and Business**: It is preferred in creating models of customer satisfaction, brand value, and consumer behavior.

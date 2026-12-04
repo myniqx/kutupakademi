@@ -2,6 +2,15 @@
 
 ![](./featured-image.webp)
 
+**G\*Power** is a free program for computing statistical power analyses, published by the G\*Power team at Heinrich Heine University Düsseldorf. It calculates the sample size needed for many t, F, chi-square (χ²), z and some exact tests, computes effect sizes and displays the results graphically.
+
+**When is G\*Power used?**
+
+- Before data collection, to find how many participants you need for an expected effect size, alpha and target power (a priori analysis)
+- When your thesis proposal or ethics application asks you to justify the sample size
+- To see which effect size your current sample can detect (sensitivity analysis)
+- When planning the sample for analyses such as t tests, ANOVA, regression or chi-square tests
+
 Sample size calculation with G Power is the process of scientifically determining how many participants are needed in a statistical analysis. This calculation is essential for research results to be reliable and valid. Analyses conducted with too few participants may miss important differences, while working with more participants than necessary can lead to waste of time and resources. Therefore, especially in academic studies, determining the correct sample size is a fundamental requirement.
 
 The remainder of this page explains the core steps of sample-size calculation in GPower, why the process matters, and which inputs are required for different test families.

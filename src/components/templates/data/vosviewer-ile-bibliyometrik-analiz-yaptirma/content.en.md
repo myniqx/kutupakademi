@@ -2,13 +2,22 @@
 
 ![](./featured-image.webp)
 
-**Bibliometric analysis** examines the structure of academic literature through quantitative indicators and networks. VOSviewer consulting provides applied guidance as researchers export, clean, map, and assess the limits of their own data.
+**Bibliometric analysis** is a research method that quantitatively examines the publications in a field through indicators such as publication counts, citations, co-authorship and keywords. **VOSviewer** is a software tool from CWTS (Centre for Science and Technology Studies) at Leiden University for constructing and visualizing bibliometric networks.
+
+**When is bibliometric analysis used?**
+
+- You want to see how publication activity in a field has changed over the years
+- You want to identify the most influential authors, journals, institutions or countries
+- You want to map citation, co-citation, bibliographic coupling or co-authorship networks
+- You want to use keyword co-occurrence to find topic clusters and under-researched areas
+
+VOSviewer consulting provides applied guidance as researchers export, clean, map, and assess the limits of their own data.
 
 > **Service boundary:** Database selection, search strategy, screening decisions, academic interpretation, and the final text belong to the researcher. We do not prepare a thesis, article, or publication-ready report on behalf of a researcher.
 
 ## What is Bibliometric Analysis?
 
-Researchers who want to understand the scope, direction and structure of scientific production can benefit from this type of analysis in multiple ways. The basic gains offered by this method are below:
+Bibliometric analysis maps the literature with quantitative indicators, showing the scope, direction and structure of scientific production. The basic gains offered by this method are below:
 
 ### Topic Intensity Mapping
 

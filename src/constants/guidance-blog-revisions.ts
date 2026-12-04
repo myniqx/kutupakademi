@@ -203,7 +203,7 @@ Instead of prolonging the statistics section of your thesis with the worry of �
   {
     slug: 'spss-analiz-ucretleri',
     keywords: 'SPSS analiz ücretleri, SPSS danışmanlık fiyatları, istatistik danışmanlığı, veri analizi fiyat teklifi, SPSS analysis pricing',
-    lastModified: LAST_MODIFIED,
+    lastModified: '2026-12-04T00:00:00.000Z',
     tr: {
       title: 'SPSS Analiz Ücretleri',
       description: 'SPSS analiz danışmanlığı ücretlerini etkileyen veri yapısı, yöntem, varsayım kontrolleri, model karmaşıklığı ve çalışma kapsamını öğrenin.',
@@ -214,6 +214,18 @@ Instead of prolonging the statistics section of your thesis with the worry of �
 SPSS analiz ücretleri konusunda en çok karşılaşılan soru şudur: “Neden herkes farklı fiyat veriyor?” Bunun nedeni, SPSS analiz hizmetlerinde tek tip bir çalışma modelinin olmamasıdır; bazı araştırmalar birkaç temel test ve kısa raporlama ile tamamlanırken, bazıları çok sayıda değişken, yoğun veri yapısı ve ileri düzey çok değişkenli analizler gerektirir. Bu yüzden SPSS analiz ücretleri sabit bir rakamla belirlenmez; asıl belirleyici olan, çalışmanızın analiz yoğunluğu ve analiz seviyesidir.
 
 Tez, makale ve proje çalışmalarında fiyatı doğru anlamanın yolu, yalnızca “kaç TL?” sorusuna odaklanmak değil, ücretin hangi teknik gerekçelerle oluştuğunu bilmektir. Eğer siz de teziniz veya makaleniz için gerçekçi bir ücretlendirme mantığı arıyorsanız, bu rehber tam olarak bu soruya cevap vermektedir.
+
+## SPSS Programı Kaç TL? Lisans Ücreti ile Analiz Ücreti Farkı
+
+“SPSS ne kadar?” sorusu iki farklı şeyi kastedebilir: IBM SPSS Statistics programının lisans ücreti ya da bir analiz desteğinin ücreti. Bu yazı ikincisini, yani analiz desteğinin ücret mantığını anlatır. Programın lisans ücretini ise doğrudan IBM belirler.
+
+- IBM güncel planları ve fiyatları [IBM SPSS Statistics fiyatlandırma sayfasında](https://www.ibm.com/products/spss-statistics/pricing) yayımlar.
+- Sayfada abonelik, kalıcı lisans, kampüs ve öğrenci lisansı seçenekleri yer alır.
+- IBM, fiyatların ülkeye göre değişebileceğini ve vergilerin dahil olmadığını belirtir.
+- Satın almadan önce ücretsiz deneme sürümü kullanılabilir.
+- Üniversitenizin kampüs lisansı olup olmadığını bilgi işlem biriminize sorabilirsiniz.
+
+Lisans fiyatları sık değiştiği için bu sayfada rakam verilmez; güncel bilgi için IBM’in sayfasını kontrol edin.
 
 ## SPSS Analiz Ücretleri Neden Sabit Değildir?
 
@@ -321,6 +333,18 @@ Teziniz veya makaleniz için SPSS analiz ücretini net biçimde öğrenmek istiy
 The most frequently encountered question about SPSS analysis pricing is: “Why does everyone quote a different price?” The reason is that there is no single standard working model for SPSS analysis services; while some studies can be completed with a few basic tests and brief reporting, others require many variables, a dense data structure, and advanced multivariate analyses. Therefore, SPSS analysis pricing is not determined by a fixed figure; the main determinants are the intensity and level of analysis required by your study.
 
 The way to understand pricing correctly in thesis, article, and project studies is not merely to focus on the question “How much does it cost?” but to understand the technical reasons that determine the fee. If you are also looking for a realistic pricing rationale for your thesis or article, this guide answers that exact question.
+
+## How Much Does SPSS Cost? License Fee vs. Analysis Fee
+
+The question “How much does SPSS cost?” can mean two things: the license fee for the IBM SPSS Statistics software, or the fee for analysis support. This article covers the second, the pricing logic of analysis support. The software license fee is set directly by IBM.
+
+- IBM publishes current plans and prices on the [IBM SPSS Statistics pricing page](https://www.ibm.com/products/spss-statistics/pricing).
+- The page lists subscription, perpetual license, campus and student license options.
+- IBM notes that prices may vary by country and exclude taxes.
+- A free trial is available before purchase.
+- You can ask your university’s IT department whether a campus license is available.
+
+License prices change often, so no figures are given here; check IBM’s page for current information.
 
 ## Why Is SPSS Analysis Pricing Not Fixed?
 

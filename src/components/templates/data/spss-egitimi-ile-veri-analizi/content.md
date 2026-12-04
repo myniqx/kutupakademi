@@ -1,4 +1,11 @@
-Günümüzde **SPSS eğitimi**, veri analizi yapmayı öğrenmek isteyen akademisyenler, öğrenciler ve profesyoneller için büyük bir gereklilik haline gelmiştir. **SPSS (Statistical Package for the Social Sciences)**, özellikle istatistiksel analiz süreçlerinde en çok tercih edilen yazılımlardan biridir. **SPSS eğitimi alarak**, veri analizi tekniklerini öğrenebilir, akademik araştırmalarınızda sağlam istatistiksel sonuçlara ulaşabilir ve iş hayatınızda veri odaklı kararlar verebilirsiniz. **SPSS eğitimi ile veri analizi öğrenme süreci**, hem teorik bilgi hem de uygulamalı analiz yöntemleri sunarak, istatistiksel becerilerinizi üst seviyeye çıkarmanıza yardımcı olur.
+**SPSS eğitimi**, araştırmacının kendi verisini IBM SPSS Statistics programında hazırlamayı, araştırma sorusuna uygun analizi seçip uygulamayı ve çıktıları yorumlamayı öğrendiği uygulamalı bir öğrenme sürecidir. Amaç analizi sizin yerinize yapmak değil, kendi analizinizi bilinçli biçimde yapabilmenizi sağlamaktır.
+
+**SPSS eğitimi kimler için uygundur?**
+
+- SPSS’i ilk kez kullanacak lisansüstü öğrenciler
+- Tez veya makale verisini kendisi analiz etmek isteyen araştırmacılar
+- Analiz çıktılarını yorumlamakta ve raporlamakta zorlananlar
+- Danışmanından gelen düzeltmeleri kendisi uygulamak isteyenler
 
 ## SPSS Eğitimi ile Veri Analizi Öğrenme Süreci Neden Önemlidir?
 

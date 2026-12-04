@@ -2,13 +2,20 @@
 
 ![Yapısal eşitlik modellemesi analiz ekranı](./featured-image.webp "compact")
 
-**Yapısal eşitlik modellemesi (SEM)**, çok değişkenli istatistik tekniklerinden biri olup, değişkenler arasındaki karmaşık ilişkileri modellemek için kullanılır. **Latent değişken modelleme, doğrulayıcı faktör analizi (DFA) ve yol analizi (path analysis)** gibi teknikleri içerir. SEM, özellikle sosyal bilimler, pazarlama, psikometri, finans ve sağlık bilimlerinde yaygın olarak kullanılır.
+**Yapısal eşitlik modellemesi** (yapısal eşitlik modeli, YEM; İng. structural equation modeling, SEM), gözlenen ve gizil (latent) değişkenler arasındaki ilişkileri tek bir model içinde test eden çok değişkenli bir istatistik yöntemidir. Doğrulayıcı faktör analizine dayanan ölçüm modelini ve yol analizine dayanan yapısal modeli birleştirir. Sosyal bilimler, psikometri, pazarlama ve sağlık bilimlerinde yaygın olarak kullanılır.
+
+**Yapısal eşitlik modellemesi ne zaman kullanılır?**
+
+- Doğrudan ölçülemeyen kavramlar (ör. tutum, motivasyon, doyum) arasındaki ilişkileri test etmek istediğinizde
+- Kuramsal bir modelin veriyle uyumunu uyum indeksleriyle değerlendirmek istediğinizde
+- Aracı ve düzenleyici değişkenler içeren birden çok ilişkiyi aynı anda incelemek istediğinizde
+- Bir ölçeğin yapı geçerliğini doğrulayıcı faktör analiziyle sınamak istediğinizde
 
 Bu rehberde, yapısal eşitlik modellemesi kavramını detaylıca ele alacak, SEM’in avantajlarını, kullanılan yöntemleri ve uygulama alanlarını inceleyeceğiz.
 
 ## Yapısal Eşitlik Modellemesi Neden Kullanılır?
 
-SEM hangi alanlarda kullanılır?​
+### SEM hangi alanlarda kullanılır?
 
 - **Sosyal Bilimler**: Anket verileri, ölçek geliştirme ve psikolojik modellerin test edilmesi için kullanılır.
 - **Pazarlama ve İşletme**: Müşteri memnuniyeti, marka değeri ve tüketici davranışı modellerinin oluşturulmasında tercih edilir.
@@ -46,7 +53,7 @@ SEM hangi alanlarda kullanılır?​
 - **SRMR (Standardized Root Mean Square Residual)** – Modelin gözlenen ve tahmin edilen korelasyon matrisi arasındaki farkı ölçer (**≤ 0.08 olmalı**).
 
 Bu indeksler, modelin veriyle ne kadar iyi uyum sağladığını değerlendirerek **SEM analizinin doğruluğunu** belirlemede kritik rol oynar.
-## Yapısal Eşitlik Modeli Analizi Yöntemleri ve Teknikleri​
+## Yapısal Eşitlik Modeli Analizi Yöntemleri ve Teknikleri
 
 Yapısal eşitlik modellemesi (SEM) ile analiz yaparken en çok kullanılan teknikler şunlardır:
 
@@ -57,7 +64,7 @@ Yapısal eşitlik modellemesi (SEM) ile analiz yaparken en çok kullanılan tekn
 - **Çoklu Grup Analizi** – Farklı gruplar arasında değişkenlerin nasıl çalıştığını karşılaştırır.
 
 Bu teknikler, **karmaşık değişken ilişkilerini anlamak ve modellenen teorik yapıyı doğrulamak** için güçlü analiz yöntemleri sunar.
-## SEM Analizi İçin Kullanılan Yazılımlar​
+## SEM Analizi İçin Kullanılan Yazılımlar
 
 - **SPSS AMOS** – En yaygın kullanılan yazılımlardan biridir, grafiksel modelleme imkanı sunar.
 - **LISREL** – Özellikle **doğrulayıcı faktör analizi (CFA)** ve **yapısal eşitlik modellemesi (SEM)** için idealdir.
@@ -69,7 +76,7 @@ Bu teknikler, **karmaşık değişken ilişkilerini anlamak ve modellenen teorik
 Bu yazılımlar, **teorik modelleri test etmek, değişkenler arasındaki ilişkileri modellemek ve karmaşık veri yapılarıyla çalışmak** için güçlü araçlar sunar.
 
 ## SEM Hakkında Sıkça Sorulan Sorular (SSS)
-​
+
 **Yapısal eşitlik modellemesi hangi araştırmalar için uygundur?**
 
 Sosyal bilimler, işletme, ekonomi ve sağlık bilimlerinde yaygın olarak kullanılır.

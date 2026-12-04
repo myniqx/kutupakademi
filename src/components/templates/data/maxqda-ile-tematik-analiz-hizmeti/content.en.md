@@ -2,7 +2,14 @@
 
 ![](./featured-image.webp)
 
-Qualitative data analysis is an important method used to gain in-depth insights in research. Especially **thematic analysis with MAXQDA** offers powerful tools to systematically organize and interpret data. In this article, we will discuss in detail how to perform thematic analysis using [MAXQDA](https://www.maxqda.com/tr), coding processes and reporting techniques.
+**Thematic analysis** is a qualitative method for identifying, analysing and reporting patterns of meaning (themes) in data; the six phases on this page follow Braun and Clarke (2006). **[MAXQDA](https://www.maxqda.com/)** is qualitative and mixed methods software used to code and visualize data such as interview transcripts, focus groups, PDFs, images and audio or video recordings.
+
+**When is thematic analysis used?**
+
+- You want to reveal participants’ shared views and experiences in interviews, focus groups or open-ended responses
+- Your research question asks how participants experience or make sense of a topic
+- You need a flexible qualitative approach that is not tied to a single theory
+- You want to code many transcripts in one project and report the themes visually
 
 Applied consulting guides researchers as they import their own data into MAXQDA, build a codebook, maintain analytical memos, and connect the themes they develop to evidence.
 

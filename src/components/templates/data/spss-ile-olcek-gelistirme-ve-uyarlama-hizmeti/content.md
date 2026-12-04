@@ -1,3 +1,10 @@
+**Ölçek geliştirme**, doğrudan gözlenemeyen bir yapıyı (ör. kaygı, tutum, doyum) ölçmek için madde havuzu oluşturma, uzman görüşü alma, pilot uygulama ve geçerlik-güvenirlik analizleriyle yeni bir ölçme aracı hazırlama sürecidir. **Ölçek uyarlama** ise başka bir dilde veya kültürde geliştirilmiş bir ölçeğin çeviri, kültürel uyum ve psikometrik sınamalarla yeni hedef gruba uygun hale getirilmesidir.
+
+**Hangisi ne zaman seçilir?**
+
+- Ölçmek istediğiniz yapı için geçerli bir ölçek yoksa: ölçek geliştirme
+- Yapıyı ölçen ve başka bir dilde geçerliği gösterilmiş bir ölçek varsa: ölçek uyarlama (özgün yazarlardan izin alınarak)
+
 Bilimsel araştırmaların geçerlilik ve güvenilirliğini artırmak için doğru araçlarla veri toplamak büyük önem taşır. Bu noktada **ölçek geliştirme**, özellikle sosyal bilimler ve eğitim bilimleri alanlarında, araştırmaların temel yapı taşlarından biri haline gelmiştir. Peki, teziniz ya da akademik çalışmanız için özel bir ölçek geliştirme sürecine mi ihtiyacınız var? Profesyonel destek alarak bu süreci hem zamandan tasarruf ederek hem de bilimsel etik ilkelere uygun biçimde yürütebilirsiniz.
 
 ## SPSS ile Ölçek Geliştirme Aşamaları Nelerdir?

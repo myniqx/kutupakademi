@@ -2,17 +2,26 @@
 
 ![](./featured-image.webp)
 
+**G\*Power (G Power)**, istatistiksel güç analizi yapmak için kullanılan ve herkese ücretsiz sunulan bir programdır; Heinrich Heine Üniversitesi Düsseldorf'taki G\*Power ekibi tarafından yayımlanır. t, F, ki-kare (χ²), z ve bazı kesin (exact) testler için gereken örneklem büyüklüğünü hesaplar, etki büyüklüğünü bulur ve sonuçları grafikle gösterir.
+
+**G\*Power ne zaman kullanılır?**
+
+- Veri toplamadan önce, beklenen etki büyüklüğü, alfa ve hedef güce göre kaç katılımcı gerektiğini belirlemek istediğinizde (a priori analiz)
+- Tez önerisinde veya etik kurul başvurusunda örneklem büyüklüğünü gerekçelendirmeniz istendiğinde
+- Elinizdeki örneklemle hangi büyüklükteki etkiyi saptayabileceğinizi görmek istediğinizde (duyarlılık analizi)
+- t testi, ANOVA, regresyon veya ki-kare gibi analizler için örneklem planlarken
+
 G Power ile örneklem büyüklüğü hesaplama, bir istatistiksel analizde kaç katılımcıya ihtiyaç duyulduğunu bilimsel olarak belirleme sürecidir. Bu hesaplama, araştırma sonuçlarının güvenilir ve geçerli olabilmesi için gereklidir. Çok az sayıda katılımcı ile yapılan analizler, önemli farkları kaçırabilirken; gereğinden fazla katılımcı ile çalışmak zaman ve kaynak israfına neden olabilir. Bu nedenle, özellikle akademik çalışmalarda, doğru örneklem büyüklüğü belirlemek temel bir ihtiyaçtır.
 
 Sayfanın devamında GPower kullanarak örneklem hesaplama sürecinin temel adımlarını, bu sürecin neden kritik olduğunu ve farklı test türlerinde hangi girdilerin gerektiğini bulabilirsiniz.
 
 > **Danışmanlık kapsamı:** Test ailesi, etki büyüklüğü gerekçesi, alfa, güç ve örneklem girdileri araştırmacıyla birlikte değerlendirilir. Araştırma kararları, akademik yorum ve nihai rapor araştırmacıya aittir.
 
-## GPower Analizi Nedir?​
+## GPower Analizi Nedir?
 
 Power analizi, planlanan bir araştırmada belirli büyüklükteki bir etkiyi saptama olasılığını değerlendiren istatistiksel bir yöntemdir. Örneklem büyüklüğü, etki büyüklüğü, alfa ve hedef güç birlikte ele alınır; hesaplama tek başına çalışmanın geçerliliğini garanti etmez.
 
-[GPower](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower), istatistiksel analizlerde güç analizi yapmak için geliştirilmiş, üretimsiz olarak kullanılabilecek bir yazılımdır. Bu yazılım, çeşitli test türleri için örneklem büyüklüğü hesaplamaya imkan tanırken, aynı zamanda mevcut çalışmalarda analiz gücünü de değerlendirmeye olanak verir.
+[GPower](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower), istatistiksel analizlerde güç analizi yapmak için geliştirilmiş, ücretsiz olarak kullanılabilecek bir yazılımdır. Bu yazılım, çeşitli test türleri için örneklem büyüklüğü hesaplamaya imkan tanırken, aynı zamanda mevcut çalışmalarda analiz gücünü de değerlendirmeye olanak verir.
 
 GPower; t-testi, ANOVA, regresyon analizi, ki-kare testleri gibi temel istatistiksel testlerin çoğu için kullanılabilir. Araştırmacı, yapacağı analiz türünü seçerek, test parametrelerini girip hesaplamayı yapabilir. Bu özelliği ile istatistik bilgisi ileri düzeyde olmayan kullanıcılar için bile erişilebilir ve kullanımı kolaydır.
 
@@ -110,19 +119,19 @@ GPower, bu testlerin tümü için örneklem hesaplama, güç değeri belirleme v
 
 Örneklem büyüklüğü, araştırmanın istatistiksel olarak anlamlı sonuçlar verebilmesi için gerekli olan minimum katılımcı sayısını belirtir. Bu hesaplama, etki büyüklüğü, alfa seviyesi (hata payı) ve güç seviyesi gibi istatistiksel parametrelere dayanır. GPower gibi araçlarla bu değerler girilerek hızlı ve doğru bir şekilde örneklem büyüklüğü belirlenebilir.
 
-**G Power effect size nedir?​**
+**G Power effect size nedir?**
 
 GPower’daki “effect size” (etki büyüklüğü), değişkenler arasındaki farkın büyüklüğünü gösteren istatistiksel bir ölçüdür. Örneğin Cohen’in d değeri 0.2 küçük, 0.5 orta, 0.8 büyük etki anlamına gelir. Bu değer, analiz sonucunun anlamlılığını yorumlamada kritik bir rol oynar.
 
-**Güç analizinde etki büyüklüğü kaç olmalı?​**
+**Güç analizinde etki büyüklüğü kaç olmalı?**
 
 Güç analizinde kullanılacak etki büyüklüğü araştırma sorusuna, test türüne ve ölçüm ölçeğine göre değişir. Etki büyüklüğü; mümkünse önceki çalışmalar, pilot veri veya alan açısından anlamlı en küçük etki kullanılarak gerekçelendirilmelidir. Genel sınıflandırmalar bağlamdan bağımsız biçimde kullanılmamalıdır.
 
-## Power nasıl hesaplanır?​
+## Power nasıl hesaplanır?
 
 Power (istatistiksel güç), bir çalışmanın gerçek bir farkı tespit etme olasılığıdır ve genellikle %80 (0.80) veya üzeri hedeflenir. GPower’da etki büyüklüğü, alfa seviyesi ve örneklem sayısı girilerek analiz gücü hesaplanabilir. Yüksek power değeri, yanlış negatif sonuç riskini azaltır.
 
-## GPower Uygulama Danışmanlığı​
+## GPower Uygulama Danışmanlığı
 
 GPower yazılımını kullanmak teknik olarak basit görünse de doğru test, kuyruk yönü, etki büyüklüğü ve hata oranlarını seçmek yöntemsel gerekçe gerektirir. Uygulamalı danışmanlıkta araştırmacı kendi tasarımı üzerinden yazılım adımlarını öğrenir, girdilerini gerekçelendirir ve çıktıyı yeniden üretebilecek biçimde belgeler.
 
