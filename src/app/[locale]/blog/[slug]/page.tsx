@@ -15,6 +15,7 @@ import {
   getBlogSeoTitleOverride,
 } from '@/constants/blog-seo-overrides'
 import { getGuidanceBlogRevision } from '@/constants/guidance-blog-revisions'
+import { getBlogContentRevision, getBlogContentRevisionContent } from '@/constants/blog-content-revisions'
 import { stripLeadingH1 } from '@/lib/markdown/strip-leading-h1'
 import { JsonLd } from '@/components/seo/json-ld'
 import { SITE_CONFIG } from '@/constants/site'
@@ -84,7 +85,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
       : blog.coverImage || undefined,
     type: 'article',
     publishedTime: blog.createdAt.toISOString(),
-    modifiedTime: revision?.lastModified || blog.updatedAt.toISOString(),
+    modifiedTime: revision?.lastModified || getBlogContentRevision(slug)?.lastModified || blog.updatedAt.toISOString(),
     authors: [getBlogAuthorName(blog.author, locale)],
   })
 }
@@ -115,7 +116,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const rawContent = applyBlogContentOverrides(
     slug,
     locale,
-    localizedRevision?.content || (isTurkish ? blog.content_tr : blog.content_en || blog.content_tr),
+    localizedRevision?.content
+      || getBlogContentRevisionContent(slug, locale)
+      || (isTurkish ? blog.content_tr : blog.content_en || blog.content_tr),
   )
   const content = stripLeadingH1(rawContent)
   const summary = applyBlogSummaryOverrides(
@@ -136,7 +139,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const metadata = {
     slug: blog.slug,
     date: blog.createdAt.toISOString(),
-    lastModified: revision?.lastModified || blog.updatedAt.toISOString(),
+    lastModified: revision?.lastModified || getBlogContentRevision(slug)?.lastModified || blog.updatedAt.toISOString(),
     cover: revision?.coverImage || blog.coverImage || undefined,
     readingTime,
     headings,

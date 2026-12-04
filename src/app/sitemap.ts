@@ -4,6 +4,7 @@ import { db } from '@/db';
 import { blogs } from '@/db/schema';
 import { eq } from 'drizzle-orm';
 import { getGuidanceBlogRevision } from '@/constants/guidance-blog-revisions';
+import { getBlogContentRevision } from '@/constants/blog-content-revisions';
 import { SITE_CONFIG } from '@/constants/site';
 import { getLocalizedBlogPostPath } from '@/constants/blog-paths';
 import { getRouteLastModified } from '@/constants/page-last-modified';
@@ -88,7 +89,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const blogUrls = publishedBlogs
     .flatMap((post) => {
       const revision = getGuidanceBlogRevision(post.slug);
-      const lastModified = revision ? new Date(revision.lastModified) : post.updatedAt;
+      const contentRevision = getBlogContentRevision(post.slug);
+      const lastModified = revision
+        ? new Date(revision.lastModified)
+        : contentRevision
+          ? new Date(contentRevision.lastModified)
+          : post.updatedAt;
       const trUrl = `${baseUrl}${getLocalizedBlogPostPath(post.slug, 'tr')}`;
       const enUrl = `${baseUrl}${getLocalizedBlogPostPath(post.slug, 'en')}`;
 
