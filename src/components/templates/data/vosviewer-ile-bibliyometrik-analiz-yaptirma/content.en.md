@@ -15,8 +15,6 @@ VOSviewer consulting provides applied guidance as researchers export, clean, map
 
 If your goal is to combine the numerical findings (effect sizes) of studies rather than map publications, [meta-analysis](/en/meta-analiz-yaptirma) is the more suitable method.
 
-> **Service boundary:** Database selection, search strategy, screening decisions, academic interpretation, and the final text belong to the researcher. We do not prepare a thesis, article, or publication-ready report on behalf of a researcher.
-
 ## What is Bibliometric Analysis?
 
 Bibliometric analysis maps the literature with quantitative indicators, showing the scope, direction and structure of scientific production. The basic gains offered by this method are below:

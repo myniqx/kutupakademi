@@ -17,8 +17,6 @@ Diğer analiz türlerinden farkı, bireysel verilerle değil, yayımlanmış ça
 
 Bu sayfada yöntemin temel aşamalarını öğrenebilir; kendi meta-analiz çalışmanız için tarama stratejisi, veri çıkarım planı, model seçimi ve çıktıların sınırlarını anlama konularında uygulamalı danışmanlık alabilirsiniz.
 
-> **Hizmet sınırı:** Literatür seçimi, akademik değerlendirme, sonuçların yorumu ve nihai metin araştırmacıya aittir. Danışmanlık, araştırmacı adına tez, makale veya yayına hazır rapor hazırlanmasını kapsamaz.
-
 ## Meta Analiz Nedir?
 
 Meta analiz genellikle sistematik inceleme ile birlikte anılır. Ancak bu iki yöntem farklı amaçlara hizmet eder:

@@ -13,8 +13,6 @@
 
 Uygulamalı danışmanlık; araştırmacının kendi verisini MAXQDA'ya aktarması, kod kitabı oluşturması, analitik notlar tutması ve geliştirdiği temaları kanıtlarla ilişkilendirmesi için rehberlik sağlar.
 
-> **Hizmet sınırı:** Kodlama kararları, tema oluşturma, akademik yorum ve nihai rapor araştırmacıya aittir. Araştırmacı adına tez, makale veya teslim edilecek bulgular bölümü hazırlanmaz.
-
 ## Tematik Analiz Nedir ve Neden Önemlidir?
 
 **Tematik analiz**, nitel veriler içindeki örüntüleri belirlemek, anlamlandırmak ve yorumlamak için kullanılan bir yöntemdir. Özellikle röportajlar, odak grup görüşmeleri, açık uçlu anket yanıtları ve diğer metinsel veriler üzerinde sıklıkla uygulanır.

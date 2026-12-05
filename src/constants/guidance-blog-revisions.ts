@@ -1056,7 +1056,6 @@ function buildContent(article: LocalizedGuidanceArticle, locale: 'tr' | 'en'): s
 
   const labels = locale === 'tr'
     ? {
-        boundary: '> **Hizmet sınırı:** Danışan veya öğrenci adına teslim edilmek üzere tez, makale, ödev, proje ya da sınav çalışması hazırlanmaz. Sunulan destek; araştırmacının kendi çalışmasını planlaması, yöntemleri öğrenmesi ve kendi taslağını geliştirmesi için danışmanlık ve geri bildirimle sınırlıdır.',
         goal: 'Bu Çalışmanın Amacı',
         steps: 'Uygulanabilir Çalışma Adımları',
         checks: 'Nitelik Kontrol Listesi',
@@ -1066,7 +1065,6 @@ function buildContent(article: LocalizedGuidanceArticle, locale: 'tr' | 'en'): s
         faq: 'Sık Sorulan Sorular',
       }
     : {
-        boundary: '> **Service boundary:** We do not prepare a thesis, article, assignment, project, or exam submission on behalf of a student or client. Support is limited to consulting and feedback that help researchers plan, learn methods, and improve their own draft.',
         goal: 'Purpose of This Guide',
         steps: 'Practical Working Steps',
         checks: 'Quality Checklist',
@@ -1084,7 +1082,7 @@ function buildContent(article: LocalizedGuidanceArticle, locale: 'tr' | 'en'): s
     .map(({ question, answer }) => `### ${question}\n\n${answer}`)
     .join('\n\n')
 
-  return `# ${article.title}\n\n${article.introduction}\n\n${labels.boundary}\n\n## ${labels.goal}\n\n${article.goal}\n\n${extraSections}## ${labels.steps}\n\n${numberedSteps}\n\n## ${labels.checks}\n\n${checkItems}\n\n## ${labels.mistakes}\n\n${mistakeItems}\n\n## ${labels.consulting}\n\n${labels.consultingText}\n\n## ${labels.faq}\n\n${faqItems}`
+  return `# ${article.title}\n\n${article.introduction}\n\n## ${labels.goal}\n\n${article.goal}\n\n${extraSections}## ${labels.steps}\n\n${numberedSteps}\n\n## ${labels.checks}\n\n${checkItems}\n\n## ${labels.mistakes}\n\n${mistakeItems}\n\n## ${labels.consulting}\n\n${labels.consultingText}\n\n## ${labels.faq}\n\n${faqItems}`
 }
 
 export function getGuidanceBlogRevision(slug: string) {

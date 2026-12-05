@@ -23,8 +23,6 @@ const revisions: BlogContentRevision[] = [
 
 Bu yazıda aracılık modelinin mantığını, SPSS PROCESS ve AMOS ile test adımlarını, gösterim amaçlı bir örnek üzerinden sonuçların nasıl okunup raporlanacağını ve analiz desteği alırken nelerin hazırlanması gerektiğini bulabilirsiniz.
 
-> **Hizmet sınırı:** Araştırma modeli, hipotezler, sonuçların akademik yorumu ve nihai metin araştırmacıya aittir. Analiz desteği, araştırmacı adına tez veya makale yazımını kapsamaz.
-
 ## Aracı Değişken Nedir?
 
 Aracı değişken, X'in Y üzerindeki etkisini taşıyan ara mekanizmadır. Örneğin algılanan sosyal desteğin (X) akademik başarıyla (Y) ilişkisi, kısmen öğrencinin öz-yeterlik algısı (M) üzerinden açıklanabilir. Bu durumda öz-yeterlik, "sosyal destek neden başarıyla ilişkili?" sorusuna verilen yanıttır.
@@ -169,8 +167,6 @@ Evet, yazmalısınız. Tablolar ve açıklamalar, bulguları kendi cümleleriniz
     en: `**Mediation analysis** tests how much of the effect of an independent variable (X) on a dependent variable (Y) is transmitted through a third variable (M, the mediator). The core question is not "Does X affect Y?" but "How is X related to Y through M?" Today, the most common way to test this is to evaluate the indirect effect (a × b) with a bootstrap confidence interval.
 
 In this article, you will find the logic of the mediation model, the steps for testing it with SPSS PROCESS and AMOS, how to read and report the results through an illustrative example, and what to prepare when seeking analysis support.
-
-> **Service boundary:** The research model, hypotheses, academic interpretation of the results and the final text belong to the researcher. Analysis support does not include writing a thesis or article on the researcher’s behalf.
 
 ## What Is a Mediator Variable?
 
@@ -321,8 +317,6 @@ Yes, you should. The tables and explanations are prepared so that you can interp
 
 Bu yazıda düzenleyici değişkenin mantığını, etkileşimin nasıl test edildiğini, SPSS PROCESS Model 1 adımlarını, gösterim amaçlı bir örnek üzerinden sonuçların nasıl okunup raporlanacağını ve sık yapılan hataları bulabilirsiniz.
 
-> **Hizmet sınırı:** Araştırma modeli, hipotezler, sonuçların akademik yorumu ve nihai metin araştırmacıya aittir. Analiz desteği, araştırmacı adına tez veya makale yazımını kapsamaz.
-
 ## Düzenleyici Değişken Nedir?
 
 Örneğin iş stresi (X) ile tükenmişlik (Y) arasındaki ilişki, algılanan sosyal desteği (W) yüksek olan çalışanlarda daha zayıf olabilir. Bu durumda sosyal destek, stresin etkisini hafifleten bir düzenleyicidir. Düzenleyici değişken sürekli (ölçek puanı, yaş) veya kategorik (cinsiyet, sektör, grup) olabilir.
@@ -452,8 +446,6 @@ Gözlenen değişkenlerle etkileşim terimi veya çoklu grup analizi yapılabili
     en: `**Moderator variable analysis** (moderation analysis) tests whether the strength or direction of the relationship between an independent variable (X) and a dependent variable (Y) changes depending on the level of a third variable (W, the moderator). The core question is "Under which conditions, or for whom, is the relationship between X and Y stronger?" The analysis is usually done by adding an X × W interaction term to a regression model.
 
 In this article, you will find the logic of moderator variables, how the interaction is tested, the steps in SPSS PROCESS Model 1, how to read and report the results through an illustrative example, and common mistakes.
-
-> **Service boundary:** The research model, hypotheses, academic interpretation of the results and the final text belong to the researcher. Analysis support does not include writing a thesis or article on the researcher’s behalf.
 
 ## What Is a Moderator Variable?
 

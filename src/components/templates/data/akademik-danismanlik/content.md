@@ -2,8 +2,6 @@
 
 Akademik danışmanlık; araştırmacının kendi çalışmasını planlamasına, yöntemsel kararlarını gerekçelendirmesine ve bilimsel iletişim becerilerini geliştirmesine yardımcı olan bir rehberlik sürecidir. Kutup Akademi, araştırmacının yazarlığını ve akademik sorumluluğunu koruyan bir çalışma modeli benimser.
 
-> **Hizmet sınırı:** Danışan adına tez, makale, ödev, proje veya sınav çalışması hazırlanmaz. Danışmanlık boyunca araştırma kararları ve nihai metin araştırmacıya aittir.
-
 ## Danışmanlık Hangi Alanları Kapsar?
 
 - Araştırma sorusunun kapsamını ve uygulanabilirliğini değerlendirme
