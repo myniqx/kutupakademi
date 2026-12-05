@@ -17,8 +17,6 @@ What distinguishes it from other analysis types is that it works not with indivi
 
 This page introduces the main stages of the method. Applied consulting is available for researchers who want guidance on search strategy, data extraction plans, model selection, and understanding the limits of their own outputs.
 
-> **Service boundary:** Literature selection, academic assessment, interpretation, and the final text remain the researcher’s responsibility. Consulting does not include preparing a thesis, article, or publication-ready report on behalf of a researcher.
-
 ## What is Meta-Analysis?
 
 Meta-analysis is usually mentioned together with systematic review. However, these two methods serve different purposes:

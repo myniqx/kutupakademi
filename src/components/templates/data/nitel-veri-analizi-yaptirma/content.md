@@ -2,8 +2,6 @@
 
 Nitel veri analizi; görüşme, odak grup, gözlem, açık uçlu yanıt ve belge gibi materyallerdeki anlam örüntülerini sistematik biçimde incelemeyi amaçlar. Danışmanlık, araştırmacının kendi verisini seçtiği yöntemle tutarlı ve şeffaf biçimde analiz edebilmesi için uygulamalı rehberlik sağlar.
 
-> **Hizmet sınırı:** Araştırma sorusu, kodlama kararları, tema adları, yorumlar ve nihai rapor araştırmacıya aittir. Danışmanlık kapsamında araştırmacı adına tez, makale veya teslim edilecek bulgular bölümü hazırlanmaz.
-
 ## Nitel Analiz Ne Zaman Kullanılır?
 
 Nitel yaklaşım; katılımcı deneyimlerini, süreçleri, algıları ve bağlamsal farklılıkları derinlemesine anlamak istendiğinde tercih edilir. Yöntem seçimi yalnızca yazılım veya veri miktarına göre değil, araştırma sorusu ve benimsenen kuramsal yaklaşıma göre yapılmalıdır.

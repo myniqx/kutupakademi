@@ -13,8 +13,6 @@
 
 Applied consulting guides researchers as they import their own data into MAXQDA, build a codebook, maintain analytical memos, and connect the themes they develop to evidence.
 
-> **Service boundary:** Coding decisions, theme development, academic interpretation, and the final report belong to the researcher. We do not prepare a thesis, article, or submission-ready findings section on behalf of a researcher.
-
 ## What is Thematic Analysis and Why is it Important?
 
 **Thematic analysis** is a method used to identify, make sense of and interpret patterns within qualitative data. It is especially frequently applied to interviews, focus group discussions, open-ended survey responses and other textual data.

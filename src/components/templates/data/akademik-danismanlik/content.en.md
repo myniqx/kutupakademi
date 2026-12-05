@@ -2,8 +2,6 @@
 
 Academic consulting is a guidance process that helps researchers plan their own work, justify methodological decisions, and improve scientific communication skills. Kutup Akademi follows a model that preserves the researcher’s authorship and academic responsibility.
 
-> **Service boundary:** We do not prepare theses, articles, assignments, projects, or exam work on behalf of a client. Research decisions and the final text remain the researcher’s responsibility throughout the consulting process.
-
 ## What Does Consulting Cover?
 
 - Reviewing the scope and feasibility of a research question

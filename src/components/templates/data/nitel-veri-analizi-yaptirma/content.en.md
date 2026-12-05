@@ -2,8 +2,6 @@
 
 Qualitative data analysis systematically examines patterns of meaning in interviews, focus groups, observations, open-ended responses, and documents. Consulting provides applied guidance so researchers can analyze their own data consistently and transparently using an appropriate method.
 
-> **Service boundary:** Research questions, coding decisions, theme names, interpretations, and the final report belong to the researcher. Consulting does not include preparing a thesis, article, or submission-ready findings section on behalf of a researcher.
-
 ## When Is Qualitative Analysis Used?
 
 A qualitative approach is appropriate when a study seeks an in-depth understanding of participant experiences, processes, perceptions, and contextual differences. Method selection should follow the research question and theoretical position, not simply the software or amount of data available.
