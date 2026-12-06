@@ -69,8 +69,11 @@ export async function getBlogCards({
     }
 
     const localized = isTurkish ? revision.tr : revision.en
+    const localizedCover = isTurkish ? revision.coverImage : revision.coverImageEn || revision.coverImage
     return {
       ...row,
+      // Yalnızca ayrı İngilizce kapağı olan yazılarda kapak koddan gelir; diğerleri değişmez.
+      ...(revision.coverImageEn && localizedCover ? { coverImage: `/blogs/${row.slug}/${localizedCover}` } : {}),
       title: titleOverride || localized.title,
       description: descriptionOverride || localized.description,
       summary: applyBlogSummaryOverrides(row.slug, locale, localized.summary),

@@ -69,7 +69,7 @@ export async function BlogContentTemplate({
       <section className="relative w-full h-[50vh] md:h-[60vh] overflow-hidden">
         <Image
           src={coverImage}
-          alt={title}
+          alt={metadata.coverAlt || title}
           fill
           className="object-cover"
           priority

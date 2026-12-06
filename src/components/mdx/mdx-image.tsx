@@ -39,7 +39,15 @@ export function MDXImage({ src, alt = '', slug }: MDXImageProps) {
     imageUrl === `/blogs/${slug}/scale-adaptation-stages-en.png`
   );
 
-  if (isScaleInfographic) {
+  const guideInfographics: Record<string, string> = {
+    '/blogs/cronbach-alfa/cronbach-alfa-degerlendirme-kriterleri.webp': 'min(65vh, 560px)',
+    '/blogs/cronbach-alfa/cronbachs-alpha-evaluation-criteria-en.webp': 'min(65vh, 560px)',
+    '/blogs/acimlayici-faktor-analizi/faktor-dondurme-turleri.webp': 'min(80vh, 640px)',
+    '/blogs/acimlayici-faktor-analizi/factor-rotation-types-en.webp': 'min(80vh, 640px)',
+  };
+  const guideMaxHeight = guideInfographics[imageUrl];
+
+  if (isScaleInfographic || guideMaxHeight) {
     return (
       <span className="block my-8">
         <a
@@ -66,7 +74,7 @@ export function MDXImage({ src, alt = '', slug }: MDXImageProps) {
               width: 'auto',
               height: 'auto',
               maxWidth: '100%',
-              maxHeight: 'min(65vh, 560px)',
+              maxHeight: guideMaxHeight || 'min(65vh, 560px)',
               marginInline: 'auto',
               objectFit: 'contain',
             }}

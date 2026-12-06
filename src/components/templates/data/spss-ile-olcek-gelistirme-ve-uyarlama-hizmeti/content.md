@@ -64,7 +64,7 @@ Pilot çalışmadan elde edilen geri bildirimler doğrultusunda madde revizyonla
 
 ### 5. SPSS ile Faktör Analizi (AFA ve DFA)
 
-Verilerin toplanmasının ardından önce **Açımlayıcı Faktör Analizi (AFA)** ile ölçeğin hangi faktörlerden (boyutlardan) oluştuğu belirlenir. Ardından, farklı bir örneklemle **Doğrulayıcı Faktör Analizi (DFA)** yapılarak bu yapının doğruluğu test edilir. DFA, [yapısal eşitlik modellemesi](/yapisal-esitlik-modellemesi-analizi) içindeki ölçüm modelinin sınanmasıdır.
+Verilerin toplanmasının ardından önce **[Açımlayıcı Faktör Analizi (AFA)](/blog/acimlayici-faktor-analizi)** ile ölçeğin hangi faktörlerden (boyutlardan) oluştuğu belirlenir. Ardından, farklı bir örneklemle **Doğrulayıcı Faktör Analizi (DFA)** yapılarak bu yapının doğruluğu test edilir. DFA, [yapısal eşitlik modellemesi](/yapisal-esitlik-modellemesi-analizi) içindeki ölçüm modelinin sınanmasıdır.
 
 Bu aşamada araştırma verileri genellikle SPSS, AMOS veya Jamovi gibi istatistik yazılımları ile analiz edilir. Yüksek faktör yükleri ve model uyum indeksleri (CFI, RMSEA, SRMR vb.) elde edilmesi, ölçeğin yapısal geçerliğini gösterir.
 
@@ -72,7 +72,7 @@ Bu aşamada araştırma verileri genellikle SPSS, AMOS veya Jamovi gibi istatist
 
 Geçerli bir ölçek, aynı zamanda güvenilir olmalıdır. Bu nedenle:
 
-*   **Cronbach Alpha katsayısı** ile iç tutarlılık,
+*   **[Cronbach Alpha katsayısı](/blog/cronbach-alfa)** ile iç tutarlılık,
 
 *   **Test-Tekrar Test yöntemi** ile zaman içindeki kararlılık,
 
@@ -118,7 +118,7 @@ Alanında uzman akademisyenlerden ve dil uzmanlarından görüş alınarak dilse
 
 ### 5. Geçerlik ve Güvenirlik Analizleri
 
-Doğrulayıcı Faktör Analizi (DFA) ile yapı geçerliği, Cronbach Alpha ile iç tutarlılık gibi istatistiksel analizler yapılır.
+Doğrulayıcı Faktör Analizi (DFA) ile yapı geçerliği, Cronbach Alpha ile iç tutarlılık gibi [geçerlik ve güvenirlik analizleri](/blog/gecerlik-ve-guvenirlik-analizi) yapılır.
 
 _Profesyonel Destekle Avantaj Sağlayın_
 

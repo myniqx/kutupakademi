@@ -25,6 +25,18 @@ type LocalizedBlogSeoOverride = {
 type BlogSeoOverride = Partial<Record<BlogSeoLocale, LocalizedBlogSeoOverride>>
 
 const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
+  'gecerlik-ve-guvenirlik-analizi': {
+    tr: { seoTitle: 'Geçerlik ve Güvenirlik Analizi: Yöntemler ve Raporlama' },
+    en: { seoTitle: 'Validity and Reliability Analysis: Methods and Reporting' },
+  },
+  'cronbach-alfa': {
+    tr: { seoTitle: "Cronbach Alfa Nedir, Kaç Olmalı? SPSS'te Hesaplama" },
+    en: { seoTitle: "Cronbach's Alpha: What Is a Good Value? SPSS Guide" },
+  },
+  'acimlayici-faktor-analizi': {
+    tr: { seoTitle: 'SPSS ile Açımlayıcı Faktör Analizi (AFA) Nasıl Yapılır?' },
+    en: { seoTitle: 'Exploratory Factor Analysis (EFA) in SPSS: Step by Step' },
+  },
   'spss-analizi-yaptirma': {
     tr: { seoTitle: 'SPSS Analizi Yaptırma: Doğru Desteği Seçme Rehberi' },
     en: { seoTitle: 'Getting SPSS Analysis Done: Choosing the Right Support' },
