@@ -7,6 +7,12 @@ type MetadataParams = {
   keywords?: string[];
   locale?: 'tr' | 'en';
   path?: string;
+  /**
+   * Full paths of the Turkish and English versions (with `/en` for English),
+   * for pages whose English address is not `/en` + the Turkish address
+   * (blog posts with an English slug). Used for the canonical URL and hreflang.
+   */
+  alternatePaths?: { tr: string; en: string };
   image?: string;
   type?: 'website' | 'article';
   // Article-specific fields
@@ -60,6 +66,7 @@ export function generateMeta({
   keywords = [],
   locale = 'tr',
   path = '',
+  alternatePaths,
   image,
   type = 'website',
   publishedTime,
@@ -74,9 +81,9 @@ export function generateMeta({
   const defaultKeywords = DEFAULT_SEO.keywords[validLocale];
   const siteKeywords = keywords.length > 0 ? keywords : [...defaultKeywords];
   const localeNeutralPath = path === '/en' ? '' : path.replace(/^\/en(?=\/)/, '');
-  const localizedPath = validLocale === 'en'
-    ? `/en${localeNeutralPath}`
-    : localeNeutralPath;
+  const trPath = alternatePaths?.tr ?? localeNeutralPath;
+  const enPath = alternatePaths?.en ?? `/en${localeNeutralPath}`;
+  const localizedPath = validLocale === 'en' ? enPath : trPath;
   const url = `${SITE_CONFIG.url}${localizedPath}`;
   const ogImage = image || `${SITE_CONFIG.url}/og-image.png`;
 
@@ -133,9 +140,9 @@ export function generateMeta({
     alternates: {
       canonical: url,
       languages: {
-        'tr': `${SITE_CONFIG.url}${localeNeutralPath}`,
-        'en': `${SITE_CONFIG.url}/en${localeNeutralPath}`,
-        'x-default': `${SITE_CONFIG.url}${localeNeutralPath}`,
+        'tr': `${SITE_CONFIG.url}${trPath}`,
+        'en': `${SITE_CONFIG.url}${enPath}`,
+        'x-default': `${SITE_CONFIG.url}${trPath}`,
       },
     },
   };

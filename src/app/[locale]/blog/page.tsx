@@ -5,6 +5,7 @@ import { getBlogCards } from '@/lib/query/blog'
 import { generateMeta } from '@/constants/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { SITE_CONFIG } from '@/constants/site'
+import { getBlogUrlSlug } from '@/constants/blog-paths'
 import type { Metadata } from 'next'
 
 const ITEMS_PER_PAGE = 9
@@ -140,7 +141,7 @@ export default async function BlogPage({ params, searchParams }: BlogPageProps) 
               itemListElement: visibleBlogs.map((blog, index) => ({
                 '@type': 'ListItem',
                 position: pageOffset + index + 1,
-                url: `${SITE_CONFIG.url}${basePath}/${blog.slug}`,
+                url: `${SITE_CONFIG.url}${basePath}/${getBlogUrlSlug(blog.slug, locale === 'en' ? 'en' : 'tr')}`,
                 name: blog.title,
               })),
             },

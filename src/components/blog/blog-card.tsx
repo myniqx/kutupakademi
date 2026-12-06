@@ -23,7 +23,7 @@ export function BlogCard({ blog, locale }: BlogCardProps) {
   const isTurkish = locale === 'tr'
 
   return (
-    <Link href={getBlogPostPath(blog.slug)} className="block h-full group">
+    <Link href={getBlogPostPath(blog.slug, locale)} className="block h-full group">
       <GlowCard
         mode="border"
         intensity="medium"
