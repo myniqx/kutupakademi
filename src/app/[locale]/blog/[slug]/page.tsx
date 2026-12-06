@@ -19,7 +19,7 @@ import { getBlogContentRevision, getBlogContentRevisionContent } from '@/constan
 import { stripLeadingH1 } from '@/lib/markdown/strip-leading-h1'
 import { JsonLd } from '@/components/seo/json-ld'
 import { SITE_CONFIG } from '@/constants/site'
-import { getLocalizedBlogPostPath } from '@/constants/blog-paths'
+import { getBlogUrlSlug, getLocalizedBlogPostPath, resolveBlogUrlSlug } from '@/constants/blog-paths'
 import { getBlogAuthorName } from '@/constants/blog-author'
 
 type BlogPostPageProps = {
@@ -33,13 +33,18 @@ export async function generateStaticParams() {
   return allBlogs.flatMap((blog) =>
     locales.map((locale) => ({
       locale,
-      slug: blog.slug,
+      slug: getBlogUrlSlug(blog.slug, locale),
     }))
   )
 }
 
 export async function generateMetadata({ params }: BlogPostPageProps): Promise<Metadata> {
-  const { locale, slug } = await params
+  const { locale, slug: urlSlug } = await params
+  // Database slug (Turkish). Null when this address must return 404.
+  const slug = resolveBlogUrlSlug(urlSlug, locale === 'en' ? 'en' : 'tr')
+  if (!slug) {
+    return {}
+  }
   const [blog] = await db
     .select()
     .from(blogs)
@@ -80,6 +85,10 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     keywords: allKeywords,
     locale: locale as 'tr' | 'en',
     path: getLocalizedBlogPostPath(slug, locale === 'en' ? 'en' : 'tr'),
+    alternatePaths: {
+      tr: getLocalizedBlogPostPath(slug, 'tr'),
+      en: getLocalizedBlogPostPath(slug, 'en'),
+    },
     image: revision?.coverImage
       ? `/blogs/${slug}/${revision.coverImage}`
       : blog.coverImage || undefined,
@@ -91,7 +100,12 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
 }
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
-  const { locale, slug } = await params
+  const { locale, slug: urlSlug } = await params
+  // Database slug (Turkish). Null when this address must return 404.
+  const slug = resolveBlogUrlSlug(urlSlug, locale === 'en' ? 'en' : 'tr')
+  if (!slug) {
+    notFound()
+  }
   const [blog] = await db
     .select()
     .from(blogs)

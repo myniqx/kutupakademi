@@ -2,6 +2,7 @@
 
 import { useLocale } from 'next-intl';
 import { usePathname, useRouter } from '@/i18n/routing';
+import { getBlogPathInLocale } from '@/constants/blog-paths';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -24,7 +25,8 @@ export function LanguageSwitcher() {
   const currentLanguage = LANGUAGES.find((lang) => lang.code === locale);
 
   const handleLanguageChange = (newLocale: 'tr' | 'en') => {
-    router.replace(pathname, { locale: newLocale });
+    // Blog posts with an English slug have a different address in each language.
+    router.replace(getBlogPathInLocale(pathname, newLocale), { locale: newLocale });
   };
 
   return (

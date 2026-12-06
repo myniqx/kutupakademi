@@ -1,6 +1,6 @@
 import { EXTERNAL_REDIRECTS, INTERNAL_REDIRECTS } from '@/constants/redirect-map'
 import { ROUTES, type RouteItem } from '@/constants/routes'
-import { ROOT_LEVEL_BLOG_SLUGS } from '@/constants/blog-paths'
+import { ENGLISH_BLOG_SLUGS, ROOT_LEVEL_BLOG_SLUGS, getBlogUrlSlug } from '@/constants/blog-paths'
 
 /**
  * Normalizes links inside blog and service content (rendered through the MDX
@@ -53,12 +53,25 @@ const PATHS_WITH_ENGLISH_VERSION = new Set([
  * sends English readers to a Turkish page. Unknown paths are left unchanged.
  */
 function toEnglishPath(path: string): string {
-  if (path === '/en' || path.startsWith('/en/')) return path
+  if (path === '/en' || path.startsWith('/en/')) return toEnglishBlogSlug(path)
   if (path === '/') return '/en'
-  if (PATHS_WITH_ENGLISH_VERSION.has(path) || /^\/blog\/[^/]+$/.test(path)) {
+  if (/^\/blog\/[^/]+$/.test(path)) {
+    return resolveRedirects(toEnglishBlogSlug(`/en${path}`))
+  }
+  if (PATHS_WITH_ENGLISH_VERSION.has(path)) {
     return resolveRedirects(`/en${path}`)
   }
   return path
+}
+
+/**
+ * `/en/blog/<turkish-slug>` → `/en/blog/<english-slug>` for posts listed in
+ * ENGLISH_BLOG_SLUGS. Other paths are returned unchanged.
+ */
+function toEnglishBlogSlug(path: string): string {
+  const match = /^\/en\/blog\/([^/]+)$/.exec(path)
+  if (!match || !ENGLISH_BLOG_SLUGS.has(match[1])) return path
+  return `/en/blog/${getBlogUrlSlug(match[1], 'en')}`
 }
 
 export type NormalizedHref =
