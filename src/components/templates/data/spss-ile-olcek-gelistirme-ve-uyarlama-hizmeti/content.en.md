@@ -64,7 +64,7 @@ Item revisions are made in line with the feedback obtained from the pilot study 
 
 ### 5. Factor Analysis with SPSS (EFA and CFA)
 
-After the data is collected, first **Exploratory Factor Analysis (EFA)** is performed to determine which factors (dimensions) the scale consists of. Then, the accuracy of this structure is tested by performing **Confirmatory Factor Analysis (CFA)** with a different sample. CFA tests the measurement model within [structural equation modeling](/en/yapisal-esitlik-modellemesi-analizi).
+After the data is collected, first **[Exploratory Factor Analysis (EFA)](/en/blog/exploratory-factor-analysis)** is performed to determine which factors (dimensions) the scale consists of. Then, the accuracy of this structure is tested by performing **Confirmatory Factor Analysis (CFA)** with a different sample. CFA tests the measurement model within [structural equation modeling](/en/yapisal-esitlik-modellemesi-analizi).
 
 At this stage, research data is usually analyzed with statistical software such as SPSS, AMOS or Jamovi. Obtaining high factor loadings and model fit indices (CFI, RMSEA, SRMR, etc.) shows the structural validity of the scale.
 
@@ -72,7 +72,7 @@ At this stage, research data is usually analyzed with statistical software such 
 
 A valid scale must also be reliable. For this reason:
 
-* **Cronbach Alpha coefficient** for internal consistency,
+* **[Cronbach Alpha coefficient](/en/blog/cronbachs-alpha)** for internal consistency,
 
 * **Test-Retest method** for stability over time,
 
@@ -118,7 +118,7 @@ The scale is applied to the target audience and tested in terms of comprehensibi
 
 ### 5. Validity and Reliability Analyses
 
-Statistical analyses such as structural validity with Confirmatory Factor Analysis (CFA), internal consistency with Cronbach Alpha are performed.
+[Validity and reliability analyses](/en/blog/validity-and-reliability-analysis) such as structural validity with Confirmatory Factor Analysis (CFA) and internal consistency with Cronbach Alpha are performed.
 
 _Gain Advantage with Professional Support_
 

@@ -90,7 +90,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
       en: getLocalizedBlogPostPath(slug, 'en'),
     },
     image: revision?.coverImage
-      ? `/blogs/${slug}/${revision.coverImage}`
+      ? `/blogs/${slug}/${(locale === 'en' && revision.coverImageEn) || revision.coverImage}`
       : blog.coverImage || undefined,
     type: 'article',
     publishedTime: blog.createdAt.toISOString(),
@@ -154,7 +154,8 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     slug: blog.slug,
     date: blog.createdAt.toISOString(),
     lastModified: revision?.lastModified || getBlogContentRevision(slug)?.lastModified || blog.updatedAt.toISOString(),
-    cover: revision?.coverImage || blog.coverImage || undefined,
+    cover: (!isTurkish && revision?.coverImageEn) || revision?.coverImage || blog.coverImage || undefined,
+    coverAlt: localizedRevision?.coverAlt,
     readingTime,
     headings,
     tr: {

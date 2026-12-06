@@ -5,6 +5,8 @@ export interface ContentMetaData {
   lastModified: string;
   slug: string;
   cover?: string;
+  /** Kapak alt metni; yoksa başlık kullanılır. */
+  coverAlt?: string;
   readingTime: string;
   headings: Heading[];
   tr: {

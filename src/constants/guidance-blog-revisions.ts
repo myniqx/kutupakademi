@@ -1,3 +1,5 @@
+import { measurementGuideRevisions } from './measurement-guide-revisions'
+
 export type LocalizedGuidanceArticle = {
   title: string
   description: string
@@ -11,6 +13,8 @@ export type LocalizedGuidanceArticle = {
   /** Amaç bölümünden sonra eklenen yazıya özgü bölümler (Markdown). */
   extraSections?: string
   customContent?: string
+  /** Kapak görseli alt metni; yoksa başlık kullanılır. */
+  coverAlt?: string
 }
 
 export type GuidanceBlogRevision = {
@@ -18,13 +22,15 @@ export type GuidanceBlogRevision = {
   keywords: string
   lastModified: string
   coverImage?: string
+  /** İngilizce sayfa ve kartlar için kapak; yalnızca ayrı İngilizce kapağı olan yazılarda. */
+  coverImageEn?: string
   tr: LocalizedGuidanceArticle
   en: LocalizedGuidanceArticle
 }
 
 const LAST_MODIFIED = '2026-08-06T00:00:00.000Z'
 
-const revisions: GuidanceBlogRevision[] = [
+const baseRevisions: GuidanceBlogRevision[] = [
   {
     slug: 'spss-analizi-yaptirma',
     keywords: 'SPSS analizi yaptırma, SPSS danışmanlık, tez veri analizi, makale istatistik analizi, SPSS analysis consulting',
@@ -1050,6 +1056,8 @@ Participant data, personal identification details, unpublished research data, ex
     },
   },
 ]
+
+const revisions: GuidanceBlogRevision[] = [...baseRevisions, ...measurementGuideRevisions]
 
 function buildContent(article: LocalizedGuidanceArticle, locale: 'tr' | 'en'): string {
   if (article.customContent) return article.customContent

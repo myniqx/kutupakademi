@@ -3,6 +3,7 @@ import Image from 'next/image'
 import { slugify } from '@/lib/utils/slugify'
 import { normalizeContentHref, type ContentLocale } from '@/lib/utils/normalize-content-href'
 import { Children } from 'react'
+import { WhatsAppContentLink } from './whatsapp-content-link'
 
 function getTextFromChildren(children: React.ReactNode): string {
   let text = ''
@@ -24,6 +25,9 @@ export function createContentLink(locale: ContentLocale): NonNullable<MDXCompone
     const normalized = normalizeContentHref(href, locale)
     if (normalized.kind === 'text') {
       return <span>{children}</span>
+    }
+    if (/^https:\/\/wa\.me\/905078334417\/?$/.test(normalized.href ?? "")) {
+      return <WhatsAppContentLink {...props} href={normalized.href}>{children}</WhatsAppContentLink>
     }
     return (
       <a className="text-primary hover:underline" {...props} href={normalized.href}>
