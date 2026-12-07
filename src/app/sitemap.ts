@@ -31,6 +31,8 @@ function englishPath(route: string): string {
   return route === '/' ? '/en' : `/en${route}`;
 }
 
+export const revalidate = 86400
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = SITE_CONFIG.url;
 
