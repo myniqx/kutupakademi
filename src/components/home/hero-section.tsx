@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import { Link } from '@/i18n/routing';
 import { cn } from '@/lib/utils';
 import { GlowButton } from '@/components/ui/glow-button';
 import { ArrowRight, ChatCircle, WhatsappLogo } from '@phosphor-icons/react';
