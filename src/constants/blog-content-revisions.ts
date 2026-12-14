@@ -11,6 +11,10 @@
 export type BlogContentRevision = {
   slug: string
   lastModified: string
+  coverImage?: string
+  coverImageEn?: string
+  coverAltTr?: string
+  coverAltEn?: string
   tr: string
   en?: string
 }
@@ -18,7 +22,7 @@ export type BlogContentRevision = {
 const revisions: BlogContentRevision[] = [
   {
     slug: 'aracilik-etkisi-analizi-yaptirma',
-    lastModified: '2026-12-04T12:00:00.000Z',
+    lastModified: '2026-12-14T20:00:00.000Z',
     tr: `**Aracılık etkisi analizi**, bağımsız bir değişkenin (X) bağımlı değişken (Y) üzerindeki etkisinin ne kadarının üçüncü bir değişken (M, aracı değişken) üzerinden aktarıldığını test eden bir analizdir. Temel soru "X, Y'yi etkiliyor mu?" değil, "X, Y ile M aracılığıyla nasıl ilişkili?" sorusudur. Bugün en yaygın test yolu, dolaylı etkiyi (a × b) bootstrap güven aralığıyla değerlendirmektir.
 
 Bu yazıda aracılık modelinin mantığını, SPSS PROCESS ve AMOS ile test adımlarını, gösterim amaçlı bir örnek üzerinden sonuçların nasıl okunup raporlanacağını ve analiz desteği alırken nelerin hazırlanması gerektiğini bulabilirsiniz.
@@ -91,6 +95,12 @@ Gizil değişkenler, ölçüm modeli veya karmaşık yol yapıları olduğunda [
 | Gizil değişkenler ve ölçüm modeli | Uygun değil | Uygun |
 | Model uyumu raporlama | Yok | Var |
 
+## Birden Çok Aracı ve Düzenleyicili Aracılık
+
+Bazı modellerde X'in Y ile ilişkisi birden fazla aracı üzerinden açıklanır. Aracılar birbirinden bağımsız çalışıyorsa paralel aracılık, biri diğerini etkiliyorsa (X → M₁ → M₂ → Y) seri aracılık söz konusudur. Her aracının dolaylı etkisi ayrı ayrı raporlanır; ayrıca dolaylı etkiler arasındaki fark test edilebilir.
+
+Dolaylı etkinin büyüklüğü üçüncü bir değişkene göre değişiyorsa düzenleyicili aracılıktan söz edilir. Örneğin desteğin iş tatmini üzerinden ayrılma niyetine aktarılan etkisi, kıdeme göre farklılaşabilir. Bu durumda karar, [Hayes (2015)](https://doi.org/10.1080/00273171.2014.962683) tarafından önerilen düzenleyicili aracılık indeksine ve bu indeksin bootstrap güven aralığına göre verilir.
+
 ## Örnek Senaryo: Sonuçları Okumak
 
 Bu senaryo gerçek bir çalışma değildir; değerler yalnızca gösterim amaçlıdır.
@@ -137,7 +147,7 @@ Analizler, psikometri ve biyoistatistik alanlarında doktora derecesine sahip uz
 
 Hazırlamanız önerilenler: veri dosyası (.sav, Excel veya CSV), kullanılan ölçekler ve puanlama bilgisi, model şeması veya hipotez listesi, kontrol değişkenleri, kurumun ya da derginin raporlama kuralları ve varsa danışman notları.
 
-Analiz desteği alırken nelere bakmanız gerektiğini [SPSS analizi yaptırma rehberimizde](/spss-analizi-yaptirma), veri hazırlığından raporlamaya kadar süreci [SPSS veri analizi yaptırma](/spss-veri-analizi-yaptirma-2) sayfamızda, ücreti belirleyen etkenleri [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazımızda bulabilirsiniz. Veri dosyanız ve modeliniz hazırsa kapsamı [fiyat talebi formu](/fiyat-talebi) üzerinden paylaşabilirsiniz.
+Analiz desteği alırken nelere bakmanız gerektiğini [SPSS analizi yaptırma rehberimizde](/spss-analizi-yaptirma), veri hazırlığından raporlamaya kadar süreci [SPSS veri analizi yaptırma](/spss-veri-analizi-yaptirma-2) sayfamızda, ücreti belirleyen etkenleri [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazımızda bulabilirsiniz. Veri dosyanız ve modeliniz hazırsa kapsamı [fiyat talebi formu](/fiyat-talebi) üzerinden paylaşabilir veya hızlı iletişim için [WhatsApp hattımızdan](https://wa.me/905078334417) bize yazabilirsiniz.
 
 ## Sık Sorulan Sorular
 
@@ -236,6 +246,12 @@ When there are latent variables, a measurement model or complex path structures,
 | Latent variables and a measurement model | Not suitable | Suitable |
 | Reporting model fit | Not available | Available |
 
+## Multiple Mediators and Moderated Mediation
+
+In some models, the relationship between X and Y operates through more than one mediator. When mediators work independently, the model is parallel mediation; when one mediator predicts the next (X → M₁ → M₂ → Y), it is serial mediation. Each indirect effect is reported separately, and contrasts between indirect effects can also be tested.
+
+When the size of an indirect effect depends on a third variable, the model is moderated mediation. For example, the indirect effect of workplace support on turnover intention through job satisfaction may differ by tenure. In such cases, the decision is based on the index of moderated mediation proposed by [Hayes (2015)](https://doi.org/10.1080/00273171.2014.962683) and its bootstrap confidence interval.
+
 ## Example Scenario: Reading the Results
 
 This scenario is not a real study; the values are for illustration only.
@@ -282,7 +298,7 @@ Analyses are carried out by our experts who hold doctoral degrees in psychometri
 
 We recommend preparing: the data file (.sav, Excel or CSV), the scales used and their scoring information, a model diagram or list of hypotheses, the control variables, the reporting rules of your institution or journal, and any supervisor notes.
 
-You can find what to look for when seeking analysis support in our [guide to getting SPSS analysis done](/en/spss-analizi-yaptirma), the process from data preparation to reporting on our [SPSS data analysis](/en/spss-veri-analizi-yaptirma-2) page, and the factors that determine the fee in our article on [SPSS analysis pricing](/en/blog/spss-analiz-ucretleri). If your data file and model are ready, you can share the scope through the [price request form](/en/fiyat-talebi).
+You can find what to look for when seeking analysis support in our [guide to getting SPSS analysis done](/en/spss-analizi-yaptirma), the process from data preparation to reporting on our [SPSS data analysis](/en/spss-veri-analizi-yaptirma-2) page, and the factors that determine the fee in our article on [SPSS analysis pricing](/en/blog/spss-analiz-ucretleri). If your data file and model are ready, you can share the scope through the [price request form](/en/fiyat-talebi) or reach us directly on [WhatsApp](https://wa.me/905078334417) for faster communication.
 
 ## Frequently Asked Questions
 
@@ -312,7 +328,7 @@ Yes, you should. The tables and explanations are prepared so that you can interp
   },
   {
     slug: 'duzenleyici-degisken-analizi',
-    lastModified: '2026-12-04T12:00:00.000Z',
+    lastModified: '2026-12-14T20:00:00.000Z',
     tr: `**Düzenleyici değişken analizi** (moderasyon analizi), bağımsız değişken (X) ile bağımlı değişken (Y) arasındaki ilişkinin gücünün veya yönünün üçüncü bir değişkenin (W, düzenleyici değişken) düzeyine göre değişip değişmediğini test eder. Temel soru "X ile Y arasındaki ilişki hangi koşulda veya kimde daha güçlü?" sorusudur. Analiz genellikle regresyon modeline X × W etkileşim teriminin eklenmesiyle yapılır.
 
 Bu yazıda düzenleyici değişkenin mantığını, etkileşimin nasıl test edildiğini, SPSS PROCESS Model 1 adımlarını, gösterim amaçlı bir örnek üzerinden sonuçların nasıl okunup raporlanacağını ve sık yapılan hataları bulabilirsiniz.
@@ -330,7 +346,7 @@ Bu yazıda düzenleyici değişkenin mantığını, etkileşimin nasıl test edi
 | Test edilen | Etkileşim terimi (X × W) | Dolaylı etki (a × b) |
 | Örnek | Sosyal destek, stres ile tükenmişlik ilişkisini zayıflatır | İş tatmini, destek ile ayrılma niyeti ilişkisini taşır |
 
-Bu ayrım, [Baron ve Kenny'nin (1986) makalesinin](https://doi.org/10.1037/0022-3514.51.6.1173) ana konusudur. Aracılık için [aracılık etkisi analizi](/blog/aracilik-etkisi-analizi-yaptirma) yazımıza bakabilirsiniz.
+Bu ayrım, [Baron ve Kenny'nin (1986) makalesinin](https://doi.org/10.1037/0022-3514.51.6.1173) ana konusudur. Aracılık için [aracılık etkisi analizi](/blog/aracilik-etkisi-analizi-yaptirma) yazımıza bakabilirsiniz. Aynı modelde hem aracı hem düzenleyici değişken varsa düzenleyicili aracılık modeli kurulur; bu modellerin mantığı aracılık etkisi analizi yazımızda ele alınmıştır.
 
 ## Düzenleyici Etki Nasıl Test Edilir?
 
@@ -344,7 +360,7 @@ Y = b₀ + b₁X + b₂W + b₃(X × W) + hata
 
 ### Ortalamaya Göre Merkezleme Gerekli mi?
 
-X ve W'yi ortalamaya göre merkezlemek etkileşim testini değiştirmez: b₃, standart hatası ve p değeri aynı kalır. Merkezlemenin yararı yorumdadır; b₁ ve b₂, diğer değişkenin ortalamasındaki etkiler hâline gelir. [Hayes ve Rockwood (2017)](https://www.uio.no/studier/emner/matnat/math/STK9200/h21/hayes-2017-regression-based-statistical-mediation.pdf), merkezlemenin etkileşim testini çoklu bağlantı sorunundan kurtardığı inancının yaygın bir yanlış olduğunu açıklar.
+X ve W'yi ortalamaya göre merkezlemek etkileşim testini değiştirmez: b₃, standart hatası ve p değeri aynı kalır. Merkezlemenin yararı yorumdadır; b₁ ve b₂, diğer değişkenin ortalamasındaki etkiler hâline gelir. [Hayes ve Rockwood (2017)](https://doi.org/10.1016/j.brat.2016.11.001), merkezlemenin etkileşim testini çoklu bağlantı sorunundan kurtardığı inancının yaygın bir yanlış olduğunu açıklar.
 
 ### Basit Eğimler ve Johnson-Neyman Tekniği
 
@@ -367,6 +383,10 @@ PROCESS, Andrew F. Hayes'in geliştirdiği ve [kendi sitesinden](https://www.afh
 Basit moderasyonda etkileşim katsayısı olağan regresyon testleriyle değerlendirilir. Bootstrap, esas olarak dolaylı etkiler gibi örneklem dağılımı normal olmayan büyüklükler için gerekir. Menü ayrıntıları ve diğer modeller için [SPSS PROCESS makro rehberimize](/blog/spss-process-makro-odev) bakabilirsiniz.
 
 **Kategorik düzenleyici:** İki gruplu bir düzenleyici (örneğin kamu ve özel sektör) 0 ve 1 olarak kodlanır. Üç veya daha fazla grupta PROCESS kukla kodlamayı kendisi yapabilir. Yapısal eşitlik modellemesinde çoklu grup analizi de bir seçenektir.
+
+## Etkileşim Grafiği Nasıl Okunur?
+
+Etkileşim grafiğinde yatay eksende X, dikey eksende Y yer alır ve W'nin düşük, ortalama ve yüksek düzeyleri için ayrı çizgiler çizilir. Çizgiler paralelse düzenleyici etki yoktur. Çizgilerin eğimi farklılaşıyorsa X'in etkisi W'ye göre değişiyor demektir. Çizgiler gözlenen veri aralığı içinde kesişiyorsa etkinin yönü de değişebilir. Grafik, okura etkileşimin anlamını tablodan daha hızlı anlatır; ancak hangi düzeylerde etkinin anlamlı olduğu basit eğimler veya Johnson-Neyman çıktısıyla gösterilmelidir.
 
 ## Örnek Senaryo: Sonuçları Okumak
 
@@ -420,7 +440,7 @@ Analizler, psikometri ve biyoistatistik alanlarında doktora derecesine sahip uz
 
 Moderasyon ile aracılığı birlikte içeren modeller (örneğin düzenleyicili aracılık) için PROCESS'in birleşik modelleri veya [yapısal eşitlik modellemesi](/yapisal-esitlik-modellemesi-analizi) değerlendirilir.
 
-Analiz desteği alırken nelere bakmanız gerektiğini [SPSS analizi yaptırma rehberimizde](/spss-analizi-yaptirma), süreci [SPSS veri analizi yaptırma](/spss-veri-analizi-yaptirma-2) sayfamızda, ücreti belirleyen etkenleri [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazımızda bulabilirsiniz. Veri dosyanız ve hipotezleriniz hazırsa kapsamı [fiyat talebi formu](/fiyat-talebi) üzerinden paylaşabilirsiniz.
+Analiz desteği alırken nelere bakmanız gerektiğini [SPSS analizi yaptırma rehberimizde](/spss-analizi-yaptirma), süreci [SPSS veri analizi yaptırma](/spss-veri-analizi-yaptirma-2) sayfamızda, ücreti belirleyen etkenleri [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazımızda bulabilirsiniz. Veri dosyanız ve hipotezleriniz hazırsa kapsamı [fiyat talebi formu](/fiyat-talebi) üzerinden paylaşabilir veya hızlı iletişim için [WhatsApp hattımızdan](https://wa.me/905078334417) bize yazabilirsiniz.
 
 ## Sık Sorulan Sorular
 
@@ -460,7 +480,7 @@ For example, the relationship between job stress (X) and burnout (Y) may be weak
 | What is tested | Interaction term (X × W) | Indirect effect (a × b) |
 | Example | Social support weakens the relationship between stress and burnout | Job satisfaction carries the relationship between support and turnover intention |
 
-This distinction is the main topic of [Baron and Kenny’s (1986) article](https://doi.org/10.1037/0022-3514.51.6.1173). For mediation, see our article on [mediation analysis](/en/blog/aracilik-etkisi-analizi-yaptirma).
+This distinction is the main topic of [Baron and Kenny’s (1986) article](https://doi.org/10.1037/0022-3514.51.6.1173). For mediation, see our article on [mediation analysis](/en/blog/aracilik-etkisi-analizi-yaptirma). When a model includes both a mediator and a moderator, a moderated mediation model is specified; the logic of these models is covered in our mediation analysis guide.
 
 ## How Is a Moderation Effect Tested?
 
@@ -474,7 +494,7 @@ Y = b₀ + b₁X + b₂W + b₃(X × W) + error
 
 ### Is Mean Centering Necessary?
 
-Mean centering X and W does not change the interaction test: b₃, its standard error and its p value stay the same. The benefit of centering lies in interpretation, because b₁ and b₂ become effects at the mean of the other variable. [Hayes and Rockwood (2017)](https://www.uio.no/studier/emner/matnat/math/STK9200/h21/hayes-2017-regression-based-statistical-mediation.pdf) explain that the belief that centering rescues the interaction test from a multicollinearity problem is a common misconception.
+Mean centering X and W does not change the interaction test: b₃, its standard error and its p value stay the same. The benefit of centering lies in interpretation, because b₁ and b₂ become effects at the mean of the other variable. [Hayes and Rockwood (2017)](https://doi.org/10.1016/j.brat.2016.11.001) explain that the belief that centering rescues the interaction test from a multicollinearity problem is a common misconception.
 
 ### Simple Slopes and the Johnson-Neyman Technique
 
@@ -497,6 +517,10 @@ PROCESS is a free add-on developed by Andrew F. Hayes and downloaded from [his w
 In simple moderation, the interaction coefficient is evaluated with ordinary regression tests. Bootstrapping is mainly needed for quantities whose sampling distribution is not normal, such as indirect effects. For menu details and other models, see our [SPSS PROCESS macro guide](/en/blog/spss-process-makro-odev).
 
 **Categorical moderator:** A two-group moderator (for example, public and private sector) is coded as 0 and 1. With three or more groups, PROCESS can do the dummy coding itself. Multi-group analysis in structural equation modeling is another option.
+
+## How to Read an Interaction Plot
+
+In an interaction plot, X is placed on the horizontal axis, Y on the vertical axis, and separate lines are drawn for low, mean, and high levels of W. Parallel lines indicate no moderation effect. When the slopes diverge, the effect of X changes across levels of W; if the lines cross within the observed range of the data, the direction of the effect may also change. An interaction plot communicates the pattern faster than a table alone, but simple slopes or Johnson-Neyman output should still be reported to show at which levels of W the effect is statistically significant.
 
 ## Example Scenario: Reading the Results
 
@@ -550,7 +574,7 @@ Analyses are carried out by our experts who hold doctoral degrees in psychometri
 
 For models that combine moderation and mediation (for example, moderated mediation), the combined models in PROCESS or [structural equation modeling](/en/yapisal-esitlik-modellemesi-analizi) are considered.
 
-You can find what to look for when seeking analysis support in our [guide to getting SPSS analysis done](/en/spss-analizi-yaptirma), the process on our [SPSS data analysis](/en/spss-veri-analizi-yaptirma-2) page, and the factors that determine the fee in our article on [SPSS analysis pricing](/en/blog/spss-analiz-ucretleri). If your data file and hypotheses are ready, you can share the scope through the [price request form](/en/fiyat-talebi).
+You can find what to look for when seeking analysis support in our [guide to getting SPSS analysis done](/en/spss-analizi-yaptirma), the process on our [SPSS data analysis](/en/spss-veri-analizi-yaptirma-2) page, and the factors that determine the fee in our article on [SPSS analysis pricing](/en/blog/spss-analiz-ucretleri). If your data file and hypotheses are ready, you can share the scope through the [price request form](/en/fiyat-talebi) or reach us directly on [WhatsApp](https://wa.me/905078334417) for faster communication.
 
 ## Frequently Asked Questions
 
@@ -573,6 +597,368 @@ Yes. Categorical variables such as gender or sector are coded and added to the m
 ### Can moderation be tested with AMOS?
 
 With observed variables, an interaction term or multi-group analysis can be used. Interactions between latent variables require more advanced methods and are usually run in software such as Mplus or R.`,
+  },
+  {
+    slug: 'spss-process-makro-odev',
+    lastModified: '2026-12-14T20:00:00.000Z',
+    coverImage: 'spss-process-makro-aracilik-duzenleyici-kapak.webp',
+    coverImageEn: 'spss-process-makro-aracilik-duzenleyici-kapak.webp',
+    coverAltTr: 'SPSS PROCESS makro aracılık ve düzenleyici etki analizi rehberi kapak görseli',
+    coverAltEn: 'SPSS PROCESS macro mediation and moderation analysis guide cover image',
+    tr: `Sosyal bilimler, psikoloji, eğitim ve işletme gibi birçok disiplinde değişkenler arasındaki ilişkileri anlamak önemlidir. SPSS PROCESS makro, araştırmacılara bağımsız ve bağımlı değişkenler arasındaki ilişkileri incelerken aracılık (mediasyon) ve düzenleyicilik (moderasyon) modellerini test etme imkânı sunar. Bu makro Andrew F. Hayes tarafından geliştirilmiştir ve SPSS içinde menüden kolayca kullanılabilir.
+
+Bu yazıda PROCESS makronun ne olduğu, kurulumu, model seçimi, aracılık (Model 4) ve düzenleyicilik (Model 1) analizlerinin adım adım yapılışı, çıktının okunması ve raporlanması ele alınmaktadır. Doğru modeli seçmekten karmaşık çıktı tablolarını APA 7 standartlarında hatasız yorumlamaya kadar tüm kritik adımları burada net biçimde görebilirsiniz; sürecin teknik ayrıntılarıyla zaman kaybetmeden çalışmanızı doğrudan doktora düzeyindeki istatistik uzmanlarımızla tamamlamak isterseniz, yazının sonunda size özel hızlı destek seçeneklerimizi de bulacaksınız.
+
+## 1. PROCESS Makro Nedir?
+
+PROCESS makro, SPSS için geliştirilmiş ücretsiz bir eklentidir. Gözlenen değişkenlerle (örneğin ölçek toplam veya ortalama puanlarıyla) regresyon temelli yol analizi yapar. Aracılık, düzenleyicilik ve bu ikisinin birlikte yer aldığı düzenleyicili aracılık modelleri tek bir menüden test edilebilir.
+
+PROCESS makronun öne çıkan özellikleri:
+
+- SPSS menüsüne eklenir, sözdizimi (syntax) yazmadan kullanılabilir.
+- Dolaylı etkileri bootstrap güven aralığıyla test eder.
+- Numaralandırılmış çok sayıda hazır model sunar (örneğin Model 1, 4, 6, 7, 8, 14, 58, 59).
+- Gizil (latent) değişken ve ölçüm modeli içermez. Bu tür modeller için yapısal eşitlik modellemesi gerekir.
+
+## 2. Temel Kavramlar
+
+### 2.1 Bağımlı ve Bağımsız Değişkenler
+
+- **Bağımsız değişken (X):** Etkide bulunması beklenen değişkendir.
+- **Bağımlı değişken (Y):** Etkilenmesi beklenen değişkendir.
+
+### 2.2 Aracı Değişken (M)
+
+Aracı değişken, X'in Y ile ilişkisini taşıyan ara mekanizmadır (X → M → Y). PROCESS'te aracılık, dolaylı etkinin (a × b) bootstrap güven aralığıyla test edilir.
+
+### 2.3 Düzenleyici Değişken (W)
+
+Düzenleyici değişken, X ile Y arasındaki ilişkinin gücünü veya yönünü değiştiren değişkendir (X × W → Y). PROCESS'te düzenleyicilik, X × W etkileşim teriminin anlamlılığıyla test edilir.
+
+## 3. PROCESS Makro Kurulumu
+
+### 3.1 İndirme
+
+PROCESS makro, Andrew F. Hayes'in resmi indirme sayfası olan [afhayes.com/download.html](https://www.afhayes.com/download.html) adresinden ücretsiz olarak indirilebilir. İndirilen klasörde SPSS için özel iletişim kutusu dosyası (.spd) ve kullanım belgeleri bulunur.
+
+### 3.2 Kurulum Adımları
+
+- SPSS'i açın ve **Extensions > Utilities > Install Custom Dialog** adımlarını izleyin. SPSS sürümüne göre menü adı küçük farklılıklar gösterebilir.
+- İndirilen .spd dosyasını seçin ve kurulumu tamamlayın.
+- Kurulum tamamlandığında PROCESS artık **Analyze > Regression** menüsünde görünür.
+
+![SPSS Analyze Regression menüsünde Andrew F. Hayes PROCESS makro kurulum görünümü](./spss-process-makro-kurulum-menusu.webp)
+
+## 4. PROCESS Modelleri: Hangi Model Ne İçin?
+
+Hayes'in tanımladığı modeller, farklı araştırma sorularına karşılık gelir. Ödev ve tezlerde en sık kullanılanlar:
+
+| Model No | Model | Araştırma sorusu örneği |
+| --- | --- | --- |
+| Model 1 | Basit düzenleyicilik | X ile Y ilişkisi W'ye göre değişiyor mu? |
+| Model 4 | Basit veya paralel aracılık | X, Y ile M (veya birden çok M) üzerinden mi ilişkili? |
+| Model 6 | Seri aracılık | X → M₁ → M₂ → Y zinciri var mı? |
+| Model 7 | Düzenleyicili aracılık (1. aşama: X → M) | X'in M üzerindeki etkisi ve buna bağlı dolaylı etki W'ye göre değişiyor mu? |
+| Model 8 | Düzenleyicili aracılık (1. aşama ve doğrudan yol) | W hem X → M yolunu hem X → Y doğrudan yolunu düzenliyor mu? |
+| Model 14 | Düzenleyicili aracılık (2. aşama: M → Y) | M'nin Y üzerindeki etkisi ve dolaylı etki W'ye göre değişiyor mu? |
+| Model 58 | Çift aşamalı düzenleyicili aracılık | Aynı W hem X → M hem M → Y yolunu düzenliyor mu? |
+| Model 59 | Tüm yollarda düzenleyicili aracılık | W; a, b ve c' yollarının tamamını düzenliyor mu? |
+
+![SPSS PROCESS makro Model 1, 4, 6, 7, 8, 14, 58 ve 59 aracılık ve düzenleyici etki kavramsal yol diyagramları](./spss-process-makro-modelleri-yol-diyagrami.webp)
+
+## 5. Örnek Uygulama: Model 4 ile Aracılık Analizi
+
+**Araştırma sorusu:** İş tatmininin (X) örgütsel bağlılık (Y) ile ilişkisinde lider desteği (M) aracı rol oynar mı?
+
+**Analiz adımları:**
+
+1. **Analyze > Regression > PROCESS** menüsünü açın.
+2. **Y variable** alanına Örgütsel Bağlılık, **X variable** alanına İş Tatmini, **Mediator(s) M** alanına Lider Desteği değişkenini yerleştirin. Kontrol değişkenleri varsa **Covariates** alanına ekleyin.
+3. **Model number** olarak **4**'ü seçin.
+4. **Number of bootstrap samples** değerini **5000** olarak bırakın ve **Confidence intervals** düzeyini **95** seçin.
+5. Sonuçların tekrar üretilebilmesi için **Seed** değerini sabitleyin.
+6. **Options** bölümünden toplam etkiyi (total effect) ve gerekiyorsa standartlaştırılmış etkileri isteyin.
+
+![SPSS PROCESS makro Model 4 basit aracılık analizi değişken yerleşimi ve 5000 bootstrap ayarı ekran görüntüsü](./spss-process-model-4-aracilik-analizi-ekrani.webp)
+
+**Çıktıda bakılacak yerler:**
+
+- **İlk OUTCOME VARIABLE bloğu (M):** X'in M üzerindeki etkisi, yani a yolu.
+- **İkinci OUTCOME VARIABLE bloğu (Y):** X sabitken M'nin Y üzerindeki etkisi (b yolu) ve X'in doğrudan etkisi (c').
+- **TOTAL, DIRECT, AND INDIRECT EFFECTS bölümü:** Indirect effect satırında Effect, BootSE, BootLLCI ve BootULCI değerleri yer alır. BootLLCI ile BootULCI arasında sıfır yoksa dolaylı etki anlamlıdır.
+
+Birden çok aracı varsa aynı Model 4'te M alanına birden çok değişken eklenerek paralel aracılık test edilir. Aracılar birbirini sırayla etkiliyorsa Model 6 kullanılır.
+
+## 6. Örnek Uygulama: Model 1 ile Düzenleyicilik Analizi
+
+**Araştırma sorusu:** İş tatmini ile örgütsel bağlılık arasındaki ilişki cinsiyete (W) göre değişir mi?
+
+**Analiz adımları:**
+
+1. PROCESS menüsünde **Model number** olarak **1**'i seçin.
+2. **Y variable** alanına Örgütsel Bağlılık, **X variable** alanına İş Tatmini, **Moderators W** alanına Cinsiyet değişkenini yerleştirin. Eski PROCESS sürümlerinde düzenleyici M alanına konur.
+3. Cinsiyeti 0 ve 1 olarak kodlayın. Sürekli bir düzenleyici kullanıyorsanız **Options** bölümünden ortalamaya göre merkezleme (mean centering) seçeneğini işaretleyin.
+4. Koşullu etkiler (conditional effects) ve grafik verisi için ilgili seçenekleri işaretleyin. Sürekli düzenleyicide **Johnson-Neyman** çıktısını da isteyin.
+
+![SPSS PROCESS makro Model 1 düzenleyici değişken analizi değişken seçimi ve güven aralığı ekran görüntüsü](./spss-process-model-1-duzenleyici-degisken-ekrani.webp)
+
+**Çıktıda bakılacak yerler:**
+
+- **Int_1 satırı (X × W):** Anlamlıysa düzenleyici etki vardır.
+- **Test(s) of highest order unconditional interaction(s) bölümü:** Etkileşimin eklenmesiyle açıklanan varyanstaki artış (R2-chng).
+- **Conditional effects of the focal predictor bölümü:** X'in Y üzerindeki etkisinin kadın ve erkek grubunda ayrı ayrı değeri.
+
+## 7. Çıktıyı Yorumlama ve Raporlama
+
+PROCESS çıktısında genellikle şu bölümler yer alır:
+
+- **Model Summary:** Her sonuç değişkeni için R² ve F değerleri.
+- **Model katsayıları:** Varsayılan olarak standartlaştırılmamış regresyon katsayıları (coeff), standart hata (se), t ve p değerleri.
+- **Indirect effect(s):** Dolaylı etki ve bootstrap güven aralığı (BootLLCI – BootULCI).
+- **Conditional effects:** Düzenleyici modellerde X'in, W'nin farklı düzeylerindeki etkisi.
+
+![SPSS PROCESS makro Model 4 aracılık analizi doğrudan ve dolaylı etki bootstrap güven aralığı çıktı ekranı](./spss-process-model-4-cikti-yorumlama-tablosu.webp)
+
+**APA 7 biçiminde raporlama örneği (değerler gösterim amaçlıdır):**
+
+> İş tatmininin örgütsel bağlılık üzerindeki dolaylı etkisi lider desteği üzerinden anlamlı bulunmuştur, ab = 0.15, %95 bootstrap GA [0.08, 0.23] (5.000 yeniden örnekleme).
+
+## 8. PROCESS mi, YEM mi? Hangi Yolu Seçmeliyim?
+
+Aracılık ve düzenleyici etki analizleri hem SPSS PROCESS makro hem de Yapısal Eşitlik Modellemesi (YEM / SEM) ile yapılabilir; ancak iki yöntem veriyi farklı biçimlerde ele alır ve farklı soruları yanıtlar.
+
+**PROCESS makro**, ölçeklerin toplam veya ortalama puanlarını (gözlenen değişkenleri) kullanarak sıradan en küçük kareler (OLS) regresyonuyla çalışır. Her sonuç değişkeni için ayrı bir regresyon denklemi kurar; dolaylı etkileri ise binlerce yeniden örnekleme (bootstrap) ile test eder (Preacher & Hayes, 2008). Tek bir menüden hızlıca uygulanabildiği için gözlenen puanlarla kurulan modellerde büyük pratiklik sağlar; ayrıca büyük örneklem gerektirmeden düzenleyici etkileşimleri ve Johnson-Neyman eşiklerini doğrudan verir (Hayes, Montoya & Rockwood, 2017).
+
+**Yapısal Eşitlik Modellemesi (YEM)** ise ölçek maddelerini doğrudan modele dahil ederek gizil (latent) değişkenler oluşturur ve ölçüm hatasını ayrıştırır. Tüm yolları (doğrudan, dolaylı ve toplam etkileri) aynı anda tek bir denklem sisteminde kestirir ve kuramsal modelin bütün olarak veriye ne kadar uyduğunu uyum indeksleriyle (CFI, TLI, RMSEA, SRMR) değerlendirir. Araştırmanızda birden fazla bağımlı değişken varsa, ölçüm hatasının kontrol edilmesi kritikse veya dergi/jüri model uyum indekslerini görmek istiyorsa YEM daha uygun bir yoldur (Cole & Preacher, 2014).
+
+Yöntem seçiminize göre ayrıntılı uygulama adımlarına şu rehberlerimizden ulaşabilirsiniz:
+
+- YEM ve regresyon yaklaşımıyla aracılık modelinin nasıl kurulduğunu, dolaylı etki yorumunu ve örnek raporlamayı görmek için [aracılık etkisi analizi](/blog/aracilik-etkisi-analizi-yaptirma) yazımızı inceleyebilirsiniz.
+- YEM ve etkileşim analizinde basit eğimler, grafik okuma ve düzenleyici rolün test edilmesini görmek için [düzenleyici değişken analizi](/blog/duzenleyici-degisken-analizi) rehberimize bakabilirsiniz.
+- Ölçüm modeli, gizil değişkenler, uyum indeksleri ve kullanılan yazılımlar hakkında kapsamlı bilgi almak için [yapısal eşitlik modellemesi analizi](/yapisal-esitlik-modellemesi-analizi) sayfamızı ziyaret edebilirsiniz.
+
+| Yöntem | Avantajları | Dezavantajları |
+| --- | --- | --- |
+| **SPSS PROCESS Makro** | • SPSS menüsünden kod yazmadan hızlıca uygulanır.<br />• Hazır model şablonları (Model 1, 4, 6, 7, 14, 58 vb.) ile kurulumu kolaydır.<br />• Sürekli veya kategorik düzenleyicilerde etkileşim, basit eğimler ve Johnson-Neyman çıktılarını otomatik üretir.<br />• Görece küçük ve orta örneklemlerde yakınsama (convergence) sorunu yaşatmaz.<br />• Değişen varyansa dirençli standart hataları (HC3/HC4) tek tıkla destekler. | • Yalnızca gözlenen (toplam/ortalama) puanlarla çalışır; ölçüm hatasını modele katmaz.<br />• Ölçüm hatası düzeltilmediği için yol katsayıları ve etkileşim gücü zayıflayabilir.<br />• Modelin bütünü için uyum indeksleri (CFI, TLI, RMSEA, SRMR) üretmez.<br />• Aynı modelde birden fazla bağımlı değişkeni (Y) eşzamanlı test edemez.<br />• Yalnızca tanımlı şablonlarla sınırlıdır; eksik veride varsayılan olarak liste bazlı silme yapar. |
+| **Yapısal Eşitlik Modellemesi (YEM)** | • Gizil (latent) değişkenlerle çalışır ve maddelerdeki ölçüm hatasını modele katarak daha yansız kestirimler sunar.<br />• Modelin veriye genel uyumunu CFI, TLI, RMSEA ve SRMR indeksleriyle test eder.<br />• Aynı anda birden fazla bağımlı değişken, çoklu aracı ve özel kuramsal yollar tek modelde sınanabilir.<br />• Eksik veriyi FIML gibi gelişmiş yöntemlerle örneklem kaybetmeden işleyebilir.<br />• Çoklu grup karşılaştırmaları ve ölçme değişmezliği testlerine olanak tanır. | • Kurulumu ve yorumlanması daha fazla istatistiksel uzmanlık ile özel yazılım (AMOS, Mplus, lavaan vb.) gerektirir.<br />• Model karmaşıklığı arttıkça daha büyük örneklem büyüklüğüne ihtiyaç duyar.<br />• Gizil değişkenli düzenleyici (etkileşim) modellerin kurulması ve kestirilmesi teknik olarak daha zordur (LMS veya çarpım göstergesi yaklaşımı gerekir).<br />• Karmaşık modellerde yakınsama veya negatif hata varyansı gibi teknik sorunlar çıkabilir. |
+
+*Tablo notu: Karşılaştırma; gözlenen değişken yol analizi ile gizil değişkenli YEM arasındaki yöntemsel farkları inceleyen Hayes, Montoya ve Rockwood (2017), ölçüm hatasının etkisini gösteren Cole ve Preacher (2014) ile gizil etkileşim yaklaşımlarını ele alan Klein ve Moosbrugger (2000) ve Marsh, Wen ve Hau (2004) çalışmalarına dayanmaktadır.*
+
+## 9. PROCESS Makro Kullanmanın Sınırlılıkları ve Teknik Öneriler
+
+PROCESS makro pratik bir araç olsa da yöntem yapısından kaynaklanan belirli teknik sınırlılıkları vardır. Analizi planlarken ve raporlarken bu sınırlılıkları bilmek, tez savunmasında veya hakem değerlendirmesinde gelebilecek eleştirilerin önüne geçer:
+
+**PROCESS'e özgü sınırlılıklar:**
+
+- **Ölçüm hatasını dikkate almaz:** PROCESS, ölçek maddelerinin tek tek hata varyanslarını modellemek yerine toplam veya ortalama puanları hatasız kabul eder. Ölçek güvenirliği düşük olduğunda bu durum aracılık katsayılarında yanlılığa, düzenleyici analizlerde ise etkileşim etkisini yakalama gücünde ciddi düşüşe yol açabilir (Cole & Preacher, 2014; Busemeyer & Jones, 1983).
+- **Genel model uyumu üretmez:** YEM yazılımlarının aksine CFI, TLI, RMSEA veya SRMR gibi model uyum indeksleri vermez; yalnızca kurulan her regresyon denkleminin R² değerini raporlar.
+- **Tek bağımlı değişken (Y) ile sınırlıdır:** Bir çalışmada iki veya daha fazla bağımlı değişkenin eşzamanlı olarak modellenmesi gerekiyorsa PROCESS her Y için ayrı analiz yürütür; bağımlı değişkenler arasındaki hata kovaryanslarını hesaba katamaz.
+- **Hazır şablonlara bağlıdır ve eksik veriyi siler:** Tanımlı model numaralarının dışına çıkan özel yol yapıları (örneğin döngüsel ilişkiler veya gizil ölçüm modeli) kurulamaz. Ayrıca analizdeki herhangi bir değişkende eksik değeri bulunan katılımcılar varsayılan olarak analiz dışı bırakılır (listwise deletion), bu da istatistiksel gücü azaltabilir.
+- **Çok düzeyli (hiyerarşik) veri desteği yoktur:** Öğrencilerin sınıflar içinde veya çalışanların kurumlar içinde kümelendiği çok düzeyli veri yapılarında standart hatalar yanlı çıkabilir; bu durumlarda çok düzeyli modelleme (MLM / MSEM) gerekir.
+
+**PROCESS kullanırken teknik öneriler:**
+
+- **Ölçek psikometrisini önceden doğrulayın:** PROCESS'e geçmeden önce her ölçeğin geçerlik (AFA/DFA) ve güvenirlik (Cronbach alfa / McDonald omega) düzeylerinin yeterli olduğundan emin olun.
+- **Dirençli standart hataları kullanın:** Regresyon varsayımlarından değişen varyans (heteroskedastisite) şüphesi varsa Options menüsünden **HC3 (Davidson-MacKinnon)** veya **HC4 (Cribari-Neto)** seçeneğini işaretleyin (Hayes & Cai, 2007).
+- **Seed değerini sabitleyin ve en az 5.000 bootstrap kullanın:** Raporladığınız güven aralıklarının başka bir araştırmacı veya hakem tarafından birebir yeniden üretilebilmesi için sabit bir seed numarası girin ve en az 5.000 yeniden örnekleme tercih edin.
+- **Eksik veriyi ve uç değerleri önceden inceleyin:** Liste bazlı silme nedeniyle örneklem kaybı yaşamamak için eksik veri örüntüsünü analiz öncesinde değerlendirin.
+- **Gerekli durumda YEM'e geçin:** Ölçek güvenirlikleri sınırda kalıyorsa, birden fazla bağımlı değişkeniniz varsa veya hedef dergi/enstitü model uyum indekslerini zorunlu tutuyorsa analizi YEM ile yürütmeyi tercih edin.
+
+## 10. Sonuç
+
+Bu rehberde SPSS PROCESS makronun kurulumundan doğru model seçimine, Model 4 aracılık ve Model 1 düzenleyici etki analizlerinin menü adımlarından çıktı yorumlamaya ve YEM ile farklarına kadar tüm temel süreci adım adım ele aldık. Ancak teorik adımları bilmek ile kendi veri setinizde varsayımları kontrol ederek doğru modeli kurmak, olası hatalı kodlama veya yanlış model numarası riskini önlemek ve bulguları akademik standartlarda savunulabilir biçimde raporlamak arasında önemli bir fark vardır.
+
+Yanlış seçilmiş bir model numarası, gözden kaçan bir kontrol değişkeni, eksik bırakılmış Johnson-Neyman/basit eğim yorumu ya da APA 7'ye uymayan bir tablo; tez savunmasında veya makale hakem sürecinde gereksiz düzeltmelere ve zaman kaybına yol açabilir. Kutup Akademi'de tamamı doktora derecesine sahip, nicel veri analizi ve psikometri alanında uzman ekibimizle PROCESS analizlerinizi yalnızca çalıştırmakla kalmıyor; veri temizliğinden doğru model seçimine, grafiklerin hazırlanmasından APA 7 uyumlu raporlamaya kadar tüm süreci hızlı, şeffaf ve pürüzsüz bir deneyimle yürütüyoruz.
+
+Veri setiniz ve araştırma hipotezleriniz hazırsa, analizinizin en güvenilir yöntemle (PROCESS veya YEM) eksiksiz tamamlanması ve 24 saat içinde çalışmanıza özel şeffaf ücretlendirme almanız için hemen [ücretsiz fiyat teklifi alın](/fiyat-talebi). Model seçimi, teslim süresi veya veri setinizin uygunluğu hakkında uzman ekibimizle doğrudan ve hızlı görüşmek isterseniz [WhatsApp hattımızdan](https://wa.me/905078334417) bize hemen yazabilirsiniz.
+
+## Kaynakça
+
+- Busemeyer, J. R., & Jones, L. E. (1983). Analysis of multiplicative combination rules when the causal variables are measured with error. *Psychological Bulletin*, 93(3), 549–562. https://doi.org/10.1037/0033-2909.93.3.549
+- Cole, D. A., & Preacher, K. J. (2014). Manifest variable path analysis: Potentially serious and misleading consequences due to uncorrected measurement error. *Psychological Methods*, 19(2), 300–315. https://doi.org/10.1037/a0033805
+- Hayes, A. F. (2015). An index and test of linear moderated mediation. *Multivariate Behavioral Research*, 50(1), 1–22. https://doi.org/10.1080/00273171.2014.962683
+- Hayes, A. F., & Cai, L. (2007). Using heteroskedasticity-consistent standard error estimators in OLS regression: An introduction and software implementation. *Behavior Research Methods*, 39(4), 709–722. https://doi.org/10.3758/BF03192961
+- Hayes, A. F., Montoya, A. K., & Rockwood, N. J. (2017). The analysis of mechanisms and their contingencies: PROCESS versus structural equation modeling. *Australasian Marketing Journal*, 25(1), 76–81. https://doi.org/10.1016/j.ausmj.2017.02.001
+- Klein, A., & Moosbrugger, H. (2000). Maximum likelihood estimation of latent interaction effects with the LMS method. *Psychometrika*, 65(4), 457–474. https://doi.org/10.1007/BF02296338
+- Marsh, H. W., Wen, Z., & Hau, K.-T. (2004). Structural equation models of latent interactions: Evaluation of alternative estimation strategies and indicator construction. *Psychological Methods*, 9(3), 275–300. https://doi.org/10.1037/1082-989X.9.3.275
+- Preacher, K. J., & Hayes, A. F. (2008). Asymptotic and resampling strategies for assessing and comparing indirect effects in multiple mediator models. *Behavior Research Methods*, 40(3), 879–891. https://doi.org/10.3758/BRM.40.3.879`,
+    en: `Understanding the relationships among variables is central across social sciences, psychology, education, and business research. The SPSS PROCESS macro enables researchers to test mediation and moderation models easily when examining how an independent variable relates to a dependent variable. Developed by Andrew F. Hayes, the macro integrates directly into SPSS menus for straightforward use.
+
+This guide covers what the PROCESS macro is, how to install it, how to select the right model, step-by-step instructions for mediation (Model 4) and moderation (Model 1), and how to interpret and report outputs in APA 7 format. From choosing the right template to interpreting bootstrap intervals without errors, every critical step is explained clearly here—and if you prefer to save time and complete your analysis with doctoral-level statisticians, you will also find fast, tailored support options at the end of this guide.
+
+## 1. What Is the PROCESS Macro?
+
+The PROCESS macro is a free add-on for SPSS that performs regression-based path analysis with observed variables (such as scale total or mean scores). Mediation, moderation, and conditional process (moderated mediation) models can all be tested through a single menu interface.
+
+Key features of the PROCESS macro:
+
+- Integrates directly into the SPSS menu, requiring no syntax coding.
+- Tests indirect effects using bootstrap confidence intervals.
+- Provides a broad library of numbered model templates (such as Models 1, 4, 6, 7, 8, 14, 58, and 59).
+- Does not estimate latent variables or measurement models; structural equation modeling is required for those designs.
+
+## 2. Core Concepts
+
+### 2.1 Independent and Dependent Variables
+
+- **Independent variable (X):** The predictor expected to relate to or influence the outcome.
+- **Dependent variable (Y):** The outcome variable being predicted.
+
+### 2.2 Mediator Variable (M)
+
+A mediator is the intermediate mechanism carrying the relationship between X and Y (X → M → Y). In PROCESS, mediation is evaluated by testing the indirect effect (a × b) with a bootstrap confidence interval.
+
+### 2.3 Moderator Variable (W)
+
+A moderator alters the strength or direction of the relationship between X and Y (X × W → Y). In PROCESS, moderation is tested via the statistical significance of the X × W interaction term.
+
+## 3. Installing the PROCESS Macro
+
+### 3.1 Download
+
+You can download the PROCESS macro free of charge from Andrew F. Hayes's official download page at [afhayes.com/download.html](https://www.afhayes.com/download.html). The downloaded folder contains the SPSS custom dialog file (.spd) along with documentation.
+
+### 3.2 Installation Steps
+
+- Open SPSS and navigate to **Extensions > Utilities > Install Custom Dialog** (menu labels may vary slightly by SPSS version).
+- Select the downloaded .spd file and complete the installation.
+- Once installed, PROCESS appears under **Analyze > Regression**.
+
+![Andrew F. Hayes PROCESS macro installed under the SPSS Analyze Regression menu](./spss-process-makro-kurulum-menusu.webp)
+
+## 4. PROCESS Models: Which Model Fits Your Study?
+
+Each numbered template corresponds to a distinct theoretical model. The most frequently used templates in theses and empirical papers are:
+
+| Model No | Model Type | Example Research Question |
+| --- | --- | --- |
+| Model 1 | Simple moderation | Does the X → Y relationship vary by W? |
+| Model 4 | Simple or parallel mediation | Is X related to Y through M (or multiple parallel mediators)? |
+| Model 6 | Serial mediation | Does an X → M₁ → M₂ → Y chain hold? |
+| Model 7 | Moderated mediation (Stage 1: X → M) | Does W moderate the X → M path and the resulting indirect effect? |
+| Model 8 | Moderated mediation (Stage 1 & direct path) | Does W moderate both X → M and the direct X → Y path? |
+| Model 14 | Moderated mediation (Stage 2: M → Y) | Does W moderate the M → Y path and the indirect effect? |
+| Model 58 | Dual-stage moderated mediation | Does the same W moderate both X → M and M → Y? |
+| Model 59 | Full moderation of all paths | Does W moderate all three paths (a, b, and c')? |
+
+![SPSS PROCESS macro conceptual statistical path diagrams for Models 1, 4, 6, 7, 8, 14, 58, and 59](./spss-process-makro-modelleri-yol-diyagrami.webp)
+
+## 5. Worked Example: Mediation Analysis with Model 4
+
+**Research question:** Does leader support (M) mediate the relationship between job satisfaction (X) and organizational commitment (Y)?
+
+**Steps in SPSS:**
+
+1. Open **Analyze > Regression > PROCESS**.
+2. Place Organizational Commitment in **Y variable**, Job Satisfaction in **X variable**, and Leader Support in **Mediator(s) M**. Add any control variables under **Covariates**.
+3. Set **Model number** to **4**.
+4. Leave **Number of bootstrap samples** at **5000** and set **Confidence intervals** to **95**.
+5. Fix the **Seed** value so that the bootstrap results can be reproduced exactly.
+6. In **Options**, request the total effect and, if needed, standardized effects.
+
+![SPSS PROCESS macro Model 4 simple mediation analysis dialog setup with 5000 bootstrap samples](./spss-process-model-4-aracilik-analizi-ekrani.webp)
+
+**What to read in the output:**
+
+- **First OUTCOME VARIABLE block (M):** The effect of X on M (path a).
+- **Second OUTCOME VARIABLE block (Y):** The effect of M on Y holding X constant (path b) and the direct effect of X (path c').
+- **TOTAL, DIRECT, AND INDIRECT EFFECTS section:** The Indirect effect row displays Effect, BootSE, BootLLCI, and BootULCI. If the interval between BootLLCI and BootULCI does not include zero, the indirect effect is statistically significant.
+
+If your model includes multiple parallel mediators, place all of them in the M box under Model 4. When mediators operate sequentially, use Model 6.
+
+## 6. Worked Example: Moderation Analysis with Model 1
+
+**Research question:** Does the relationship between job satisfaction (X) and organizational commitment (Y) differ by gender (W)?
+
+**Steps in SPSS:**
+
+1. In the PROCESS dialog, set **Model number** to **1**.
+2. Place Organizational Commitment in **Y variable**, Job Satisfaction in **X variable**, and Gender in **Moderators W** (older PROCESS versions use the M box for moderators).
+3. Code binary gender as 0 and 1. For a continuous moderator, tick mean centering in **Options** to simplify interpretation.
+4. Request conditional effects and data for visualizing interactions. For continuous moderators, also request the **Johnson-Neyman** output.
+
+![SPSS PROCESS macro Model 1 simple moderation analysis variable setup and confidence interval screen](./spss-process-model-1-duzenleyici-degisken-ekrani.webp)
+
+**What to read in the output:**
+
+- **Int_1 row (X × W):** A significant interaction indicates a moderation effect.
+- **Test(s) of highest order unconditional interaction(s):** Reports the increase in explained variance attributable to the interaction (R2-chng).
+- **Conditional effects of the focal predictor:** Displays the slope of X on Y separately for each gender group (or level of W).
+
+## 7. Interpreting and Reporting the Output
+
+A standard PROCESS output contains the following sections:
+
+- **Model Summary:** R² and F statistics for each outcome regression equation.
+- **Model coefficients:** Unstandardized regression weights (coeff) by default, along with standard errors (se), t values, and p values.
+- **Indirect effect(s):** Indirect effect estimate and its bootstrap confidence interval (BootLLCI – BootULCI).
+- **Conditional effects:** The effect of X on Y across levels of W in moderation models.
+
+![SPSS PROCESS macro Model 4 output viewer showing direct and indirect effects with bootstrap confidence intervals](./spss-process-model-4-cikti-yorumlama-tablosu.webp)
+
+**APA 7 reporting example (illustrative values):**
+
+> The indirect effect of job satisfaction on organizational commitment through leader support was statistically significant, ab = 0.15, 95% bootstrap CI [0.08, 0.23] (5,000 bootstrap samples).
+
+## 8. PROCESS vs. SEM: Which Approach Should You Choose?
+
+Both the SPSS PROCESS macro and Structural Equation Modeling (SEM) can test mediation and moderation, yet they handle data differently and serve distinct analytical goals.
+
+**The PROCESS macro** uses ordinary least squares (OLS) regression on observed scale scores (totals or averages). It estimates separate regression equations for each outcome and tests indirect effects via thousands of bootstrap resamples (Preacher & Hayes, 2008). Because it runs from a single dialog without writing code, it is highly practical for observed-variable models and automatically produces simple slopes and Johnson-Neyman regions without requiring very large samples (Hayes, Montoya, & Rockwood, 2017).
+
+**Structural Equation Modeling (SEM)** incorporates individual scale items directly into the model to form latent variables, separating true construct variance from measurement error. It estimates all direct, indirect, and total paths simultaneously and evaluates overall theoretical alignment using global model fit indices (CFI, TLI, RMSEA, SRMR). When your study involves multiple dependent variables, when accounting for measurement error is critical, or when reviewers expect global fit indices, SEM is the stronger choice (Cole & Preacher, 2014).
+
+Depending on the approach that fits your study, explore our dedicated guides:
+
+- For theoretical background, SEM and regression mediation steps, and APA 7 reporting examples, see our [mediation analysis guide](/en/blog/aracilik-etkisi-analizi-yaptirma).
+- For simple slopes, interaction plots, and testing conditional effects, see our [moderator variable analysis guide](/en/blog/duzenleyici-degisken-analizi).
+- For measurement models, latent variables, fit indices, and SEM software options, visit our [structural equation modeling analysis](/en/yapisal-esitlik-modellemesi-analizi) page.
+
+| Method | Advantages | Disadvantages |
+| --- | --- | --- |
+| **SPSS PROCESS Macro** | • Runs quickly from SPSS menus without writing code.<br />• Ready-made templates (Models 1, 4, 6, 7, 14, 58, etc.) make setup straightforward.<br />• Automatically generates interaction tests, simple slopes, and Johnson-Neyman thresholds for continuous or categorical moderators.<br />• Rarely encounters convergence issues in small to moderate samples.<br />• Built-in support for heteroskedasticity-consistent standard errors (HC3/HC4). | • Uses observed (sum/mean) scores only and does not model measurement error.<br />• Uncorrected measurement error can bias path estimates and weaken power for interaction effects.<br />• Produces no global model fit indices (CFI, TLI, RMSEA, SRMR).<br />• Restricted to a single dependent variable (Y) per analysis.<br />• Limited to predefined templates and uses listwise deletion for missing data by default. |
+| **Structural Equation Modeling (SEM)** | • Models latent variables and separates item-level measurement error for less biased estimates.<br />• Evaluates overall model fit with CFI, TLI, RMSEA, and SRMR.<br />• Tests multiple dependent variables, complex mediator chains, and custom theoretical structures simultaneously.<br />• Handles missing data cleanly through full information maximum likelihood (FIML).<br />• Supports multi-group comparisons and measurement invariance testing. | • Requires deeper statistical expertise and specialized software (AMOS, Mplus, lavaan, etc.).<br />• Demands larger sample sizes as model complexity increases.<br />• Latent interaction (moderation) estimation is technically demanding (requiring LMS or product-indicator approaches).<br />• Complex models may face non-convergence or improper estimates (e.g., negative error variances). |
+
+*Table note: Adapted from methodological comparisons of observed-variable path analysis and latent-variable SEM by Hayes, Montoya, and Rockwood (2017), Cole and Preacher (2014), Klein and Moosbrugger (2000), and Marsh, Wen, and Hau (2004).*
+
+## 9. Specific Limitations of PROCESS and Technical Recommendations
+
+While PROCESS is convenient, its underlying regression framework carries specific methodological boundaries. Knowing them before running your analysis helps prevent avoidable reviewer or committee critiques:
+
+**PROCESS-specific limitations:**
+
+- **No correction for measurement error:** PROCESS treats composite scale scores as perfectly reliable. When scale reliability is modest, ignoring measurement error can bias mediation estimates and sharply reduce statistical power to detect moderation interactions (Cole & Preacher, 2014; Busemeyer & Jones, 1983).
+- **No global model fit indices:** Unlike SEM packages, PROCESS does not compute CFI, TLI, RMSEA, or SRMR; it reports only equation-specific R² values.
+- **Single dependent variable (Y) limit:** If your study models two or more correlated outcomes simultaneously, PROCESS must run separate models and cannot account for residual covariances across outcomes.
+- **Template boundaries and listwise deletion:** Custom structures outside numbered templates (such as non-recursive loops or latent measurement structures) cannot be estimated. Moreover, cases with missing data on any included variable are dropped via listwise deletion by default, reducing statistical power.
+- **No multilevel data support:** In nested designs (e.g., students nested in classrooms or employees in organizations), standard errors may be biased; multilevel modeling (MLM/MSEM) is required instead.
+
+**Technical recommendations when using PROCESS:**
+
+- **Verify scale psychometrics beforehand:** Confirm adequate construct validity (EFA/CFA) and reliability (Cronbach's alpha / McDonald's omega) before computing composite scores.
+- **Use robust standard errors:** If heteroskedasticity is suspected, enable **HC3 (Davidson-MacKinnon)** or **HC4 (Cribari-Neto)** in Options (Hayes & Cai, 2007).
+- **Fix the random seed and use at least 5,000 bootstrap samples:** Specifying a fixed seed ensures that reviewers or colleagues can reproduce your exact confidence intervals.
+- **Screen missing data and outliers first:** Evaluate missing-data patterns beforehand to avoid unexpected sample shrinkage from listwise deletion.
+- **Switch to SEM when warranted:** If scale reliability is borderline, multiple dependent variables exist, or your target journal/university requires model fit indices, run the model in SEM instead.
+
+## 10. Conclusion
+
+In this guide, we walked step by step through installing the SPSS PROCESS macro, choosing the right template, running Model 4 mediation and Model 1 moderation, interpreting outputs, and weighing PROCESS against SEM. Yet knowing the menu steps is very different from checking assumptions on your own dataset, preventing subtle coding or template errors, and delivering findings that stand up cleanly to thesis defense or peer review.
+
+An incorrect model number, an omitted covariate, an incomplete Johnson-Neyman interpretation, or non-compliant APA 7 tables can trigger avoidable revisions and delays. At Kutup Akademi, our all-doctoral team specializing in quantitative data analysis and psychometrics does more than click through menus: from data cleaning and model selection to interaction plots and APA 7 reporting, we deliver a fast, reliable, and seamless analytical experience.
+
+If your dataset and hypotheses are ready, share your scope to receive a tailored, transparent quote within 24 hours via our [free price quote form](/en/fiyat-talebi). For quick guidance on model choice, timelines, or dataset readiness, [message our experts directly on WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Busemeyer, J. R., & Jones, L. E. (1983). Analysis of multiplicative combination rules when the causal variables are measured with error. *Psychological Bulletin*, 93(3), 549–562. https://doi.org/10.1037/0033-2909.93.3.549
+- Cole, D. A., & Preacher, K. J. (2014). Manifest variable path analysis: Potentially serious and misleading consequences due to uncorrected measurement error. *Psychological Methods*, 19(2), 300–315. https://doi.org/10.1037/a0033805
+- Hayes, A. F. (2015). An index and test of linear moderated mediation. *Multivariate Behavioral Research*, 50(1), 1–22. https://doi.org/10.1080/00273171.2014.962683
+- Hayes, A. F., & Cai, L. (2007). Using heteroskedasticity-consistent standard error estimators in OLS regression: An introduction and software implementation. *Behavior Research Methods*, 39(4), 709–722. https://doi.org/10.3758/BF03192961
+- Hayes, A. F., Montoya, A. K., & Rockwood, N. J. (2017). The analysis of mechanisms and their contingencies: PROCESS versus structural equation modeling. *Australasian Marketing Journal*, 25(1), 76–81. https://doi.org/10.1016/j.ausmj.2017.02.001
+- Klein, A., & Moosbrugger, H. (2000). Maximum likelihood estimation of latent interaction effects with the LMS method. *Psychometrika*, 65(4), 457–474. https://doi.org/10.1007/BF02296338
+- Marsh, H. W., Wen, Z., & Hau, K.-T. (2004). Structural equation models of latent interactions: Evaluation of alternative estimation strategies and indicator construction. *Psychological Methods*, 9(3), 275–300. https://doi.org/10.1037/1082-989X.9.3.275
+- Preacher, K. J., & Hayes, A. F. (2008). Asymptotic and resampling strategies for assessing and comparing indirect effects in multiple mediator models. *Behavior Research Methods*, 40(3), 879–891. https://doi.org/10.3758/BRM.40.3.879`,
   },
 ]
 

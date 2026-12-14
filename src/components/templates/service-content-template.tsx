@@ -50,6 +50,7 @@ export async function ServiceContentTemplate({
   const readingTime = calculateReadingTime(articleContent, locale);
   const headings = extractHeadings(articleContent);
   const title = metadata[locale]?.title || (locale === 'tr' ? 'Blog' : 'Blog');
+  const coverAlt = metadata[locale]?.coverAlt || metadata.coverAlt || title;
   const description = metadata[locale]?.description || '';
   const servicePath = locale === 'en' ? `/en/${metadata.slug}` : `/${metadata.slug}`;
   const serviceUrl = `${SITE_CONFIG.url}${servicePath}`;
@@ -91,7 +92,7 @@ export async function ServiceContentTemplate({
       <section className="relative w-full h-[50vh] md:h-[60vh] overflow-hidden">
         <Image
           src={coverImage}
-          alt={title}
+          alt={coverAlt}
           fill
           className="object-cover"
           priority
