@@ -57,6 +57,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
 
   const isTurkish = locale === 'tr'
   const revision = getGuidanceBlogRevision(slug)
+  const contentRevision = getBlogContentRevision(slug)
   const localizedRevision = revision ? (isTurkish ? revision.tr : revision.en) : null
   const title = getBlogSeoTitleOverride(slug, locale)
     || localizedRevision?.title
@@ -91,10 +92,12 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
     },
     image: revision?.coverImage
       ? `/blogs/${slug}/${(locale === 'en' && revision.coverImageEn) || revision.coverImage}`
-      : blog.coverImage || undefined,
+      : contentRevision?.coverImage
+        ? `/blogs/${slug}/${(locale === 'en' && contentRevision.coverImageEn) || contentRevision.coverImage}`
+        : blog.coverImage || undefined,
     type: 'article',
     publishedTime: blog.createdAt.toISOString(),
-    modifiedTime: revision?.lastModified || getBlogContentRevision(slug)?.lastModified || blog.updatedAt.toISOString(),
+    modifiedTime: revision?.lastModified || contentRevision?.lastModified || blog.updatedAt.toISOString(),
     authors: [getBlogAuthorName(blog.author, locale)],
   })
 }
@@ -126,6 +129,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
 
   const isTurkish = locale === 'tr'
   const revision = getGuidanceBlogRevision(slug)
+  const contentRevision = getBlogContentRevision(slug)
   const localizedRevision = revision ? (isTurkish ? revision.tr : revision.en) : null
   const rawContent = applyBlogContentOverrides(
     slug,
@@ -153,9 +157,17 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const metadata = {
     slug: blog.slug,
     date: blog.createdAt.toISOString(),
-    lastModified: revision?.lastModified || getBlogContentRevision(slug)?.lastModified || blog.updatedAt.toISOString(),
-    cover: (!isTurkish && revision?.coverImageEn) || revision?.coverImage || blog.coverImage || undefined,
-    coverAlt: localizedRevision?.coverAlt,
+    lastModified: revision?.lastModified || contentRevision?.lastModified || blog.updatedAt.toISOString(),
+    cover:
+      (!isTurkish && revision?.coverImageEn)
+      || revision?.coverImage
+      || (!isTurkish && contentRevision?.coverImageEn)
+      || contentRevision?.coverImage
+      || blog.coverImage
+      || undefined,
+    coverAlt:
+      localizedRevision?.coverAlt
+      || (isTurkish ? contentRevision?.coverAltTr : contentRevision?.coverAltEn || contentRevision?.coverAltTr),
     readingTime,
     headings,
     tr: {

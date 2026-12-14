@@ -1,6 +1,6 @@
 # Thematic Analysis Consulting with MAXQDA
 
-![](./featured-image.webp)
+![Thematic analysis with MAXQDA qualitative coding and theme visualization concept](./featured-image.webp)
 
 **Thematic analysis** is a qualitative method for identifying, analysing and reporting patterns of meaning (themes) in data; the six phases on this page follow Braun and Clarke (2006). **[MAXQDA](https://www.maxqda.com/)** is qualitative and mixed methods software used to code and visualize data such as interview transcripts, focus groups, PDFs, images and audio or video recordings.
 
@@ -147,7 +147,7 @@ Below, **Braun and Clarke's 6-step thematic analysis process** is explained in d
 
 - In the findings section, clearly convey the **theoretical and practical contributions** of themes; include transferability and future research suggestions.
 
-![](./image-1.webp)
+![Braun and Clarke 2006 six-step thematic analysis process flowchart for MAXQDA](./image-1.webp)
 
 ### 2. Attride-Stirling's (2001) Thematic Network Method
 

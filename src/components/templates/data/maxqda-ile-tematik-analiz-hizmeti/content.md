@@ -1,6 +1,6 @@
 # MAXQDA ile Tematik Analiz Danışmanlığı
 
-![](./featured-image.webp)
+![MAXQDA ile tematik analiz nitel veri kodlama ve tema görselleştirme illüstrasyonu](./featured-image.webp)
 
 **Tematik analiz**, nitel verilerdeki anlam örüntülerini (temaları) belirlemeye, çözümlemeye ve raporlamaya dayanan bir nitel analiz yöntemidir; bu sayfadaki altı aşama Braun ve Clarke'ın (2006) yaklaşımını izler. **[MAXQDA](https://www.maxqda.com/tr)** ise görüşme dökümü, odak grup, PDF, görsel ve ses-video kaydı gibi verileri kodlamak ve görselleştirmek için kullanılan bir nitel ve karma yöntem analiz yazılımıdır.
 
@@ -147,7 +147,7 @@ Aşağıda, **Braun ve Clarke'ın 6 adımlı tematik analiz süreci** MAXQDA üz
 
 - Bulgular bölümünde, temaların **kuramsal ve pratik katkılarını** net biçimde aktarın; aktarılabilirliğe ve gelecek araştırma önerilerine yer verin.
 
-![](./image-1.webp)
+![MAXQDA ile tematik analiz için Braun ve Clarke 2006 altı adımlı tematik analiz süreci akış şeması](./image-1.webp)
 
 ### 2\. Attride-Stirling'in (2001) Tematik Ağ (Thematic Network) Yöntemi
 
@@ -250,4 +250,4 @@ Tematik analiz, içerik analizi, söylem analizi ve anlatı analizi MAXQDA ile u
 
 MAXQDA, **nitel veri analizi ve tematik analiz** için güçlü araçlar sunar. Yazılımın sistematik kullanımı, araştırmacının kodlama kararlarını izlemesine ve analiz sürecini şeffaf biçimde belgelemesine yardımcı olur.
 
-Kendi tematik analizinizi yürütürken yöntem ve yazılım rehberliği almak için [nitel veri analizi danışmanlığı](https://kutupakademi.com/nitel-veri-analizi-yaptirma/) sayfamızı inceleyebilir veya bizimle iletişime geçebilirsiniz.
+Kendi tematik analizinizi yürütürken yöntem ve yazılım rehberliği almak için [nitel veri analizi danışmanlığı](/nitel-veri-analizi-yaptirma) sayfamızı inceleyebilir veya bizimle iletişime geçebilirsiniz.

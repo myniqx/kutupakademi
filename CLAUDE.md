@@ -166,6 +166,27 @@ const t = useTranslations("namespace");
   - `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`: Supabase config
   - Additional: Resend API key, Supabase service role key
 
+## Permanent Image & Page Editing Standards
+
+Detailed copy also lives in `.agent/rules/gorsel-ve-sayfa-standartlari.md`. Follow these rules for all blog and service page images:
+
+1. **Directory & Locale Separation**:
+   - Store all page images under `public/blogs/<sayfa-slug>/`.
+   - Use separate images for Turkish and English content unless a shared cover image is explicitly approved.
+   - Manage locale-specific cover images via `metadata.json` (service pages) or content revision definitions and their template components (`ServiceContentTemplate`, `BlogContentTemplate`, `getBlogCards`).
+
+2. **Automatic WebP Conversion & SEO Naming**:
+   - Convert all incoming images (`.png`, `.jpg`, `.jpeg`, etc.) to `.webp` without visible quality loss using local CLI tools (`sharp`, Python `Pillow`, or `cwebp`) before placing them in `public/blogs/<sayfa-slug>/`. Never put raw unoptimized files into the live `public/blogs/` folder.
+   - Use lowercase ASCII-only, hyphen-separated filenames containing the page's focus keyword (e.g. `spss-process-makro-kurulum-menusu.webp`).
+
+3. **Infographic Rendering (`src/components/mdx/mdx-image.tsx`)**:
+   - Register in-article infographics and detailed output diagrams in `src/components/mdx/mdx-image.tsx` so they render centered with `display: 'block'`, `width: 'auto'`, `height: 'auto'`, `maxWidth: '100%'`, `maxHeight: 'min(65vh, 560px)'`, `marginInline: 'auto'`, `objectFit: 'contain'`, wrapped in `<a target="_blank" rel="noopener noreferrer">` to open full size in a new tab.
+   - Keep standard non-infographic images untouched (`rounded-lg w-full h-auto`).
+
+4. **SEO-Aligned Alt Text**:
+   - Never leave `alt` empty. Write a clear, natural sentence describing what the image actually shows while integrating the page's focus keyword or related LSI terms without keyword stuffing.
+   - Write separate Turkish and English `alt` texts aligned to each language's focus/LSI keywords.
+
 ## Common Patterns
 
 ### Server Components
