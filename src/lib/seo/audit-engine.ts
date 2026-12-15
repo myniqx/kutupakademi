@@ -458,7 +458,7 @@ export function auditPage(input: AuditPageInput): AuditPageResult {
   }
 
   {
-    const hasTable = /\n\|.+\|\n\|[\s:|-]+\|/m.test(input.content);
+    const hasTable = /\r?\n\|.+\|\r?\n\|[\s:|-]+\|/m.test(input.content);
     add({
       id: 'geo-comparison-table',
       category: 'eeat-geo',
