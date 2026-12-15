@@ -4,6 +4,7 @@ import { db } from '@/db';
 import { blogs } from '@/db/schema';
 import { eq } from 'drizzle-orm';
 import { getGuidanceBlogRevision } from '@/constants/guidance-blog-revisions';
+import { measurementGuideRevisions } from '@/constants/measurement-guide-revisions';
 import { getBlogContentRevision } from '@/constants/blog-content-revisions';
 import { SITE_CONFIG } from '@/constants/site';
 import { getLocalizedBlogPostPath } from '@/constants/blog-paths';
@@ -37,10 +38,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = SITE_CONFIG.url;
 
   const routes = getAllRoutes(ROUTES);
-  const publishedBlogs = await db
+  const dbPublishedBlogs = await db
     .select({ slug: blogs.slug, createdAt: blogs.createdAt, updatedAt: blogs.updatedAt })
     .from(blogs)
     .where(eq(blogs.published, true));
+
+  const dbSlugSet = new Set(dbPublishedBlogs.map((post) => post.slug));
+  const codeOnlyGuides = measurementGuideRevisions
+    .filter((rev) => !dbSlugSet.has(rev.slug))
+    .map((rev) => {
+      const dt = new Date(rev.lastModified);
+      return { slug: rev.slug, createdAt: dt, updatedAt: dt };
+    });
+  const publishedBlogs = [...dbPublishedBlogs, ...codeOnlyGuides];
 
   const blogDates = {
     created: publishedBlogs.reduce<Date | undefined>(

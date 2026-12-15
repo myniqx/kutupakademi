@@ -39,6 +39,16 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
     tr: { seoTitle: 'SPSS ile Açımlayıcı Faktör Analizi (AFA) Nasıl Yapılır?' },
     en: { seoTitle: 'Exploratory Factor Analysis (EFA) in SPSS: Step by Step' },
   },
+  'dogrulayici-faktor-analizi': {
+    tr: {
+      seoTitle: 'Doğrulayıcı Faktör Analizi (DFA) Nedir, Nasıl Yapılır?',
+      description: 'Doğrulayıcı Faktör Analizi (DFA) nedir, AMOS ile nasıl yapılır? Hemen öğrenin veya tez ve makaleleriniz için uzman analiz hizmetimizden hemen yararlanın!',
+    },
+    en: {
+      seoTitle: 'Confirmatory Factor Analysis (CFA): AMOS Guide & Indices',
+      description: 'What is Confirmatory Factor Analysis (CFA) and how to run it in AMOS? Learn step by step or get expert analysis support for your thesis and articles!',
+    },
+  },
   'spss-analizi-yaptirma': {
     tr: { seoTitle: 'SPSS Analizi Yaptırma: Doğru Desteği Seçme Rehberi' },
     en: { seoTitle: 'Getting SPSS Analysis Done: Choosing the Right Support' },
