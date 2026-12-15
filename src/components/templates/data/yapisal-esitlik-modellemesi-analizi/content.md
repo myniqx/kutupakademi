@@ -66,7 +66,7 @@ Uyum indeksleri, modelin veriye ne ölçüde uyduğunu gösterir ve birlikte de�
 
 Yapısal eşitlik modellemesi ile analiz yaparken en çok kullanılan teknikler şunlardır:
 
-- **Doğrulayıcı Faktör Analizi (DFA):** Bir ölçeğin kuramsal faktör yapısının veriyle uyumunu test eder.
+- **[Doğrulayıcı Faktör Analizi (DFA)](/blog/dogrulayici-faktor-analizi):** Bir ölçeğin kuramsal faktör yapısının veriyle uyumunu test eder.
 - **Yol Analizi (Path Analysis):** Gözlenen değişkenler arasındaki yönlü ilişkileri test eder.
 - **Aracı Değişken Analizi:** Bir değişkenin bağımsız değişken ile bağımlı değişken arasındaki dolaylı etkisini ölçer. Ayrıntı için [aracılık etkisi analizi](/blog/aracilik-etkisi-analizi-yaptirma) yazımızı inceleyebilirsiniz.
 - **Düzenleyici Değişken Analizi:** Bir değişkenin iki değişken arasındaki ilişkinin gücünü veya yönünü nasıl değiştirdiğini belirler. Ayrıntı için [düzenleyici değişken analizi](/blog/duzenleyici-degisken-analizi) yazımızı inceleyebilirsiniz.

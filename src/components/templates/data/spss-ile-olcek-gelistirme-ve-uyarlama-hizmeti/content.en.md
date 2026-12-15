@@ -118,7 +118,7 @@ The scale is applied to the target audience and tested in terms of comprehensibi
 
 ### 5. Validity and Reliability Analyses
 
-[Validity and reliability analyses](/en/blog/validity-and-reliability-analysis) such as structural validity with Confirmatory Factor Analysis (CFA) and internal consistency with Cronbach Alpha are performed.
+[Validity and reliability analyses](/en/blog/validity-and-reliability-analysis) such as structural validity with [Confirmatory Factor Analysis (CFA)](/en/blog/confirmatory-factor-analysis) and internal consistency with Cronbach Alpha are performed.
 
 _Gain Advantage with Professional Support_
 

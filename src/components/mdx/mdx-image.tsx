@@ -51,6 +51,16 @@ export function MDXImage({ src, alt = '', slug }: MDXImageProps) {
     '/blogs/spss-process-makro-odev/spss-process-model-4-cikti-yorumlama-tablosu.webp': 'min(65vh, 560px)',
     '/blogs/yapisal-esitlik-modellemesi-analizi/yapisal-esitlik-modellemesi-olcum-ve-yapisal-model.webp': 'min(65vh, 560px)',
     '/blogs/yapisal-esitlik-modellemesi-analizi/yapisal-esitlik-modellemesi-uyum-indeksleri-yorumlama.webp': 'min(65vh, 560px)',
+    '/blogs/dogrulayici-faktor-analizi/dogrulayici-faktor-analizi-afa-dfa-karsilastirma.webp': 'min(65vh, 560px)',
+    '/blogs/dogrulayici-faktor-analizi/amos-dogrulayici-faktor-analizi-adim-1-veri-baglama.webp': 'min(65vh, 560px)',
+    '/blogs/dogrulayici-faktor-analizi/amos-dogrulayici-faktor-analizi-adim-2-olcum-modeli-cizme.webp': 'min(65vh, 560px)',
+    '/blogs/dogrulayici-faktor-analizi/amos-dogrulayici-faktor-analizi-adim-3-degisken-eslestirme.webp': 'min(65vh, 560px)',
+    '/blogs/dogrulayici-faktor-analizi/amos-dogrulayici-faktor-analizi-adim-4-olcek-sabitleme-kovaryans.webp': 'min(65vh, 560px)',
+    '/blogs/dogrulayici-faktor-analizi/amos-dogrulayici-faktor-analizi-adim-5-analysis-properties.webp': 'min(65vh, 560px)',
+    '/blogs/dogrulayici-faktor-analizi/amos-dogrulayici-faktor-analizi-adim-6-modeli-calistirma-cikti.webp': 'min(65vh, 560px)',
+    '/blogs/dogrulayici-faktor-analizi/dogrulayici-faktor-analizi-yol-diyagrami-uyum-indeksleri.webp': 'min(65vh, 560px)',
+    '/blogs/dogrulayici-faktor-analizi/dogrulayici-faktor-analizi-modifikasyon-indeksleri-kurallari.webp': 'min(65vh, 560px)',
+    '/blogs/dogrulayici-faktor-analizi/dogrulayici-faktor-analizi-ornek-senaryo-model-fit-cikti.webp': 'min(65vh, 560px)',
   };
   const guideMaxHeight = guideInfographics[imageUrl];
 

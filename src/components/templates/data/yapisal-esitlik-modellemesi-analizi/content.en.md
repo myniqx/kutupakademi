@@ -66,7 +66,7 @@ Fit indices quantify how well the specified model matches the observed data and 
 
 The core techniques applied within structural equation modeling include:
 
-- **Confirmatory Factor Analysis (CFA):** Tests whether a scale's theoretical factor structure fits the observed data.
+- **[Confirmatory Factor Analysis (CFA)](/en/blog/confirmatory-factor-analysis):** Tests whether a scale's theoretical factor structure fits the observed data.
 - **Path Analysis:** Tests directional relationships among observed variables.
 - **Mediating Variable Analysis:** Evaluates the indirect effect transmitted from an independent variable to a dependent variable through a mediator. See our [mediation analysis](/en/blog/aracilik-etkisi-analizi-yaptirma) guide for details.
 - **Moderating Variable Analysis:** Examines whether a third variable changes the strength or direction of the relationship between two variables. See our [moderator variable analysis](/en/blog/duzenleyici-degisken-analizi) guide for details.
