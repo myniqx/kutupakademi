@@ -16,6 +16,8 @@ type LocalizedBlogSeoOverride = {
   title?: string
   /** Hatalı açıklamayı düzeltir: meta açıklama, sayfadaki giriş metni ve blog kartı. */
   description?: string
+  /** Özet kutusu ve blog kartı özetini tamamen değiştirir. */
+  summary?: string
   /** Yazı metninde birebir metin değişimi (yalnızca hatalı terimler için). */
   contentReplacements?: Array<[string, string]>
   /** Yazı özetinde (özet kutusu ve blog kartları) birebir metin değişimi. */
@@ -85,8 +87,18 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
     },
   },
   'spss-process-makro-odev': {
-    tr: { seoTitle: 'SPSS PROCESS Makro: Aracılık ve Düzenleyicilik Rehberi' },
-    en: { seoTitle: 'SPSS PROCESS Macro: Mediation and Moderation Guide' },
+    tr: {
+      seoTitle: 'SPSS PROCESS Makro: Aracılık ve Düzenleyicilik Rehberi',
+      title: 'SPSS PROCESS Makro: Aracılık ve Düzenleyici Etki Analizi Rehberi',
+      description: 'SPSS PROCESS makro kurulumu, Model 4 aracılık ve Model 1 düzenleyici etki analizi adımları, çıktı yorumlama, YEM farkı ve APA 7 raporlama rehberi.',
+      summary: 'SPSS PROCESS makro kurulumu, Model 1, 4, 6, 7, 14 seçimi, adım adım aracılık ve düzenleyici etki analizi, çıktı yorumlama, YEM karşılaştırması ve APA 7 raporlama rehberi.',
+    },
+    en: {
+      seoTitle: 'SPSS PROCESS Macro: Mediation and Moderation Guide',
+      title: 'SPSS PROCESS Macro: Mediation and Moderation Analysis Guide',
+      description: 'Learn SPSS PROCESS macro installation, Model 4 mediation and Model 1 moderation steps, output interpretation, SEM comparison, and APA 7 reporting.',
+      summary: 'Step-by-step guide to installing the SPSS PROCESS macro, choosing Models 1, 4, 6, 7, and 14, running mediation and moderation analyses, comparing PROCESS vs. SEM, and reporting in APA 7.',
+    },
   },
   'spss-ile-rakip-firma-analizleri': {
     en: {
@@ -164,9 +176,11 @@ export function applyBlogContentOverrides(slug: string, locale: string, content:
   return replacements.reduce((text, [from, to]) => text.split(from).join(to), content)
 }
 
-/** Yazı özetindeki hatalı terimleri düzeltir. Düzeltme yoksa özeti aynen döndürür. */
+/** Yazı özetindeki hatalı terimleri düzeltir veya tam özet geçersiz kılmasını uygular. */
 export function applyBlogSummaryOverrides<T extends string | null | undefined>(slug: string, locale: string, summary: T): T {
-  const replacements = getLocalizedOverride(slug, locale)?.summaryReplacements
+  const override = getLocalizedOverride(slug, locale)
+  if (override?.summary) return override.summary as T
+  const replacements = override?.summaryReplacements
   if (!summary || !replacements?.length) return summary
   return replacements.reduce((text, [from, to]) => text.split(from).join(to), summary as string) as T
 }
