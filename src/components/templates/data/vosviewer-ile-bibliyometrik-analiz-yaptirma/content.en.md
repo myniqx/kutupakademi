@@ -1,151 +1,126 @@
 # Bibliometric Analysis Consulting with VOSviewer
 
-![](./featured-image.webp)
+**Bibliometric analysis** is a quantitative research method that maps academic literature using indicators such as publication volume, citations, co-citations, co-authorship, and keyword co-occurrence. **VOSviewer**, developed by CWTS at Leiden University, is a free software tool for constructing and visualizing high-resolution bibliometric networks, overlay timelines, and density maps.
 
-**Bibliometric analysis** is a research method that quantitatively examines the publications in a field through indicators such as publication counts, citations, co-authorship and keywords. **VOSviewer** is a software tool from CWTS (Centre for Science and Technology Studies) at Leiden University for constructing and visualizing bibliometric networks.
+**When is this method used?**
 
-**When is bibliometric analysis used?**
+- When you need to quantify publication trends, emerging topics, and research gaps across hundreds or thousands of studies
+- When identifying the most influential authors, journals, institutions, and countries in a scientific field
+- When visualizing citation, co-citation, bibliographic coupling, or international co-authorship networks
+- When strengthening a thesis literature review or systematic mapping paper with reproducible network visualizations
 
-- You want to see how publication activity in a field has changed over the years
-- You want to identify the most influential authors, journals, institutions or countries
-- You want to map citation, co-citation, bibliographic coupling or co-authorship networks
-- You want to use keyword co-occurrence to find topic clusters and under-researched areas
+If your objective is to statistically pool quantitative effect sizes across primary studies rather than map publication networks, [meta-analysis](/en/meta-analiz-yaptirma) is the right approach. When your focus is in-depth thematic coding of textual data, see our [qualitative data analysis](/en/nitel-veri-analizi-yaptirma) service page.
 
-VOSviewer consulting provides applied guidance as researchers export, clean, map, and assess the limits of their own data.
+## 1. What Is Bibliometric Analysis and What Does It Reveal?
 
-If your goal is to combine the numerical findings (effect sizes) of studies rather than map publications, [meta-analysis](/en/meta-analiz-yaptirma) is the more suitable method.
+Rather than summarizing large corpora manually, bibliometric analysis offers a structured, reproducible overview of scientific production ([Donthu, Kumar, Mukherjee, Pandey, & Lim, 2021](https://doi.org/10.1016/j.jbusres.2021.04.070)). The methodology rests on two complementary pillars:
 
-## What is Bibliometric Analysis?
+- **Performance analysis:** Profiles a discipline's output through annual publication counts, citation impact, h-index distributions, and leading authors, journals, institutions, and countries.
+- **Science mapping:** Visualizes structural relationships among publications, authors, and keywords as clusters and weighted links, uncovering the intellectual and conceptual structure of a field ([Zupic & Čater, 2015](https://doi.org/10.1177/1094428114562629)).
 
-Bibliometric analysis maps the literature with quantitative indicators, showing the scope, direction and structure of scientific production. The basic gains offered by this method are below:
+### Core Benefits for Researchers
 
-### Topic Intensity Mapping
+- **Topic density and gap detection:** Clearly separates saturated themes from newly emerging research fronts.
+- **Collaboration structure:** Maps national and international co-authorship communities and institutional hubs.
+- **Evidence-based positioning:** Supports journal targeting, grant proposals, and dissertation framing with quantitative literature evidence.
 
-- Reveals which topics have been studied more in a specific field over time.
-- Helps to see which themes are prominent or in the background in the literature.
+## 2. Step-by-Step Workflow in VOSviewer
 
-### Determining Publication Trends
+Producing peer-review-ready network maps depends on a transparent, documented workflow before launching visualization ([van Eck & Waltman, 2010](https://doi.org/10.1007/s11192-009-0146-3)):
 
-- It is analyzed which topics are rising or decreasing according to time intervals.
-- In this way, researchers can notice which areas have more current or less studied gaps.
+### 2.1 Search Strategy and Database Export
 
-### Impact Level Measurement
+Define precise Boolean search strings (`AND`, `OR`, exact phrases) aligned with your research question. Export records from Web of Science Core Collection (*Full Record and Cited References*, plain text `.txt`) or Scopus (`.csv` with citation, bibliographical, and keyword fields checked). Record the exact search date, document types, and language filters for transparent reporting.
 
-- It is determined which studies direct the field by being referenced more.
-- The most influential authors, institutions and journals in the field can be identified.
+### 2.2 Data Cleaning and Thesaurus Preparation (`thesaurus_terms.txt`)
 
-### Analysis of Collaboration Networks
+Raw database exports often split identical concepts across singular/plural forms, abbreviations (*"AI"* vs. *"artificial intelligence"*), or inconsistent author initials. Preparing a two-column VOSviewer `thesaurus` text file merges synonymous terms, standardizes author/institution labels, and removes duplicates prior to clustering.
 
-- Joint work relationships between researchers, institutions or countries are mapped.
-- This analysis shows how academic networks are shaped and which groups are producing intensively.
+### 2.3 Network Configuration, Counting Method, and Thresholds
 
-### Visualization of Conceptual Structures
+Inside VOSviewer, select **Create a map based on bibliographic data** and load your cleaned export. After choosing the analysis type and unit, **Fractional counting** is typically preferred over **Full counting** so heavily co-authored papers do not distort network weights. Select minimum occurrence or citation thresholds that keep clusters legible and theoretically informative.
 
-- It is visually presented in which contexts keywords are used with each other.
-- Relationships between subject clusters become more clearly understood.
+### 2.4 Visualization and Academic Reporting
 
-### What Does It Provide?
+VOSviewer generates three core map views: **Network Visualization** (colored thematic clusters), **Overlay Visualization** (temporal evolution by average publication year), and **Density Visualization** (concentration hotspots). Every map is reported alongside cluster counts, Total Link Strength metrics, threshold rationale, and substantive literature interpretation.
 
-- Quantitative analysis of scientific literature on large data sets
-- Making more conscious decisions when creating academic strategy
-- Analysis of national and international publication policies
-- Facilitates thesis, article or project planning based on field analysis
+![Step-by-step VOSviewer bibliometric analysis workflow: data collection, thesaurus cleaning, network mapping, and reporting](./image-3.webp)
 
-## How to Perform Bibliometric Analysis?
+## 3. Core Bibliometric Mapping Methods
 
-The question **how to perform bibliometric analysis?** is the basic question that many researchers new to this field wonder about. The process generally includes the following steps:
+The matrix below summarizes the five primary mapping techniques supported in VOSviewer and when each is most appropriate:
 
-### Data Collection
+| Method | Unit of Analysis | Core Question | Best Research Use Case |
+| :--- | :--- | :--- | :--- |
+| **Citation Analysis** | Documents, authors, journals | Which works or scholars receive the most direct citations? | Identifying seminal papers and core publication outlets |
+| **Co-citation Analysis** | Cited references | Which two foundational works are frequently cited together? | Mapping the historical and intellectual foundations of a field |
+| **Bibliographic Coupling** | Current publications | Which recent studies share overlapping reference lists? | Detecting active research fronts and emerging sub-fields |
+| **Keyword Co-occurrence** | Author / index keywords | Which terms appear together across publications? | Mapping conceptual themes and tracking topic evolution |
+| **Co-authorship** | Authors, institutions, countries | Who collaborates with whom across the literature? | Analyzing scholarly communities and international partnerships |
 
-- The subject to be covered by the research is determined and an appropriate time interval is selected.
-- Filtering is done according to a specific field, key phrases or conceptual framework.
-- Bibliographic information is collected from electronic scientific publication pools (e.g. peer-reviewed journal databases).
-- Records containing basic information such as publication titles, abstracts, author names, published journal, publication year and keywords are prepared.
+![VOSviewer bibliometric analysis methods overview: citation, co-citation, keyword co-occurrence, and co-authorship networks](./image-5.webp)
 
-### Data Cleaning
+### Citation vs. Co-citation Analysis
 
-- Repeated or incompletely recorded records in the collected data are eliminated.
-- Structural distortions that may disrupt analysis results are corrected (for example, situations such as the same author appearing under different names are corrected).
-- A data set ready for use, consistent and complete is obtained.
-- This stage requires care as it directly affects the accuracy and validity of the final maps.
+Citation analysis counts direct references to a document, naturally favoring older publications that have had more time to accumulate citations. Co-citation analysis tracks how frequently two references appear together in later bibliographies, making it ideal for mapping foundational schools of thought.
 
-### Using VOSviewer
+### Keyword Co-occurrence vs. Bibliographic Coupling
 
-- The cleaned data file is transferred to special software.
-- Author-author relationships, term-term proximities or publication-publication interactions are visually analyzed.
-- Graphical outputs are created with conceptual clusters, network maps, density maps and time-based analyses.
-- Understandable and presentation-appropriate content is prepared by making visualization settings.
+Keyword co-occurrence directly visualizes conceptual clusters and shifts in terminology across time. Bibliographic coupling links recent papers through shared bibliographies, allowing researchers to identify nascent topics even before those papers accumulate large citation counts.
 
-### Reporting Results
+## 4. Comparing VOSviewer with Other Bibliometric Software
 
-- Visual maps and analysis results are organized in accordance with academic standards.
-- Connections with the literature are established in the interpretation process and the contribution of the findings to the field is emphasized.
-- A comprehensive report supported by tables, graphs and descriptive sections is created.
-- The report can be presented as a thesis chapter, a scientific article or a project output.
+Depending on your journal requirements, [**VOSviewer**](https://www.vosviewer.com/) can be used standalone or paired with complementary quantitative packages ([Aria & Cuccurullo, 2017](https://doi.org/10.1016/j.joi.2017.08.007)):
 
-These four basic steps provide a guiding framework for researchers who want to do in-depth literature review and map scientific networks in academic research.
+| Software | Primary Strength | Key Limitation | When to Choose |
+| :--- | :--- | :--- | :--- |
+| **VOSviewer** | Free, intuitive UI, publication-grade network/overlay/density maps | Limited built-in descriptive performance tables | High-clarity cluster maps and dissertation/article visuals |
+| **R (`bibliometrix` / Biblioshiny)** | Rich performance metrics, thematic evolution, Lotka/Bradford laws | Large network layouts are less flexible than VOSviewer | Comprehensive descriptive tables paired with VOSviewer maps |
+| **CiteSpace** | Citation burst detection and timeline visualizations | Steeper learning curve and high parameter sensitivity | Identifying sudden citation surges and historical turning points |
+| **Gephi** | Advanced graph metrics (centrality, modularity) and custom styling | Does not import raw WoS/Scopus files directly | Customized large-scale social network metrics and styling |
 
-![How to Perform Bibliometric Analysis](./image-3.webp)
+## 5. Who Benefits and Scope of Consulting
 
-We conduct this process professionally for you.
+This service supports **master's and doctoral candidates** strengthening thesis literature chapters, **academics** preparing scoping or mapping manuscripts for international journals, and **research teams** building evidence-based grant proposals.
 
-## Bibliometric Analysis Methods and Use of VOSviewer
+**What our consulting covers:**
 
-Bibliometric analysis includes various methods used to understand the structure of literature, see the direction of scientific production and guide future research. Here are the most common bibliometric analysis methods and how they are applied with VOSviewer:
+- Designing reproducible search queries and inclusion/exclusion criteria for Web of Science, Scopus, Dimensions, or PubMed
+- Cleaning bibliographic records and constructing custom `thesaurus` standardization files
+- Justifying analysis types, counting methods (*full* vs. *fractional*), and threshold cutoffs
+- Generating high-resolution network, overlay, and density maps alongside APA 7-ready methods and findings write-ups (for broader thesis planning, visit our [academic consulting](/en/akademik-danismanlik) page)
 
-![Bibliometric analysis methods](./image-5.webp)
+## 6. Frequently Asked Questions (FAQ)
 
-## Citation Analysis
+### Is bibliometric analysis a qualitative or quantitative method?
 
-This method determines the scientific impact and importance of a study by examining how often it is cited by other studies. Citation analysis is used to understand which articles or research are most influential in a field. Older studies generally receive more citations because they have been accessible for a longer time.
+It is fundamentally a **quantitative research method** built on publication counts, citation links, total link strength, and keyword frequencies. However, labeling clusters and synthesizing what thematic groupings mean for the discipline requires expert qualitative domain interpretation.
 
-## Co-citation Analysis
+### Should I use Web of Science or Scopus data in VOSviewer?
 
-Co-citation analysis examines the citation of two different studies together by the same third study. The fact that two studies are frequently cited together may indicate that these studies are similar or related in terms of content. This method is used to reveal the intellectual structure and thematic clusters in a research field.
+VOSviewer reads both databases natively. Scopus often offers broader journal coverage across social sciences, business, and health, whereas Web of Science provides strict journal indexing criteria. If merging both databases, standardize fields and remove duplicates (e.g., via R `bibliometrix`) before mapping.
 
-## Keyword Co-occurrence Analysis
+### Why is a thesaurus file essential in VOSviewer mapping?
 
-Keyword co-occurrence analysis examines keywords that appear together in scientific publications. This method is used to map topics or concepts in a specific research field. The frequency of keywords appearing together reveals the density and relationship of related themes.
+Without thesaurus cleaning, variants such as *"machine learning"*, *"Machine Learning"*, and *"ML"* appear as separate nodes, fragmenting clusters and distorting link strength. A well-curated thesaurus file significantly improves both visual clarity and methodological rigor.
 
-## Co-authorship Analysis
+### How many publications are needed for a reliable map?
 
-Co-authorship analysis focuses on understanding collaboration networks by examining the collaboration of multiple authors in scientific articles. This method is used to understand collaboration dynamics between researchers and the structure of scientific communities. It is also useful for evaluating international or inter-institutional collaborations.
+While there is no rigid minimum, a corpus of at least **150–200 publications** is generally recommended for stable clustering ([Donthu et al., 2021](https://doi.org/10.1016/j.jbusres.2021.04.070)). Narrow emerging niches with 50–100 papers can still be mapped if threshold limitations are stated transparently in the methods section.
 
-## Who Is It Suitable For?
+### How should VOSviewer results be reported in a peer-reviewed paper?
 
-- **Master's and doctoral students:** Those who want to provide a solid foundation for literature analysis in their theses
-- **Academics:** Those who want to identify gaps in the field in their articles or prepare a systematic study to submit to a journal
-- **Those preparing research projects:** Those who want to create correct strategies with field analysis and subject mapping
+Your methods section should document the database, exact Boolean query, search date, inclusion/exclusion flow, final cleaned record count, VOSviewer version, counting method, and thresholds. Your results section should interpret each cluster's theme, link strength, and scholarly implications rather than inserting figures without synthesis.
 
-You are on the right track to increase the visibility of your academic production.
+## 7. Expert VOSviewer Support and Next Steps
 
-## Scope of Bibliometric Analysis Consulting
+A flawed Boolean string, uncleaned synonym nodes, or unjustified threshold choices are among the most common reasons reviewers request major revisions on mapping manuscripts. At Kutup Akademi, our all-doctoral team of research methods and data analysis specialists guides every stage—from database export and thesaurus cleaning to publication-ready VOSviewer maps, R `bibliometrix` performance tables, and transparent academic reporting—delivering a fast, reliable, and seamless experience.
 
-- Reviewing search strategy and data-export settings
-- Using a thesaurus file to clean author, institution, and keyword names
-- Justifying network type, counting method, and threshold values
-- Explaining how to read network, density, and overlay visualizations
-- Feedback on the researcher’s own methods and findings text for transparent reporting
+If your research topic, target database, and timeline are ready, share your scope to receive a tailored quote within 24 hours via our [free price quote form](/en/fiyat-talebi). For quick guidance on database choice, corpus size, or scheduling, message our team directly on [WhatsApp](https://wa.me/905078334417).
 
-## Frequently Asked Questions (FAQ)
+## References
 
-**Is bibliometric analysis qualitative or quantitative?**
-
-Bibliometric analysis is fundamentally **a quantitative research method**. Analysis is done on numerical data such as publication numbers, citation frequencies, keyword frequency. However, results can be supported by qualitative analyses.
-
-## With which programs is bibliometric analysis done?
-
-The most commonly used programs include [**VOSviewer**](https://www.vosviewer.com/), **CiteSpace**, **BibExcel**, **R (bibliometrix package)** and **Gephi**. VOSviewer is especially preferred for its user-friendly interface and visual mapping features.
-
-## What are examples of bibliometric analysis?
-
-As examples:
-
-- "Publication trends in the field of artificial intelligence in the last 10 years",
-- "Scientific collaboration networks related to COVID-19",
-- "Academic impact and citation analysis of an author"
-  are examples of bibliometric analysis.
-
-## Applied VOSviewer Guidance
-
-You can receive applied consulting on VOSviewer setup, data cleaning, mapping, and output interpretation while conducting your own bibliometric analysis. Share your need and learning objective through the [price request form](/en/fiyat-talebi).
+- Aria, M., & Cuccurullo, C. (2017). bibliometrix: An R-tool for comprehensive science mapping analysis. *Journal of Informetrics*, 11(4), 959–975. https://doi.org/10.1016/j.joi.2017.08.007
+- Donthu, N., Kumar, S., Mukherjee, D., Pandey, N., & Lim, W. M. (2021). How to conduct a bibliometric analysis: An overview and guidelines. *Journal of Business Research*, 133, 285–296. https://doi.org/10.1016/j.jbusres.2021.04.070
+- van Eck, N. J., & Waltman, L. (2010). Software survey: VOSviewer, a computer program for bibliometric mapping. *Scientometrics*, 84(2), 523–538. https://doi.org/10.1007/s11192-009-0146-3
+- Zupic, I., & Čater, T. (2015). Bibliometric methods in management and organization. *Organizational Research Methods*, 18(3), 429–472. https://doi.org/10.1177/1094428114562629

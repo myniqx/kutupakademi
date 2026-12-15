@@ -1,16 +1,20 @@
 {
 	"date": "2025-10-28T10:51:06+00:00",
-	"lastModified": "2026-12-04T00:00:00+03:00",
+	"lastModified": "2026-12-15T22:45:00+03:00",
 	"slug": "vosviewer-ile-bibliyometrik-analiz-yaptirma",
 	"cover": "featured-image.webp",
 	"tr": {
 		"title": "VOSviewer ile Bibliyometrik Analiz Danışmanlığı",
-		"description": "Kendi bibliyometrik verinizi VOSviewer ile temizlemek, haritalamak ve çıktıları doğru yorumlamak için uygulamalı danışmanlık alın.",
+		"seoTitle": "VOSviewer ile Bibliyometrik Analiz: Rehber ve Danışmanlık",
+		"description": "VOSviewer ile bibliyometrik analiz nasıl yapılır? Web of Science ve Scopus veri temizleme, atıf ve anahtar kelime haritalama rehberi ve uzman danışmanlık.",
+		"coverAlt": "VOSviewer ile bibliyometrik analiz ağ haritası, atıf kümeleri ve anahtar kelime eşleşmesi danışmanlığı kapak görseli",
 		"url": "https://www.kutupakademi.com/vosviewer-ile-bibliyometrik-analiz-yaptirma/"
 	},
 	"en": {
 		"title": "Bibliometric Analysis Consulting with VOSviewer",
-		"description": "Applied consulting for cleaning, mapping, and correctly interpreting your own bibliometric data with VOSviewer.",
+		"seoTitle": "VOSviewer Bibliometric Analysis: Guide and Consulting",
+		"description": "Learn how to run bibliometric analysis in VOSviewer with Web of Science and Scopus data cleaning, citation and keyword mapping, plus expert consulting.",
+		"coverAlt": "VOSviewer bibliometric analysis network map, citation clusters, and keyword co-occurrence consulting cover image",
 		"url": "https://www.kutupakademi.com/en/bibliometric-analysis-service-with-vosviewer/"
 	}
 }

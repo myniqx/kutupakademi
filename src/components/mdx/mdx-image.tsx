@@ -51,6 +51,8 @@ export function MDXImage({ src, alt = '', slug }: MDXImageProps) {
     '/blogs/spss-process-makro-odev/spss-process-model-4-cikti-yorumlama-tablosu.webp': 'min(65vh, 560px)',
     '/blogs/yapisal-esitlik-modellemesi-analizi/yapisal-esitlik-modellemesi-olcum-ve-yapisal-model.webp': 'min(65vh, 560px)',
     '/blogs/yapisal-esitlik-modellemesi-analizi/yapisal-esitlik-modellemesi-uyum-indeksleri-yorumlama.webp': 'min(65vh, 560px)',
+    '/blogs/vosviewer-ile-bibliyometrik-analiz-yaptirma/image-3.webp': 'min(65vh, 560px)',
+    '/blogs/vosviewer-ile-bibliyometrik-analiz-yaptirma/image-5.webp': 'min(65vh, 560px)',
   };
   const guideMaxHeight = guideInfographics[imageUrl];
 
