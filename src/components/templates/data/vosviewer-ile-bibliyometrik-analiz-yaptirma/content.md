@@ -1,151 +1,126 @@
 # VOSviewer ile Bibliyometrik Analiz Danışmanlığı
 
-![](./featured-image.webp)
+**Bibliyometrik analiz**, bir araştırma alanındaki akademik yayınları yayın sayısı, atıf, ortak atıf, ortak yazarlık ve anahtar kelime birlikteliği gibi nicel göstergeler üzerinden haritalayan bilimsel bir yöntemdir. **VOSviewer** ise Leiden Üniversitesi CWTS tarafından geliştirilen, geniş literatür ağlarını yüksek çözünürlüklü küme, zaman ve yoğunluk haritalarına dönüştüren ücretsiz bir analiz yazılımıdır.
 
-**Bibliyometrik analiz**, bir alandaki yayınları yayın sayısı, atıf, ortak yazarlık ve anahtar kelime gibi göstergeler üzerinden sayısal olarak inceleyen bir araştırma yöntemidir. **VOSviewer** ise Leiden Üniversitesi'ndeki CWTS (Centre for Science and Technology Studies) tarafından sunulan, bibliyometrik ağları oluşturmaya ve görselleştirmeye yarayan bir yazılımdır.
+**Bu yöntem ne zaman kullanılır?**
 
-**Bibliyometrik analiz ne zaman kullanılır?**
+- Bir disiplinin yıllara göre yayın eğilimlerini, yükselen temalarını ve araştırma boşluklarını nicel olarak göstermek istediğinizde
+- Alanın en etkili yazarlarını, dergilerini, kurumlarını ve ülkelerini atıf verileriyle belirlemek istediğinizde
+- Atıf, ortak atıf, bibliyografik eşleşme veya ortak yazarlık ağlarını görselleştirmek istediğinizde
+- Tez literatür taraması veya sistematik derleme makalenizi veri temelli ağ haritalarıyla güçlendirmek istediğinizde
 
-- Bir alanın yıllara göre yayın eğilimini görmek istediğinizde
-- En etkili yazarları, dergileri, kurumları veya ülkeleri belirlemek istediğinizde
-- Atıf, ortak atıf, bibliyografik eşleşme veya ortak yazarlık ağlarını haritalamak istediğinizde
-- Anahtar kelimelerin birlikte geçişiyle (co-occurrence) konu kümelerini ve az çalışılmış alanları görmek istediğinizde
+Amacınız yayın ağlarını haritalamak değil, bağımsız çalışmaların sayısal etki büyüklüklerini istatistiksel olarak birleştirmekse [meta-analiz](/meta-analiz-yaptirma) daha uygun bir yaklaşımdır. Metin içi tematik örüntüleri derinlemesine kodlamak istediğinizde ise [nitel veri analizi](/nitel-veri-analizi-yaptirma) yöntemlerinden yararlanabilirsiniz.
 
-VOSviewer danışmanlığı, araştırmacının kendi veri setini doğru biçimde dışa aktarması, temizlemesi, haritalaması ve görsellerin sınırlarını değerlendirmesi için uygulamalı rehberlik sunar.
+## 1. Bibliyometrik Analiz Nedir ve Hangi Soruları Yanıtlar?
 
-Amacınız yayınları haritalamak değil, çalışmaların sayısal bulgularını (etki büyüklüklerini) birleştirmekse [meta-analiz](/meta-analiz-yaptirma) daha uygun bir yöntemdir.
+Literatürdeki yüzlerce hatta binlerce yayını tek tek özetlemek yerine bütüncül bir harita çıkarmak isteyen araştırmacılar için bibliyometrik analiz güçlü bir karar aracıdır ([Donthu, Kumar, Mukherjee, Pandey, & Lim, 2021](https://doi.org/10.1016/j.jbusres.2021.04.070)). Bilimsel üretimin yapısını iki tamamlayıcı eksende çözümler:
 
-## Bibliyometrik Analiz Nedir?
+- **Performans analizi:** Yıllık yayın sayıları, toplam ve ortalama atıf dağılımları, en üretken yazarlar, dergiler, kurumlar ve ülkeler üzerinden alanın betimsel profilini çıkarır.
+- **Bilim haritalaması (*science mapping*):** Yayınlar, yazarlar ve terimler arasındaki yapısal ilişkileri ağ düğümleri ve renkli kümeler hâlinde görselleştirerek alanın entelektüel ve kavramsal mimarisini görünür kılar ([Zupic & Čater, 2015](https://doi.org/10.1177/1094428114562629)).
 
-Bibliyometrik analiz, literatürü sayısal göstergelerle haritalayarak bilimsel üretimin kapsamını, yönünü ve yapısını görmeyi sağlar. Aşağıda bu yöntemin sunduğu temel kazanımlar yer almaktadır:
+### Araştırmacılara Sağladığı Temel Kazanımlar
 
-### Konu Yoğunluğu Haritalama
+- **Konu yoğunluğu ve araştırma boşlukları:** Hangi alt temaların doygunluğa ulaştığını, hangilerinin son yıllarda yükselişe geçtiğini net biçimde gösterir.
+- **İş birliği dinamikleri:** Ulusal ve uluslararası ortak yazarlık ağlarını haritalayarak bilimsel toplulukların nasıl kümelendiğini ortaya koyar.
+- **Yayın stratejisi:** Hedef dergi seçimi, kuramsal çerçeve kurma ve proje gerekçelendirme aşamalarında somut sayısal kanıt sunar.
 
-- Belirli bir alanda zaman içinde hangi başlıkların daha fazla çalışıldığını ortaya koyar.
-- Literatürde hangi temaların öne çıktığını veya geri planda kaldığını görmeye yardımcı olur.
+## 2. VOSviewer ile Adım Adım Uygulama Süreci
 
-### Yayın Eğilimlerini Belirleme
+Güvenilir ve hakem sürecinden sorunsuz geçecek haritalar üretmek, veriyi programa yüklemeden önce kurgulanan şeffaf bir iş akışına dayanır ([van Eck & Waltman, 2010](https://doi.org/10.1007/s11192-009-0146-3)):
 
-- Zaman aralıklarına göre hangi konuların yükselişe geçtiği ya da azaldığı analiz edilir.
-- Bu sayede araştırmacılar, hangi alanlarda daha güncel veya daha az çalışılmış boşluklar olduğunu fark edebilir.
+### 2.1 Arama Stratejisi ve Veri Tabanı Dışa Aktarımı
 
-### Etki Düzeyi Ölçümü
+Önce araştırma sorusuna uygun anahtar kavramlar Boolean operatörleriyle (`AND`, `OR`, tırnak işaretleri) tanımlanır. Web of Science Core Collection (*Full Record and Cited References*, düz metin `.txt`) veya Scopus (`.csv` formatında tüm atıf ve anahtar kelime alanları seçili) veri tabanlarından kayıtlar dışa aktarılır. Arama tarihi, belge türü (makale, derleme vb.) ve dil filtreleri yöntem bölümünde eksiksiz raporlanmak üzere not edilir.
 
-- Hangi çalışmaların daha çok referans alarak alana yön verdiği tespit edilir.
-- Alanın en etkili yazarları, kurumları ve dergileri belirlenebilir.
+### 2.2 Veri Temizleme ve Eş Anlamlılar Dosyası (`thesaurus_terms.txt`)
 
-### İş Birliği Ağlarının Çözümlenmesi
+Ham veri tabanı çıktıları doğrudan haritalandığında aynı kavramın tekil-çoğul biçimleri (*"artificial intelligence"* vs. *"AI"*), farklı yazımlar veya yazar adı kısaltmaları ağı böler. VOSviewer'ın desteklediği iki sütunlu `thesaurus` metin dosyası hazırlanarak eş anlamlı anahtar kelimeler, kurum adları ve yazar varyasyonları birleştirilir; yinelenen kayıtlar ayıklanır.
 
-- Araştırmacılar, kurumlar veya ülkeler arasındaki ortak çalışma ilişkileri haritalandırılır.
-- Bu analiz, akademik ağların nasıl şekillendiğini ve hangi grupların yoğun üretim yaptığını gösterir.
+### 2.3 Ağ Kurulumu, Sayım Yöntemi ve Eşik Değerleri
 
-### Kavramsal Yapıların Görselleştirilmesi
+VOSviewer'da **Create a map based on bibliographic data** adımıyla temizlenmiş dosya yüklenir. Analiz birimi (yazar, kaynak, belge veya anahtar kelime) seçildikten sonra **Full counting** (tam sayım) yerine çok yazarlı yayınların ağı aşırı şişirmesini önlemek için çoğunlukla **Fractional counting** (kesirli sayım) tercih edilir. Düğüm sayısını okunaklı tutacak minimum görülme veya atıf eşiği belirlenir.
 
-- Anahtar terimlerin birbirleriyle hangi bağlamlarda kullanıldığı görsel olarak sunulur.
-- Konu kümeleri arasındaki ilişkiler daha net anlaşılır hâle gelir.
+### 2.4 Haritalama ve Akademik Raporlama
 
-### Ne Sağlar?
+Program üç temel görselleştirme katmanı üretir: tematik kümeleri gösteren **Network Visualization** (Ağ Haritası), kavramların yıllara göre evrimini renklendiren **Overlay Visualization** (Zaman Katmanı) ve yoğunluk odaklarını öne çıkaran **Density Visualization** (Yoğunluk Haritası). Her harita; küme sayısı, bağlantı gücü (*Total Link Strength*), eşik gerekçesi ve alanyazın yorumuyla birlikte raporlanır.
 
-- Bilimsel literatürün geniş veri kümeleri üzerinden nicel olarak çözümlenmesini
-- Akademik strateji oluştururken daha bilinçli kararlar alınmasını
-- Ulusal ve uluslararası yayın politikalarının analizini
-- Alan analizine dayalı tez, makale ya da proje planlamasını kolaylaştırır
+![VOSviewer ile bibliyometrik analiz adımları: veri toplama, temizleme, ağ haritalama ve raporlama iş akışı](./image-3.webp)
 
-## Bibliyometrik Analiz Nasıl Yapılır?
+## 3. Başlıca Bibliyometrik Analiz Yöntemleri
 
-**Bibliyometrik analiz nasıl yapılır?** sorusu, bu alana yeni giren birçok araştırmacının merak ettiği temel sorudur. Süreç genel olarak şu adımları içerir:
+VOSviewer üzerinde en sık uygulanan beş temel haritalama tekniği ve araştırma amaçlarına göre karşılaştırması aşağıdadır:
 
-### Veri Toplama
+| Yöntem | Analiz Birimi | Temel Soru | En Uygun Kullanım Alanı |
+| :--- | :--- | :--- | :--- |
+| **Atıf Analizi** (*Citation*) | Belge, yazar, dergi | Hangi yayınlar veya yazarlar en çok referans alınıyor? | Alanın öncü çalışmalarını ve çekirdek dergilerini belirleme |
+| **Ortak Atıf Analizi** (*Co-citation*) | Atıf yapılan kaynaklar | Hangi iki klasik çalışma birlikte sıkça anılıyor? | Disiplinin tarihsel ve entelektüel temellerini haritalama |
+| **Bibliyografik Eşleşme** (*Bibliographic Coupling*) | Güncel yayınlar | Hangi yeni makaleler aynı kaynakçayı paylaşıyor? | Güncel araştırma cephelerini ve yeni alt alanları saptama |
+| **Anahtar Kelime Eşleşmesi** (*Co-occurrence*) | Yazar / dizin kelimeleri | Hangi kavramlar aynı yayınlarda birlikte geçiyor? | Kavramsal yapıyı, tematik kümeleri ve trendleri izleme |
+| **Ortak Yazarlık** (*Co-authorship*) | Yazar, kurum, ülke | Kimler kimlerle birlikte yayın üretiyor? | Akademik iş birliği ağlarını ve uluslararası ortaklıkları inceleme |
 
-- Araştırmanın kapsayacağı konu belirlenir ve buna uygun zaman aralığı seçilir.
-- Belirli bir alan, anahtar ifadeler veya kavramsal çerçeveye göre filtreleme yapılır.
-- Elektronik bilimsel yayın havuzlarından (örneğin hakemli dergi veri tabanları) bibliyografik bilgiler toplanır.
-- Yayın başlıkları, özetler, yazar adları, yayımlandığı dergi, yayın yılı ve anahtar terimler gibi temel bilgiler içeren kayıtlar hazırlanır.
+![VOSviewer ile bibliyometrik analiz yöntemleri: atıf, ortak atıf, anahtar kelime eşleşmesi ve ortak yazarlık ağları](./image-5.webp)
 
-### Veri Temizleme
+### Atıf Analizi ve Ortak Atıf Ayrımı
 
-- Toplanan verilerde tekrar eden veya eksik bilgili kayıtlar elenir.
-- Analiz sonuçlarını bozabilecek yapısal bozukluklar düzeltilir (örneğin, aynı yazarın farklı adlarla yer alması gibi durumlar düzeltilir).
-- Kullanıma hazır, tutarlı ve bütünlüklü bir veri seti elde edilir.
-- Bu aşama, son haritaların doğruluğunu ve geçerliliğini doğrudan etkilediği için özen gerektirir.
+Atıf analizi bir çalışmanın doğrudan aldığı referans sayısını ölçer; bu nedenle daha eski yayınlar doğal olarak avantajlıdır. Ortak atıf analizi ise iki farklı kaynağın üçüncü bir çalışmanın kaynakçasında birlikte geçme sıklığına bakar ve alanın kuramsal sütunlarını ortaya çıkarır.
 
-### VOSviewer Kullanımı
+### Anahtar Kelime Eşleşmesi ve Bibliyografik Eşleşme
 
-- Temizlenmiş veri dosyası özel yazılıma aktarılır.
-- Yazar-yazar ilişkileri, terim-terim yakınlıkları veya yayın-yayın etkileşimleri görsel olarak analiz edilir.
-- Kavramsal kümeler, ağ haritaları, yoğunluk haritaları ve zaman tabanlı analizlerle grafiksel çıktılar oluşturulur.
-- Görselleştirme ayarları yapılarak anlaşılır ve sunuma uygun içerikler hazırlanır.
+Anahtar kelime eşleşmesi (co-occurrence), bir alanın kavramsal odaklarını ve zaman içindeki tema kaymalarını en doğrudan gösteren tekniktir. Bibliyografik eşleşme ise henüz yüksek atıf biriktirmemiş güncel makalelerin ortak referans üzerinden nasıl kümelendiğini saptayarak yükselen araştırma başlıklarını yakalar.
 
-### Sonuçların Raporlanması
+## 4. VOSviewer ve Diğer Bibliyometrik Yazılımların Karşılaştırması
 
-- Görsel haritalar ve analiz sonuçları akademik standartlara uygun biçimde düzenlenir.
-- Yorumlama sürecinde literatürle bağlantılar kurulur ve bulguların alana katkısı vurgulanır.
-- Tablolar, grafikler ve açıklayıcı bölümlerle desteklenen kapsamlı bir rapor oluşturulur.
-- Rapor, ister bir tez bölümü, ister bir bilimsel makale ya da proje çıktısı olarak sunulabilir.
+Araştırmanızın kapsamına göre yalnızca [**VOSviewer**](https://www.vosviewer.com/) kullanabilir veya ek istatistiksel grafikler için tamamlayıcı araçlarla birlikte çalışabilirsiniz ([Aria & Cuccurullo, 2017](https://doi.org/10.1016/j.joi.2017.08.007)):
 
-Bu dört temel adım, akademik araştırmalarda derinlemesine literatür taraması yapmak ve bilimsel ağları haritalandırmak isteyen araştırmacılar için yol gösterici bir çerçeve sunar.
+| Yazılım | Güçlü Yönü | Sınırlılığı | Ne Zaman Tercih Edilir? |
+| :--- | :--- | :--- | :--- |
+| **VOSviewer** | Ücretsiz, sezgisel arayüz, çok temiz ağ/zaman/yoğunluk haritaları | Betimsel performans tabloları ve trend grafikleri sınırlı | Yüksek kaliteli ağ haritası, kümeleme ve tez/makale görselleri |
+| **R (`bibliometrix` / Biblioshiny)** | Kapsamlı performans metrikleri, tema evrimi, Lotka/Bradford yasaları | Büyük ağ görsellerinde düzenleme esnekliği VOSviewer kadar akıcı değil | Çok yönlü nicel özet tabloları + VOSviewer ile birlikte raporlama |
+| **CiteSpace** | Atıf patlamaları (*citation bursts*) ve zaman çizelgesi analizleri | Arayüzü karmaşıktır; parametre hassasiyeti yüksektir | Tarihsel kırılma noktalarını ve ani atıf sıçramalarını incelerken |
+| **Gephi** | İleri düzey ağ metrikleri (merkezilik, modülerlik) ve özel görsel tasarım | WoS/Scopus ham dosyalarını doğrudan okumaz; ön dönüşüm ister | Özelleştirilmiş büyük ağ grafikleri ve sosyal ağ metrikleri |
 
-![Bibliyometrik Analiz Nasıl Yapılır](./image-3.webp)
+## 5. Kimler İçin Uygundur ve Danışmanlık Kapsamı
 
-Bu süreci sizin için profesyonel olarak biz yürütüyoruz.
+Bu hizmet; tez literatür taramasını nicel haritalarla güçlendirmek isteyen **yüksek lisans ve doktora öğrencileri**, uluslararası dergilere derleme makalesi hazırlayan **akademisyenler** ve araştırma fonlarına kanıta dayalı alan analizi sunan **proje ekipleri** için tasarlanmıştır.
 
-## Bibliyometrik Analiz Yöntemleri ve VOSviewer Kullanımı
+**Danışmanlık sürecinde birlikte yürüttüğümüz adımlar:**
 
-Bibliyometrik analiz; literatürün yapısını anlamak, bilimsel üretimin yönünü görmek ve gelecekteki araştırmalara yön vermek için kullanılan çeşitli yöntemler içerir. İşte en yaygın bibliyometrik analiz yöntemleri ve VOSviewer ile nasıl uygulandıkları:
+- Web of Science, Scopus, Dimensions veya PubMed için tekrarlanabilir arama sorgusunun ve dışlama ölçütlerinin netleştirilmesi
+- Ham kayıtların temizlenmesi ve özel `thesaurus` eş anlamlılar dosyasının hazırlanması
+- Ağ türü, sayım yöntemi (*full* / *fractional*) ve minimum eşik değerlerinin metodolojik gerekçelendirilmesi
+- Baskı kalitesinde ağ, zaman katmanı ve yoğunluk görsellerinin üretimi ile bulguların alanyazınla ilişkilendirilerek APA 7 düzeninde raporlanması (geniş tez planlaması için [akademik danışmanlık](/akademik-danismanlik) sayfamızı da inceleyebilirsiniz)
 
-![Bibliyometrik analiz yöntemleri](./image-5.webp)
+## 6. Sık Sorulan Sorular (SSS)
 
-## Atıf Analizi (Citation Analysis)
+### Bibliyometrik analiz nitel mi yoksa nicel bir yöntem midir?
 
-Bu yöntem, bir çalışmanın diğer çalışmalar tarafından ne sıklıkta atıf aldığını inceleyerek, o çalışmanın bilimsel etkisini ve önemini belirler. Atıf analizi, hangi makalelerin veya araştırmaların bir alanda en etkili olduğunu anlamak için kullanılır. Eski çalışmalar genellikle daha fazla atıf alır çünkü daha uzun süredir erişilebilir durumdadır.
+Temelde **nicel bir araştırma yöntemidir**; yayın sayıları, atıf frekansları, bağlantı güçleri ve anahtar kelime sıklıkları sayısal olarak modellenir. Ancak ortaya çıkan kümelerin adlandırılması ve tematik yorumlanması aşamasında araştırmacının nitel alan bilgisi belirleyici rol oynar.
 
-## Ortak Atıf Analizi (Co-citation Analysis)
+### VOSviewer için Web of Science mı yoksa Scopus verisi mi tercih edilmelidir?
 
-Ortak atıf analizi, iki farklı çalışmanın aynı üçüncü bir çalışma tarafından birlikte atıf almasını inceler. İki çalışmanın sık sık birlikte atıf alması, bu çalışmaların içerik açısından birbirine benzer veya ilişkili olduğunu gösterebilir. Bu yöntem, bir araştırma alanındaki entelektüel yapıyı ve tematik kümeleri ortaya çıkarmak için kullanılır.
+Her iki veri tabanı da VOSviewer tarafından doğrudan desteklenir. Sosyal bilimler, eğitim, işletme ve sağlık alanlarında genellikle kapsam genişliği nedeniyle Scopus, etki faktörü ve seçici indeks ölçütleri nedeniyle Web of Science tercih edilir; iki veri tabanı birleştirilecekse ortak alan standardizasyonu ve yinelenen kayıt temizliği (ör. R `bibliometrix` üzerinden) mutlaka yapılmalıdır.
 
-## Anahtar Kelime Eşleşmesi (Keyword Co-occurrence Analysis)
+### VOSviewer haritalarında eş anlamlılar (thesaurus) dosyası neden önemlidir?
 
-Anahtar kelime eşleşmesi analizi, bilimsel yayınlarda birlikte geçen anahtar kelimeleri inceler. Bu yöntem, belirli bir araştırma alanındaki konuları veya kavramları haritalamak için kullanılır. Anahtar kelimelerin birlikte görünme sıklığı, ilgili temaların yoğunluğunu ve ilişkisini ortaya koyar.
+Veri temizliği yapılmadan çizilen haritalarda örneğin *"machine learning"*, *"Machine Learning"* ve *"ML"* ayrı düğümler olarak görünür; bu durum küme yapısını ve bağlantı gücünü bozar. İyi hazırlanmış bir `thesaurus` dosyası, haritanın hem görsel okunabilirliğini hem de bilimsel tutarlılığını doğrudan artırır.
 
-## Ortak Yazar Analizi (Co-authorship Analysis)
+### Kaç yayınla güvenilir bir haritalama yapılabilir?
 
-Ortak yazar analizi, bilimsel makalelerde birden fazla yazarın birlikte çalışmasını inceleyerek işbirliği ağlarını anlamaya odaklanır. Bu yöntem, araştırmacılar arasındaki işbirliği dinamiklerini ve bilimsel toplulukların yapısını anlamak için kullanılır. Ayrıca, uluslararası veya kurumlar arası işbirliklerini değerlendirmek için de yararlıdır.
+Sabit bir alt sınır olmamakla birlikte, anlamlı kümeleme ve ağ yapısı görmek için genellikle en az **150–200 yayınlık** bir korpus önerilir ([Donthu vd., 2021](https://doi.org/10.1016/j.jbusres.2021.04.070)). Çok dar ve yeni konularda 50–100 yayınlık setler de incelenebilir; ancak bu durumda düşük eşik değerlerinin sınırlılığı yöntem bölümünde açıkça belirtilmelidir.
 
-## Kimler İçin Uygundur?
+### VOSviewer sonuçları hakemli dergi makalesinde nasıl raporlanır?
 
-- **Yüksek lisans ve doktora öğrencileri:** Tezlerinde literatür analizine sağlam bir temel kazandırmak isteyenler
-- **Akademisyenler:** Makalelerinde alanın boşluklarını tespit etmek veya bir dergiye sunacakları sistematik çalışma hazırlamak isteyenler
-- **Araştırma projeleri hazırlayanlar:** Alan analizi ve konu haritalaması ile doğru stratejiler oluşturmak isteyenler
+Yöntem bölümünde kullanılan veri tabanı, tam arama dizesi, tarama tarihi, dahil etme-dışlama ölçütleri (tercihen akış şemasıyla), temizlenen kayıt sayısı, kullanılan VOSviewer sürümü, sayım yöntemi ve eşik değerleri şeffaf biçimde yazılmalıdır. Bulgular bölümünde ise yalnızca harita görselini koymak yerine her kümenin teması, toplam bağlantı gücü ve alan için anlamı yorumlanmalıdır.
 
-Akademik üretiminizin görünürlüğünü artırmak için doğru yoldasınız.
+## 7. VOSviewer ile Bibliyometrik Analiz Danışmanlığı ve Destek
 
-## Bibliyometrik Analiz Danışmanlığının Kapsamı
+Arama sorgusundaki küçük bir yazım hatası, eksik bırakılmış bir `thesaurus` temizliği veya gerekçesiz seçilmiş eşik değerleri, dergi hakemlerinin en hızlı reddettiği teknik sorunlar arasındadır. Kutup Akademi'de tamamı doktora derecesine sahip araştırma yöntemleri ve veri analizi uzmanlarımızla bibliyometrik analiz sürecinizde veri dışa aktarımından temizlemeye, yüksek çözünürlüklü VOSviewer haritalarından R `bibliometrix` destekli performans tablolarına ve şeffaf yöntem-bulgular raporlamasına kadar tüm süreci hızlı, güvenilir ve pürüzsüz biçimde yürütüyoruz.
 
-- Arama stratejisi ile veri dışa aktarma ayarlarının gözden geçirilmesi
-- Yazar, kurum ve anahtar kelime adlarının temizlenmesi için eş anlamlılar dosyası kullanımı
-- Ağ türü, sayım yöntemi ve eşik değerlerinin gerekçelendirilmesi
-- Harita, yoğunluk ve zaman katmanı görsellerinin nasıl okunacağının açıklanması
-- Araştırmacının kendi yöntem ve bulgular metnine şeffaf raporlama açısından geri bildirim
+Araştırma konunuz, hedef veri tabanınız ve teslim tarihiniz hazırsa 24 saat içinde size özel teklif almak için hemen [ücretsiz fiyat teklifi alın](/fiyat-talebi). Veri setinizin uygunluğu, veri tabanı seçimi veya çalışma takvimi hakkında hızlı ön bilgi almak isterseniz [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize doğrudan ulaşabilirsiniz.
 
-## Sık Sorulan Sorular (SSS)
+## Kaynakça
 
-**Bibliyometrik analiz nitel mi, nicel mi?**
-
-Bibliyometrik analiz, temelde **nicel bir araştırma yöntemidir**. Yayın sayıları, atıf frekansları, anahtar kelime sıklığı gibi sayısal veriler üzerinden analiz yapılır. Ancak sonuçlar nitel analizlerle desteklenebilir.
-
-## Bibliyometrik analiz hangi programlarla yapılır?
-
-En yaygın kullanılan programlar arasında [**VOSviewer**](https://www.vosviewer.com/), **CiteSpace**, **BibExcel**, **R (bibliometrix paketi)** ve **Gephi** bulunur. VOSviewer, kullanıcı dostu arayüzü ve görsel haritalama özellikleriyle özellikle tercih edilir.
-
-## Bibliyometrik analiz örnekleri nelerdir?
-
-Örnek olarak:
-
-- “Yapay zekâ alanındaki son 10 yılın yayın eğilimleri”,
-- “COVID-19 ile ilgili bilimsel iş birliği ağları”,
-- “Bir yazarın akademik etkisi ve atıf analizi”  
-  gibi çalışmalar bibliyometrik analize örnektir.
-
-## Uygulamalı VOSviewer Rehberliği
-
-Kendi bibliyometrik analiz sürecinizi yürütürken VOSviewer kurulumu, veri temizleme, haritalama ve çıktı okuma konularında uygulamalı danışmanlık alabilirsiniz. [Fiyat talebi formu](https://www.kutupakademi.com/fiyat-talebi/) üzerinden ihtiyacınızı ve öğrenme hedefinizi paylaşabilirsiniz.
+- Aria, M., & Cuccurullo, C. (2017). bibliometrix: An R-tool for comprehensive science mapping analysis. *Journal of Informetrics*, 11(4), 959–975. https://doi.org/10.1016/j.joi.2017.08.007
+- Donthu, N., Kumar, S., Mukherjee, D., Pandey, N., & Lim, W. M. (2021). How to conduct a bibliometric analysis: An overview and guidelines. *Journal of Business Research*, 133, 285–296. https://doi.org/10.1016/j.jbusres.2021.04.070
+- van Eck, N. J., & Waltman, L. (2010). Software survey: VOSviewer, a computer program for bibliometric mapping. *Scientometrics*, 84(2), 523–538. https://doi.org/10.1007/s11192-009-0146-3
+- Zupic, I., & Čater, T. (2015). Bibliometric methods in management and organization. *Organizational Research Methods*, 18(3), 429–472. https://doi.org/10.1177/1094428114562629
