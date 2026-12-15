@@ -118,7 +118,7 @@ Alanında uzman akademisyenlerden ve dil uzmanlarından görüş alınarak dilse
 
 ### 5. Geçerlik ve Güvenirlik Analizleri
 
-Doğrulayıcı Faktör Analizi (DFA) ile yapı geçerliği, Cronbach Alpha ile iç tutarlılık gibi [geçerlik ve güvenirlik analizleri](/blog/gecerlik-ve-guvenirlik-analizi) yapılır.
+[Doğrulayıcı Faktör Analizi (DFA)](/blog/dogrulayici-faktor-analizi) ile yapı geçerliği, Cronbach Alpha ile iç tutarlılık gibi [geçerlik ve güvenirlik analizleri](/blog/gecerlik-ve-guvenirlik-analizi) yapılır.
 
 _Profesyonel Destekle Avantaj Sağlayın_
 

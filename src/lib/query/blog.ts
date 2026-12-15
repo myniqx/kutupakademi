@@ -3,6 +3,7 @@ import { blogs } from '@/db/schema'
 import { eq, desc, ne, and, sql } from 'drizzle-orm'
 import type { BlogCardData } from '@/components/blog/blog-card'
 import { getGuidanceBlogRevision } from '@/constants/guidance-blog-revisions'
+import { measurementGuideRevisions } from '@/constants/measurement-guide-revisions'
 import { getBlogContentRevision } from '@/constants/blog-content-revisions'
 import { applyBlogSummaryOverrides, getBlogDescriptionOverride, getBlogDisplayTitleOverride } from '@/constants/blog-seo-overrides'
 
@@ -34,9 +35,12 @@ export async function getBlogCards({
     .from(blogs)
     .$dynamic()
 
+  const isUuid = (val: string) =>
+    /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(val)
+
   // Add filters
   const filters = [eq(blogs.published, true)]
-  if (exceptId) {
+  if (exceptId && isUuid(exceptId)) {
     filters.push(ne(blogs.id, exceptId))
   }
 
@@ -56,7 +60,7 @@ export async function getBlogCards({
 
   const rows = await query
 
-  return rows.map((row) => {
+  const mappedDbCards: BlogCardData[] = rows.map((row) => {
     const titleOverride = getBlogDisplayTitleOverride(row.slug, locale)
     const descriptionOverride = getBlogDescriptionOverride(row.slug, locale)
     const revision = getGuidanceBlogRevision(row.slug)
@@ -85,4 +89,28 @@ export async function getBlogCards({
       summary: applyBlogSummaryOverrides(row.slug, locale, localized.summary),
     }
   })
+
+  // Append code-defined measurement guides not yet present in DB (e.g. Dalga 4 DFA)
+  const existingSlugs = new Set(rows.map((r) => r.slug))
+  const codeOnlyCards: BlogCardData[] = measurementGuideRevisions
+    .filter((rev) => !existingSlugs.has(rev.slug) && rev.slug !== exceptId)
+    .map((rev) => {
+      const localized = isTurkish ? rev.tr : rev.en
+      const localizedCover = isTurkish ? rev.coverImage : rev.coverImageEn || rev.coverImage
+      return {
+        id: rev.slug,
+        slug: rev.slug,
+        title: getBlogDisplayTitleOverride(rev.slug, locale) || localized.title,
+        description: getBlogDescriptionOverride(rev.slug, locale) || localized.description,
+        summary: applyBlogSummaryOverrides(rev.slug, locale, localized.summary),
+        coverImage: localizedCover ? `/blogs/${rev.slug}/${localizedCover}` : null,
+        createdAt: new Date(rev.lastModified),
+      }
+    })
+
+  const combined = [...codeOnlyCards, ...mappedDbCards]
+  if (orderBy === 'latest') {
+    combined.sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime())
+  }
+  return max > 0 ? combined.slice(0, max) : combined
 }

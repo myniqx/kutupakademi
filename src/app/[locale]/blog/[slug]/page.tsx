@@ -15,6 +15,8 @@ import {
   getBlogSeoTitleOverride,
 } from '@/constants/blog-seo-overrides'
 import { getGuidanceBlogRevision } from '@/constants/guidance-blog-revisions'
+import { measurementGuideRevisions } from '@/constants/measurement-guide-revisions'
+import type { Blog } from '@/db/schema'
 import { getBlogContentRevision, getBlogContentRevisionContent } from '@/constants/blog-content-revisions'
 import { stripLeadingH1 } from '@/lib/markdown/strip-leading-h1'
 import { JsonLd } from '@/components/seo/json-ld'
@@ -26,14 +28,46 @@ type BlogPostPageProps = {
   params: Promise<{ locale: "tr" | "en"; slug: string }>
 }
 
+function buildFallbackBlogFromRevision(slug: string): Blog | null {
+  const revision = getGuidanceBlogRevision(slug)
+  if (!revision) return null
+  const isMeasurementGuide = measurementGuideRevisions.some((item) => item.slug === slug)
+  if (!isMeasurementGuide) return null
+  const modifiedDate = new Date(revision.lastModified)
+  return {
+    id: slug,
+    slug: revision.slug,
+    author: 'Kutup Akademi',
+    keywords: revision.keywords,
+    title_tr: revision.tr.title,
+    title_en: revision.en.title,
+    description_tr: revision.tr.description,
+    description_en: revision.en.description,
+    summary_tr: revision.tr.summary,
+    summary_en: revision.en.summary,
+    content_tr: revision.tr.content,
+    content_en: revision.en.content,
+    coverImage: revision.coverImage ? `/blogs/${slug}/${revision.coverImage}` : null,
+    published: true,
+    createdAt: modifiedDate,
+    updatedAt: modifiedDate,
+  }
+}
+
 export async function generateStaticParams() {
   const allBlogs = await db.select().from(blogs).where(eq(blogs.published, true))
+  const allSlugs = Array.from(
+    new Set([
+      ...allBlogs.map((blog) => blog.slug),
+      ...measurementGuideRevisions.map((item) => item.slug),
+    ]),
+  )
   const locales = ['tr', 'en'] as const
 
-  return allBlogs.flatMap((blog) =>
+  return allSlugs.flatMap((slug) =>
     locales.map((locale) => ({
       locale,
-      slug: getBlogUrlSlug(blog.slug, locale),
+      slug: getBlogUrlSlug(slug, locale),
     }))
   )
 }
@@ -45,12 +79,13 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   if (!slug) {
     return {}
   }
-  const [blog] = await db
+  const [dbBlog] = await db
     .select()
     .from(blogs)
     .where(and(eq(blogs.slug, slug), eq(blogs.published, true)))
     .limit(1)
 
+  const blog = dbBlog ?? buildFallbackBlogFromRevision(slug)
   if (!blog) {
     return {}
   }
@@ -109,12 +144,13 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   if (!slug) {
     notFound()
   }
-  const [blog] = await db
+  const [dbBlog] = await db
     .select()
     .from(blogs)
     .where(and(eq(blogs.slug, slug), eq(blogs.published, true)))
     .limit(1)
 
+  const blog = dbBlog ?? buildFallbackBlogFromRevision(slug)
   if (!blog) {
     notFound()
   }
