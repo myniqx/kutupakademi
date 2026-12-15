@@ -31,6 +31,10 @@ const SMOOTHNESS_VALUES = {
   fast: '100ms',
 } as const;
 
+/**
+ * Updates CSS custom properties directly via rAF instead of React setState on
+ * every mousemove, preventing layout thrashing and improving INP responsiveness.
+ */
 export function useCardGlow({
   mode = 'border',
   colorIntensity = 'medium',
@@ -39,7 +43,6 @@ export function useCardGlow({
 }: UseCardGlowOptions = {}) {
   const containerRef = useRef<HTMLElement>(null);
   const [isHovered, setIsHovered] = useState(false);
-  const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
 
   useEffect(() => {
     if (!enabled) return;
@@ -47,30 +50,60 @@ export function useCardGlow({
     const container = containerRef.current;
     if (!container) return;
 
-    const handleMouseMove = (e: MouseEvent) => {
-      const rect = container.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-      setMousePosition({ x, y });
+    let rect: DOMRect | null = null;
+    let rafId: number | null = null;
+    let latestX = 0;
+    let latestY = 0;
+
+    const flushPosition = () => {
+      rafId = null;
+      container.style.setProperty('--mouse-x', `${latestX}px`);
+      container.style.setProperty('--mouse-y', `${latestY}px`);
     };
 
-    const handleMouseEnter = () => setIsHovered(true);
-    const handleMouseLeave = () => setIsHovered(false);
+    const handleMouseEnter = () => {
+      rect = container.getBoundingClientRect();
+      container.style.setProperty('--glow-opacity', INTENSITY_VALUES[colorIntensity]);
+      setIsHovered(true);
+    };
 
-    container.addEventListener('mousemove', handleMouseMove);
-    container.addEventListener('mouseenter', handleMouseEnter);
-    container.addEventListener('mouseleave', handleMouseLeave);
+    const handleMouseMove = (e: MouseEvent) => {
+      const activeRect = rect ?? container.getBoundingClientRect();
+      rect = activeRect;
+      latestX = e.clientX - activeRect.left;
+      latestY = e.clientY - activeRect.top;
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(flushPosition);
+      }
+    };
+
+    const handleMouseLeave = () => {
+      rect = null;
+      if (rafId !== null) {
+        window.cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+      container.style.setProperty('--glow-opacity', '0');
+      setIsHovered(false);
+    };
+
+    container.addEventListener('mouseenter', handleMouseEnter, { passive: true });
+    container.addEventListener('mousemove', handleMouseMove, { passive: true });
+    container.addEventListener('mouseleave', handleMouseLeave, { passive: true });
 
     return () => {
-      container.removeEventListener('mousemove', handleMouseMove);
+      if (rafId !== null) {
+        window.cancelAnimationFrame(rafId);
+      }
       container.removeEventListener('mouseenter', handleMouseEnter);
+      container.removeEventListener('mousemove', handleMouseMove);
       container.removeEventListener('mouseleave', handleMouseLeave);
     };
-  }, [enabled]);
+  }, [enabled, colorIntensity]);
 
   const glowStyles: GlowStyles = {
-    '--mouse-x': `${mousePosition.x}px`,
-    '--mouse-y': `${mousePosition.y}px`,
+    '--mouse-x': '0px',
+    '--mouse-y': '0px',
     '--glow-opacity': isHovered ? INTENSITY_VALUES[colorIntensity] : '0',
   };
 

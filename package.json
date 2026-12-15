@@ -11,6 +11,7 @@
 		"scrape": "tsx scripts/scrape-content.ts",
 		"import:blogs": "tsx scripts/import-blogs-to-db.ts",
 		"revise:guidance-blogs": "tsx scripts/revise-guidance-blogs.ts",
+		"seo:audit": "tsx scripts/seo-audit.ts",
 		"db:generate": "drizzle-kit generate",
 		"db:migrate": "drizzle-kit migrate",
 		"db:push": "drizzle-kit push",

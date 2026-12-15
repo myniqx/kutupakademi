@@ -1,0 +1,43 @@
+# Kutup Akademi
+
+> Kutup Akademi is an academic research methods, biostatistics, psychometrics, and data analysis consulting platform based in Turkey, staffed by doctoral researchers. We provide methodological consulting, statistical analysis guidance (SPSS, AMOS, SmartPLS, R, JASP, Jamovi, MAXQDA, VOSviewer, G*Power), and open bilingual (Turkish & English) APA 7 methodological guides.
+
+## Core Principles
+- All methodological claims cite primary peer-reviewed literature (APA 7, Crossref-verified DOIs).
+- We provide transparent consulting, assumption checks, and reporting guidance — never academic dishonesty or outcome guarantees.
+- Canonical site: https://www.kutupakademi.com
+- Sitemap: https://www.kutupakademi.com/sitemap.xml
+
+## Turkish Core Service Hubs
+- [Yapısal Eşitlik Modellemesi (YEM / SEM) Analizi](https://www.kutupakademi.com/yapisal-esitlik-modellemesi-analizi): Ölçüm modeli (DFA), yapısal model, uyum indeksleri ve AMOS/SmartPLS/lavaan süreçleri.
+- [SPSS ile Ölçek Geliştirme ve Uyarlama Hizmeti](https://www.kutupakademi.com/spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti): Kapsam, yapı ve ölçüt geçerliği, AFA/DFA ve güvenirlik.
+- [SPSS Veri Analizi Danışmanlığı](https://www.kutupakademi.com/spss-veri-analizi-yaptirma-2): Tez ve makale verileri için varsayım kontrolü, test seçimi ve APA 7 raporlama.
+- [Nitel Veri Analizi Danışmanlığı](https://www.kutupakademi.com/nitel-veri-analizi-yaptirma): Tematik analiz, içerik analizi, kodlama stratejisi ve COREQ/SRQR raporlama.
+- [MAXQDA ile Tematik Analiz Hizmeti](https://www.kutupakademi.com/maxqda-ile-tematik-analiz-hizmeti): Kod sistemi, tema haritaları ve nitel veri analizi iş akışı.
+- [VOSviewer Bibliyometrik Analiz Danışmanlığı](https://www.kutupakademi.com/vosviewer-ile-bibliyometrik-analiz-yaptirma): Web of Science ve Scopus verileriyle atıf, ortak atıf ve anahtar kelime haritalama.
+- [G*Power ile Örneklem Büyüklüğü Hesaplama](https://www.kutupakademi.com/g-power-ile-orneklem-buyuklugu-hesaplama-analizi): Güç analizi, etki büyüklüğü ve örneklem planlaması.
+- [Meta-Analiz Yöntem Danışmanlığı](https://www.kutupakademi.com/meta-analiz-yaptirma): Etki büyüklüğü birleştirme, heterojenlik, yayın yanlılığı ve PRISMA raporlama.
+
+## Turkish Methodological Guides (Blog)
+- [Doğrulayıcı Faktör Analizi (DFA) Rehberi](https://www.kutupakademi.com/blog/dogrulayici-faktor-analizi): SPSS AMOS adımları, uyum indeksleri (CFI, TLI, RMSEA, SRMR), modifikasyon indeksleri, CR/AVE/MSV/ASV/HTMT ve APA 7 raporlama.
+- [SPSS PROCESS Makro Rehberi](https://www.kutupakademi.com/blog/spss-process-makro-odev): Kurulum, Model 1/4/6/7/14 seçimi, bootstrap çıktı yorumlama ve PROCESS vs. YEM karşılaştırması.
+- [Geçerlik ve Güvenirlik Analizi](https://www.kutupakademi.com/blog/gecerlik-ve-guvenirlik-analizi): Cronbach alfa, McDonald omega, KR-20, ICC, Lawshe, Davis, AFA ve DFA.
+- [Cronbach Alfa Rehberi](https://www.kutupakademi.com/blog/cronbach-alfa): SPSS adımları, madde-toplam korelasyonu ve raporlama.
+- [Açımlayıcı Faktör Analizi (AFA) Rehberi](https://www.kutupakademi.com/blog/acimlayici-faktor-analizi): KMO, Bartlett, döndürme yöntemleri ve SPSS adımları.
+- [Aracılık Etkisi Analizi](https://www.kutupakademi.com/blog/aracilik-etkisi-analizi-yaptirma): Dolaylı etki, Zhao et al. sınıflandırması ve bootstrap testi.
+- [Düzenleyici Değişken Analizi](https://www.kutupakademi.com/blog/duzenleyici-degisken-analizi): Etkileşim terimi, merkezleme, basit eğimler ve Johnson-Neyman.
+
+## English Guides & Service Hubs
+- [Structural Equation Modeling (SEM) Analysis](https://www.kutupakademi.com/en/yapisal-esitlik-modellemesi-analizi)
+- [Confirmatory Factor Analysis (CFA) in AMOS](https://www.kutupakademi.com/en/blog/confirmatory-factor-analysis)
+- [SPSS PROCESS Macro Guide](https://www.kutupakademi.com/en/blog/spss-process-makro-odev)
+- [Validity and Reliability Analysis in SPSS](https://www.kutupakademi.com/en/blog/validity-and-reliability-analysis)
+- [Cronbach's Alpha Guide](https://www.kutupakademi.com/en/blog/cronbachs-alpha)
+- [Exploratory Factor Analysis (EFA) in SPSS](https://www.kutupakademi.com/en/blog/exploratory-factor-analysis)
+- [VOSviewer Bibliometric Analysis](https://www.kutupakademi.com/en/vosviewer-ile-bibliyometrik-analiz-yaptirma)
+- [MAXQDA Thematic Analysis](https://www.kutupakademi.com/en/maxqda-ile-tematik-analiz-hizmeti)
+- [Qualitative Data Analysis Consulting](https://www.kutupakademi.com/en/nitel-veri-analizi-yaptirma)
+
+## Contact & Quote
+- Price Quote Form (TR): https://www.kutupakademi.com/fiyat-talebi
+- Price Quote Form (EN): https://www.kutupakademi.com/en/fiyat-talebi
