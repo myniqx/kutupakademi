@@ -178,11 +178,11 @@ export function SnakeParticles({ config, showDebug = false }: SnakeParticlesProp
                   filter: `blur(${snakeConfig.blurEnd}px)`,
                 }}
                 initial={{
-                  [isHorizontal ? 'left' : 'top']: leftToRight || topToBottom ? -beamWidth : beamWidth,
+                  [isHorizontal ? 'x' : 'y']: leftToRight || topToBottom ? -beamWidth : beamWidth,
                   opacity: 0,
                 }}
                 animate={{
-                  [isHorizontal ? 'left' : 'top']: [
+                  [isHorizontal ? 'x' : 'y']: [
                     leftToRight || topToBottom ? -beamWidth : beamWidth,
                     0,
                     0,

@@ -1,11 +1,17 @@
 'use client';
 
+import { useEffect, useState } from 'react';
+import dynamic from 'next/dynamic';
 import { Link } from '@/i18n/routing';
 import { cn } from '@/lib/utils';
 import { GlowButton } from '@/components/ui/glow-button';
 import { ArrowRight, ChatCircle, WhatsappLogo } from '@phosphor-icons/react';
-import { SnakeParticlesEffect } from '@/components/effects/snake-particles';
 import { useTranslations } from 'next-intl';
+
+const SnakeParticlesEffect = dynamic(
+  () => import('@/components/effects/snake-particles').then((m) => m.SnakeParticlesEffect),
+  { ssr: false }
+);
 
 interface HeroSectionProps {
   title: string;
@@ -31,11 +37,22 @@ export function HeroSection({
   className,
 }: HeroSectionProps) {
   const t = useTranslations('home.hero');
+  const [showParticles, setShowParticles] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const isDesktop = window.matchMedia('(min-width: 768px)').matches;
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!isDesktop || prefersReduced) return;
+
+    const timer = window.setTimeout(() => setShowParticles(true), 1200);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   return (
     <section className={cn('relative min-h-screen flex items-center py-20 md:py-32 overflow-hidden z-10', className)}>
-      {/* Snake particles effect */}
-      <SnakeParticlesEffect />
+      {/* Deferred decorative particles effect (desktop only, post-LCP) */}
+      {showParticles && <SnakeParticlesEffect />}
 
       <div className="container mx-auto px-4 w-full pt-16 relative z-50">
         <div className="max-w-4xl lg:max-w-none lg:w-1/2 space-y-8">

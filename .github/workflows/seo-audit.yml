@@ -1,0 +1,83 @@
+name: SEO & GEO Audit (Non-Blocking)
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  seo-audit:
+    name: Kutup Akademi 100-Point SEO Audit
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Detect changed content slugs
+        id: changed
+        shell: bash
+        run: |
+          CHANGED_FILES=$(git diff --name-only origin/${{ github.base_ref }}...HEAD)
+          SLUGS=""
+          for f in $CHANGED_FILES; do
+            if [[ "$f" =~ ^src/components/templates/data/([^/]+)/ ]]; then
+              SLUGS="${SLUGS},${BASH_REMATCH[1]}"
+            elif [[ "$f" =~ ^public/blogs/([^/]+)/ ]]; then
+              SLUGS="${SLUGS},${BASH_REMATCH[1]}"
+            fi
+          done
+          SLUGS=$(echo "$SLUGS" | tr ',' '\n' | sed '/^$/d' | sort -u | paste -sd ',' -)
+          echo "slugs=${SLUGS}" >> "$GITHUB_OUTPUT"
+
+      - name: Run SEO audit
+        id: audit
+        shell: bash
+        run: |
+          if [ -n "${{ steps.changed.outputs.slugs }}" ]; then
+            npx -y tsx scripts/seo-audit.ts --slug="${{ steps.changed.outputs.slugs }}" --markdown > seo-audit-report.md
+          else
+            npx -y tsx scripts/seo-audit.ts --markdown > seo-audit-report.md
+          fi
+          cat seo-audit-report.md
+
+      - name: Post or update PR comment
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const marker = '<!-- kutupakademi-seo-audit -->';
+            const report = fs.readFileSync('seo-audit-report.md', 'utf8');
+            const body = `${marker}\n${report}\n\n_Not: Bu kontrol PR birleştirmeyi kilitlemez; 90 puan altındaki sayfalar 🟡/🔴 rozetiyle uyarı verir._`;
+
+            const { data: comments } = await github.rest.issues.listComments({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+            });
+            const existing = comments.find((c) => c.body && c.body.includes(marker));
+            if (existing) {
+              await github.rest.issues.updateComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                comment_id: existing.id,
+                body,
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: context.issue.number,
+                body,
+              });
+            }

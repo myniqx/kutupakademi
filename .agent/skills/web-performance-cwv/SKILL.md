@@ -30,11 +30,14 @@ This skill defines strict performance engineering rules to keep `www.kutupakadem
   - Import icons selectively (no wildcard `import * as Icons` that defeats tree-shaking). Reuse `src/components/icons/phosphor-icon-map.ts` for Phosphor icons.
   - Keep heavy animation libraries (`framer-motion`, `gsap`) confined strictly to the specific client components that need them, and never load particle effects (`snake-particles`) or heavy interactive widgets on blog/service reading pages.
   - Avoid adding new npm packages when native Web/Node/CSS capabilities suffice.
-- **Third-Party Scripts:** Never add unapproved tracking scripts or render-blocking `<script>` tags. Any future analytics/GTM work must use non-blocking loading and avoid main-thread bloat.
+- **Third-Party Scripts:** Never add render-blocking `<script>` tags in `<head>`. Defer GTM, GA4, and analytics/chat widgets until first user interaction (`pointerdown`/`keydown`/`scroll`/`touchstart`/`mousemove`) or idle timeout (`DeferredAnalytics` pattern) so main-thread TBT and INP stay minimal.
 
-## Verification Checklist
+## Mandatory 90+ Verification Loop
 
-1. Inspect new `.webp` file sizes under `public/blogs/<slug>/` before committing (flag any single image > 250 KB for compression review).
-2. Confirm no new `'use client'` boundaries were added unnecessarily to page/template files.
-3. Verify `next/image` dimensions and `sizes` attributes prevent CLS on both mobile (375px) and desktop (1440px).
-4. After major layout/asset changes, check mobile & desktop Lighthouse / PageSpeed Insights metrics (LCP, INP, CLS, total transfer size).
+1. **Local Asset & Audit Check (`npm run seo:audit`):**
+   - Inspect all `.webp` files under `public/blogs/<slug>/` before committing (enforce the **≤ 220 KB** budget per image and confirm `mdx-image.tsx` infographic registration).
+   - Confirm no unnecessary `'use client'` boundaries, layout-thrashing animations (`left`/`top` or per-mousemove `getBoundingClientRect` + React `setState`), or eager third-party scripts were introduced.
+   - Run `npm run seo:audit -- --slug=<slug>` and confirm **≥ 90/100** locally.
+2. **Post-Deploy Live PageSpeed & Rank Math 90+ Loop (via Playwright MCP):**
+   - After deploy (or when updating live URLs), test the canonical URL on **both** `https://pagespeed.web.dev/` (Mobile and Desktop) and `https://rankmath.com/tools/seo-analyzer/` using **Playwright MCP**.
+   - If Mobile or Desktop Performance/SEO score is **below 90** (or TBT/INP exceeds 200ms), diagnose the long tasks, unused JS, image weight, or metadata warnings, fix them in code, and re-run until **90+** is reached.

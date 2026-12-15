@@ -52,9 +52,16 @@ This skill governs editorial structure, search-intent alignment, academic rigor,
     1. Free quote form: `[ücretsiz fiyat teklifi alın](/fiyat-talebi)` (EN: `[free price quote form](/en/fiyat-talebi)`)
     2. Direct WhatsApp link (Rule 2.5 — rendered automatically by `WhatsAppContentLink` to open WhatsApp Web on desktop and app on mobile): `[WhatsApp hattımızdan](https://wa.me/905078334417)` (EN: `[WhatsApp](https://wa.me/905078334417)`)
 
-## Workflow & Validation
+## Workflow & Mandatory 90+ Quality Loop
 
-1. Present the **complete Turkish draft** (with citations and link summary) to the user for approval before editing production code.
-2. After approval, produce the matching **English version** with equivalent depth, localized `/en/...` links, and English SEO alt texts.
-3. Update `lastModified` in `metadata.json` or `src/constants/blog-content-revisions.ts` / `guidance-blog-revisions.ts` (never modify database rows directly when a code revision file is used).
-4. Validate before PR: zero duplicate internal links, zero TR links inside EN text, zero empty `alt` attributes, zero raw `<br>` or `$...$` LaTeX, and zero forbidden guarantee phrases.
+Every new guide or page revision MUST follow this 3-stage loop before completion:
+
+1. **SERP & PAA Pre-Check:** Before writing or revising, inspect the focus keyword's Google SERP intent and **"People Also Ask" ("Kullanıcılar Bunları Da Sordu")** questions, and map those exact questions into the article's `H2`/`H3` subheadings and structured `###` FAQ block.
+2. **Local Audit Engine 90+ Loop (`audit-engine.ts`):**
+   - Present the complete Turkish draft (with verified Crossref DOIs and link summary) for user approval, then produce the matching English version with localized `/en/...` links and English SEO alt texts.
+   - Run `npm run seo:audit -- --slug=<slug> --details` (backed by `src/lib/seo/audit-engine.ts`) and verify the Dashboard live score panel.
+   - Iterate until **both TR and EN score ≥ 90/100** with focus keyword density strictly in **0.8%–1.5%** (never `> 2.0%` keyword bombarding), balanced 3-part distribution, ≤ 320 words between headings, ≤ 130 words per paragraph, zero empty `alt` attributes, zero raw `<br>` / `$...$` LaTeX, and zero forbidden guarantee phrases.
+   - Update `lastModified` in `metadata.json` or `src/constants/blog-content-revisions.ts` / `guidance-blog-revisions.ts`.
+3. **Live Rank Math & PageSpeed 90+ Loop (Post-Deploy):**
+   - Once the page is live (or when updating existing live URLs), inspect the canonical URL using **Playwright MCP** on both `https://rankmath.com/tools/seo-analyzer/` and `https://pagespeed.web.dev/` (Mobile and Desktop).
+   - If either score is **below 90**, fix the surfaced issues (title/meta length, image size budget, INP/TBT interaction load) and re-test until the URL reaches **90+**.

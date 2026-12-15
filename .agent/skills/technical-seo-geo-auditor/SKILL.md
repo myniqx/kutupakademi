@@ -52,16 +52,18 @@ Never violate these project rules under any circumstance:
 - Cite verifiable primary academic literature with working Crossref-verified DOIs (`https://doi.org/...`).
 - Keep `localeDetection: false` (`src/i18n/routing.ts`) so Turkish ads/crawlers are never unexpectedly redirected to `/en`.
 
-## Audit Workflow
+## Audit Workflow & Mandatory 90+ Loop
 
-1. **Collect Live Signals** (using connected `google-search-console` MCP and/or `playwright` MCP for Ubersuggest):
+1. **SERP & PAA Pre-Check + Live Signals** (using connected `google-search-console` MCP and `playwright` MCP):
+   - Before drafting or revising a page, verify the target keyword's SERP intent and "People Also Ask" (PAA) questions to align `H2`/`H3` headings and `FAQPage` / `H3` FAQ structure.
    - Check Search Console indexing status, canonical selection (`userCanonical` vs `googleCanonical`), 7/28-day clicks/impressions, and AI performance (`get_ai_performance`).
-   - Check Ubersuggest On-Page SEO Score, duplicate titles/descriptions, short/long titles (target 30–60 chars for `<title>`, 120–160 chars for meta description), and tracked keyword movement.
-2. **Audit Source Files**:
-   - Verify `metadata.json` (`title`, `seoTitle`, `description`, `lastModified`), `src/constants/blog-seo-overrides.ts`, `src/constants/redirect-map.ts`, and `src/app/sitemap.ts`.
-   - Confirm no raw `http://` or non-www `kutupakademi.com` URLs remain in `src/`.
-3. **Post-Deploy Live Verification**:
-   - Probe every modified TR and EN URL and confirm HTTP `200`, exact `<link rel="canonical">`, `hreflang`, and zero broken internal links or images.
+   - Check Ubersuggest On-Page SEO Score, duplicate titles/descriptions, title/meta pixel budgets (`≤ 580px` / `≤ 920px`), and tracked keyword movement.
+2. **Local 100-Point Audit Engine 90+ Loop:**
+   - Verify `metadata.json`, `src/constants/blog-seo-overrides.ts`, `src/constants/redirect-map.ts`, and `src/app/sitemap.ts`, ensuring zero raw `http://` or non-www `kutupakademi.com` URLs remain in `src/`.
+   - Run `npm run seo:audit -- --slug=<slug> --details` (powered by `src/lib/seo/audit-engine.ts`) and resolve findings until every target TR/EN page achieves **≥ 90/100** (focus keyword density `0.8%–1.5%`, E-E-A-T/DOI/SERP/schema checks green).
+3. **Post-Deploy Live Rank Math & PageSpeed 90+ Loop:**
+   - Probe every modified TR and EN URL to confirm HTTP `200`, exact `<link rel="canonical">`, bidirectional `hreflang`, and zero broken internal links or images.
+   - Scan the live canonical URL via **Playwright MCP** on **both** `https://rankmath.com/tools/seo-analyzer/` and `https://pagespeed.web.dev/` (Mobile + Desktop). If any score drops **below 90**, remediate the reported title, meta, image weight, or INP/TBT warnings and re-verify at **90+**.
    - If Google still holds a stale non-www canonical while `non-www` returns `308` to `www`, do **not** alter working canonical code; refresh page quality signals (`lastModified`, alt text) and advise manual URL Inspection in Search Console.
 
 ## Merged Reference Guides

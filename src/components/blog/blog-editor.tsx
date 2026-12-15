@@ -4,6 +4,7 @@ import { useState, useEffect, useRef, useCallback } from 'react'
 import { useRouter } from 'next/navigation'
 import { LocalizedInput } from './localized-input'
 import { SeoFieldBadge } from './seo-field-badge'
+import { SeoScorePanel } from './seo-score-panel'
 import { Button } from '@/components/ui/button'
 import { Card } from '@/components/ui/card'
 import { generateSlug } from '@/lib/utils/slug'
@@ -372,8 +373,8 @@ English Translation:`
   }, [hasUnsavedChanges])
 
   return (
-    <div className="min-h-screen p-8">
-      <div className="max-w-5xl mx-auto">
+    <div className="min-h-screen p-4 md:p-8">
+      <div className="max-w-7xl mx-auto">
         <div className="flex items-center justify-between mb-8">
           <div>
             <Button
@@ -419,7 +420,9 @@ English Translation:`
           </div>
         </div>
 
-        <Card className="p-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div className="lg:col-span-8">
+            <Card className="p-8">
           <div className="space-y-6">
             <div>
               <label className="text-sm font-medium mb-2 block">
@@ -749,7 +752,23 @@ English Translation:`
               />
             </div>
           </div>
-        </Card>
+            </Card>
+          </div>
+          <div className="lg:col-span-4">
+            <SeoScorePanel
+              slug={formData.slug}
+              author={formData.author}
+              keywords={formData.keywords}
+              coverImage={formData.coverImage}
+              titleTr={formData.title_tr}
+              titleEn={formData.title_en}
+              descriptionTr={formData.description_tr}
+              descriptionEn={formData.description_en}
+              contentTr={formData.content_tr}
+              contentEn={formData.content_en}
+            />
+          </div>
+        </div>
       </div>
     </div>
   )

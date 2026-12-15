@@ -1,0 +1,228 @@
+/**
+ * Kutup Akademi 100-point unified SEO, SERP, E-E-A-T, GEO/AEO, Visual & CRO rules.
+ * Calibrated against Rank Math (analyzer.js, class-get-seo-scores, class-fix-hint-map),
+ * Yoast distribution/readability rules, and Kutup Akademi permanent editorial standards.
+ */
+
+export type AuditLocale = 'tr' | 'en';
+export type AuditPageType = 'service' | 'blog';
+export type CheckStatus = 'pass' | 'warn' | 'fail';
+
+export interface AuditRuleCategory {
+  id:
+    | 'meta-serp'
+    | 'technical-schema'
+    | 'eeat-geo'
+    | 'keyword-yoast'
+    | 'internal-links'
+    | 'visual-webp'
+    | 'cro-ethics';
+  label: { tr: string; en: string };
+  maxScore: number;
+}
+
+export const AUDIT_CATEGORIES: readonly AuditRuleCategory[] = [
+  {
+    id: 'meta-serp',
+    label: { tr: 'Meta, Başlık & SERP Snippet', en: 'Meta, Title & SERP Snippet' },
+    maxScore: 15,
+  },
+  {
+    id: 'technical-schema',
+    label: { tr: 'Teknik SEO, Dil & Rich Snippets', en: 'Technical SEO, Locale & Schema' },
+    maxScore: 15,
+  },
+  {
+    id: 'eeat-geo',
+    label: { tr: 'E-E-A-T, İçerik & GEO/AEO', en: 'E-E-A-T, Content & GEO/AEO' },
+    maxScore: 25,
+  },
+  {
+    id: 'keyword-yoast',
+    label: { tr: 'Odak Kelime, Rank Math & Yoast', en: 'Focus Keyword, Rank Math & Yoast' },
+    maxScore: 15,
+  },
+  {
+    id: 'internal-links',
+    label: { tr: 'İç Bağlantı & Konu Kümesi', en: 'Internal Links & Topical Cluster' },
+    maxScore: 10,
+  },
+  {
+    id: 'visual-webp',
+    label: { tr: 'Görsel & WebP Standartları', en: 'Visual & WebP Standards' },
+    maxScore: 10,
+  },
+  {
+    id: 'cro-ethics',
+    label: { tr: 'CRO & Akademik Etik', en: 'CRO & Academic Ethics' },
+    maxScore: 10,
+  },
+] as const;
+
+export const SCORE_THRESHOLDS = {
+  green: 90,
+  yellow: 75,
+} as const;
+
+export const LENGTH_LIMITS = {
+  titleMinChars: 30,
+  titleMaxChars: 60,
+  titleMaxPx: 580,
+  descMinChars: 120,
+  descMaxChars: 160,
+  descMaxPx: 920,
+  minWordsService: 700,
+  minWordsBlog: 900,
+  maxWordsBetweenHeadings: 320,
+  geoIntroMinWords: 35,
+  geoIntroMaxWords: 75,
+  maxParagraphWords: 130,
+  keywordDensityMin: 0.8,
+  keywordDensityMax: 1.5,
+  keywordDensityPenaltyAbove: 2.0,
+  maxImageKb: 220,
+  minClosingWords: 60,
+} as const;
+
+export const WHATSAPP_URL = 'https://wa.me/905078334417';
+
+export const FORBIDDEN_GUARANTEE_PATTERNS: ReadonlyArray<{ pattern: RegExp; label: string }> = [
+  { pattern: /hoca\s+onay\s+garantisi/i, label: 'hoca onay garantisi' },
+  { pattern: /sıfır\s+hata/i, label: 'sıfır hata' },
+  { pattern: /yayın\s+garantisi|publication\s+guarantee/i, label: 'yayın garantisi' },
+  { pattern: /%\s*100\s+kabul|100%\s+acceptance|100%\s+guarantee/i, label: '%100 kabul/garanti' },
+  { pattern: /türkiye['’]?de\s+lider|en\s+iyi\s+firma/i, label: "Türkiye'de lider / en iyi firma" },
+  { pattern: /kesin\s+onay|guaranteed\s+approval/i, label: 'kesin onay garantisi' },
+];
+
+export const TERMINOLOGY_ERROR_PATTERNS: ReadonlyArray<{ pattern: RegExp; label: string }> = [
+  { pattern: /gizli\s+yapı/i, label: '"gizli yapı" yerine "gizil yapı" kullanılmalı' },
+  { pattern: /\bprocces\b/i, label: '"procces" yazım hatası ("PROCESS" olmalı)' },
+  { pattern: /≥\s*0[.,]90\s+olmalı|≤\s*0[.,]08\s+olmalı/i, label: 'Uyum indekslerinde kesin "olmalı" yerine yol gösterici dil kullanılmalı' },
+];
+
+export const TR_POWER_WORDS: readonly string[] = [
+  'rehber',
+  'adım adım',
+  'kapsamlı',
+  'ücretsiz',
+  'uzman',
+  'doğru',
+  'pratik',
+  'hızlı',
+  'güvenilir',
+  'güncel',
+  'eksiksiz',
+  'örnek',
+  'nedir',
+  'nasıl',
+  'karşılaştırma',
+  'profesyonel',
+] as const;
+
+/** Default focus + secondary (LSI) keywords for existing Kutup Akademi slugs. */
+export const DEFAULT_PAGE_KEYWORDS: Record<
+  string,
+  { tr: { focus: string; secondary: string[] }; en: { focus: string; secondary: string[] } }
+> = {
+  'yapisal-esitlik-modellemesi-analizi': {
+    tr: {
+      focus: 'yapısal eşitlik modellemesi',
+      secondary: ['SEM', 'gizil değişken', 'ölçüm modeli', 'yapısal model', 'uyum indeksleri', 'AMOS', 'DFA'],
+    },
+    en: {
+      focus: 'structural equation modeling',
+      secondary: ['SEM', 'latent variables', 'measurement model', 'structural model', 'fit indices', 'AMOS', 'CFA'],
+    },
+  },
+  'spss-process-makro-odev': {
+    tr: {
+      focus: 'PROCESS makro',
+      secondary: ['aracılık', 'düzenleyici', 'Model 4', 'Model 1', 'bootstrap', 'YEM', 'SPSS'],
+    },
+    en: {
+      focus: 'PROCESS macro',
+      secondary: ['mediation', 'moderation', 'Model 4', 'Model 1', 'bootstrap', 'SEM', 'SPSS'],
+    },
+  },
+  'aracilik-etkisi-analizi-yaptirma': {
+    tr: {
+      focus: 'aracılık etkisi analizi',
+      secondary: ['aracı değişken', 'dolaylı etki', 'bootstrap', 'PROCESS', 'YEM', 'AMOS'],
+    },
+    en: {
+      focus: 'mediation analysis',
+      secondary: ['mediator', 'indirect effect', 'bootstrap', 'PROCESS', 'SEM', 'AMOS'],
+    },
+  },
+  'duzenleyici-degisken-analizi': {
+    tr: {
+      focus: 'düzenleyici değişken analizi',
+      secondary: ['moderasyon', 'etkileşim', 'Johnson-Neyman', 'basit eğimler', 'PROCESS', 'merkezleme'],
+    },
+    en: {
+      focus: 'moderator variable analysis',
+      secondary: ['moderation', 'interaction', 'Johnson-Neyman', 'simple slopes', 'PROCESS', 'centering'],
+    },
+  },
+  'vosviewer-ile-bibliyometrik-analiz-yaptirma': {
+    tr: {
+      focus: 'bibliyometrik analiz',
+      secondary: ['VOSviewer', 'atıf analizi', 'ortak atıf', 'anahtar kelime', 'ortak yazarlık'],
+    },
+    en: {
+      focus: 'bibliometric analysis',
+      secondary: ['VOSviewer', 'citation analysis', 'co-citation', 'co-occurrence', 'co-authorship'],
+    },
+  },
+  'maxqda-ile-tematik-analiz-hizmeti': {
+    tr: {
+      focus: 'tematik analiz',
+      secondary: ['MAXQDA', 'nitel veri', 'kodlama', 'Braun ve Clarke', 'Attride-Stirling'],
+    },
+    en: {
+      focus: 'thematic analysis',
+      secondary: ['MAXQDA', 'qualitative data', 'coding', 'Braun and Clarke', 'Attride-Stirling'],
+    },
+  },
+  'nitel-veri-analizi-yaptirma': {
+    tr: {
+      focus: 'nitel veri analizi',
+      secondary: ['tematik analiz', 'içerik analizi', 'kodlama', 'MAXQDA', 'COREQ', 'SRQR'],
+    },
+    en: {
+      focus: 'qualitative data analysis',
+      secondary: ['thematic analysis', 'content analysis', 'coding', 'MAXQDA', 'COREQ', 'SRQR'],
+    },
+  },
+  'gecerlik-ve-guvenirlik-analizi': {
+    tr: {
+      focus: 'geçerlik ve güvenirlik analizi',
+      secondary: ['Cronbach alfa', 'McDonald omega', 'kapsam geçerliği', 'yapı geçerliği', 'SPSS'],
+    },
+    en: {
+      focus: 'validity and reliability analysis',
+      secondary: ["Cronbach's alpha", "McDonald's omega", 'content validity', 'construct validity', 'SPSS'],
+    },
+  },
+  'cronbach-alfa': {
+    tr: {
+      focus: 'Cronbach alfa',
+      secondary: ['güvenirlik', 'iç tutarlılık', 'SPSS', 'madde-toplam', 'McDonald omega'],
+    },
+    en: {
+      focus: "Cronbach's alpha",
+      secondary: ['reliability', 'internal consistency', 'SPSS', 'item-total', "McDonald's omega"],
+    },
+  },
+  'acimlayici-faktor-analizi': {
+    tr: {
+      focus: 'açımlayıcı faktör analizi',
+      secondary: ['AFA', 'KMO', 'Bartlett', 'faktör yükü', 'döndürme', 'SPSS'],
+    },
+    en: {
+      focus: 'exploratory factor analysis',
+      secondary: ['EFA', 'KMO', 'Bartlett', 'factor loading', 'rotation', 'SPSS'],
+    },
+  },
+};

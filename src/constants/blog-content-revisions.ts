@@ -966,6 +966,10 @@ export function getBlogContentRevision(slug: string): BlogContentRevision | null
   return revisions.find((item) => item.slug === slug) ?? null
 }
 
+export function getAllBlogContentRevisions(): readonly BlogContentRevision[] {
+  return revisions
+}
+
 export function getBlogContentRevisionContent(slug: string, locale: string): string | undefined {
   const revision = getBlogContentRevision(slug)
   if (!revision) return undefined
