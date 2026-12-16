@@ -1,17 +1,20 @@
 {
 	"date": "2025-10-03T07:28:10+00:00",
-	"lastModified": "2026-12-14T23:00:00+03:00",
-
+	"lastModified": "2026-12-15T23:25:00+03:00",
 	"slug": "maxqda-ile-tematik-analiz-hizmeti",
-	"cover": "featured-image.webp",
+	"cover": "maxqda-tematik-analiz-kapak.webp",
 	"tr": {
 		"title": "MAXQDA ile Tematik Analiz Danışmanlığı",
-		"description": "Kendi nitel verinizi MAXQDA ile kodlamak, tema geliştirmek ve analiz sürecini şeffaf biçimde belgelemek için uygulamalı danışmanlık alın.",
+		"seoTitle": "MAXQDA ile Tematik Analiz: Uygulama Rehberi ve Destek",
+		"description": "MAXQDA ile tematik analiz nasıl yapılır? Braun ve Clarke 6 aşama, Attride-Stirling ağı, kodlama, MAXMaps görselleştirme ve uzman danışmanlık.",
+		"coverAlt": "MAXQDA ile tematik analiz kodlama sistemi, tema haritaları ve nitel veri analizi danışmanlığı kapak görseli",
 		"url": "https://www.kutupakademi.com/maxqda-ile-tematik-analiz-hizmeti/"
 	},
 	"en": {
 		"title": "Thematic Analysis Consulting with MAXQDA",
-		"description": "Applied consulting for coding your own qualitative data, developing themes, and documenting the analysis process transparently in MAXQDA.",
+		"seoTitle": "MAXQDA Thematic Analysis: Step-by-Step Guide & Support",
+		"description": "Learn how to run thematic analysis in MAXQDA using Braun & Clarke's 6 phases, Attride-Stirling networks, coding tools, MAXMaps visuals, and expert support.",
+		"coverAlt": "MAXQDA thematic analysis coding system, theme maps, and qualitative data analysis consulting cover image",
 		"url": "https://www.kutupakademi.com/en/maxqda-ile-tematik-analiz-hizmeti/"
 	}
 }

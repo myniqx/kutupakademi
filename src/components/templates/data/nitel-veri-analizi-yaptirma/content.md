@@ -1,118 +1,110 @@
 # Nitel Veri Analizi Danışmanlığı
 
-Nitel veri analizi; görüşme, odak grup, gözlem, açık uçlu yanıt ve belge gibi materyallerdeki anlam örüntülerini sistematik biçimde incelemeyi amaçlar. Danışmanlık, araştırmacının kendi verisini seçtiği yöntemle tutarlı ve şeffaf biçimde analiz edebilmesi için uygulamalı rehberlik sağlar.
+**Nitel veri analizi**; bireysel görüşme, odak grup, saha gözlemi, açık uçlu anket yanıtı ve belge gibi metinsel ya da görsel-işitsel materyallerdeki anlam örüntülerini sistematik biçimde çözümleyen araştırma sürecidir. Uygulamalı yöntem danışmanlığı, araştırmacının kendi verisini kuramsal çerçevesiyle tutarlı, izlenebilir ve hakem sürecinde savunulabilir biçimde analiz etmesine rehberlik eder.
 
-## Nitel Analiz Ne Zaman Kullanılır?
+**Nitel yaklaşım ne zaman tercih edilir?**
 
-Nitel yaklaşım; katılımcı deneyimlerini, süreçleri, algıları ve bağlamsal farklılıkları derinlemesine anlamak istendiğinde tercih edilir. Yöntem seçimi yalnızca yazılım veya veri miktarına göre değil, araştırma sorusu ve benimsenen kuramsal yaklaşıma göre yapılmalıdır.
+- Katılımcı deneyimlerini, karar mekanizmalarını, algıları ve bağlamsal farklılıkları derinlemesine anlamak istediğinizde
+- Araştırma sorunuz *"nasıl?"* ve *"neden?"* sorularına odaklanıyor, sayısal ölçeklerin yakalayamadığı anlam katmanlarını incelemeyi gerektiriyorsa
+- Görüşme dökümleri, politika belgeleri veya saha notlarından temalar, kategoriler ya da kuramsal modeller üretmek istediğinizde
+- Karma yöntem (*mixed methods*) çalışmanızın nitel bulgularını nicel sonuçlarla bütünleştirmeniz gerektiğinde
 
-## Yaygın Analiz Yaklaşımları
+## 1. Nitel Veri Analizi Yaklaşımları ve Seçim Matrisi
 
-- **Tematik analiz:** Veri içindeki anlam örüntülerini kodlar ve temalar altında yapılandırır.
-- **İçerik analizi:** Belirli kavram, kategori veya özelliklerin sistematik incelenmesini sağlar.
-- **Söylem analizi:** Dilin toplumsal bağlamda nasıl anlam ve gerçeklik ürettiğini inceler.
-- **Fenomenolojik analiz:** Katılımcıların belirli bir deneyime yüklediği anlamlara odaklanır.
-- **Anlatı analizi:** Deneyimlerin hikâye yapısı ve zaman içindeki kuruluşunu değerlendirir.
+Yöntem seçimi yalnızca kullanılan yazılıma veya döküm sayısına göre değil, doğrudan araştırma sorusuna ve benimsenen kuramsal yaklaşıma göre gerekçelendirilmelidir ([Hsieh & Shannon, 2005](https://doi.org/10.1177/1049732305276687); [Elo & Kyngäs, 2008](https://doi.org/10.1111/j.1365-2648.2007.04569.x)):
 
-## Hangi Veri Türleriyle Çalışılabilir?
+| Araştırma Sorunuz | Uygun Analiz Yaklaşımı | Temel Odak ve Tipik Çıktı |
+| :--- | :--- | :--- |
+| Katılımcılar bir olguyu veya süreci nasıl deneyimliyor? | **Tematik analiz** / **Fenomenolojik analiz** | Ortak anlam örüntüleri, ana temalar ve alt temalar |
+| Belgelerde veya metinlerde hangi kavramlar hangi bağlamda geçiyor? | **Nitel içerik analizi** (tümevarımsal / tümdengelimsel) | Kategori matrisleri, kod sıklıkları ve kavramsal sınıflama |
+| Dil toplumsal bağlamda nasıl anlam ve güç ilişkisi kuruyor? | **Söylem analizi** | Söylemsel stratejiler, ideolojik ve dilsel örüntüler |
+| Deneyim zaman içinde nasıl bir yaşam öyküsüne dönüşüyor? | **Anlatı analizi** | Kronolojik olay örgüsü ve anlatı yapıları |
+| Bir süreç hakkında doğrudan veriden yeni bir kuram geliştirmek istiyorum | **Gömülü kuram** (*Grounded Theory*) | Çekirdek kategori ve kavramsal süreç modeli |
 
-- Bireysel görüşme ve odak grup dökümleri
-- Açık uçlu anket yanıtları
-- Gözlem ve saha notları
-- Politika belgeleri, raporlar ve ders kitapları gibi yazılı belgeler
-- Haber metinleri, sosyal medya içerikleri ve diğer medya metinleri
+### Hangi Veri Türleriyle Çalışılabilir?
 
-Kamuya açık içeriklerle çalışırken de etik ilkeler ve platform kuralları göz önünde bulundurulmalıdır.
+- Yarı yapılandırılmış bireysel görüşme ve odak grup dökümleri
+- Açık uçlu anket yanıtları ve reflektif günlükler
+- Saha gözlem notları ve vaka dosyaları
+- Politika belgeleri, kurumsal raporlar, müfredat ve ders kitapları
+- Medya metinleri, haber arşivleri ve kamuya açık dijital içerikler *(etik kurul ve platform kuralları gözetilerek)*
 
-## Yaklaşım Seçimi İçin Kısa Rehber
+## 2. Şeffaf Kodlama Süreci ve Temel İlkeler
 
-| Araştırma sorunuz | Uygun olabilecek yaklaşım | Tipik çıktı |
-|---|---|---|
-| Katılımcılar bu konuyu nasıl deneyimliyor ve anlamlandırıyor? | Tematik analiz, fenomenolojik analiz | Temalar ve alt temalar |
-| Belgelerde hangi kavramlar, ne sıklıkla ve nasıl yer alıyor? | İçerik analizi | Kategoriler ve sıklıklar |
-| Dil, belirli bir anlamı ya da güç ilişkisini nasıl kuruyor? | Söylem analizi | Söylemsel örüntüler |
-| Deneyim zaman içinde nasıl bir hikâyeye dönüşüyor? | Anlatı analizi | Anlatı yapıları |
-| Bir süreç hakkında veriden kuram geliştirmek istiyorum. | Gömülü kuram | Kavramsal model |
+Nitel araştırma sürecinde bulguların bilimsel ikna gücü, ham veriden temaya uzanan her kararın belgelenmesine bağlıdır:
 
-Bu tablo bir başlangıç noktasıdır. Nihai seçim, araştırma sorunuzun ve benimsediğiniz kuramsal çerçevenin gerektirdiğine göre gerekçelendirilmelidir.
+1. **Araştırma sorusu ve desen uyumu:** Analiz yaklaşımı (refleksif tematik analiz, içerik analizi, olgubilim vb.) veri toplama öncesinde veya başlangıcında netleştirilir.
+2. **Etik ve anonimleştirme:** Kişisel veriler, kurum ve yer adları dökümlerden çıkarılır; katılımcı onamı ve gizlilik korunur.
+3. **Kod kitabı (*Codebook*) oluşturma:** Her kodun açık tanımı, dahil etme-dışlama sınırları ve tipik alıntı örneği sistematik biçimde yazılır.
+4. **İzlenebilirlik (Denetim izi):** Kod birleştirme, tema adlandırma ve revizyon kararları analitik notlarla (*memos*) tarih sırasına göre kaydedilir.
+5. **Aykırı örneklerin değerlendirilmesi:** Genel örüntüye uymayan katılımcı görüşleri dışlanmaz; bulguların sınırlarını derinleştirmek için tartışılır.
+6. **Anlam odaklı tema kurgusu:** Temalar yalnızca kelime tekrar sayısına göre değil, araştırma sorusuna sağladığı açıklayıcı katkıya göre yapılandırılır.
 
-## Kodlama Sürecinde Temel İlkeler
+## 3. Nitel Araştırmada Güvenilirlik (*Trustworthiness*) ve Raporlama Standartları
 
-1. Araştırma sorusu ve analiz yaklaşımı açıkça tanımlanır.
-2. Veri güvenliği, anonimleştirme ve katılımcı izinleri kontrol edilir.
-3. Kod tanımları ve örnekleri bir kod kitabında belgelenir.
-4. Kodların veriye nasıl bağlandığı izlenebilir tutulur.
-5. Aykırı örnekler ve araştırmacı öznelliği açıkça değerlendirilir.
-6. Temalar yalnızca alıntı sıklığına göre değil, araştırma sorusuna katkısına göre gerekçelendirilir.
+Nicel araştırmalardaki geçerlik-güvenirlik kavramlarının karşılığı olarak nitel çalışmalarda **Lincoln ve Guba'nın (1985)** dört güvenilirlik ölçütü temel alınır:
 
-## Nitel Araştırmada Güvenilirlik
+| Güvenilirlik Ölçütü | Temel Soru | Uygulamadaki Başlıca Kanıt Yolları |
+| :--- | :--- | :--- |
+| **İnandırıcılık** (*Credibility*) | Bulgular katılımcıların gerçek deneyimini ne kadar doğru yansıtıyor? | Uzun süreli etkileşim, veri/yöntem çeşitlemesi, katılımcı teyidi (*member checking*) |
+| **Aktarılabilirlik** (*Transferability*) | Bulgular benzer bağlamlar için ne ölçüde anlamlı? | Örneklem, ortam ve katılımcı özelliklerinin ayrıntılı betimlenmesi (*thick description*) |
+| **Tutarlılık** (*Dependability*) | Araştırma süreci izlenebilir ve tutarlı mı? | Kod kitabı, yöntem karar günlüğü ve denetim izi (*audit trail*) |
+| **Teyit Edilebilirlik** (*Confirmability*) | Yorumlar araştırmacı önyargısından çok veriye mi dayanıyor? | Doğrudan katılımcı alıntıları, araştırmacı refleksivite notları |
 
-Nitel araştırmada kalite çoğunlukla Lincoln ve Guba'nın (1985) ölçütleriyle tartışılır:
+Kodlayıcılar arası uyum (ör. Cohen'in kappa katsayısı) yapılandırılmış içerik analizi tasarımlarında anlamlı bir kanıt sunar. Buna karşılık refleksif tematik analizde araştırmacının öznelliği analizin doğal bir parçası sayıldığı için uyum katsayısı zorunlu tutulmaz ([Braun & Clarke, 2021](https://doi.org/10.1080/14780887.2020.1769238)).
 
-- **İnandırıcılık:** Bulguların katılımcıların deneyimini ne ölçüde yansıttığı. Uzun süreli etkileşim ve katılımcı teyidi gibi yollarla desteklenir.
-- **Aktarılabilirlik:** Bulguların benzer bağlamlar için ne ölçüde anlam taşıdığı. Bağlamın ayrıntılı betimlenmesiyle desteklenir.
-- **Tutarlılık:** Analiz sürecinin izlenebilir olması. Kod kitabı ve karar notlarıyla desteklenir.
-- **Teyit edilebilirlik:** Yorumların veriye dayandığının gösterilebilmesi. Denetim izi ve araştırmacı günlüğüyle desteklenir.
+### Uluslararası Raporlama Kontrol Listeleri: COREQ ve SRQR
 
-Kodlayıcılar arası uyum (ör. Cohen'in kappa katsayısı) bazı içerik analizi tasarımlarında kullanılır. Refleksif tematik analizde ise araştırmacının öznelliği analizin bir parçası kabul edildiği için uyum katsayısı zorunlu bir kalite ölçütü sayılmaz (Braun ve Clarke, 2021). Hangi yolun izleneceği, yöntemin dayandığı yaklaşıma uygun biçimde gerekçelendirilmelidir.
+Hakemli dergilerde nitel bulguların şeffaf raporlanması için [EQUATOR Network](https://www.equator-network.org/) tarafından derlenen iki uluslararası kontrol listesi yaygın olarak istenir:
 
-## Raporlama İçin Kontrol Listeleri
+- **COREQ (32 madde):** Özellikle görüşme ve odak grup çalışmalarında araştırmacı ekibi, çalışma tasarımı ve bulgu raporlamasını standardize eder ([Tong, Sainsbury, & Craig, 2007](https://doi.org/10.1093/intqhc/mzm042)).
+- **SRQR (21 madde):** Tüm nitel araştırma desenleri için kuramsal çerçeve, veri işleme ve güvenilirlik maddelerini özetler ([O'Brien vd., 2014](https://doi.org/10.1097/ACM.0000000000000388)).
 
-Nitel çalışmaların raporlanmasında sık kullanılan iki kontrol listesi şunlardır:
+## 4. Nitel Veri Analizi Yazılımları ve Danışmanlık Kapsamı
 
-- **COREQ:** Görüşme ve odak grup çalışmaları için 32 maddelik kontrol listesi (Tong vd., 2007).
-- **SRQR:** Nitel araştırma raporları için 21 maddelik standart (O'Brien vd., 2014).
+**MAXQDA**, **NVivo** ve **ATLAS.ti** gibi yazılımlar büyük döküm setlerini saklama, kodlama, analitik not tutma, çapraz sorgulama ve görsel haritalama adımlarını hızlandırır. Yazılım araştırmacının yerine karar vermez; yöntemsel tutarlılığı görünür kılan profesyonel bir çalışma ortamı sağlar. MAXQDA üzerinde kod sistemi, *MAXMaps* ve tematik analiz adımları için [MAXQDA ile Tematik Analiz Danışmanlığı](/maxqda-ile-tematik-analiz-hizmeti) sayfamızı inceleyebilirsiniz.
 
-Gönderim yapacağınız derginin veya kurumunuzun hangi listeyi istediğini önceden kontrol etmeniz önerilir.
+**Uygulamalı danışmanlık kapsamımız:**
 
-## Yazılım Kullanımı
+- Araştırma sorusuna uygun nitel desenin ve kodlama stratejisinin belirlenmesi
+- Veri temizleme, anonimleştirme ve MAXQDA/NVivo proje yapısının kurulması
+- Kod kitabı tasarımı, örnek dökümler üzerinde birlikte kodlama ve tema yapısına eleştirel geri bildirim
+- COREQ / SRQR kontrol listelerine ve APA 7 standartlarına uyumlu bulgular-yöntem raporlama rehberliği (geniş tez kurgusu için [akademik danışmanlık](/akademik-danismanlik) sayfamıza da bakabilirsiniz)
 
-MAXQDA, NVivo ve benzeri yazılımlar veriyi saklama, kodlama, not alma, sorgulama ve görselleştirme süreçlerini kolaylaştırır. Yazılım araştırmacının yerine yorum yapmaz; analitik kararların gerekçesi araştırmacı tarafından oluşturulur ve raporlanır.
+## 5. Sık Sorulan Sorular (SSS)
 
-MAXQDA'da proje kurma, kodlama ve görselleştirme adımlarına odaklanan rehberlik için [MAXQDA ile Tematik Analiz Danışmanlığı](/maxqda-ile-tematik-analiz-hizmeti) sayfasını inceleyebilirsiniz.
+### Nitel veri analizi için kaç katılımcı yeterlidir?
 
-## Danışmanlık Kapsamı
+Her çalışma için geçerli tek bir sabit sayı yoktur; genellikle tematik doygunluk ölçütü izlenir. [Malterud, Siersma ve Guassora (2016)](https://doi.org/10.1177/1049732315617444), **"bilgi gücü"** (*information power*) modeliyle örneklem büyüklüğünün çalışmanın amacı, örneklem özgüllüğü, kuram kullanımı, görüşme derinliği ve analiz stratejisine göre gerekçelendirilmesini önerir.
 
-- Araştırma sorusuna uygun analiz yaklaşımlarını karşılaştırma
-- Veri düzenleme, anonimleştirme ve proje yapısı hakkında rehberlik
-- Kod kitabı oluşturma ve örnek veri üzerinde birlikte uygulama
-- Kodlama tutarlılığı ve denetim izi için kontrol yöntemleri
-- Araştırmacının oluşturduğu tema yapısına eleştirel geri bildirim
-- Bulguların kanıtlarla ilişkilendirilmesi ve sınırlılıkların açıklanması
-- Araştırmacının kendi raporuna yöntemsel şeffaflık açısından geri bildirim
+### Görüşme dökümlerini (transkripsiyon) siz mi hazırlıyorsunuz?
 
-## Araştırmacının Sorumluluğu
+Görüşme dökümlerinin araştırmacı tarafından hazırlanıp anonimleştirilerek paylaşılmasını öneriyoruz. Danışmanlık sürecinde transkripsiyon biçimlendirme, konuşmacı etiketleme ve anonimleştirme kuralları konusunda doğrudan rehberlik sağlıyoruz.
 
-Katılımcı onamı, veri işleme izinleri, hassas verilerin korunması, kodlama ve yorum kararları araştırmacının sorumluluğundadır. Danışmanlık, resmî tez danışmanının veya etik kurulun yerini almaz.
+### MAXQDA, NVivo ve ATLAS.ti arasından hangisini seçmeliyim?
 
-## Sık Sorulan Sorular (SSS)
+Her üç yazılım da güçlü kodlama ve sorgulama özellikleri sunar. Türkçe arayüz desteği, görsel haritalama (*MAXMaps*) ve karma yöntem tabloları nedeniyle Türkiye'deki tezlerde MAXQDA çok sık tercih edilir; seçimde kurum lisansınız ve çalışma ekibinizin alışkanlığı belirleyicidir.
 
-### Kaç katılımcı yeterlidir?
+### Karma yöntem çalışmamın hem nitel hem nicel kısmı için destek alabilir miyim?
 
-Nitel araştırmada her çalışma için geçerli tek bir sayı yoktur. Doygunluk kavramı sık kullanılır. Malterud ve arkadaşları (2016) ise "bilgi gücü" yaklaşımıyla örneklemin; çalışmanın amacı, örneklemin özgüllüğü, kuram kullanımı, görüşmelerin niteliği ve analiz stratejisine göre değerlendirilmesini önerir.
+Evet. Nitel bölümde kodlama, tema geliştirme ve raporlama desteği yürütülürken, nicel bölüm için [SPSS danışmanlık hizmeti](/spss-danismanlik-hizmeti) sayfamızdaki nicel analiz adımlarıyla bütünleşik bir karma yöntem (*joint display* vb.) kurgulanabilir.
 
-### Görüşme dökümlerini siz mi hazırlıyorsunuz?
+### Katılımcı verilerinin gizliliği nasıl korunur?
 
-Görüşme dökümlerini araştırmacıdan talep ediyoruz. Danışmanlık sürecinde döküm kuralları ve anonimleştirme konusunda rehberlik sağlanır. Döküm hazırlama konusunda yardıma ihtiyacınız varsa ayrıntılar için [iletişim formu](/iletisim) üzerinden bize ulaşabilirsiniz.
+Veri seti paylaşılmadan önce katılımcı adları, kurum bilgileri ve doğrudan tanımlayıcı ifadeler çıkarılmalıdır. Etik kurul onayınızda üçüncü taraf paylaşımına ilişkin özel koşullar varsa, süreç anonimleştirilmiş örnek kesitler ve canlı rehberlik oturumlarıyla yürütülür.
 
-### Hangi yazılımı kullanmalıyım?
+## 6. Nitel Veri Analizi Desteği ve Sonuç
 
-MAXQDA, NVivo ve ATLAS.ti yaygın seçeneklerdir; küçük veri setleri elle de kodlanabilir. Seçim; veri miktarına, ekip çalışmasına ve kurumunuzun lisans olanaklarına göre yapılabilir.
+Nitel araştırmada en sık hakem eleştirisi; kodlama stratejisinin belirsiz bırakılması, temaların yalnızca ham alıntı listesine indirgenmesi veya güvenilirlik (COREQ/SRQR) kanıtlarının eksik raporlanmasından kaynaklanır. Kutup Akademi'de tamamı doktora derecesine sahip nitel araştırma yöntemleri uzmanlarımızla yöntem seçiminden kod kitabına, MAXQDA/NVivo görselleştirmelerinden savunulabilir APA 7 raporlamasına kadar tüm süreci hızlı, şeffaf ve pürüzsüz biçimde yürütüyoruz.
 
-### Karma yöntem çalışmamın nitel kısmı için destek alabilir miyim?
+Dökümleriniz, araştırma sorularınız ve teslim tarihiniz hazırsa 24 saat içinde size özel teklif almak için hemen [ücretsiz fiyat teklifi alın](/fiyat-talebi). Veri yapınızın uygunluğu, yazılım tercihi veya çalışma takvimi hakkında hızlı bilgi almak isterseniz [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize doğrudan ulaşabilirsiniz.
 
-Evet. Nitel kısım için bu sayfadaki kapsam geçerlidir. Nicel kısım için [SPSS Danışmanlık](/spss-danismanlik-hizmeti) sayfasını inceleyebilirsiniz. İki kısmın nasıl bütünleştirileceği de görüşmelerde ele alınabilir.
+## Kaynakça
 
-### Verilerimin gizliliği nasıl korunur?
-
-Veriyi paylaşmadan önce ad, kurum ve yer gibi tanımlayıcı bilgileri çıkarmanızı öneririz. Etik kurul izninizde verinin üçüncü kişilerle paylaşılmasına ilişkin bir kısıt varsa, buna uygun bir çalışma yolu birlikte belirlenir.
-
-Kendi nitel analiz sürecinizi öğrenerek yürütmek ve yöntemsel geri bildirim almak için bizimle iletişime geçebilirsiniz.
-
-## Kaynaklar
-
-- Braun, V., & Clarke, V. (2021). One size fits all? What counts as quality practice in (reflexive) thematic analysis? *Qualitative Research in Psychology, 18*(3), 328–352. https://doi.org/10.1080/14780887.2020.1769238
+- Braun, V., & Clarke, V. (2021). One size fits all? What counts as quality practice in (reflexive) thematic analysis? *Qualitative Research in Psychology*, 18(3), 328–352. https://doi.org/10.1080/14780887.2020.1769238
+- Elo, S., & Kyngäs, H. (2008). The qualitative content analysis process. *Journal of Advanced Nursing*, 62(1), 107–115. https://doi.org/10.1111/j.1365-2648.2007.04569.x
+- Hsieh, H.-F., & Shannon, S. E. (2005). Three approaches to qualitative content analysis. *Qualitative Health Research*, 15(9), 1277–1288. https://doi.org/10.1177/1049732305276687
 - Lincoln, Y. S., & Guba, E. G. (1985). *Naturalistic inquiry*. Sage.
-- Malterud, K., Siersma, V. D., & Guassora, A. D. (2016). Sample size in qualitative interview studies: Guided by information power. *Qualitative Health Research, 26*(13), 1753–1760. https://doi.org/10.1177/1049732315617444
-- O'Brien, B. C., Harris, I. B., Beckman, T. J., Reed, D. A., & Cook, D. A. (2014). Standards for reporting qualitative research: A synthesis of recommendations. *Academic Medicine, 89*(9), 1245–1251. https://doi.org/10.1097/ACM.0000000000000388
-- Tong, A., Sainsbury, P., & Craig, J. (2007). Consolidated criteria for reporting qualitative research (COREQ): A 32-item checklist for interviews and focus groups. *International Journal for Quality in Health Care, 19*(6), 349–357. https://doi.org/10.1093/intqhc/mzm042
+- Malterud, K., Siersma, V. D., & Guassora, A. D. (2016). Sample size in qualitative interview studies: Guided by information power. *Qualitative Health Research*, 26(13), 1753–1760. https://doi.org/10.1177/1049732315617444
+- O'Brien, B. C., Harris, I. B., Beckman, T. J., Reed, D. A., & Cook, D. A. (2014). Standards for reporting qualitative research: A synthesis of recommendations. *Academic Medicine*, 89(9), 1245–1251. https://doi.org/10.1097/ACM.0000000000000388
+- Tong, A., Sainsbury, P., & Craig, J. (2007). Consolidated criteria for reporting qualitative research (COREQ): A 32-item checklist for interviews and focus groups. *International Journal for Quality in Health Care*, 19(6), 349–357. https://doi.org/10.1093/intqhc/mzm042

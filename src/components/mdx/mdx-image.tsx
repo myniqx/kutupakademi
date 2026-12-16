@@ -63,6 +63,8 @@ export function MDXImage({ src, alt = '', slug }: MDXImageProps) {
     '/blogs/dogrulayici-faktor-analizi/dogrulayici-faktor-analizi-ornek-senaryo-model-fit-cikti.webp': 'min(65vh, 560px)',
     '/blogs/vosviewer-ile-bibliyometrik-analiz-yaptirma/image-3.webp': 'min(65vh, 560px)',
     '/blogs/vosviewer-ile-bibliyometrik-analiz-yaptirma/image-5.webp': 'min(65vh, 560px)',
+    '/blogs/maxqda-ile-tematik-analiz-hizmeti/image-1.webp': 'min(65vh, 560px)',
+    '/blogs/maxqda-ile-tematik-analiz-hizmeti/image-2.webp': 'min(65vh, 560px)',
   };
   const guideMaxHeight = guideInfographics[imageUrl];
 

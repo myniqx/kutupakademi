@@ -1,16 +1,20 @@
 {
 	"date": "2025-09-15T09:15:00+00:00",
-	"lastModified": "2026-12-03T00:00:00+03:00",
-
+	"lastModified": "2026-12-15T23:30:00+03:00",
 	"slug": "nitel-veri-analizi-yaptirma",
+	"cover": "nitel-veri-analizi-danismanligi-kapak.webp",
 	"tr": {
 		"title": "Nitel Veri Analizi Danışmanlığı",
-		"description": "Kendi nitel verinizi tematik analiz, içerik analizi ve şeffaf kodlama ilkeleriyle incelemek için uygulamalı yöntem danışmanlığı alın.",
+		"seoTitle": "Nitel Veri Analizi Rehberi: Yöntemler ve Danışmanlık",
+		"description": "Nitel veri analizi nasıl yapılır? Tematik ve içerik analizi, kodlama ilkeleri, MAXQDA, COREQ ve SRQR raporlama standartları ile uzman danışmanlık desteği.",
+		"coverAlt": "Nitel veri analizi döküm kodlama, tematik kümeleme ve kavramsal ağ sentezi danışmanlığı kapak görseli",
 		"url": "https://www.kutupakademi.com/nitel-veri-analizi-yaptirma/"
 	},
 	"en": {
 		"title": "Qualitative Data Analysis Consulting",
-		"description": "Applied method consulting for analyzing your own qualitative data with thematic analysis, content analysis, and transparent coding principles.",
+		"seoTitle": "Qualitative Data Analysis Guide: Methods and Consulting",
+		"description": "Learn how qualitative data analysis works across thematic and content analysis, transparent coding, MAXQDA, COREQ and SRQR reporting, plus expert help.",
+		"coverAlt": "Qualitative data analysis transcript coding, thematic clustering, and conceptual network synthesis cover image",
 		"url": "https://www.kutupakademi.com/en/qualitative-data-analysis-service/"
 	}
 }
