@@ -248,6 +248,16 @@ function buildValidRoutes(serviceSlugs: string[], blogSlugs: string[]): Set<stri
     valid.delete(source.replace(/\/+$/, '') || '/');
   }
 
+  // Static downloadable resources under public/resources/
+  const resourcesDir = path.join(PUBLIC_DIR, 'resources');
+  if (fs.existsSync(resourcesDir)) {
+    for (const file of fs.readdirSync(resourcesDir)) {
+      if (fs.statSync(path.join(resourcesDir, file)).isFile()) {
+        valid.add(`/resources/${file}`);
+      }
+    }
+  }
+
   return valid;
 }
 

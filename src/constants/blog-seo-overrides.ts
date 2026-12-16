@@ -64,7 +64,10 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
     en: { seoTitle: 'SPSS Analysis Pricing: Factors That Shape the Cost' },
   },
   'duzenleyici-degisken-analizi': {
-    tr: { seoTitle: 'Düzenleyici Değişken Analizi: SPSS ile Moderasyon Rehberi' },
+    tr: {
+      seoTitle: 'Düzenleyici Değişken Analizi: SPSS ile Moderasyon Rehberi',
+      description: 'Düzenleyici değişken analizi (moderasyon) nedir, SPSS PROCESS Model 1 ile nasıl yapılır? Basit eğimler, Johnson-Neyman ve APA 7 raporlama rehberi.',
+    },
     en: {
       seoTitle: 'Moderator Variable Analysis: A Guide to Moderation in SPSS',
       // Çeviri hatası: "düzenleyici değişken" = moderator variable (regulatory değil).
@@ -139,9 +142,13 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
   },
   // Veritabanındaki İngilizce başlık bu yazıya ait değil ("Order to Cash ...").
   'aracilik-etkisi-analizi-yaptirma': {
+    tr: {
+      seoTitle: 'Aracılık Etkisi Analizi: SPSS PROCESS ve AMOS Rehberi',
+      description: 'Aracılık etkisi analizi nedir, SPSS PROCESS Model 4 ve AMOS ile nasıl yapılır? Dolaylı etki, bootstrap güven aralığı, örnek çıktı okuma ve APA 7 raporlama.',
+    },
     en: {
       title: 'Mediation Analysis in SPSS and AMOS: A Practical Guide',
-      description: 'Get support for mediation effect analysis. Test the effect of a mediator variable with tools such as SPSS and AMOS.',
+      description: 'Learn mediation analysis in SPSS PROCESS Model 4 and AMOS: indirect effects, bootstrap confidence intervals, output interpretation, and APA 7 reporting.',
       // Çeviri hatası: "düzenleyici" = moderator / moderation.
       contentReplacements: [['mediation, regulator, and interaction models', 'mediation, moderation, and interaction models']],
       summaryReplacements: [['regulatory variable analysis', 'moderator variable analysis']],
