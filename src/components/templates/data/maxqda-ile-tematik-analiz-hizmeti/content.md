@@ -45,28 +45,89 @@ MAXQDA'nın görsel araçları, yalnızca metin alıntıları sıralamak yerine 
 
 Nitel araştırmalarda tematik çözümleme yürütürken en sık başvurulan iki metodolojik çerçeve **Braun ve Clarke'ın (2006) 6 aşamalı yaklaşımı** ile **Attride-Stirling'in (2001) tematik ağ yöntemidir**.
 
-### 2.1 Braun ve Clarke (2006) 6 Aşamalı Tematik Analiz Süreci
+## 2.1 Braun ve Clarke (2006) 6 Aşamalı Tematik Analiz Süreci (Somut Örneklerle)
 
-Psikoloji, eğitim, sağlık ve sosyal bilimlerde en çok atıf alan bu çerçeve, MAXQDA'da şu altı sistematik adımda uygulanır ([Braun & Clarke, 2006](https://doi.org/10.1191/1478088706qp063oa); [Braun & Clarke, 2021](https://doi.org/10.1080/14780887.2020.1769238)):
+Psikoloji, eğitim, sağlık ve sosyal bilimlerde en çok atıf alan bu tematik analiz çerçevesi, yinelemeli ve refleksif bir çözümleme mantığına dayanır ([Braun & Clarke, 2006](https://doi.org/10.1191/1478088706qp063oa); [Braun & Clarke, 2021](https://doi.org/10.1080/14780887.2020.1769238)). Aşağıda her bir aşama, *"uzaktan çalışan öğretmenlerin iş-yaşam dengesi deneyimleri"* üzerine yürütülen 15 kişilik örnek bir görüşme çalışması üzerinden MAXQDA karşılığıyla açıklanmıştır:
 
-1. **Veriye aşinalık kazanma:** Dökümleri bütüncül olarak okuyun; ilk izlenimleri *Document Memos* ve *Paraphrase* aracıyla kaydedin.
-2. **İlk kodların üretilmesi:** Anlamlı metin kesitlerini *Code System* altında etiketleyin; her kodun sınırını tanımlayan bir kod kitabı oluşturun.
-3. **Aday temaların belirlenmesi:** İlişkili kodları üst kümelerde toplayın; *MAXMaps* ve *Code Matrix Browser* ile ilk örüntüleri gözden geçirin.
-4. **Temaların gözden geçirilmesi:** Önce alıntı düzeyinde iç tutarlılığı, ardından tüm veri seti düzeyinde kapsayıcılığı kontrol edin; *Code Relations Browser* ile aşırı örtüşen temaları sadeleştirin.
-5. **Temaların tanımlanması ve adlandırılması:** Her temanın çekirdek anlamını, alt boyutlarını ve sınırlarını yazıp 2–3 güçlü katılımcı alıntısı seçin.
-6. **Raporun üretilmesi:** Bulguları yalnızca alıntı listesi olarak değil, araştırma soruları ve alanyazınla bütünleşen analitik bir anlatı ve görsel haritalarla sunun.
+### Adım 1: Veriye Aşinalık Kazanma (*Familiarizing Yourself with Your Data*)
+
+Bu aşamada hemen kodlamaya geçilmez; ses kayıtları deşifre edilir, tüm dökümler baştan sona en az iki kez dikkatlice okunur ve ilk analitik izlenimler not alınır. Amaç, verinin bütünündeki tonu, tekrar eden gerilimleri ve bağlamı kavramaktır.
+
+* **Somut Örnek:** 15 öğretmenin görüşme dökümü MAXQDA'nın **Document System** alanına aktarılır. Araştırmacı, dökümleri okurken katılımcıların çoğunun akşam saatlerinde gelen veli mesajlarından yakındığını fark eder ve bunu bir **Document Memo** içine *"mesai sonrası erişilebilirlik baskısı — birçok katılımcıda yineleniyor"* şeklinde kaydeder; yoğun paragrafları **Paraphrase** aracıyla özetler.
+
+### Adım 2: İlk Kodların Üretilmesi (*Generating Initial Codes*)
+
+Veri setindeki araştırma sorusuyla ilişkili en küçük anlamlı ifadeler sistematik biçimde kısa etiketlere (kodlara) dönüştürülür. Kodlar henüz tema değildir; veriyi yapılandıran ham tuğlalardır ve her kodun tanımı **Code Memo** içinde belgelenir.
+
+* **Somut Örnek:** Katılımcı K4'ün *"Saat 22.00'de WhatsApp'tan ödev soran veliye cevap vermeyince suçluluk hissediyorum"* ifadesi MAXQDA **Code System** altında `mesai_sonrasi_mesaj_baskisi` ve `duygusal_sucluluk` kodlarıyla işaretlenir. Benzer şekilde ev içi gürültüden söz eden bölümler `fiziksel_calisma_alani_eksikligi` olarak kodlanır.
+
+### Adım 3: Aday Temaların Belirlenmesi (*Searching for Themes*)
+
+Üretilen onlarca ilk kod bir arada incelenir; ortak bir anlam ekseni etrafında toplanabilen kodlar üst aday temalar ve alt temalar altında kümelenir. Bu aşamada henüz hiçbir kod silinmez; kararsız kalınan kodlar geçici bir *"diğer / incelenecek"* grubunda tutulur.
+
+* **Somut Örnek:** `mesai_sonrasi_mesaj_baskisi`, `hafta_sonu_ders_hazirligi` ve `ekran_yorgunlugu` kodları **MAXMaps** üzerinde birleştirilerek **"Sınırların Bulanıklaşması"** aday teması altında toplanır. `fiziksel_calisma_alani_eksikligi` ve `internet_kesintisi` ise **"Ev İçi Altyapı Engelleri"** aday teması olarak gruplanır.
+
+### Adım 4: Temaların Gözden Geçirilmesi (*Reviewing Themes*)
+
+Aday temalar iki düzeyde test edilir: (1) Her temanın altındaki tüm alıntılar gerçekten tutarlı bir örüntü oluşturuyor mu? (2) Temalar bütün olarak tüm veri setini doğru temsil ediyor mu? Aşırı örtüşen temalar birleştirilir, zayıf kanıtlı olanlar elenir veya alt tema yapılır.
+
+* **Somut Örnek:** Araştırmacı MAXQDA'daki **Code Relations Browser** ile inceleme yaptığında, *"Ekran Yorgunluğu"* aday temasının yalnızca 2 katılımcıda geçtiğini ve aslında *"Sınırların Bulanıklaşması"* ile neredeyse birebir örtüştüğünü görür. Bu nedenle iki ayrı tema yerine **"Sınırların Bulanıklaşması"** ana teması altında *"Dijital Tükenmişlik"* alt temasına dönüştürülür.
+
+### Adım 5: Temaların Tanımlanması ve Adlandırılması (*Defining and Naming Themes*)
+
+Her temanın "özü" birkaç net cümleyle tanımlanır; temanın neyi kapsadığı, neyi kapsamadığı ve araştırma sorusunun hangi boyutunu yanıtladığı yazılır. Kısa, çarpıcı ve katılımcı deneyimini yansıtan nihai başlıklar belirlenir.
+
+* **Somut Örnek:** *"Sınırların Bulanıklaşması"* başlığı daha analitik hâle getirilerek **"Sürekli Çevrim İçi Olma Baskısı: Ev ile Okulun İç İçe Geçmesi"** olarak adlandırılır; **Summary Grid** tablosundan bu temayı en güçlü yansıtan 3 farklı katılımcı alıntısı (`K2`, `K4`, `K11`) seçilir.
+
+### Adım 6: Raporun Üretilmesi (*Producing the Report*)
+
+Son aşamada tematik analiz bulguları yalnızca alıntı listesi olarak sunulmaz; temalar, doğrudan katılımcı ifadeleri, MAXQDA görselleri ve alanyazın tartışması tek bir analitik anlatı içinde örülür.
+
+* **Somut Örnek:** Bulgular bölümünde **"Sürekli Çevrim İçi Olma Baskısı"** teması önce kuramsal çerçeveyle tanıtılır, ardından *Code Matrix Browser* tablosuyla temanın devlet ve özel okul öğretmenlerindeki dağılımı gösterilir ve `K4`'ün doğrudan alıntısı üzerinden iş-yaşam dengesi alanyazınıyla ilişkilendirilir.
 
 ![MAXQDA ile tematik analiz için Braun ve Clarke 2006 altı adımlı süreç akış şeması](./image-1.webp)
 
-### 2.2 Attride-Stirling (2001) Tematik Ağ (Thematic Network) Yöntemi
+## 2.2 Attride-Stirling (2001) Tematik Ağ (Thematic Network) Yöntemi (Somut Örneklerle)
 
-[Attride-Stirling (2001)](https://doi.org/10.1177/146879410100100307), metinsel veriyi üç hiyerarşik katmanda şematik bir ağa dönüştürür:
+[Attride-Stirling (2001)](https://doi.org/10.1177/146879410100100307), metinsel veriyi üç hiyerarşik katmanda (**Temel Temalar → Örgütleyici Temalar → Ana Tema**) şematik bir ağa dönüştüren sistematik bir 6 adımlı tematik analiz yöntemi önerir. Aşağıda bu 6 adım, *"yüksek lisans öğrencilerinin tez yazım sürecinde yaşadığı zorluklar"* konulu örnek bir çalışma üzerinden somutlaştırılmıştır:
 
-- **Temel temalar (*Basic Themes*):** Ham kodlardan türetilen en alt düzeydeki somut anlam birimleridir (ör. *"zaman baskısı"*, *"geri bildirim eksikliği"*).
-- **Örgütleyici temalar (*Organizing Themes*):** Benzer temel temaları ortak bir orta düzey başlık altında toplayan kümelerdir (ör. *"kurumsal engeller"*).
-- **Ana temalar (*Global Themes*):** Örgütleyici temaları araştırma sorusunun merkezinde birleştiren üst kavramsal yapılardır (ör. *"akademik tükenmişliğin belirleyicileri"*).
+### Adım 1: Metni Kodlama (*Coding the Material*)
 
-MAXQDA'daki **MAXMaps** aracında merkeze ana tema, etrafına örgütleyici temalar ve dış halkaya temel temalar yerleştirilerek okunaklı ağ diyagramları üretilir.
+Önce araştırma sorularına veya kuramsal çerçeveye göre net bir **kodlama çerçevesi (*coding framework*)** oluşturulur; ardından tüm dökümler bu çerçeveye göre anlamlı metin parçalarına bölünerek MAXQDA'da kodlanır.
+
+* **Somut Örnek:** 18 yüksek lisans öğrencisinin dökümlerinde *"Danışmanımla ayda bir kez bile 15 dakika görüşemiyorum"* cümlesi `danisman_erisim_sorunu`, *"SPSS çıktılarını yorumlarken nereden başlayacağımı bilemedim"* cümlesi ise `analiz_bilgi_eksikligi` olarak kodlanır.
+
+### Adım 2: Temaları Belirleme (*Identifying Themes*)
+
+Kodlanmış tüm metin kesitleri yeniden okunur; her kod grubunun altındaki ortak ve belirgin ifadeler süzülerek birbirinden yeterince ayrışan ama veriyi özetleyecek kadar kapsayıcı **temel tema adayları** çıkarılır.
+
+* **Somut Örnek:** `danisman_erisim_sorunu` ve `gec_donus_alma` kodlarındaki 24 alıntı incelenerek *"Danışman geri bildiriminin gecikmesi süreci tıkıyor"* şeklinde somut bir tema ifadesine dönüştürülür.
+
+### Adım 3: Tematik Ağı Oluşturma (*Constructing the Networks*)
+
+Çıkarılan temalar üç hiyerarşik düzeye yerleştirilerek **MAXMaps** üzerinde görsel ağ çizilir:
+
+- **Temel Temalar (*Basic Themes*):** Ham kodlardan türetilen en alt düzeydeki somut anlam birimleridir (*Örnek:* *"Danışmana erişim güçlüğü"*, *"Yazım kılavuzu karmaşası"*, *"İstatistiksel analiz kaygısı"*).
+- **Örgütleyici Temalar (*Organizing Themes*):** Benzer temel temaları ortak bir orta düzey başlıkta toplayan kümelerdir (*Örnek:* İlk iki temel tema **"Kurumsal ve Danışmanlık Engelleri"**, üçüncüsü ise **"Yöntemsel Yeterlik İhtiyacı"** örgütleyici teması altında birleştirilir).
+- **Ana Tema (*Global Theme*):** Tüm örgütleyici temaları araştırma sorusunun merkezinde birleştiren üst kavramsal iddiadır (*Örnek:* **"Tez Sürecinde Akademik Tükenmişliği Tetikleyen Yapısal Dinamikler"**).
+
+### Adım 4: Tematik Ağı Betimleme ve Keşfetme (*Describing and Exploring Thematic Networks*)
+
+Çizilen ağ rehber olarak kullanılarak ham metne geri dönülür; her örgütleyici tema ve bağlı temel temalar, doğrudan katılımcı alıntılarıyla desteklenerek okura ayrıntılı biçimde betimlenir.
+
+* **Somut Örnek:** Araştırmacı, **"Kurumsal ve Danışmanlık Engelleri"** kümesini anlatırken yalnızca başlıkları saymaz; `K7` ve `K14`'ün danışman geri bildirim süresine dair alıntılarını MAXQDA **Retrieved Segments** ekranından çekip ağdaki bağlantıları kanıtlar.
+
+### Adım 5: Tematik Ağı Özetleme (*Summarizing the Thematic Network*)
+
+Her ağın sonunda ortaya çıkan temel örüntüler kısa, net ve bütünlüklü bir özet paragrafına indirgenir; böylece okur karmaşık alt detaylar içinde ana mesajı kaybetmez.
+
+* **Somut Örnek:** Ağın özeti tek paragrafta *"Tez sürecindeki gecikmeler yalnızca bireysel motivasyon eksikliğinden değil; düzensiz danışman geri bildirimi, belirsiz enstitü yazım kuralları ve yöntem eğitimi açığının birleşiminden kaynaklanmaktadır"* biçiminde sunulur.
+
+### Adım 6: Örüntüleri Yorumlama (*Interpreting Patterns*)
+
+Son adımda tematik analiz ağlarından elde edilen özetler, araştırmanın başlangıç soruları ve mevcut alanyazındaki kuramsal tartışmalarla birleştirilerek üst düzey bilimsel çıkarımlar ve öneriler geliştirilir.
+
+* **Somut Örnek:** Elde edilen **"Akademik Tükenmişliği Tetikleyen Yapısal Dinamikler"** ana teması, lisansüstü eğitimde danışmanlık kalitesi ve araştırma yöntemleri desteği üzerine uluslararası literatürle karşılaştırılarak üniversite enstitülerine yönelik somut yapılandırma önerilerine dönüştürülür.
 
 ![MAXQDA ile tematik analiz kapsamında Attride-Stirling 2001 tematik ağ hiyerarşisi diyagramı](./image-2.webp)
 

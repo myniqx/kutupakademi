@@ -45,28 +45,89 @@ Visual displays allow readers and reviewers to inspect patterns across participa
 
 Two methodological frameworks anchor most peer-reviewed qualitative manuscripts: **Braun and Clarke's (2006) six-phase process** and **Attride-Stirling's (2001) thematic networks approach**.
 
-### 2.1 Braun and Clarke (2006) Six-Phase Thematic Analysis
+## 2.1 Braun and Clarke (2006) Six-Phase Thematic Analysis (With Worked Examples)
 
-Widely cited across psychology, education, healthcare, and social sciences, this iterative six-phase process translates cleanly into MAXQDA ([Braun & Clarke, 2006](https://doi.org/10.1191/1478088706qp063oa); [Braun & Clarke, 2021](https://doi.org/10.1080/14780887.2020.1769238)):
+Widely cited across psychology, education, healthcare, and social sciences, this iterative reflexive thematic analysis framework moves systematically from raw transcripts to analytical narrative ([Braun & Clarke, 2006](https://doi.org/10.1191/1478088706qp063oa); [Braun & Clarke, 2021](https://doi.org/10.1080/14780887.2020.1769238)). Below, each phase is illustrated through a worked example of 15 interviews on *work-life balance among remote teachers* in MAXQDA:
 
-1. **Familiarizing with the data:** Read transcripts holistically and record early reflections using *Document Memos* and the *Paraphrase* tool.
-2. **Generating initial codes:** Tag meaningful text units inside the *Code System* and document clear definitions in a living codebook.
-3. **Searching for candidate themes:** Cluster related codes into broader candidate patterns using *MAXMaps* and *Code Matrix Browser*.
-4. **Reviewing themes:** Check internal coherence at the extract level and full-dataset fit across all cases; refine overlapping clusters via *Code Relations Browser*.
-5. **Defining and naming themes:** Articulate each theme's central organizing concept, boundaries, and 2–3 illustrative quotes.
-6. **Producing the report:** Weave analytical narrative, direct evidence, and visual maps directly back to your research questions and literature.
+### Phase 1: Familiarizing Yourself with Your Data
+
+Instead of coding immediately, transcribe recordings accurately, read every transcript holistically at least twice, and log early analytical impressions to grasp context and recurring tensions.
+
+* **Concrete Example:** After importing all 15 teacher transcripts into MAXQDA's **Document System**, the researcher notices repeated complaints about late-evening parent messages and logs a **Document Memo** (*"after-hours availability pressure recurs across multiple cases"*), summarizing dense passages with the **Paraphrase** tool.
+
+### Phase 2: Generating Initial Codes
+
+Identify the smallest meaningful text segments relevant to the research question and assign concise conceptual codes, documenting clear inclusion rules inside each **Code Memo**.
+
+* **Concrete Example:** Participant P4's statement *"I feel guilty whenever I ignore a parent's WhatsApp message at 10 p.m."* is coded inside **Code System** as `after_hours_message_pressure` and `emotional_guilt`, while remarks about household noise are tagged as `lack_of_workspace`.
+
+### Phase 3: Searching for Candidate Themes
+
+Review all initial codes together and cluster related labels into broader candidate themes and subthemes without discarding uncertain codes prematurely (keep ambiguous codes in a temporary holding group).
+
+* **Concrete Example:** Using **MAXMaps**, `after_hours_message_pressure`, `weekend_lesson_prep`, and `screen_fatigue` are grouped under a candidate theme called **"Blurring of Boundaries,"** while `lack_of_workspace` and `unstable_internet` cluster into **"Home Infrastructure Constraints."**
+
+### Phase 4: Reviewing Themes
+
+Check candidate themes at two levels: internal coherence across coded extracts within each theme, and overall accuracy across the entire dataset. Merge overlapping themes and refine weakly supported clusters.
+
+* **Concrete Example:** Running MAXQDA's **Code Relations Browser** reveals that *"Screen Fatigue"* appears in only two transcripts and heavily overlaps with *"Blurring of Boundaries."* Rather than standing alone, it is integrated as a subtheme (*"Digital Exhaustion"*) under the main theme.
+
+### Phase 5: Defining and Naming Themes
+
+Write a crisp scope statement specifying each theme's central organizing concept, boundaries, and connection to the research question, then craft concise, evocative final titles.
+
+* **Concrete Example:** *"Blurring of Boundaries"* is refined into **"Always-On Expectations: When Home Becomes the Classroom,"** and three compelling extracts (`P2`, `P4`, `P11`) are selected via the **Summary Grid**.
+
+### Phase 6: Producing the Report
+
+Weave thematic analysis claims, verbatim participant quotes, MAXQDA visual displays, and scholarly literature into one coherent argument directly answering the research questions.
+
+* **Concrete Example:** In the Findings section, the researcher introduces **"Always-On Expectations,"** displays its distribution across public vs. private school teachers via a *Code Matrix Browser* table, and interprets P4's verbatim quote alongside boundary-management literature.
 
 ![Six-phase Braun and Clarke 2006 thematic analysis workflow diagram in MAXQDA](./image-1.webp)
 
-### 2.2 Attride-Stirling (2001) Thematic Network Method
+## 2.2 Attride-Stirling (2001) Thematic Network Method (With Worked Examples)
 
-[Attride-Stirling (2001)](https://doi.org/10.1177/146879410100100307) organizes qualitative findings into a three-tier schematic network:
+[Attride-Stirling (2001)](https://doi.org/10.1177/146879410100100307) details a structured six-step thematic analysis procedure that translates textual data into a three-tier visual network (**Basic Themes → Organizing Themes → Global Theme**). Below is how each step works in a sample study of *master's students' thesis-writing challenges*:
 
-- **Basic Themes:** Lowest-order concrete premises derived directly from coded segments (e.g., *"workload pressure"*, *"limited feedback"*).
-- **Organizing Themes:** Middle-order clusters grouping related basic themes around shared principles (e.g., *"institutional barriers"*).
-- **Global Themes:** Super-ordinate macro themes encapsulating the core claims answering the research question (e.g., *"drivers of academic burnout"*).
+### Step 1: Coding the Material
 
-Using **MAXMaps**, researchers position the global theme centrally, surrounded by organizing themes and outer basic themes, producing an immediately legible conceptual web.
+Design an explicit coding framework grounded in your research questions or theory, then dissect all transcripts into meaningful text segments and code them systematically in MAXQDA.
+
+* **Concrete Example:** Across 18 graduate interviews, *"I can barely get 15 minutes with my advisor once a month"* is tagged `limited_advisor_access`, whereas *"I had no idea where to start reading SPSS output tables"* is coded `statistical_skill_gap`.
+
+### Step 2: Identifying Themes
+
+Re-read all coded extracts under each code to abstract salient, distinct statements that capture shared patterns while remaining faithful to participant accounts.
+
+* **Concrete Example:** Reviewing 24 extracts under `limited_advisor_access` and `delayed_feedback` distills a clear premise: *"Slow supervisory feedback stalls thesis momentum."*
+
+### Step 3: Constructing the Thematic Networks
+
+Arrange the refined themes into three hierarchical tiers and draw the visual web inside **MAXMaps**:
+
+- **Basic Themes:** Lowest-order concrete premises derived directly from coded segments (*Example:* *"Limited advisor access,"* *"Formatting guideline ambiguity,"* *"Statistical analysis anxiety"*).
+- **Organizing Themes:** Middle-order clusters uniting related basic themes around shared principles (*Example:* The first two basic themes merge into **"Institutional & Supervisory Barriers,"** while the third anchors **"Methodological Support Needs"**).
+- **Global Theme:** A macro claim encapsulating the core answer to the research question (*Example:* **"Structural Drivers of Graduate Thesis Burnout"**).
+
+### Step 4: Describing and Exploring Thematic Networks
+
+Return to the raw transcripts using the network as a map, walking readers through each organizing theme and its supporting basic themes with direct verbatim evidence.
+
+* **Concrete Example:** While unpacking **"Institutional & Supervisory Barriers,"** the researcher pulls verbatim extracts from `P7` and `P14` using MAXQDA's **Retrieved Segments** window to substantiate every link shown in the diagram.
+
+### Step 5: Summarizing the Thematic Network
+
+Distill each completed network into a tight summary statement highlighting the principal patterns so readers never lose sight of the overarching takeaway.
+
+* **Concrete Example:** The network is summarized in one clear statement: *"Thesis delays stem less from individual motivation than from the combined effect of irregular supervisory feedback, ambiguous formatting rules, and limited statistical mentoring."*
+
+### Step 6: Interpreting Patterns
+
+Bring the summarized thematic analysis networks back together with your original research questions and existing theory to formulate high-level scholarly interpretations and practical recommendations.
+
+* **Concrete Example:** The global theme **"Structural Drivers of Graduate Thesis Burnout"** is compared against international doctoral supervision studies to propose concrete institutional mentoring workshops and transparent review timelines.
 
 ![Attride-Stirling 2001 thematic network hierarchy diagram in MAXQDA thematic analysis](./image-2.webp)
 

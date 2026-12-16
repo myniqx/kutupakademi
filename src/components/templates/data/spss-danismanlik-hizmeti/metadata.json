@@ -1,19 +1,20 @@
 {
 	"date": "2025-09-22T11:45:00+00:00",
-	"lastModified": "2026-12-04T00:00:00+03:00",
+	"lastModified": "2026-12-17T00:15:00+03:00",
 	"cover": "featured-image.webp",
-
 	"slug": "spss-danismanlik-hizmeti",
 	"tr": {
 		"title": "SPSS Danışmanlık: Tez ve Makale Sürecinde Doğru Analiz Kararları İçin Profesyonel Rehberlik",
 		"seoTitle": "SPSS Danışmanlık: Tez ve Makalede Doğru Analiz Kararları",
-		"description": "SPSS danışmanlık ile test seçimi, varsayım kontrolü, çıktı okuma ve araştırmacının kendi raporlama sürecini geliştirmesine yönelik rehberlik alın.",
+		"description": "SPSS danışmanlık ile test seçimi, varsayım kontrolü, çıktı yorumlama ve APA 7 raporlama sürecinde tez ve makaleniz için uzman metodolojik rehberlik alın.",
+		"coverAlt": "SPSS danışmanlık hizmeti test seçimi, varsayım kontrolü, çıktı yorumlama ve APA 7 raporlama rehberliği kapak görseli",
 		"url": "https://www.kutupakademi.com/spss-danismanlik-hizmeti/"
 	},
 	"en": {
 		"title": "SPSS Consulting: Professional Guidance for Sound Analysis Decisions in Theses and Articles",
-		"seoTitle": "SPSS Consulting: Sound Analysis Decisions for Theses",
-		"description": "Receive guidance through SPSS consulting on test selection, assumption checking, output reading, and developing the researcher's own reporting process.",
+		"seoTitle": "SPSS Consulting: Practical Guidance for Theses & Articles",
+		"description": "Get SPSS consulting on test selection, assumption checks, output interpretation, and APA 7 reporting to defend your thesis or journal article confidently.",
+		"coverAlt": "SPSS consulting service for test selection, assumption checks, output interpretation, and APA 7 reporting cover image",
 		"url": "https://www.kutupakademi.com/en/spss-danismanlik-hizmeti/"
 	}
 }

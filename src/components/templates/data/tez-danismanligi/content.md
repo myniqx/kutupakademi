@@ -1,10 +1,10 @@
 # Tez Danışmanlığı
 
-Tez danışmanlığı, araştırmacının kendi tezini bilimsel ve planlı biçimde yürütebilmesi için yöntemsel rehberlik, öğrenme desteği ve yapılandırılmış geri bildirim sunar. Amaç, araştırmacının karar verme ve akademik yazım becerilerini güçlendirmektir.
+**Tez danışmanlığı**, yüksek lisans ve doktora araştırmacılarının kendi tezlerini bilimsel, etik ve planlı biçimde yürütebilmesi için sunduğumuz araştırma yöntemi rehberliği, analiz planı desteği ve yapılandırılmış akademik yazım geri bildirimidir. Bu süreçte temel amaç, araştırmacının karar verme, veri analizi yorumlama ve savunma becerilerini güçlendirmektir.
 
 > **Açık kapsam:** Tez veya tez bölümleri danışan adına yazılmaz; tez önerisi, bulgular, tartışma ya da sonuç bölümü teslim edilecek çalışma olarak hazırlanmaz. Nihai kararlar, yorumlar ve metin araştırmacıya aittir.
 
-## Danışmanlık Konuları
+## Tez Danışmanlığı Konuları
 
 ### Araştırma Sorusu ve Planlama
 
@@ -53,13 +53,13 @@ Tez danışmanlığı, araştırmacının kendi tezini bilimsel ve planlı biçi
 | Biçim ve teslim | Kılavuza uygunluk | Kontrol listesi; gerekirse ayrı bir [biçim ve dil incelemesi](/tez-duzenleme-hizmetleri) |
 | Savunma | Jüri sorularına hazırlık | Sunum akışı ve prova |
 
-## Danışmanlık Süreci
+## Tez Danışmanlığı Süreci
 
-1. **Ön değerlendirme:** Mevcut çalışma, ihtiyaç ve öğrenme hedefi belirlenir.
-2. **Kapsamlandırma:** Görüşme başlıkları ve araştırmacının sorumlulukları yazılı hâle getirilir.
-3. **Uygulamalı görüşmeler:** Kavram ve yöntemler araştırmacının kendi materyali üzerinden açıklanır.
+1. **Ön değerlendirme:** Mevcut çalışma, araştırma yöntemi ihtiyacı ve öğrenme hedefi belirlenir.
+2. **Kapsamlandırma:** Tez danışmanlığı görüşme başlıkları ve araştırmacının sorumlulukları yazılı hâle getirilir.
+3. **Uygulamalı görüşmeler:** Kavramlar, analiz planı ve APA 7 raporlama ilkeleri (Appelbaum vd., 2018; Levitt vd., 2018) araştırmacının kendi materyali üzerinden açıklanır.
 4. **Geri bildirim:** Araştırmacının hazırladığı içerik, gerekçeli geliştirme önerileriyle değerlendirilir.
-5. **İlerleme kontrolü:** Yapılan düzeltmeler ve sonraki adımlar birlikte gözden geçirilir.
+5. **İlerleme kontrolü:** Yapılan düzeltmeler ve savunma hazırlığı adımları birlikte gözden geçirilir; Türkiye'deki mevcut tez örneklerini incelemek için [YÖK Ulusal Tez Merkezi](https://tez.yok.gov.tr/) üzerinden tarama stratejisi paylaşılır.
 
 ## Tezlerde Sık Karşılaşılan Yöntemsel Sorunlar
 
@@ -109,4 +109,13 @@ Evet. Tezinizin Türkçe veya İngilizce yazılmış olması fark etmez; akademi
 
 Sunumunuzu en az bir tam prova yapabileceğiniz kadar erken hazırlamanız önerilir. Sunum akışı ve olası jüri soruları için [Tez Sunumunu Geliştirme ve Savunma Provası](/blog/tez-sunumu-hazirlama) rehberine göz atabilirsiniz.
 
-Tezinizi kendiniz yürütürken ihtiyaç duyduğunuz yöntemsel rehberlik ve geri bildirim için danışmanlık talebi oluşturabilirsiniz.
+## Tez Danışmanlığı İçin Yol Haritanızı Birlikte Oluşturalım
+
+Yüksek lisans veya doktora sürecinizde yöntem seçimini, literatür sentezini, veri analizi planını ve APA 7 raporlama standartlarını şansa bırakmak yerine uzman geri bildirimiyle ilerlemek büyük fark yaratır. Kutup Akademi ekibi olarak **tez danışmanlığı** sürecinde araştırmacının kendi emeğini merkeze alan, şeffaf, planlı ve savunulabilir bir akademik rehberlik sunuyoruz.
+
+Çalışmanızın aşamasını, bölümünüzü ve ihtiyaç duyduğunuz desteği paylaşarak size özel kapsamı öğrenmek için [ücretsiz fiyat talebi formunu](/fiyat-talebi) doldurabilir veya hızlı ön görüşme için doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) bize ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Levitt, H. M., Bamberg, M., Creswell, J. W., Frost, D. M., Josselson, R., & Suárez-Orozco, C. (2018). Journal article reporting standards for qualitative primary, qualitative meta-analytic, and mixed methods research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 26–46. https://doi.org/10.1037/amp0000151

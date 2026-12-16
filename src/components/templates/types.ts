@@ -14,6 +14,8 @@ export interface ContentMetaData {
     /** Yalnızca <title> için; yoksa title kullanılır. H1'i etkilemez. */
     seoTitle?: string;
     "description": string;
+    /** Dil bazlı kapak dosyası; yoksa cover kullanılır. */
+    cover?: string;
     /** Dil bazlı kapak alt metni; yoksa coverAlt veya title kullanılır. */
     coverAlt?: string;
   };
@@ -22,6 +24,8 @@ export interface ContentMetaData {
     /** Yalnızca <title> için; yoksa title kullanılır. H1'i etkilemez. */
     seoTitle?: string;
     "description": string;
+    /** Dil bazlı kapak dosyası; yoksa cover kullanılır. */
+    cover?: string;
     /** Dil bazlı kapak alt metni; yoksa coverAlt veya title kullanılır. */
     coverAlt?: string;
   };

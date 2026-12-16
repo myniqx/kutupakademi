@@ -21,16 +21,17 @@ function calculateReadingTime(content: string, locale: 'tr' | 'en'): string {
   return locale === 'tr' ? `${minutes} dk okuma` : `${minutes} min read`;
 }
 
-function getCoverImagePath(metadata: ContentMetaData): string {
+function getCoverImagePath(metadata: ContentMetaData, locale: 'tr' | 'en'): string {
+  const rawCover = metadata[locale]?.cover || metadata.cover;
   // If cover is a full URL (starts with http/https), use it directly
-  if (metadata.cover && (metadata.cover.startsWith('http://') || metadata.cover.startsWith('https://'))) {
-    return metadata.cover;
+  if (rawCover && (rawCover.startsWith('http://') || rawCover.startsWith('https://'))) {
+    return rawCover;
   }
 
   // If cover is a relative path, prepend with /blogs/{slug}/
   const slug = metadata?.slug;
-  if (metadata.cover && slug) {
-    return `/blogs/${slug}/${metadata.cover}`;
+  if (rawCover && slug) {
+    return `/blogs/${slug}/${rawCover}`;
   }
 
   return '/blogs/blog-cover.webp';
@@ -42,11 +43,12 @@ export async function ServiceContentTemplate({
   locale,
 }: ServiceContentTemplateProps) {
   const articleContent = stripLeadingH1(content);
-    const coverImage =
+  const coverImage =
     locale === 'en' &&
-    metadata.slug === 'spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti'
+    metadata.slug === 'spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti' &&
+    !metadata.en?.cover
       ? `/blogs/${metadata.slug}/scale-development-adaptation-cover-en.webp`
-      : getCoverImagePath(metadata);
+      : getCoverImagePath(metadata, locale);
   const readingTime = calculateReadingTime(articleContent, locale);
   const headings = extractHeadings(articleContent);
   const title = metadata[locale]?.title || (locale === 'tr' ? 'Blog' : 'Blog');
