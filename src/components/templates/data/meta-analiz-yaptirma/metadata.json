@@ -1,17 +1,20 @@
 {
 	"date": "2025-10-28T10:39:30+00:00",
-	"lastModified": "2026-12-04T00:00:00+03:00",
-
+	"lastModified": "2026-12-16T07:55:00+03:00",
 	"slug": "meta-analiz-yaptirma",
 	"cover": "featured-image.webp",
 	"tr": {
 		"title": "Meta-Analiz Yöntem ve Uygulama Danışmanlığı",
-		"description": "Kendi meta-analiz çalışmanız için tarama stratejisi, veri çıkarımı, model seçimi ve çıktı yorumlama ilkelerini uygulamalı olarak öğrenin.",
+		"seoTitle": "Meta-Analiz Rehberi: PRISMA, Forest Plot ve Danışmanlık",
+		"description": "Meta-analiz nasıl yapılır? PRISMA 2020 protokolü, etki büyüklüğü, forest plot, I² heterojenlik, funnel plot yayın yanlılığı ve uzman danışmanlık.",
+		"coverAlt": "Meta-analiz etki büyüklüğü birleştirme, forest plot orman grafiği ve PRISMA sistematik derleme danışmanlığı kapak görseli",
 		"url": "https://www.kutupakademi.com/meta-analiz-yaptirma/"
 	},
 	"en": {
 		"title": "Meta-Analysis Method and Application Consulting",
-		"description": "Learn search strategy, data extraction, model selection, and output interpretation principles for your own meta-analysis.",
+		"seoTitle": "Meta-Analysis Guide: PRISMA, Forest Plot & Consulting",
+		"description": "Learn how to conduct a meta-analysis with PRISMA 2020, effect size pooling, forest plots, I² heterogeneity, publication bias tests, and expert help.",
+		"coverAlt": "Meta-analysis effect size synthesis, forest plot visualization, and PRISMA systematic review consulting cover image",
 		"url": "https://www.kutupakademi.com/en/meta-analysis-service/"
 	}
 }

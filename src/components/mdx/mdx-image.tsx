@@ -33,6 +33,10 @@ export function MDXImage({ src, alt = '', slug }: MDXImageProps) {
   const isScaleInfographic =
   slug === 'spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti' &&
   (
+    imageUrl === `/blogs/${slug}/olcek-gelistirme-asamalari.webp` ||
+    imageUrl === `/blogs/${slug}/olcek-uyarlama-asamalari.webp` ||
+    imageUrl === `/blogs/${slug}/scale-development-stages-en.webp` ||
+    imageUrl === `/blogs/${slug}/scale-adaptation-stages-en.webp` ||
     imageUrl === `/blogs/${slug}/olcek-gelistirme-asamalari.png` ||
     imageUrl === `/blogs/${slug}/olcek-uyarlama-asamalari.png` ||
     imageUrl === `/blogs/${slug}/scale-development-stages-en.png` ||
@@ -65,6 +69,11 @@ export function MDXImage({ src, alt = '', slug }: MDXImageProps) {
     '/blogs/vosviewer-ile-bibliyometrik-analiz-yaptirma/image-5.webp': 'min(65vh, 560px)',
     '/blogs/maxqda-ile-tematik-analiz-hizmeti/image-1.webp': 'min(65vh, 560px)',
     '/blogs/maxqda-ile-tematik-analiz-hizmeti/image-2.webp': 'min(65vh, 560px)',
+    '/blogs/g-power-ile-orneklem-buyuklugu-hesaplama-analizi/image-1.webp': 'min(65vh, 560px)',
+    '/blogs/g-power-ile-orneklem-buyuklugu-hesaplama-analizi/image-2.webp': 'min(65vh, 560px)',
+    '/blogs/meta-analiz-yaptirma/image-1.webp': 'min(65vh, 560px)',
+    '/blogs/meta-analiz-yaptirma/image-2.webp': 'min(65vh, 560px)',
+    '/blogs/meta-analiz-yaptirma/image-3.webp': 'min(65vh, 560px)',
   };
   const guideMaxHeight = guideInfographics[imageUrl];
 

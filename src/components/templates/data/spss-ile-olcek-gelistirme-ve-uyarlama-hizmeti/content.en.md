@@ -1,268 +1,92 @@
-**Scale development** is the process of creating a new measurement tool for a construct that cannot be observed directly (e.g., anxiety, attitude, satisfaction) through item pool generation, expert review, pilot testing and validity and reliability analyses. **Scale adaptation** is the process of making a scale developed in another language or culture suitable for a new target group through translation, cultural adaptation and psychometric testing.
+# Scale Development and Adaptation Service with SPSS
 
-**Which one should you choose?**
+**Scale development and adaptation** is the psychometric process of designing a new measurement instrument for abstract psychological, educational, or health constructs—or culturally adapting an established foreign-language scale while preserving conceptual equivalence ([Boateng, Neilands, Frongillo, Melgar-Quiñonez, & Young, 2018](https://doi.org/10.3389/fpubh.2018.00149)). Validity and reliability evidence are systematically documented using SPSS, AMOS, and companion software.
 
-- No valid scale exists for the construct you want to measure: scale development
-- A scale with validity evidence exists in another language: scale adaptation (with permission from the original authors)
+**When is this service needed?**
 
-Collecting data with the right tools is of great importance to increase the validity and reliability of scientific research. At this point, **scale development** has become one of the cornerstones of research, especially in the fields of social sciences and educational sciences. So, do you need a special scale development process for your thesis or academic study? By getting professional support, you can carry out this process both saving time and in accordance with scientific ethical principles.
+- When no valid, up-to-date measurement tool exists in your target language for the construct you study (new scale development)
+- When adapting an established international scale for a new linguistic and cultural population
+- When completing item pools, Lawshe/Davis content validity, EFA, CFA, AVE/CR/HTMT, and reliability workflows rigorously
+- When preparing a measurement manuscript or thesis chapter that must withstand strict peer-review scrutiny
 
-## What are the Stages of Scale Development with SPSS?
+## 1. Key Differences Between Developing and Adapting a Scale
 
-One of the most important factors determining the scientific value of a research is that the **measurement tool is valid and reliable**. In this context, an original **scale development study** not only achieves academic success, but also opens the door to producing a permanent work that will contribute to the field literature.
+Although closely linked, developing a new instrument and adapting an existing one follow different starting points and validation sequences ([Worthington & Whittaker, 2006](https://doi.org/10.1177/0011000006288127); [Beaton, Bombardier, Guillemin, & Ferraz, 2000](https://doi.org/10.1097/00007632-200012150-00014)):
 
-![Scale development stages](./scale-development-stages-en.png)
+| Dimension | New Scale Development | Cross-Cultural Scale Adaptation |
+| :--- | :--- | :--- |
+| **Starting point** | Theoretical construct definition and original item pool | Written author permission and forward–back translation |
+| **Content & linguistic validity** | Expert panel Lawshe (CVR) or Davis (CVI) evaluation | Forward translation, back translation, synthesis, and expert committee |
+| **Construct validity sequence** | Sample 1 **EFA** → finalized form tested via **CFA** on Sample 2 | Direct **CFA** if original structure is established (EFA + new-sample CFA if fit fails) |
+| **Reliability & validity checks** | Cronbach's alpha, McDonald's omega, item-total r, test-retest ICC | Cronbach's alpha, McDonald's omega, CR, AVE, MSV/ASV, HTMT, criterion validity |
 
-However, this process is not just about writing a few questions. On the contrary; it requires careful planning, theoretical knowledge, statistical analysis skills and adherence to ethical principles. Here are the **scale development stages** carried out within the scope of professional service:
+## 2. Step-by-Step Scale Development Stages
 
-### 1. Creating the Conceptual Framework
+Building a defensible measurement tool involves seven core psychometric stages ([Boateng et al., 2018](https://doi.org/10.3389/fpubh.2018.00149)):
 
-Everything starts with a question: _"What do I want to measure?"_
+1. **Domain specification:** Define the latent construct and theoretical dimensions clearly from primary literature.
+2. **Item pool generation:** Draft 2–3× the target number of clear, single-concept, balanced items.
+3. **Content validity review:** Collect ratings from 5–10 subject and measurement experts to compute Lawshe CVR or Davis CVI.
+4. **Pilot testing and item analysis:** Assess readability, completion time, and corrected item-total correlations (`r ≥ 0.30`).
+5. **Construct validity (EFA + independent CFA):** Explore dimensionality in Sample 1 via [exploratory factor analysis (EFA)](/en/blog/exploratory-factor-analysis) (KMO, Bartlett, rotation), then confirm the finalized scale on a fresh sample with [confirmatory factor analysis (CFA)](/en/blog/confirmatory-factor-analysis).
+6. **Reliability and convergent/discriminant evidence:** Estimate subscale [Cronbach's alpha](/en/blog/cronbachs-alpha), McDonald's omega, CR, AVE, HTMT, and test-retest ICC where applicable.
+7. **APA 7 reporting:** Document every decision, table, and standardized path diagram transparently.
 
-The first step is to create the theoretical framework of the structure to be measured (e.g., academic motivation, digital literacy, social anxiety). In this process, literature review is done, the dimensions of the concept are determined and which features will be measured are clarified. A strong conceptual foundation increases the scientific value of the scale.
+![Scale development stages with SPSS: domain definition, item pool, content validity, EFA, CFA, and reliability workflow](./scale-development-stages-en.webp)
 
-### 2. Creating an Item Pool
+## 3. Cross-Cultural Scale Adaptation Stages
 
-Many items are produced in accordance with the conceptual framework. These items:
+Translating a scale verbatim is never sufficient; following [Beaton et al. (2000)](https://doi.org/10.1097/00007632-200012150-00014), rigorous cross-cultural adaptation documents five stages:
 
-* Should be clear and understandable
+- **1. Permission & Forward Translation:** Secure written author consent; at least two independent translators produce target-language drafts merged into a consensus form.
+- **2. Back Translation:** Independent translators blinded to the original scale translate the draft back into the source language to detect semantic drift.
+- **3. Expert Committee Review:** Subject, language, and psychometric experts resolve cultural idioms and confirm conceptual equivalence.
+- **4. Cognitive Pretesting:** Administer the draft to 30–40 target respondents to verify item clarity and response behavior.
+- **5. Psychometric Validation:** Complete full [validity and reliability analysis](/en/blog/validity-and-reliability-analysis) (CFA fit indices, CR/AVE/HTMT, alpha, and omega) on an adequately powered sample.
 
-* Should be balanced in positive and negative forms
+![Scale adaptation stages with SPSS: forward translation, back translation, expert committee, pretesting, and psychometric validation](./scale-adaptation-stages-en.webp)
 
-* Should not contain biased, directive or contradictory expressions
+## 4. Software Ecosystem and Scope of Consulting
 
+Item diagnostics, reliability, and EFA are commonly executed in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics), while CFA and measurement invariance require **SPSS AMOS**, **JASP**, **Jamovi**, **Mplus**, or **R (`lavaan`)** (for full structural models, see our [structural equation modeling](/en/yapisal-esitlik-modellemesi-analizi) page).
 
-During item writing, inspiration can be taken from items in similar studies, but plagiarism should be avoided. Linguistic sensitivity and suitability to the target audience are very important at this stage.
+**What our doctoral psychometrics team delivers:**
 
-### 3. Ensuring Content Validity with Expert Opinions
+- Item pool auditing and Lawshe CVR / Davis CVI calculation sheets
+- Pilot diagnostics, item-total correlations, upper–lower 27% t-tests, and reliability (alpha, omega, ICC)
+- SPSS EFA (KMO, Bartlett, parallel analysis, rotation) plus AMOS/lavaan CFA with full CR, AVE, MSV, ASV, and HTMT tables
+- Publication-ready path diagrams and transparent APA 7 reporting
 
-The created item pool is evaluated by at least 3-5 field experts. Experts:
+## 5. Frequently Asked Questions (FAQ)
 
-* The suitability of items to the concept to be measured
+### What sample size is required for scale development and adaptation?
 
-* Linguistic consistency
+While no universal number fits every model, EFA commonly targets 5–10 respondents per item (typically ≥ 200), and CFA targets 200–350+ independent cases depending on model complexity. Crucially, EFA and CFA must be run on **separate independent samples using the finalized form** rather than the same or split dataset ([Worthington & Whittaker, 2006](https://doi.org/10.1177/0011000006288127)).
 
-* Level of comprehensibility
+### In scale adaptation, should you run EFA first or go straight to CFA?
 
-* Suitability to dimensions
+When the original scale's factor structure is well established, adaptation studies typically begin directly with **CFA** to test structural invariance. If model fit fails due to cultural differences, EFA is used to explore the revised structure, followed by CFA on a new sample.
 
+### Is Cronbach's alpha alone enough to prove a scale is valid?
 
-analyze and give feedback. In this way, content validity is ensured and necessary revisions are made to the items.
+No. Cronbach's alpha measures internal consistency (reliability), not construct validity. Modern peer-reviewed journals require content validity, factor structure evidence (EFA/CFA), CR, AVE, and discriminant validity (HTMT) alongside reliability.
 
-### 4. Pilot Application and Pre-Tests
+### Is standard SPSS sufficient for all psychometric scale steps?
 
-The edited scale is tested on a small group similar to the target audience (for example, 30-50 people). The purpose is:
+Standard SPSS menus cover item analysis, Cronbach's alpha, McDonald's omega (SPSS 27.0.1+), and EFA. However, confirmatory factor analysis requires SPSS AMOS or dedicated SEM software such as JASP, Jamovi, Mplus, or R (`lavaan`).
 
-* To see if the items are understandable
+### Is written permission from the original scale author mandatory?
 
-* To determine average response times
+Yes. Ethical research standards and copyright rules require obtaining written permission from the original author (or rights holder) before adapting and administering an existing instrument.
 
-* To identify inconsistencies or technical problems
+## 6. Expert Psychometric Support for Scale Development and Adaptation
 
+Undocumented content validity, running EFA and CFA on the same dataset, or omitting CR/AVE/HTMT matrices are among the most common reasons thesis committees and journal reviewers demand major revisions. At Kutup Akademi, our all-doctoral team of psychometrics, measurement, and statistics specialists supports every phase of your measurement workflow—from item screening and SPSS EFA to AMOS CFA diagrams and APA 7 reporting—delivering a fast, transparent, and seamless experience.
 
-Item revisions are made in line with the feedback obtained from the pilot study and the final version for the main application is created.
+If your construct, item count, and timeline are ready, share your scope to receive a tailored quote within 24 hours via our [free price quote form](/en/fiyat-talebi). For quick guidance on study planning, sample size, or dataset readiness, reach our team directly on [WhatsApp](https://wa.me/905078334417).
 
-### 5. Factor Analysis with SPSS (EFA and CFA)
+## References
 
-After the data is collected, first **[Exploratory Factor Analysis (EFA)](/en/blog/exploratory-factor-analysis)** is performed to determine which factors (dimensions) the scale consists of. Then, the accuracy of this structure is tested by performing **Confirmatory Factor Analysis (CFA)** with a different sample. CFA tests the measurement model within [structural equation modeling](/en/yapisal-esitlik-modellemesi-analizi).
-
-At this stage, research data is usually analyzed with statistical software such as SPSS, AMOS or Jamovi. Obtaining high factor loadings and model fit indices (CFI, RMSEA, SRMR, etc.) shows the structural validity of the scale.
-
-### 6. Reliability Analyses with SPSS (Cronbach Alpha, Test-Retest, etc.)
-
-A valid scale must also be reliable. For this reason:
-
-* **[Cronbach Alpha coefficient](/en/blog/cronbachs-alpha)** for internal consistency,
-
-* **Test-Retest method** for stability over time,
-
-* **Item-total correlations** for the contribution of each item
-
-
-are evaluated. Generally, a Cronbach Alpha value of .70 and above is considered satisfactory.
-
-### 7. Reporting Results and Writing in APA Format
-
-After all analyses are completed, the obtained findings are reported in an academic style. In accordance with APA 7 rules:
-
-* The scale development process is described in detail
-
-* Analysis results are supported with tables and graphs
-
-* Comparisons are made with the literature in the discussion section
-
-* Limitations and recommendations are presented
-
-
-This report can be used as a chapter of your thesis or sent to a peer-reviewed journal as an article.
-
-## Scale Adaptation Stages
-
-In order for scales used in academic research to be used by preserving their validity in different languages and cultures, the **scale adaptation** process is of great importance. If you want to adapt an existing scale in the literature to your own research, you need to carefully follow the following stages:
-
-### 1. Initial Translation
-
-The original scale is translated into the target language by field experts. Technical and academic suitability is ensured by preserving meaning integrity.
-
-### 2. Back Translation
-
-The translated text is translated back to the original language by a different expert to check for semantic shifts.
-
-### 3. Expert Opinion
-
-Linguistic and conceptual harmony is evaluated by taking opinions from academics and language experts who are experts in the field.
-
-### 4. Pilot Application
-
-The scale is applied to the target audience and tested in terms of comprehensibility, time and item consistency.
-
-### 5. Validity and Reliability Analyses
-
-[Validity and reliability analyses](/en/blog/validity-and-reliability-analysis) such as structural validity with [Confirmatory Factor Analysis (CFA)](/en/blog/confirmatory-factor-analysis) and internal consistency with Cronbach Alpha are performed.
-
-_Gain Advantage with Professional Support_
-
-The scale adaptation process requires high attention and expertise both linguistically and statistically. Incorrect applications can reduce the scientific value of your research. For this reason, you can guarantee the academic validity of your scale by receiving expert consultancy service.
-
-![Scale adaptation stages](./scale-adaptation-stages-en.png)
-
-## Why Should You Get Professional Service for Scale Development Study?
-
-Scale development is not just preparing a questionnaire; it is a multi-layered scientific process that requires theoretical depth, methodological sensitivity and statistical accuracy. To carry out this process correctly and effectively, time, experience, technical knowledge and analysis tools are needed. However, many graduate students, academics or researchers may not have all of these resources at the same time.
-
-At this point, **getting professional support** strengthens your research process both scientifically and practically.
-
-### 1. Time Management and Efficiency
-
-The scale development process consists of long and detailed steps from literature review to pilot application, from data analysis to reporting. Trying to carry out this entire process on your own can cause time losses that can take months.
-
-**Professional service** allows you to complete the steps in the process faster and in a more planned way. In this way, you both meet your thesis submission deadline and complete your research without disrupting your other academic obligations.
-
-### 2. Scientific Accuracy and Quality Assurance
-
-An incorrectly structured scale can cause the collected data to lose its meaning. Problems such as incorrect item writing, incomplete factor analysis or low reliability coefficient can lead to your thesis or article not being accepted.
-
-With expert support:
-
-* The theoretical framework is structured correctly
-
-* Analyses such as EFA and CFA are performed appropriately
-
-* Validity and reliability criteria are in accordance with scientific standards
-
-
-In this way, your study **is elevated to the highest level in terms of scientific quality.**
-
-### 3. Acceptance Chances Increase in Thesis, Article and Publication Process
-
-Academic advisors, jury members and referees accept not just "done" but **scientifically sound** studies. Scales with incomplete or incorrect analysis are usually rejected or corrections are requested.
-
-Scale development reports prepared with professional support:
-
-* Pass the advisor's approval more easily
-
-* Give confidence in thesis jury defense
-
-* Have publication potential in national and international peer-reviewed journals
-
-
-### 4. Technical Equipment and Software Knowledge Requirement is Eliminated
-
-Statistical software such as [SPSS](https://www.ibm.com/spss), AMOS, [Jamovi](https://www.jamovi.org/), R are indispensable parts of the analysis processes. However, using these programs correctly requires a certain expertise. In addition, mastering [academic writing rules such as APA](https://apastyle.apa.org/) can be a separate burden.
-
-With professional consultancy:
-
-* The right analysis technique is selected
-
-* Analyses are presented error-free and in academic format
-
-* Writing language, referencing and reporting are prepared according to international standards
-
-
-### 5. Ethical, Original and Reliable Results
-
-Many students have concerns such as "is it ethical?", "is it original?", "will my advisor notice this?" when receiving scale development service. A quality consultancy service answers these questions transparently and carries out the process with you, not on your behalf, **with your contribution.**
-
-In this process:
-
-* Your confidentiality is protected
-
-* The scale is developed specifically for you
-
-* Progress is made with your approval at every step
-
-* Full compliance with academic ethical rules is ensured
-
-
-### Conclusion: Scientific Quality, Time Saving, Publication Potential
-
-In summary; when the scale development process is carried out with a professional approach:
-
-- In a shorter time,
-- With less stress,
-- With higher scientific quality,
-- With more acceptance and publication chances
-
-it is completed.
-
-## Problems Encountered in Scale Development and Adaptation Studies
-
-Unfortunately, many researchers face the following problems:
-
-* Inadequate item writing
-
-* Incorrect application of analysis techniques
-
-* Inappropriate sample selection
-
-* Errors in APA format
-
-* Not getting advisor or jury approval
-
-
-To eliminate these risks, receiving experienced consultancy service is a very appropriate choice.
-
-**Table 1. Comparison Table: Scale Development vs. Scale Adaptation**
-
-| **Feature** | **Scale Development** | **Scale Adaptation** |
-|---|---|---|
-| **Definition** | A new measurement tool is created from scratch | An existing scale is adapted to a different language/culture |
-| **Purpose** | To develop an original scale to measure a specific structure | To make the existing scale valid in another culture |
-| **Stages** | Concept determination, item writing, EFA, CFA, reliability | Translation, back translation, expert opinion, pilot test, analysis |
-| **Time and Cost** | Takes longer, more costly | Relatively shorter and lower cost |
-| **Publication Potential** | High; more preferred in academic publications | Medium level; adaptation studies can also be published |
-| **Creativity Requirement** | High (requires item production and structuring) | Low (adherence to existing structure) |
-| **Data Analysis** | EFA and CFA are mandatory | Usually CFA and fit indices are sufficient |
-| **When to Prefer?** | If there is no similar measurement tool or an original structure is needed | If you want to measure the same structure in a different population |
-
-## Frequently Asked Questions (FAQ)
-
-1. Which areas does your scale development service cover?
-
-We provide scale development and adaptation support in many fields, especially social sciences such as educational sciences, psychology, sociology, health sciences, management and organization. Theoretical framework and analysis method specific to your field is determined.
-
-2. Can I get support only at the analysis stage?
-
-Yes. We also provide support only in technical analyses such as Exploratory Factor Analysis (EFA), Confirmatory Factor Analysis (CFA), reliability tests (Cronbach Alpha, test-retest, etc.).
-
-3. Is your scale development service original?
-
-Absolutely. Each scale study is specially designed only for your research. No ready templates or copied content are used. The process is carried out entirely in an original, ethical and academically valid manner.
-
-4. How long does the process take?
-
-The process varies according to the scope of the request, your field, data collection speed and the type of analysis to be performed. On average, a full-scope scale development service is completed in 2-4 weeks. Fast delivery options are also available.
-
-## Conclusion: Take a Professional Step in the Scale Development Process
-
-**If you need a specially designed scale development or adaptation process for your thesis, article or scientific research, you are in the right place.**
-
-At every stage of your academic journey; from conceptual framework to item writing, from analyses to APA-compliant writing, we offer you a special and original consultancy service. Our goal is not just to provide technical support; but to contribute to producing studies that have scientific value, are valid and reliable. **Contact Us for Valid, Reliable and Publication-Ready Scales!**
-
-The scale development and adaptation process is a multi-layered study that requires detailed statistical analyses and reporting in accordance with academic standards, not limited to just writing questions. At this point, **SPSS software** is an indispensable tool throughout the process from validity-reliability tests to factor analyses.
-
-If you want to **develop an original scale or adapt an existing scale** in your thesis or academic study under expert guidance, review our **[SPSS Consulting service](/en/spss-danismanlik-hizmeti)**. Consulting mentors researchers as they understand methodological decisions and improve their own work under scientific standards.
-
-Researchers seeking teaching-focused support on data preparation, assumption checks, and analytical options can review our **[SPSS Data Analysis guide](/en/spss-veri-analizi-yaptirma-2)**. Analytical decisions, academic interpretation, and the final text remain the researcher’s responsibility.
-
-If you want to **learn the scale development process** and apply analyses independently, review **[Learning Data Analysis with SPSS Training](/en/spss-egitimi-ile-veri-analizi)**. You can practice with examples and improve analysis interpretation and reporting skills.
+- Beaton, D. E., Bombardier, C., Guillemin, F., & Ferraz, M. B. (2000). Guidelines for the process of cross-cultural adaptation of self-report measures. *Spine*, 25(24), 3186–3191. https://doi.org/10.1097/00007632-200012150-00014
+- Boateng, G. O., Neilands, T. B., Frongillo, E. A., Melgar-Quiñonez, H. R., & Young, S. L. (2018). Best practices for developing and validating scales for health, social, and behavioral research: A primer. *Frontiers in Public Health*, 6, 149. https://doi.org/10.3389/fpubh.2018.00149
+- Worthington, R. L., & Whittaker, T. A. (2006). Scale development research: A content analysis and recommendations for best practices. *The Counseling Psychologist*, 34(6), 806–838. https://doi.org/10.1177/0011000006288127

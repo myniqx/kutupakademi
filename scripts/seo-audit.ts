@@ -318,7 +318,7 @@ function loadAllAuditInputs(): AuditPageInput[] {
       const description = locMeta.description || '';
       const coverImage =
         locale === 'en' && slug === 'spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti'
-          ? 'scale-development-adaptation-cover-en_.png'
+          ? 'scale-development-adaptation-cover-en.webp'
           : meta.cover;
       const coverAlt = locMeta.coverAlt || meta.coverAlt || title;
 

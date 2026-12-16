@@ -1,170 +1,89 @@
-**SPSS veri analizi**, araştırma verilerinin IBM SPSS Statistics programında düzenlenmesi, uygun istatistiksel testlerle analiz edilmesi ve bulguların tez ya da makale için raporlanması sürecidir. Güvenilir sonuç, test seçiminden önce yapılan veri hazırlama ve varsayım kontrollerine bağlıdır.
+# SPSS Veri Analizi Yaptırma
 
-Anketiniz tamamlandı, verileriniz hazır ve tezinizin ya da makalenizin bulgular bölümüne geçmeniz gerekiyor. Ancak veri setinizde eksik değerler, ters kodlanacak maddeler, çok sayıda değişken ve test edilmesi gereken hipotezler varsa, SPSS’te yalnızca bir menüden test seçmek yeterli değildir. SPSS veri analizi yaptırma makalemizde; veri hazırlama, temizleme, tanımlayıcı istatistikler, varsayım kontrolleri, uygun test seçimi gibi pek çok aşamayı ele aldık. Tez veya makalenizde bu süreci hata riskini azaltarak, zaman kaybetmeden ve savunulabilir sonuçlara ulaşarak yürütmek istiyorsanız, profesyonel SPSS veri analizi yaptırma desteği alarak araştırma verilerinizi güçlü akademik bulgulara dönüştürebilirsiniz.
+**SPSS veri analizi**, araştırma verilerinin [IBM SPSS Statistics](https://www.ibm.com/docs/en/spss-statistics/32.0.0?topic=values-introduction-missing) ortamında temizlenmesi, dağılım ve varsayım kontrollerinin yapılması, hipotezlere uygun testlerin çalıştırılması ve bulguların tez ya da makale için APA 7 düzeninde raporlanması sürecidir. Güvenilir sonuç, menüden test seçmeden önce kurulan doğru hazırlık ve varsayım zincirine dayanır.
 
-## SPSS ile Veri Analizi Neden Sadece Test Çalıştırmak Değildir?
+Anketiniz tamamlandığında veri setinde eksik yanıtlar, ters kodlanacak maddeler, alt boyut hesapları ve birden fazla hipotez bir aradaysa yalnızca bir test komutuna basmak yeterli değildir. Aşağıdaki 7 adımlı iş akışında her aşamanın nasıl yürütüldüğünü ve hangi dosyaları hazırlamanız gerektiğini bulabilirsiniz.
 
-  SPSS ile veri analizi, araştırma sorularına istatistiksel olarak güvenilir cevaplar üretme sürecidir. Bu süreçte yalnızca bir analiz komutunu çalıştırmak değil; verinin niteliğini anlamak, doğru analiz yöntemini belirlemek ve çıkan sonuçları araştırma bağlamında yorumlamak gerekir.
-  
-Bu nedenle güvenilir bir SPSS veri analizi, aşağıdaki sorulara sistematik biçimde cevap vermelidir:
+## 1. Adım Adım 7 Aşamalı SPSS Veri Analizi Süreci
 
-- Araştırma sorusu hangi analiz yaklaşımını gerektiriyor?
-- Veri setinde hatalı, eksik veya tutarsız kayıt var mı?
-- Değişkenlerin ölçüm düzeyi ve dağılımı hangi testlere uygundur?
-- Analiz varsayımları sağlanıyor mu?
-- Bulgular tez ya da makale diline nasıl aktarılmalıdır?
+Tez jürilerinde ve hakemli dergilerde savunulabilir bulgular üretmek için her veri seti şu yedi sistematik aşamadan geçirilir ([Büyüköztürk, 2018](https://doi.org/10.14527/9789756802748)):
 
-**Bu zincirdeki bir hatanın sonraki adımları etkileyebileceği unutulmamalıdır.** 
+### 1.1 Araştırma Sorusu, Hipotezler ve Değişken Haritası
 
-### Adım 1: Araştırma Sorusu, Hipotezler ve Değişkenlerin Netleştirilmesi
-  SPSS veri analizinin ilk adımı, araştırmanın neyi cevaplamaya çalıştığını netleştirmektir. Analiz, veri setinden değil; araştırma problemi, amaçlar ve hipotezlerden başlar.
+Analiz veri dosyasından değil, doğrudan araştırma probleminden başlar. Bağımlı, bağımsız, kontrol ve demografik değişkenler ile ölçek alt boyutları hipotezlerle eşleştirilir; böylece grup karşılaştırması, korelasyon veya yordama testleri rastgele değil kuramsal amaca göre planlanır.
 
-Bu aşamada aşağıdaki unsurlar belirlenmelidir:
-- Araştırmanın temel amacı
-- Araştırma soruları
-- Varsa yönlü veya yönsüz hipotezler
-- Bağımlı değişkenler
-- Bağımsız değişkenler
-- Kontrol değişkenleri
-- Demografik değişkenler
-- Ölçek, alt boyut ve toplam puan yapıları
+### 1.2 Veri Kodlama ve SPSS Dosyasına Hazırlık
 
-Örneğin, “Fiziksel aktivite düzeyi yaşam kalitesini anlamlı biçimde yordar mı?” sorusu ile “Kadın ve erkek katılımcıların yaşam kalitesi puanları farklılaşır mı?” sorusu aynı veri setini kullansa bile farklı analiz mantıkları gerektirir. İlk soru yordama ilişkisine, ikinci soru ise grup karşılaştırmasına dayanır.
-  
-Bu nedenle SPSS veri analizi yaptırma sürecinde, veri dosyasının yanında araştırma sorularının ve hipotezlerin de paylaşılması gerekir. Böylece analiz planı, rastgele test seçimine değil, araştırmanızın bilimsel amacına dayanır.
+Excel, CSV veya Google Sheets kayıtları her satır bir katılımcı, her sütun bir değişken olacak biçimde `.sav` yapısına aktarılır. Değer etiketleri (`1 = Kadın`, `2 = Erkek`), ölçüm düzeyleri (*Nominal, Ordinal, Scale*) ve ters kodlu maddeler kontrol edilir.
 
-### Adım 2: Veri Setini SPSS Analizine Hazırlama
+### 1.3 Veri Temizleme, Eksik Değerler ve Uç Değerler
 
-  Doğru analiz, düzenli ve anlaşılır bir veri setiyle başlar. Veri seti Excel, CSV, Google Sheets veya SPSS’in .sav uzantılı dosyası biçiminde hazırlanabilir. Ancak dosya formatından daha önemli olan, değişkenlerin doğru kodlanmış ve analiz için kullanılabilir durumda olmasıdır.
-  
-Bu aşamada kontrol edilmesi gereken başlıca noktalar şunlardır:
-- Her katılımcının ayrı bir satırda yer alması
-- Her değişkenin ayrı bir sütunda bulunması
-- Değişken adlarının kısa, açık ve tutarlı olması
-- Kategorik yanıtların doğru biçimde kodlanması
-- Değer etiketlerinin tanımlanması (1=Kadın, 2=Erkek vb.)
-- Ters maddelerin belirlenmesi
-- Ölçek alt boyutlarının net şekilde gösterilmesi
-- Boş, yinelenen veya hatalı kayıtların işaretlenmesi
+Yinelenen satırlar, aralık dışı hatalı girişler (ör. 1–5 ölçekte `55` değeri), eksik veri örüntüsü (MCAR/MAR) ve tek/çok değişkenli uç değerler (z-puanı, kutu grafiği, Mahalanobis uzaklığı) taranır. Ters maddeler dönüştürüldükten sonra ölçek toplam/ortalama puanları ve alt boyut güvenirlikleri ([Cronbach alfa](/blog/cronbach-alfa) veya omega) hesaplanır.
 
-SPSS veri analizi yaptırırken veri dosyanızı mümkün olduğunca düzenli biçimde paylaşmanız, analiz sürecinin daha hızlı, doğru ve verimli yürütülmesini sağlar.
+### 1.4 Tanımlayıcı İstatistikler
 
-### Adım 3: Veri Temizleme ve Ön Kontroller
+Hipotez testlerine geçmeden önce demografik frekans-yüzde dağılımları ile sürekli değişkenlere ait ortalama, standart sapma, medyan, çeyrekler arası aralık, çarpıklık ve basıklık değerleri tablolaştırılır.
 
-  Veri temizleme, analiz öncesinde yapılan en kritik çalışmalardan biridir. Hatalı girişler, yinelenen kayıtlar, mantıksız değerler, eksik gözlemler veya uç değerler; istatistiksel sonuçları doğrudan etkileyebilir.
+### 1.5 Varsayım Kontrolleri ve Parametrik / Non-Parametrik Kararı
 
-  Veri temizleme kapsamında genellikle şu başlıklar ele alınır:
-  
-- Eksik veri oranı ve eksik verinin yapısı
-- Yinelenen katılımcı kayıtları
-- Geçersiz veya mantıksız değerler
-- Ters kodlanması gereken maddeler
-- Uç değerler
-- Kodlama hataları
-- Ölçek puanlarının doğru hesaplanması
+Her testin geçerliliği kendi ön koşullarına bağlıdır: dağılım normalliği (Shapiro-Wilk / Kolmogorov-Smirnov, çarpıklık-basıklık, Q-Q plot), varyans homojenliği (Levene testi), doğrusallık ve çoklu bağlantı (VIF / Tolerans) incelenir. Test seçimi stratejisinde yöntemsel rehberlik için [SPSS danışmanlık hizmeti](/spss-danismanlik-hizmeti) sayfamızı da inceleyebilirsiniz.
 
-Örneğin 1–5 aralığında cevaplanması gereken bir ölçek maddesinde “55” değeri görülüyorsa, bu açık bir veri giriş hatasıdır. Aynı şekilde yaş değişkeninde “3” veya “250” gibi değerler varsa, bu kayıtların incelenmesi gerekir. 
-  
-Veri temizleme aşamasını atlamak, analizin en başında verilen hatalı bir kararın bütün sonuçlara yayılmasına neden olabilir. Bu nedenle uzman desteği, yalnızca test seçimi için değil; verinin analiz edilebilir niteliğe getirilmesi için de önemlidir.
-  
-Eksik değerlerin yapısını incelemek ve uygun işlem stratejisini belirlemek için **[IBM’in SPSS’te eksik değer yönetimi rehberinden](https://www.ibm.com/docs/en/spss-statistics/32.0.0?topic=values-introduction-missing)** yararlanabilirsiniz.
+### 1.6 Hipotez Testlerinin Uygulanması
 
-### Adım 4: Tanımlayıcı İstatistiklerle Veri Yapısını Tanıma
+| Araştırma Amacı | Parametrik Test (Varsayımlar Sağlanırsa) | Non-Parametrik Karşılık | Raporlanacak Temel Ek Gösterge |
+| :--- | :--- | :--- | :--- |
+| İki bağımsız grubun karşılaştırılması | Bağımsız Örneklemler t Testi | Mann-Whitney U Testi | Cohen's *d* veya r etki büyüklüğü |
+| Aynı grubun iki ölçümü (ön–son test) | Eşleştirilmiş Örneklemler t Testi | Wilcoxon İşaretli Sıralar Testi | Cohen's *dz* ve %95 GA |
+| Üç veya daha fazla bağımsız grup | Tek Yönlü ANOVA (+ Tukey/Games-Howell) | Kruskal-Wallis H (+ Dunn-Bonferroni) | Eta-kare (η²) veya Omega-kare (ω²) |
+| Tekrarlı ölçümler (3+ zaman noktası) | Tekrarlı Ölçümler ANOVA | Friedman Testi | Kısmi eta-kare (η²p) |
+| İki sürekli değişken arası ilişki | Pearson Korelasyon (r) | Spearman Sıra Korelasyonu (ρ) | Korelasyon katsayısı ve %95 GA |
+| Yordama ve çoklu etki modelleri | Doğrusal / Lojistik Regresyon | Bootstrap / Dirençli Regresyon | R², Düzeltilmiş R², β, VIF |
 
-  Tanımlayıcı istatistikler, veri setinizin genel görünümünü anlamanızı sağlar. Araştırmacı, hipotez testlerine geçmeden önce katılımcıların kim olduğunu, verinin nasıl dağıldığını ve değişkenlerin temel özelliklerini görmelidir.
-  
-  Bu aşamada sıklıkla aşağıdaki çıktılar incelenir:
-  
-- Frekans ve yüzde değerleri
-- Ortalama ve standart sapma
-- Minimum ve maksimum değerler
-- Medyan ve çeyrek değerler
-- Demografik dağılımlar
-- Ölçek ve alt boyut puanları
+### 1.7 Etki Büyüklüğü ve APA 7 Raporlama
 
-  Tanımlayıcı istatistikler, bulgular bölümünün temelini oluşturur. Ayrıca veri setinde dikkat edilmesi gereken olağan dışı dağılımları erken aşamada fark etmeyi sağlar. Bu nedenle SPSS veri analizi sürecinde tanımlayıcı bulgular, yalnızca bir ön tablo değil; sonraki analizlerin doğru yorumlanmasına yardımcı olan bir başlangıç noktasıdır.
+Yalnızca *"p < .05"* yazmak güncel akademik standartlarda yeterli değildir ([Cohen, 1992](https://doi.org/10.1037/0033-2909.112.1.155); [Lakens, 2013](https://doi.org/10.3389/fpsyg.2013.00863)). Her bulgu; betimsel istatistikler, test istatistiği, serbestlik derecesi, kesin p değeri, etki büyüklüğü (Cohen's *d*, η², R²) ve kuramsal yorumuyla birlikte temiz APA 7 tablolarına dönüştürülür.
 
-### Adım 5: Varsayım Kontrolleri ve Uygun Testin Seçilmesi
+## 2. Analize Başlamadan Önce Hazırlanacak Dosya ve Bilgiler
 
-  Her istatistiksel testin uygulanabilmesi için bazı koşullar vardır. Varsayım kontrolleri, kullanılacak analiz yönteminin veri yapısına uygun olup olmadığını değerlendirmeye yardımcı olur. 
-  Başlıca değerlendirme alanları şunlardır:
-- Verilerin dağılım özellikleri
-- Gruplar arası varyans homojenliği
-- Değişkenlerin ölçüm düzeyi
-- Gözlemlerin bağımsızlığı
-- Doğrusal ilişki yapısı
-- Çoklu bağlantı veya aykırı gözlem durumu
+Sürecin hızlı ve pürüzsüz ilerlemesi için şu dokümanları paylaşmanız yeterlidir:
 
-Bu kontroller sonucunda parametrik ya da non-parametrik test yaklaşımı seçilebilir. Örneğin, belirli koşullar sağlandığında grup ortalamalarının karşılaştırılması için parametrik yöntemler tercih edilebilirken; veri yapısı bu koşulları karşılamadığında farklı analiz seçenekleri değerlendirilmelidir.
-Test seçimi konusunda neden belirli bir yöntemin kullanıldığını anlamak, araştırma sürecini daha bilinçli biçimde yürütmek isteyenler için önemlidir. Bu tür yöntemsel kararları birlikte ele almak isterseniz, **[SPSS Danışmanlık](https://www.kutupakademi.com/spss-danismanlik-hizmeti)** desteği ile analiz yaklaşımınızı araştırma tasarımınıza uygun biçimde değerlendirebilirsiniz.
+- Ham veri dosyası (`.sav`, `.xlsx`, `.csv` veya Google Sheets)
+- Kullanılan anket/ölçek formu, ters madde listesi ve alt boyut puanlama anahtarı
+- Araştırma soruları, hipotezler ve varsa danışman/hakem notları
+- Üniversitenizin tez yazım kılavuzu veya hedef derginin formatı ve teslim tarihi
 
-### Adım 6: Araştırma Sorularına Uygun SPSS Analizlerinin Uygulanması
+Doğru analiz desteğini seçerken nelere dikkat etmeniz gerektiğini adım adım incelemek için [SPSS analizi yaptırma](/spss-analizi-yaptirma) rehberimize ve [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazımıza da göz atabilirsiniz.
 
-  Varsayım kontrolleri tamamlandıktan sonra, araştırma sorularına uygun analizler uygulanır. Bu aşamada kullanılacak teknik, çalışmanın amacına ve değişkenlerin yapısına göre değişir.
-  
-Örnek analiz amaçları şunlardır:
+## 3. Sık Sorulan Sorular (SSS)
 
-<div style={{ maxWidth: '760px', margin: '0 auto' }}>
+### Analiz tesliminde hangi dosyalar paylaşılır?
 
-| Araştırma amacı | Değerlendirilebilecek analiz yaklaşımı |
-| --- | --- |
-| Katılımcıların genel özelliklerini tanımlamak | Frekans, yüzde, ortalama, standart sapma |
-| İki grubun puanlarını karşılaştırmak | Grup karşılaştırma analizi |
-| Üç veya daha fazla grubun puanlarını karşılaştırmak | Çoklu grup karşılaştırma analizi |
-| İki değişken arasındaki ilişkiyi incelemek | Korelasyon analizi |
-| Bir değişkenin başka bir değişkeni yordama gücünü incelemek | Regresyon analizi |
-| Ölçek yapısını veya boyutlarını değerlendirmek | Faktör temelli analizler |
+Düzenlenmiş ve temizlenmiş `.sav` veri dosyası, tüm testlerin eksiksiz SPSS çıktı dosyası (`.spv`), tekrar üretilebilir syntax kayıtları ve APA 7 formatında düzenlenmiş Word bulgular tabloları ile yorum metni birlikte sunulur.
 
-</div>
-  
-Burada önemli olan, test adını bilmekten çok doğru analiz ailesini doğru soruya bağlamaktır. Aynı veri seti içinde farklı hipotezler için farklı analizler gerekebilir. Bu nedenle analiz planı, her araştırma sorusunun ayrı ayrı değerlendirilmesiyle oluşturulmalıdır.
+### Normallik testi anlamlı çıkarsa hemen non-parametrik teste mi geçilmelidir?
 
-Kutup Akademi’nin **[SPSS Analizi Yaptırma](https://www.kutupakademi.com/spss-analizi-yaptirma)** rehberi, tez ve makale çalışmalarında doğru istatistik desteğini seçerken dikkat edilmesi gereken genel çerçeveyi incelemek isteyen araştırmacılar için ek bir başvuru noktasıdır.
+Hayır. Büyük örneklemlerde Shapiro-Wilk veya Kolmogorov-Smirnov testleri önemsiz küçük sapmalarda bile anlamlı çıkabilir. Bu nedenle normallik kararında yalnızca p değerine değil; çarpıklık-basıklık katsayılarına, histograma, Q-Q grafiğine ve uç değerlere birlikte bakılır.
 
-### Adım 7: SPSS Çıktılarını Akademik Bulgulara Dönüştürme
+### Eksik verilerim varsa analiz yapılabilir mi?
 
-SPSS analizi tamamlandığında araştırma bitmez. Ekranda görülen tabloların, tez veya makalenin bulgular bölümünde bilimsel, açık ve tutarlı bir dille sunulması gerekir.
+Evet. Önce eksik veri yüzdesi ve örüntüsü (rastgele mi yoksa sistematik mi) incelenir; orana ve desen yapısına göre çiftli/listeli silme, beklenti-maksimizasyon (EM) veya çoklu atama (*multiple imputation*) yöntemlerinden uygun olanı gerekçesiyle uygulanır.
 
-Akademik raporlama sürecinde dikkat edilmesi gereken başlıca unsurlar şunlardır:
+### Tez savunmasında veya hakem sürecinde revizyon istenirse destek veriyor musunuz?
 
-- Gereksiz çıktı tablolarını ayıklamak
-- Araştırma sorusuyla doğrudan ilgili bulguları seçmek
-- Ortalama, standart sapma, test istatistiği ve anlamlılık değerlerini uygun biçimde raporlamak
-- Gerektiğinde etki büyüklüğü ve güven aralığı gibi göstergeleri eklemek
-- Tablo başlıklarını anlaşılır biçimde düzenlemek
-- Sonuçları yalnızca sayısal olarak değil, araştırma bağlamında yorumlamak
+Evet. Analiz sonrası jüri veya dergi hakemlerinden gelen ek tablo, etki büyüklüğü veya duyarlılık kontrolü taleplerinde bulgularınızı şeffaf biçimde açıklayabilmeniz için teknik destek sağlıyoruz.
 
-Örneğin yalnızca “p değeri .05’ten küçük bulundu” demek çoğu zaman yeterli değildir. Hangi değişkenler arasında fark ya da ilişki bulunduğu, bu farkın yönü, büyüklüğü ve araştırma açısından ne ifade ettiği açıklanmalıdır. Bulguları raporlarken, okuyucunun araştırmayı anlayabilmesi için yeterli istatistiksel bilgiyi açık ve tutarlı biçimde sunmak gerekir; APA biçeminde istatistik raporlamaya ilişkin temel ilkeler için APA biçeminde istatistik raporlamaya ilişkin temel ilkeler için **[Purdue OWL’nin APA’da istatistik raporlama rehberine](https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/statistics_in_apa.html)** başvurabilirsiniz.
+### Aracılık, düzenleyici etki veya yapısal eşitlik analizi de yapılabilir mi?
 
-Bulgular bölümü, istatistiksel çıktıları sıralayan bir alan değil; araştırma sorularına kanıt temelli cevaplar sunan bölümdür. Bu nedenle profesyonel SPSS veri analizi desteği, analizlerin uygulanmasının yanında sonuçların tez ve makale formatına uygun biçimde düzenlenmesine de katkı sağlar.
+Evet. Gözlenen değişkenlerle aracılık/moderasyon için SPSS PROCESS makrosu, gizil değişkenli ölçüm ve yapısal modeller için ise AMOS, Mplus, SmartPLS veya R (`lavaan`) üzerinden analiz yürütülür.
 
-## SPSS Veri Analizi Yaptırırken Hangi Dosya ve Bilgiler Hazırlanmalıdır?
+## 4. Uzman Ekiple SPSS Veri Analizi Desteği
 
-  SPSS veri analizi yaptırma talebinizin hızlı ve doğru değerlendirilmesi için, analiz öncesinde bazı temel dokümanları hazırlamanız faydalı olur. Bu bilgiler, çalışma kapsamının belirlenmesini ve size özel analiz planının oluşturulmasını kolaylaştırır.
-  
-  Hazırlamanız önerilen dosya ve bilgiler:
-  
-- SPSS .sav, Excel, CSV veya Google Sheets veri dosyası
-- Kullandığınız anket, ölçek veya ölçüm formu
-- Araştırmanın kısa özeti
-- Araştırma soruları ve hipotezler
-- Değişken kodları ve değer etiketleri
-- Ters kodlanacak maddeler varsa bunların listesi
-- Ölçek ve alt boyut hesaplama bilgileri
-- Üniversitenizin tez yazım kılavuzu veya hedef derginin yazar rehberi
-- İstenen teslim tarihi
-- Varsa danışman, jüri veya hakem tarafından iletilen yöntemsel notlar
+Ters kodlanmamış tek bir madde, gözden kaçan bir varyans homojenliği ihlali veya etki büyüklüğü eklenmemiş bir ANOVA tablosu, tez savunmasında ağır düzeltmelere ve zaman kaybına yol açabilir. Kutup Akademi'de tamamı doktora derecesine sahip istatistik, biyoistatistik ve psikometri uzmanlarımızla nicel analiz sürecinizi — veri temizleme ve varsayım testlerinden hipotez analizlerine, grafiklerden APA 7 tablolarına kadar — hızlı, şeffaf ve savunulabilir biçimde tamamlıyoruz.
 
-Bu bilgileri eksiksiz paylaşmak, yalnızca teklifin daha doğru hazırlanmasını sağlamaz; aynı zamanda analiz sürecinde sonradan ortaya çıkabilecek belirsizlikleri de azaltır.
+Veri setiniz, hipotezleriniz ve teslim tarihiniz hazırsa 24 saat içinde size özel teklif almak için hemen [ücretsiz fiyat teklifi alın](/fiyat-talebi). Veri dosyanızın durumu, uygulanacak testler veya teslim süresi hakkında hızlı bilgi almak isterseniz [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize doğrudan yazabilirsiniz.
 
-**Tez veya akademik makale analizi yaptırırken doğru danışmanlık almak, analiz sürecinde olası hataları en aza indirir ve süreci hızlandırır.**
+## Kaynakça
 
-## Sonuç: SPSS Veri Analizi Sürecinizi Profesyonel Destekle Güçlendirin
-
-Teziniz ya da makaleniz için veri toplamak büyük bir emek ister. Bu emeğin; yanlış kodlama, eksik veri kontrolü, uygunsuz test seçimi veya yetersiz raporlama nedeniyle zayıflamasına izin vermeyin. 
-  
-Eğer veri setiniz hazırsa, hipotezleriniz belirliyse veya analiz aşamasında nereden başlayacağınızı bilmiyorsanız; daha fazla deneme-yanılma ile zaman kaybetmeyin. Çalışmanızın verisini, araştırma sorularını ve teslim beklentinizi paylaşın; analiz yoğunluğu ve ihtiyaç duyduğunuz yöntemler değerlendirilsin, size özel SPSS veri analizi planı oluşturulsun.
-  
-Ücretin değişken sayısı ve analiz düzeyine göre nasıl değiştiğini [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazısında görebilirsiniz.
-
-Tez teslimi, makale revizyonu veya jüri hazırlığı yaklaştıkça analiz hatalarını telafi etmek daha zor hâle gelir. Bu nedenle süreci ertelemek yerine, şimdi **[Ücretsiz Fiyat Teklifi Alın](https://www.kutupakademi.com/fiyat-talebi)** ve teziniz veya makaleniz için profesyonel SPSS veri analizi desteğinin kapsamını netleştirin. 
+- Büyüköztürk, Ş. (2018). *Sosyal bilimler için veri analizi el kitabı: İstatistik, araştırma deseni, SPSS uygulamaları ve yorum* (24. baskı). Pegem Akademi. https://doi.org/10.14527/9789756802748
+- Cohen, J. (1992). A power primer. *Psychological Bulletin*, 112(1), 155–159. https://doi.org/10.1037/0033-2909.112.1.155
+- Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. *Frontiers in Psychology*, 4, 863. https://doi.org/10.3389/fpsyg.2013.00863

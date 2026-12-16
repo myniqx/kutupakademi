@@ -225,4 +225,54 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
       secondary: ['EFA', 'KMO', 'Bartlett', 'factor loading', 'rotation', 'SPSS'],
     },
   },
+  'g-power-ile-orneklem-buyuklugu-hesaplama-analizi': {
+    tr: {
+      focus: 'G Power',
+      secondary: ['örneklem büyüklüğü', 'güç analizi', 'etki büyüklüğü', 'alfa', 'power', 'a priori'],
+    },
+    en: {
+      focus: 'G Power',
+      secondary: ['sample size', 'power analysis', 'effect size', 'alpha', 'statistical power', 'a priori'],
+    },
+  },
+  'meta-analiz-yaptirma': {
+    tr: {
+      focus: 'meta-analiz',
+      secondary: ['etki büyüklüğü', 'forest plot', 'funnel plot', 'heterojenlik', 'PRISMA', 'rastgele etkiler'],
+    },
+    en: {
+      focus: 'meta-analysis',
+      secondary: ['effect size', 'forest plot', 'funnel plot', 'heterogeneity', 'PRISMA', 'random-effects'],
+    },
+  },
+  'spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti': {
+    tr: {
+      focus: 'ölçek geliştirme ve uyarlama',
+      secondary: ['kapsam geçerliği', 'AFA', 'DFA', 'Cronbach alfa', 'SPSS', 'geri çeviri'],
+    },
+    en: {
+      focus: 'scale development and adaptation',
+      secondary: ['content validity', 'EFA', 'CFA', "Cronbach's alpha", 'SPSS', 'back translation'],
+    },
+  },
+  'spss-veri-analizi-yaptirma-2': {
+    tr: {
+      focus: 'SPSS veri analizi',
+      secondary: ['veri temizleme', 'varsayım kontrolü', 'parametrik', 'hipotez testi', 'APA 7', 'tez'],
+    },
+    en: {
+      focus: 'SPSS data analysis',
+      secondary: ['data cleaning', 'assumption checks', 'parametric', 'hypothesis testing', 'APA 7', 'thesis'],
+    },
+  },
+  'spss-analizi-yaptirma': {
+    tr: {
+      focus: 'SPSS analizi yaptırma',
+      secondary: ['SPSS danışmanlık', 'tez veri analizi', 'varsayım kontrolü', 'raporlama', 'SPSS ücretleri'],
+    },
+    en: {
+      focus: 'SPSS analysis',
+      secondary: ['SPSS consulting', 'thesis data analysis', 'assumption checks', 'APA 7 reporting', 'pricing'],
+    },
+  },
 };

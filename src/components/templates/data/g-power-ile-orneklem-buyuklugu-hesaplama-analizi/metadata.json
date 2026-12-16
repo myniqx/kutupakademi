@@ -1,16 +1,20 @@
 {
 	"date": "2025-11-16T18:20:32+00:00",
-	"lastModified": "2026-12-04T00:00:00+03:00",
+	"lastModified": "2026-12-16T07:55:00+03:00",
 	"slug": "g-power-ile-orneklem-buyuklugu-hesaplama-analizi",
 	"cover": "featured-image.webp",
 	"tr": {
 		"title": "G Power ile Örneklem Büyüklüğü Hesaplama Analizi",
-		"description": "G Power ile örneklem büyüklüğü ve güç analizi adımlarını öğrenin; kendi araştırmanız için test ve girdileri yöntemsel olarak gerekçelendirin.",
+		"seoTitle": "G Power ile Örneklem Büyüklüğü Hesaplama Rehberi",
+		"description": "G Power ile örneklem büyüklüğü nasıl hesaplanır? A priori güç analizi, etki büyüklüğü, alfa ve 0.80 güç adımları, test tablosu ve uzman danışmanlık.",
+		"coverAlt": "G Power ile örneklem büyüklüğü hesaplama, istatistiksel güç analizi ve etki büyüklüğü parametreleri kapak görseli",
 		"url": "https://www.kutupakademi.com/g-power-ile-orneklem-buyuklugu-hesaplama-analizi/"
 	},
 	"en": {
 		"title": "Sample Size Calculation and Analysis with G Power",
-		"description": "Learn sample-size and power-analysis steps in G Power and justify the test and inputs for your own research design.",
+		"seoTitle": "G Power Sample Size Calculation: Power Analysis Guide",
+		"description": "Learn how to calculate sample size in G Power step by step: a priori power analysis, effect size, alpha, 0.80 power, test selection, and expert help.",
+		"coverAlt": "G Power sample size calculation, statistical power analysis curves, and effect size parameters cover image",
 		"url": "https://www.kutupakademi.com/en/sample-size-calculation-and-analysis-with-g-power/"
 	}
 }

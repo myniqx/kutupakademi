@@ -1,140 +1,97 @@
 # G Power ile Örneklem Büyüklüğü Hesaplama Analizi
 
-![](./featured-image.webp)
+**G Power** (*G\*Power*), Heinrich Heine Üniversitesi Düsseldorf tarafından ücretsiz sunulan, istatistiksel güç analizi (*power analysis*) ve minimum örneklem büyüklüğü hesaplama yazılımıdır ([Faul, Erdfelder, Lang, & Buchner, 2007](https://doi.org/10.3758/BF03193146)). Veri toplamadan önce t testi, ANOVA, regresyon, korelasyon ve ki-kare gibi desenler için gereken katılımcı sayısını bilimsel temelde belirler.
 
-**G\*Power (G Power)**, istatistiksel güç analizi yapmak için kullanılan ve herkese ücretsiz sunulan bir programdır; Heinrich Heine Üniversitesi Düsseldorf'taki G\*Power ekibi tarafından yayımlanır. t, F, ki-kare (χ²), z ve bazı kesin (exact) testler için gereken örneklem büyüklüğünü hesaplar, etki büyüklüğünü bulur ve sonuçları grafikle gösterir.
+**Güç analizi ne zaman kullanılır?**
 
-**G\*Power ne zaman kullanılır?**
+- Etik kurul başvurusu, tez önerisi veya fon projesinde örneklem büyüklüğünü sayısal gerekçeyle sunmanız istendiğinde (*a priori* analiz)
+- Mevcut katılımcı sayınızla hangi büyüklükteki etkiyi saptayabileceğinizi görmek istediğinizde (duyarlılık / *sensitivity* analizi)
+- Tip I (yanlış pozitif) ve Tip II (yanlış negatif) hata risklerini dengede tutarak zaman ve maliyet israfını önlemek istediğinizde
+- Deneysel, yarı-deneysel veya ilişkisel tarama desenlerinde gruplar arası minimum gözlem sayısını planlarken
 
-- Veri toplamadan önce, beklenen etki büyüklüğü, alfa ve hedef güce göre kaç katılımcı gerektiğini belirlemek istediğinizde (a priori analiz)
-- Tez önerisinde veya etik kurul başvurusunda örneklem büyüklüğünü gerekçelendirmeniz istendiğinde
-- Elinizdeki örneklemle hangi büyüklükteki etkiyi saptayabileceğinizi görmek istediğinizde (duyarlılık analizi)
-- t testi, ANOVA, regresyon veya ki-kare gibi analizler için örneklem planlarken
+Doğru test ailesini seçmek ve temel hipotez analizlerini kurgulamak için [SPSS danışmanlık hizmeti](/spss-danismanlik-hizmeti) sayfamızı; gizil değişkenli yapısal modellerde örneklem planlaması için ise [yapısal eşitlik modellemesi](/yapisal-esitlik-modellemesi-analizi) rehberimizi de inceleyebilirsiniz.
 
-G Power ile örneklem büyüklüğü hesaplama, bir istatistiksel analizde kaç katılımcıya ihtiyaç duyulduğunu bilimsel olarak belirleme sürecidir. Bu hesaplama, araştırma sonuçlarının güvenilir ve geçerli olabilmesi için gereklidir. Çok az sayıda katılımcı ile yapılan analizler, önemli farkları kaçırabilirken; gereğinden fazla katılımcı ile çalışmak zaman ve kaynak israfına neden olabilir. Bu nedenle, özellikle akademik çalışmalarda, doğru örneklem büyüklüğü belirlemek temel bir ihtiyaçtır.
+## 1. G Power ve İstatistiksel Güç Analizi Nedir?
 
-Sayfanın devamında GPower kullanarak örneklem hesaplama sürecinin temel adımlarını, bu sürecin neden kritik olduğunu ve farklı test türlerinde hangi girdilerin gerektiğini bulabilirsiniz.
+İstatistiksel güç (*statistical power*), evrende gerçekte var olan bir farkı veya ilişkiyi örneklem verisiyle anlamlı biçimde saptayabilme olasılığıdır ([Cohen, 1992](https://doi.org/10.1037/0033-2909.112.1.155)). Yetersiz örneklem gerçek etkileri kaçırmaya (Tip II hata), gereğinden büyük örneklem ise kaynak israfına ve pratikte önemsiz küçük farkların anlamlı çıkmasına yol açar.
 
-> **Danışmanlık kapsamı:** Test ailesi, etki büyüklüğü gerekçesi, alfa, güç ve örneklem girdileri araştırmacıyla birlikte değerlendirilir. Araştırma kararları, akademik yorum ve nihai rapor araştırmacıya aittir.
+Resmî [G\*Power indirme ve dokümantasyon sayfasından](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower) ücretsiz edinilebilen yazılım; dört temel parametreden üçü girildiğinde dördüncüsünü otomatik hesaplar:
 
-## GPower Analizi Nedir?
+| Parametre | Anlamı | Yaygın Referans Değeri | Yorumlama ve Dikkat Noktası |
+| :--- | :--- | :--- | :--- |
+| **Etki Büyüklüğü** (*Effect Size*) | Beklenen farkın veya ilişkinin şiddeti (d, f, f², r, w) | Küçük / Orta / Büyük (ör. d = 0,20 / 0,50 / 0,80) | Mümkünse önceki makalelerden veya pilot veriden gerekçelendirilmelidir |
+| **Alfa Düzeyi (α)** | Tip I hata (yanlış pozitif) olasılığı | Genellikle 0,05 (veya çoklu testte 0,01) | Küçüldükçe gereken örneklem büyür |
+| **İstatistiksel Güç (1 − β)** | Gerçek etkiyi yakalama olasılığı | Genellikle ≥ 0,80 (klinik/deneyselde 0,90–0,95) | 0,80 düzeyi %20 Tip II hata payını ifade eder |
+| **Örneklem Büyüklüğü (N)** | Çalışmaya dahil edilecek minimum katılımcı sayısı | Yazılım tarafından hesaplanır | Olası veri kaybı için sonuca %10–15 ek pay eklenmesi önerilir |
 
-Power analizi, planlanan bir araştırmada belirli büyüklükteki bir etkiyi saptama olasılığını değerlendiren istatistiksel bir yöntemdir. Örneklem büyüklüğü, etki büyüklüğü, alfa ve hedef güç birlikte ele alınır; hesaplama tek başına çalışmanın geçerliliğini garanti etmez.
+![G Power ile örneklem büyüklüğü ve istatistiksel güç analizi neden gereklidir şeması](./image-1.webp)
 
-[GPower](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower), istatistiksel analizlerde güç analizi yapmak için geliştirilmiş, ücretsiz olarak kullanılabilecek bir yazılımdır. Bu yazılım, çeşitli test türleri için örneklem büyüklüğü hesaplamaya imkan tanırken, aynı zamanda mevcut çalışmalarda analiz gücünü de değerlendirmeye olanak verir.
+## 2. G Power ile Adım Adım Örneklem Hesaplama
 
-GPower; t-testi, ANOVA, regresyon analizi, ki-kare testleri gibi temel istatistiksel testlerin çoğu için kullanılabilir. Araştırmacı, yapacağı analiz türünü seçerek, test parametrelerini girip hesaplamayı yapabilir. Bu özelliği ile istatistik bilgisi ileri düzeyde olmayan kullanıcılar için bile erişilebilir ve kullanımı kolaydır.
+Tez önerisi veya etik kurul dosyasına eksiksiz bir güç analizi çıktısı eklemek için şu beş adımı izleyin ([Faul, Erdfelder, Buchner, & Lang, 2009](https://doi.org/10.3758/BRM.41.4.1149)):
 
-Özellikle akademik çalışmalarda çalışmanın bilimsel gücünü belirlemek ve hipotezlerin test edilmesi için gereken minimum örneklem sayısını belirlemek çok önemlidir. GPower bu ihtiyacı karşılayan en yaygın ve güvenilir yazılımlardan biridir.;
+### 2.1 Test Ailesi ve İstatistiksel Test Seçimi
 
-## Güç Analizi ile Örneklem Hesaplama Neden Gereklidir?
+1. **Test family** açılır menüsünden araştırma hipotezinizin temel analiz ailesini seçin (`t tests`, `F tests`, `χ² tests`, `z tests` veya `Exact`).
+2. **Statistical test** listesinden kullanacağınız spesifik testi belirleyin (ör. iki bağımsız grup için *Means: Difference between two independent means [two groups]* veya çoklu regresyon için *Linear multiple regression: Fixed model, R² deviation from zero*).
 
-Her bilimsel çalışmanın geçerli ve güvenilir olabilmesi için uygun sayıda katılımcıya ihtiyacı vardır. Güç analizi bu gereksinimi sistemli ve sayısal temellerle belirlemenin aracıdır.
+### 2.2 Analiz Türü, Parametre Girişi ve Çıktı Alma
 
-İstatistiksel güvenilirlik, belirli bir farkın gerçekte olup olmadığını anlamak için yeterli sayıda veriye sahip olmanı gerektirir. Güç analizi, ölçekli bir yanıt elde etmek için minimum ne kadar veriye ihtiyaç duyduğunuzu belirtir. Bu, hem zaman hem kaynak açısından tasarruf sağlar.
+1. **Type of power analysis** alanında veri toplama öncesi planlama için **A priori: Compute required sample size** seçeneğini işaretleyin.
+2. **Input Parameters** bölümünde kuyruk yönünü (*One* / *Two-tailed*), etki büyüklüğünü (*Determine* penceresiyle grup ortalamaları/SS veya korelasyondan doğrudan hesaplanabilir), α (`0.05`), güç (`0.80` veya `0.95`) ve grup oranını (`Allocation ratio N2/N1 = 1`) girin.
+3. **Calculate** düğmesine basın; sağ paneldeki **Total sample size** ve **Actual power** değerlerini not alıp **Protocol of power analyses** sekmesinden tüm çıktıyı raporunuza kopyalayın.
 
-Ayrıca Tip I (yanlış pozitif) ve Tip II (yanlış negatif) hata oranlarını dengeleyerek analiz sonucunun istatistiksel anlamlılığını artırır. Gereğinden az örneklemle yapılan çalışmalar, anlamlı farkları göremeyebilirken, aşırı örneklem de gereksiz kaynak harcamasına yol açar.
+![G Power ile adım adım istatistiksel güç analizi ve örneklem büyüklüğü hesaplama arayüzü](./image-2.webp)
 
-                                                                                             ![Güç Analizi ile Örneklem Hesaplama Neden Gereklidir](./image-1.webp)
+## 3. Hangi Test İçin Hangi Menü Seçilir?
 
-## Güç Analizi Örneklem Büyüklüğü Hesaplamaya Nasıl Yardımcı Olur?
+| Araştırma Deseni | Test Family | Statistical Test Seçeneği | Etki Büyüklüğü Ölçütü |
+| :--- | :--- | :--- | :--- |
+| İki bağımsız grup karşılaştırması | `t tests` | Means: Difference between two independent means | Cohen's **d** (0,20 / 0,50 / 0,80) |
+| Ön test – son test (bağımlı gruplar) | `t tests` | Means: Difference between two dependent means | Cohen's **dz** |
+| Üç veya daha fazla grup (Tek yönlü ANOVA) | `F tests` | ANOVA: Fixed effects, omnibus, one-way | Cohen's **f** (0,10 / 0,25 / 0,40) |
+| Tekrarlı ölçümler ANOVA (Grup × Zaman) | `F tests` | ANOVA: Repeated measures, within-between interaction | Cohen's **f** |
+| Çoklu doğrusal regresyon | `F tests` | Linear multiple regression: Fixed model, R² deviation from zero | Cohen's **f²** (0,02 / 0,15 / 0,35) |
+| İki değişken arası korelasyon | `Exact` | Correlation: Bivariate normal model | Korelasyon **r** (0,10 / 0,30 / 0,50) |
+| Kategorik değişkenler (Ki-kare) | `χ² tests` | Goodness-of-fit / Contingency tables | Cohen's **w** (0,10 / 0,30 / 0,50) |
 
-Güç analizinde önemli kavramlar vardır: “etki büyüklüğü”, “alfa seviyesi” ve “güç seviyesi”. Etki büyüklüğü, beklenen farkın büyüklüğünü; alfa, kabul edilen hata oranını; güç seviyesi ise gerçek farkı bulma olasılığını belirtir.
+## 4. Etik Kurul ve Tez Raporlaması İçin Kritik Noktalar
 
-GPower’da bu değerler girildikten sonra, program bu parametrelere dayalı olarak örneklem sayısını hesaplar. Seçilen test türüne ve analiz yöntemine göre bu değerler değişebilir.
+- **Rastgele etki büyüklüğü girmeyin:** Yalnızca *"orta etki büyüklüğü alındı"* yazmak yerine, benzer bir çalışmanın ortalama/standart sapma değerlerinden veya pilot uygulamadan hesaplanan etki büyüklüğünü kaynak göstererek raporlayın.
+- **Kuyruk yönünü gerekçelendirin:** Hipotezinizin yönü kuramsal olarak kesin değilse **two-tailed (çift yönlü)** test seçin; tek yönlü seçim yapıldığında jüriler güçlü kuramsal gerekçe bekler.
+- **Kayıp ve uç değer payı ekleyin:** Hesaplanan minimum N değerine anket kayıpları, eksik yanıtlar ve çok değişkenli uç değerler için %10–20 güvenlik payı eklemek sahada elinizi rahatlatır.
+- **Model sınırlarını bilin:** Standart menülerde aracılık, düzenleyici etki veya çok düzeyli/gizil YEM modelleri için doğrudan modül bulunmaz; bu durumlarda Monte Carlo simülasyonu veya [doğrulayıcı faktör analizi](/blog/dogrulayici-faktor-analizi) rehberimizdeki SEM örneklem hesaplayıcısı tercih edilir.
 
-Sonuç olarak GPower, elde edilen hesaplamaları tablo ve grafiklerle sunar. Bu çıktılar, araştırma planlamasında karar vermeyi kolaylaştırır. Doğru parametrelerle yapılan analizler, hem zaman hem de akademik geçerlilik açısından değerli bir temel oluşturur.
+## 5. Sık Sorulan Sorular (SSS)
 
-Tablo 1. G Power Güç Analizi Örneklem Büyüklüğü Hesaplamada Kullanılan Kavramlar ve Anlamları
+### G Power ile örneklem büyüklüğü nasıl raporlanır?
 
- **Kavram**
+Yöntem bölümünde yazılım sürümü (ör. G\*Power 3.1.9.7), seçilen test ailesi, spesifik istatistiksel test, analiz türü (*a priori*), kuyruk yönü, etki büyüklüğü ve gerekçesi, alfa düzeyi (`α = 0,05`), hedeflenen güç (`1 − β = 0,80` veya `0,95`) ve hesaplanan minimum katılımcı sayısı birlikte yazılmalıdır.
 
- **Tanım**
+### Etki büyüklüğü (effect size) nereden bulunur?
 
- **Önerilen Eşik Değer**
+En sağlıklı yol, konunuzla doğrudan ilişkili hakemli bir makaledeki grup ortalamaları ve standart sapmaları (veya R² / korelasyon değerlerini) yazılımın **Determine** düğmesine girerek etki büyüklüğünü hesaplatmaktır. Öncül çalışma yoksa alan literatüründeki pratik anlamlı en küçük etki veya [Cohen'in (1992)](https://doi.org/10.1037/0033-2909.112.1.155) referans değerleri gerekçesiyle kullanılır.
 
- **Yorum**
+### İstatistiksel güç (power) %80 mi yoksa %95 mi alınmalıdır?
 
- Etki Büyüklüğü (Effect Size)
+Sosyal ve eğitim bilimlerinde **0,80 (%80)** standart alt sınır olarak yaygın kabul görür. Klinik deneyler, sağlık bilimleri ve yüksek maliyetli müdahale çalışmalarında ise etik kurullar ve hakemler çoğunlukla **0,90 veya 0,95** güç düzeyi talep eder.
 
-İki grup veya değişken arasındaki farkın büyüklüğünü belirtir. Fark ne kadar büyükse etki o kadar belirgindir.
+### Non-parametrik testler (Mann-Whitney U, Kruskal-Wallis) için hesaplama yapılır mı?
 
- Küçük: 0.2, Orta: 0.5, Büyük: 0.8
+Evet. `t tests` menüsü altında *Means: Wilcoxon-Mann-Whitney test (two groups)* seçeneği doğrudan mevcuttur. Kruskal-Wallis veya Friedman gibi diğer non-parametrik testlerde ise parametrik karşılığından elde edilen örneklem sayısına asemptotik göreli etkinlik düzeltmesi (yaklaşık %15 ek pay) uygulanabilir.
 
- 0.2 küçük, 0.5 orta, 0.8 büyük etki kabul edilir. Etki büyüklüğü araştırmanın anlamlılığına katkı sağlar.
+### Veri toplandıktan sonra post-hoc güç analizi yapmak doğru mudur?
 
- Alfa Seviyesi (α)
+Güncel metodoloji literatürü, gözlenen p değerinin basit bir yansıması olduğu için yalnızca anlamlı çıkmayan sonuçlara *post-hoc* güç hesaplanmasını önermez. Mevcut örneklemle analiz yaparken bunun yerine hangi minimum etki büyüklüğünün saptanabildiğini gösteren **duyarlılık (sensitivity) analizi** raporlamak çok daha savunulabilirdir.
 
-Araştırmada yanlışlıkla H0 hipotezini reddetme olasılığıdır. Tip I hata oranı olarak da bilinir.
+## 6. G Power Uygulama Danışmanlığı ve Destek
 
- Genellikle 0.05
+Yanlış test ailesi seçmek, tek yönlü testi gerekçesiz kullanmak veya literatüre dayanmayan bir etki büyüklüğü girmek, etik kurul ve tez önerisi jürilerinde en sık düzeltme istenen teknik eksiklerdir. Kutup Akademi'de tamamı doktora derecesine sahip biyoistatistik ve araştırma yöntemleri uzmanlarımızla tasarımınıza en uygun test seçiminden literatür temelli etki büyüklüğü hesabına, çıktı protokolü ve grafiğinden APA 7 yöntem paragrafına kadar tüm süreci hızlı, şeffaf ve pürüzsüz biçimde tamamlıyoruz.
 
-0.05 değeri, %5 hata payı ile yanlış pozitif sonuç alma riskini gösterir.
+Araştırma tasarımınız, temel hipotezleriniz ve hedef teslim tarihiniz hazırsa 24 saat içinde teklif almak için hemen [ücretsiz fiyat teklifi alın](/fiyat-talebi). Etik kurul başvurunuz, test seçimi veya etki büyüklüğü kaynağı hakkında hızlı ön bilgi almak isterseniz [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize doğrudan ulaşabilirsiniz.
 
- Güç Seviyesi (Power)
+## Kaynakça
 
-Gerçek bir farkı doğru şekilde bulma olasılığıdır. Tip II hata yapmama gücünü gösterir.
-
- Genellikle ≥ 0.80
-
-0.80 güç seviyesi, gerçek bir etkinin %80 olasılıkla bulunabileceğini ifade eder; güvenilir analizler için tercih edilir.
-
-Peki power analizi nasıl yapılır? Analiz sürecinde etki büyüklüğü, alfa seviyesi, test yönü ve hedef güç düzeyi gibi temel parametreler belirlenir. GPower yazılımı, bu değerleri kullanarak örneklem sayısını otomatik olarak hesaplar ve seçilen test türü için istatistiksel güç seviyesini gösterir. Bu yaklaşım, araştırmacıya hem planlama aşamasında hem de elde edilen sonuçların değerlendirilmesinde önemli bir bilimsel avantaj sunar.
-
-## GPower ile Güç Analizi Nasıl Yapılır? (Adım Adım)
-
-1.  **Kurulum ve Başlangıç:** GPower’ı resmi web sitesinden indirip kurulum tamamlandıktan sonra yazılım açılır. Ana ekran, analiz türünü seçebileceğiniz çoklu seçim menülerinden oluşur.
-2.  **Test Türünü Belirleme:** Yapacağınız çalışmanın yapısına göre (t-testi, ANOVA, regresyon vb.) uygun analiz yöntemini seçersiniz. Bu adımda doğru seçim yapmak sonuçların anlamlılığını belirleyecektir. Hangi testin uygun olduğundan emin değilseniz test seçimi desteği için [SPSS danışmanlık](/spss-danismanlik-hizmeti) sayfasına bakabilirsiniz.
-3.  **Parametre Girişi:** Etki büyüklüğü, hata oranı (alfa), önceden belirlenen güç seviyesi ve analiz yönü gibi veriler girilir. Yazılım, girilen bilgilere göre hesaplamaları otomatik olarak yapar.
-4.  **Sonuçların Yorumlanması:** Hesaplanan minimum örneklem sayısı, tablolar ve grafiklerle birlikte sunulur. Bu bilgiler, çalışmanızın istatistiksel gücü̈nü yorumlamak için kullanılır.
-5.  **Görsel Çıktılar:** Yazılım, analiz sonuçlarını grafiksel olarak sunabilir. Bu grafikler sunum ve raporlarda kullanmak için uygundur.
-
-![GPower ile Güç Analizi Nasıl Yapılır](./image-2.webp)
-
-## G Power ile Örneklem Büyüklüğü Hesaplamanın Avantajları
-
-GPower’ın en çok tercih edilme nedenlerinden biri, teknik detaylarla uğraşmadan kullanılabilmesidir. Özellikle istatistiksel bilgisi sınırlı olan araştırmacılar için sezgisel bir arayüz sunar.
-
-Hesaplama süreci hızlıdır ve güvenilir çıktılar sunar. Bu, tez düzeyinden yayın düzeyine kadar çok geniş bir kullanıcı kitlesi için avantajlıdır. Özellikle proje başvurularında, etik kurul izinlerinde ve akademik sunumlarda analiz raporlarını güçlendiren çıktılar elde etmeyi sağlar.
-
-Ayrıca, farklı analiz türlerini desteklemesi sayesinde, çeşitli bilimsel disiplinlerden gelen kullanıcılara esneklik sunar. Kapsamlı ve özelleştirilebilir raporlar almak isteyen herkes için kullanım dostu bir seçenektir.
-
-Power analizi, gereğinden düşük örneklem sebebiyle anlamlı sonuçları kaçırma (Tip II hata) ya da gereğinden büyük örneklem nedeniyle kaynak israfı yapma riskini ortadan kaldırır. Bu nedenle örneklem büyüklüğünün power analizi temel alınarak hesaplanması, araştırmanın bilimsel geçerliliği açısından en güvenilir yaklaşımlardan biridir. GPower, bu hesaplamayı hızlı ve erişilebilir bir biçimde sunmasıyla araştırmacılar tarafından yaygın şekilde tercih edilir.
-
-## GPower’la Hangi Testler İçin Örneklem Hesaplanabilir?
-
-GPower, sosyal bilimlerden sağlık bilimlerine kadar çok farklı alanlardaki analiz ihtiyaçlarına cevap verir. Yazılım, aşağıdaki temel test türlerinin yanı sıra korelasyon analizleri için de örneklem büyüklüğü hesaplamayı destekler:
-
-*   **t-testi:** İki grup arasındaki farkı test etmek için kullanılır. Bağımsız veya eşleştirilmiş t-testi analizleri desteklenir.
-*   **Tek yönlü ANOVA:** Üç veya daha fazla grup arasındaki ortalama farkların test edilmesinde kullanılır.
-*   **Ki-kare testi:** Frekanslara dayalı veri analizlerinde kullanılır. Kategorik verilerin örneklemlenmesinde önemlidir.
-*   **Regresyon Analizi:** Bağımsız değişkenlerin, bağımlı değişken üzerindeki etkisini görmek için kullanılır. Doğrusal ve doğrusal olmayan modeller desteklenir.
-*   **Korelasyon Testi:** İki değişken arasındaki ilişkiyi incelemek için kullanılır. Özellikle Pearson veya Spearman korelasyon analizlerinde, ilişki gücünü test edebilmek için gerekli örneklem büyüklüğü GPower ile kolayca hesaplanabilir.
-
-GPower, bu testlerin tümü için örneklem hesaplama, güç değeri belirleme ve analiz sonucunu raporlama yeteneğine sahiptir. Özellikle deneysel tasarımlarda ve karşılaştırmaya dayalı çalışmalarda yaygın olarak kullanılır.
-
-## Sıkça Sorulan Sorular (SSS)
-
-## G Power ile Örneklem büyüklüğü hesaplama nasıl yapılır?
-
-Örneklem büyüklüğü, araştırmanın istatistiksel olarak anlamlı sonuçlar verebilmesi için gerekli olan minimum katılımcı sayısını belirtir. Bu hesaplama, etki büyüklüğü, alfa seviyesi (hata payı) ve güç seviyesi gibi istatistiksel parametrelere dayanır. GPower gibi araçlarla bu değerler girilerek hızlı ve doğru bir şekilde örneklem büyüklüğü belirlenebilir.
-
-**G Power effect size nedir?**
-
-GPower’daki “effect size” (etki büyüklüğü), değişkenler arasındaki farkın büyüklüğünü gösteren istatistiksel bir ölçüdür. Örneğin Cohen’in d değeri 0.2 küçük, 0.5 orta, 0.8 büyük etki anlamına gelir. Bu değer, analiz sonucunun anlamlılığını yorumlamada kritik bir rol oynar.
-
-**Güç analizinde etki büyüklüğü kaç olmalı?**
-
-Güç analizinde kullanılacak etki büyüklüğü araştırma sorusuna, test türüne ve ölçüm ölçeğine göre değişir. Etki büyüklüğü; mümkünse önceki çalışmalar, pilot veri veya alan açısından anlamlı en küçük etki kullanılarak gerekçelendirilmelidir. Genel sınıflandırmalar bağlamdan bağımsız biçimde kullanılmamalıdır.
-
-## Power nasıl hesaplanır?
-
-Power (istatistiksel güç), bir çalışmanın gerçek bir farkı tespit etme olasılığıdır ve genellikle %80 (0.80) veya üzeri hedeflenir. GPower’da etki büyüklüğü, alfa seviyesi ve örneklem sayısı girilerek analiz gücü hesaplanabilir. Yüksek power değeri, yanlış negatif sonuç riskini azaltır.
-
-## GPower Uygulama Danışmanlığı
-
-GPower yazılımını kullanmak teknik olarak basit görünse de doğru test, kuyruk yönü, etki büyüklüğü ve hata oranlarını seçmek yöntemsel gerekçe gerektirir. Uygulamalı danışmanlıkta araştırmacı kendi tasarımı üzerinden yazılım adımlarını öğrenir, girdilerini gerekçelendirir ve çıktıyı yeniden üretebilecek biçimde belgeler.
-
-[İletişim formunu](https://www.kutupakademi.com/iletisim/) kullanarak öğrenmek istediğiniz test türünü ve araştırma tasarımınızı paylaşabilirsiniz.
-
-Hızlı İletişim Hattı
+- Cohen, J. (1992). A power primer. *Psychological Bulletin*, 112(1), 155–159. https://doi.org/10.1037/0033-2909.112.1.155
+- Faul, F., Erdfelder, E., Buchner, A., & Lang, A.-G. (2009). Statistical power analyses using G*Power 3.1: Tests for correlation and regression analyses. *Behavior Research Methods*, 41(4), 1149–1160. https://doi.org/10.3758/BRM.41.4.1149
+- Faul, F., Erdfelder, E., Lang, A.-G., & Buchner, A. (2007). G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. *Behavior Research Methods*, 39(2), 175–191. https://doi.org/10.3758/BF03193146

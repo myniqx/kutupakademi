@@ -1,17 +1,20 @@
 {
 	"date": "2025-10-03T07:28:39+00:00",
-	"lastModified": "2026-12-15T22:30:00+03:00",
-
+	"lastModified": "2026-12-16T08:00:00+03:00",
 	"slug": "spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti",
-	"cover": "olcek-gelistirme-uyarlama-kapak.png",
+	"cover": "olcek-gelistirme-uyarlama-kapak.webp",
 	"tr": {
 		"title": "SPSS ile Ölçek Geliştirme ve Uyarlama Hizmeti",
-		"description": "SPSS ile Ölçek Geliştirme ve Uyarlama Hizmeti hakkında detaylı bilgi ve hizmet almak istiyorsanız bizimle her zaman iletişime geçebilirsiniz.",
+		"seoTitle": "Ölçek Geliştirme ve Uyarlama Rehberi: SPSS, AFA ve DFA",
+		"description": "SPSS ile ölçek geliştirme ve uyarlama nasıl yapılır? Kapsam geçerliği, geri çeviri, AFA, DFA, Cronbach alfa ve uzman psikometri danışmanlığı desteği.",
+		"coverAlt": "SPSS ile ölçek geliştirme ve uyarlama aşamaları, kapsam geçerliği, faktör analizi ve güvenirlik hizmeti kapak görseli",
 		"url": "https://www.kutupakademi.com/spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti/"
 	},
 	"en": {
 		"title": "Scale Development and Adaptation Service with SPSS",
-		"description": "If you want detailed information and service about Scale Development and Adaptation Service with SPSS, you can always contact us.",
+		"seoTitle": "Scale Development and Adaptation Guide: SPSS, EFA & CFA",
+		"description": "Learn scale development and adaptation with SPSS: content validity, back translation, EFA, CFA, Cronbach's alpha, plus expert psychometric consulting.",
+		"coverAlt": "Scale development and adaptation stages with SPSS, content validity, factor analysis, and reliability service cover image",
 		"url": "https://www.kutupakademi.com/en/scale-development-and-adaptation-service-with-spss/"
 	}
 }
