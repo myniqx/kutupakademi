@@ -38,6 +38,9 @@
 - [MAXQDA Thematic Analysis](https://www.kutupakademi.com/en/maxqda-ile-tematik-analiz-hizmeti)
 - [Qualitative Data Analysis Consulting](https://www.kutupakademi.com/en/nitel-veri-analizi-yaptirma)
 
+## Free Downloadable Academic Resources
+- [AMOS DFA Uyum İndeksleri & APA 7 Özet Kartı (PDF)](https://www.kutupakademi.com/resources/amos-dfa-apa7-ozet-karti.pdf): Single-page printable Turkish reference card covering CFA fit indices, CR/AVE/MSV/ASV thresholds, modification index rules, and an APA 7 reporting template.
+
 ## Contact & Quote
 - Price Quote Form (TR): https://www.kutupakademi.com/fiyat-talebi
 - Price Quote Form (EN): https://www.kutupakademi.com/en/fiyat-talebi

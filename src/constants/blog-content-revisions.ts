@@ -22,10 +22,10 @@ export type BlogContentRevision = {
 const revisions: BlogContentRevision[] = [
   {
     slug: 'aracilik-etkisi-analizi-yaptirma',
-    lastModified: '2026-12-14T20:00:00.000Z',
+    lastModified: '2026-12-16T18:00:00.000Z',
     tr: `**Aracılık etkisi analizi**, bağımsız bir değişkenin (X) bağımlı değişken (Y) üzerindeki etkisinin ne kadarının üçüncü bir değişken (M, aracı değişken) üzerinden aktarıldığını test eden bir analizdir. Temel soru "X, Y'yi etkiliyor mu?" değil, "X, Y ile M aracılığıyla nasıl ilişkili?" sorusudur. Bugün en yaygın test yolu, dolaylı etkiyi (a × b) bootstrap güven aralığıyla değerlendirmektir.
 
-Bu yazıda aracılık modelinin mantığını, SPSS PROCESS ve AMOS ile test adımlarını, gösterim amaçlı bir örnek üzerinden sonuçların nasıl okunup raporlanacağını ve analiz desteği alırken nelerin hazırlanması gerektiğini bulabilirsiniz.
+Bu yazıda aracılık etkisi analizi modelinin mantığını, SPSS PROCESS ve AMOS ile test adımlarını, gösterim amaçlı bir örnek üzerinden sonuçların nasıl okunup raporlanacağını ve analiz desteği alırken nelerin hazırlanması gerektiğini bulabilirsiniz.
 
 ## Aracı Değişken Nedir?
 
@@ -71,9 +71,9 @@ Danışmanınız veya hedef dergi "tam" ve "kısmi" aracılık terimlerini bekli
 - **Varsayımlar:** Regresyon temelli modelde doğrusallık, uç değerler, artıkların dağılımı ve çoklu bağlantı incelenmelidir.
 - **Örneklem büyüklüğü:** Gereken örneklem, a ve b etkilerinin beklenen büyüklüğüne ve kullanılan teste göre değişir. [Fritz ve MacKinnon (2007)](https://doi.org/10.1111/j.1467-9280.2007.01882.x), farklı testler ve etki büyüklükleri için gereken örneklemleri tablolar hâlinde verir. G*Power'ın standart menülerinde aracılık için doğrudan bir seçenek yoktur; güç analizi mantığı için [G*Power ile örneklem büyüklüğü hesaplama](/g-power-ile-orneklem-buyuklugu-hesaplama-analizi) sayfamıza bakabilirsiniz.
 
-## SPSS PROCESS ile Aracılık Analizi
+## SPSS PROCESS ile Aracılık Etkisi Analizi
 
-PROCESS, Andrew F. Hayes'in geliştirdiği ve [kendi sitesinden](https://www.afhayes.com/) indirilen ücretsiz bir eklentidir. Basit aracılık için Model 4 kullanılır.
+PROCESS, Andrew F. Hayes'in geliştirdiği ve [kendi sitesinden](https://www.afhayes.com/) indirilen ücretsiz bir eklentidir. Basit aracılık etkisi analizi için Model 4 kullanılır.
 
 1. PROCESS'i SPSS'e kurun ve Analyze > Regression menüsünden açın.
 2. Bağımlı değişkeni Y, bağımsız değişkeni X, aracıyı M alanına yerleştirin. Kontrol değişkenleri varsa ilgili alana ekleyin.
@@ -84,9 +84,9 @@ PROCESS, Andrew F. Hayes'in geliştirdiği ve [kendi sitesinden](https://www.afh
 
 Dolaylı etkinin %95 bootstrap güven aralığı sıfırı içermiyorsa dolaylı etki anlamlı kabul edilir. Menü adları PROCESS sürümüne göre küçük farklılıklar gösterebilir. Diğer modeller ve menü ayrıntıları için [SPSS PROCESS makro rehberimize](/blog/spss-process-makro-odev) bakabilirsiniz.
 
-## AMOS veya Diğer YEM Programlarıyla Aracılık
+## AMOS veya Diğer YEM Programlarıyla Aracılık Etkisi Analizi
 
-Gizil değişkenler, ölçüm modeli veya karmaşık yol yapıları olduğunda [yapısal eşitlik modellemesi](/yapisal-esitlik-modellemesi-analizi) tercih edilebilir. AMOS, lavaan veya Mplus gibi programlarda dolaylı etkiler yine bootstrap ile test edilir; ayrıca modelin veriye uyumu raporlanır. Uyum indeksleri (CFI, TLI, RMSEA, SRMR) birlikte değerlendirilmeli, tek bir eşik değere göre karar verilmemelidir.
+Gizil değişkenler, ölçüm modeli veya karmaşık yol yapıları olduğunda [yapısal eşitlik modellemesi](/yapisal-esitlik-modellemesi-analizi) ile aracılık etkisi analizi tercih edilebilir. AMOS, lavaan veya Mplus gibi programlarda dolaylı etkiler yine bootstrap ile test edilir; ayrıca modelin veriye uyumu raporlanır. Uyum indeksleri (CFI, TLI, RMSEA, SRMR) birlikte değerlendirilmeli, tek bir eşik değere göre karar verilmemelidir.
 
 | Durum | PROCESS (regresyon) | YEM (AMOS, lavaan, Mplus) |
 | --- | --- | --- |
@@ -328,10 +328,10 @@ Yes, you should. The tables and explanations are prepared so that you can interp
   },
   {
     slug: 'duzenleyici-degisken-analizi',
-    lastModified: '2026-12-14T20:00:00.000Z',
+    lastModified: '2026-12-16T18:00:00.000Z',
     tr: `**Düzenleyici değişken analizi** (moderasyon analizi), bağımsız değişken (X) ile bağımlı değişken (Y) arasındaki ilişkinin gücünün veya yönünün üçüncü bir değişkenin (W, düzenleyici değişken) düzeyine göre değişip değişmediğini test eder. Temel soru "X ile Y arasındaki ilişki hangi koşulda veya kimde daha güçlü?" sorusudur. Analiz genellikle regresyon modeline X × W etkileşim teriminin eklenmesiyle yapılır.
 
-Bu yazıda düzenleyici değişkenin mantığını, etkileşimin nasıl test edildiğini, SPSS PROCESS Model 1 adımlarını, gösterim amaçlı bir örnek üzerinden sonuçların nasıl okunup raporlanacağını ve sık yapılan hataları bulabilirsiniz.
+Bu yazıda düzenleyici değişken analizi mantığını, etkileşimin nasıl test edildiğini, SPSS PROCESS Model 1 adımlarını, gösterim amaçlı bir örnek üzerinden sonuçların nasıl okunup raporlanacağını ve sık yapılan hataları bulabilirsiniz.
 
 ## Düzenleyici Değişken Nedir?
 
@@ -370,7 +370,7 @@ Etkileşim anlamlı çıktığında sonraki soru şudur: X'in etkisi W'nin hangi
 - **Johnson-Neyman tekniği:** Değer seçmeden, X'in etkisinin anlamlı olduğu ve olmadığı W aralığını (anlamlılık bölgesi) bulur. Sürekli düzenleyiciler için kullanılır.
 - **Etkileşim grafiği:** X ile Y ilişkisini W'nin düşük, orta ve yüksek düzeyleri için ayrı çizgilerle gösterir. Okur için en açık özettir.
 
-## SPSS PROCESS Model 1 ile Uygulama
+## SPSS PROCESS Model 1 ile Düzenleyici Değişken Analizi Uygulaması
 
 PROCESS, Andrew F. Hayes'in geliştirdiği ve [kendi sitesinden](https://www.afhayes.com/) indirilen ücretsiz bir eklentidir. Basit moderasyon için Model 1 kullanılır.
 
