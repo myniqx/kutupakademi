@@ -1,12 +1,12 @@
-SPSS’te aynı menülere tıklayan iki araştırmacıdan biri, neden o testi kullandığını, varsayımları nasıl kontrol ettiğini ve sonuçları nasıl savunacağını bilir; diğeri ise yalnızca ekranda çıkan tabloya bakar. İşte tez ve makale sürecinde asıl farkı yaratan nokta tam olarak budur. SPSS danışmanlık, yalnızca analiz çıktısı görmek isteyenler için değil; hangi yöntemi neden kullandığını anlamak, yanlış test seçimi yüzünden emek verdiği çalışmasını riske atmak istemeyen ve savunma aşamasında metodolojik olarak güçlü görünmek isteyen araştırmacılar için kritik bir destektir. Kutup Akademi bu desteği tez, makale ve proje süreçlerinde, veri analizi kararlarına rehberlik edecek biçimde sunar.
+**SPSS danışmanlık**, tez ve makale araştırmacılarının veri analizi sürecinde doğru test seçimi yapmasını, varsayım kontrolü adımlarını eksiksiz yürütmesini ve çıktı yorumlama ile APA 7 raporlamasını savunulabilir biçimde kurmasını sağlayan uzman metodolojik rehberlik hizmetidir. Kutup Akademi, sürecin mantığına hâkim olarak ilerlemek isteyen araştırmacılara yapılandırılmış destek sunar.
 
-Tez ya da makale hazırlarken birçok araştırmacı veri toplama aşamasına kadar süreci kontrollü biçimde yönetebilir; ancak konu istatistiksel analize geldiğinde, “hangi testi seçmeliyim?”, “önce hangi kontrolü yapmalıyım?”, “çıktıyı nasıl yorumlamalıyım?” gibi sorular bir anda süreci zorlaştırır. Bu noktada sorun çoğu zaman yalnızca SPSS programını kullanamamak değildir; asıl sorun, hangi analiz kararının neden verileceğini bilmemektir. Kutup Akademi’nin tanımına göre SPSS danışmanlık, tam da bu noktada veri analizi sürecinde rehberlik sağlayan özel bir destek sistemi olarak konumlanır. 
+Tez ya da makale hazırlarken birçok araştırmacı veri toplama aşamasına kadar süreci kontrollü biçimde yönetebilir; ancak konu istatistiksel analize geldiğinde, “hangi testi seçmeliyim?”, “önce hangi kontrolü yapmalıyım?”, “çıktıyı nasıl yorumlamalıyım?” gibi sorular süreci zorlaştırır. Asıl sorun çoğu zaman SPSS menülerini bilmemek değil, hangi analiz kararının neden verilmesi gerektiğini gerekçelendirememektir.
 
-Akademik araştırmalarda istatistiksel analiz yalnızca teknik bir işlem değildir; aynı zamanda yöntemsel bir karardır. Yanlış test seçimi, uygunsuz varsayım değerlendirmesi veya eksik yorumlama, sadece analiz bölümünü değil, çalışmanın tamamının bilimsel güvenilirliğini etkileyebilir. Bu nedenle SPSS danışmanlık, özellikle tez ve makale süreçlerinde, araştırmacının yalnızca sonuca değil sürecin mantığına da hakim olmasını destekleyen önemli bir hizmettir.
+Akademik araştırmalarda istatistiksel analiz yalnızca teknik bir işlem değildir; aynı zamanda yöntemsel bir karardır (Wilkinson & Task Force on Statistical Inference, 1999). Yanlış test seçimi, eksik varsayım değerlendirmesi veya hatalı yorumlama tüm çalışmanın bilimsel güvenilirliğini etkileyebilir. Bu nedenle metodolojik rehberlik, araştırmacının yalnızca sonuca değil karar mantığına da hâkim olmasını sağlar.
 
-## SPSS Danışmanlık Nedir?
+## Danışmanlık Nedir?
 
-SPSS danışmanlık, araştırmacının veri analizi sürecinde hangi yolu izlemesi gerektiği konusunda uzman rehberliği almasını sağlayan bir destek modelidir. Bu rehberlik; araştırma sorusuna uygun test seçimini, varsayım kontrollerini, çıktıların yorumlanmasını ve bulguların raporlanmasını kapsar; analiz kararları ve metnin yazarlığı araştırmacıda kalır. 
+**SPSS danışmanlık**, araştırmacının veri analizi sürecinde hangi yolu izlemesi gerektiği konusunda uzman rehberliği almasını sağlayan bir destek modelidir. Bu rehberlik; araştırma sorusuna uygun test seçimini, varsayım kontrollerini, çıktıların yorumlanmasını ve bulguların raporlanmasını kapsar; analiz kararları ve metnin yazarlığı araştırmacıda kalır. 
 
 Bu hizmetin merkezinde yalnızca “analizin yapılması” değil, şu sorulara doğru cevap verilmesi yer alır:
 
@@ -15,58 +15,53 @@ Bu hizmetin merkezinde yalnızca “analizin yapılması” değil, şu sorulara
 - Hangi varsayımlar kontrol edilmeli?
 - Sonuçlar tez ya da makale diline nasıl aktarılmalı?
 
-Bu yönüyle SPSS danışmanlık, araştırmacının analiz sürecini bilinçli yürütmesine yardımcı olan yöntemsel bir yol arkadaşlığıdır.
+Bu yönüyle istatistiksel danışmanlık, araştırmacının analiz sürecini bilinçli yürütmesine yardımcı olan yöntemsel bir yol arkadaşlığıdır.
 
 ## SPSS Danışmanlık ile SPSS Veri Analizi Yaptırma Arasındaki Fark Nedir?
 
-Kutup Akademi’nin [SPSS Veri Analizi Yaptırma](/spss-veri-analizi-yaptirma-2) hizmeti; tez ve akademik makaleler için doğru istatistiksel yöntemlerin belirlenmesi, regresyon, ANOVA, faktör analizi ve SEM gibi analizlerin profesyonelce uygulanması ve sonuçların yorumlanması gibi daha operasyonel bir hizmet kapsamı sunmaktadır. 
+Kutup Akademi’nin [SPSS Veri Analizi Yaptırma](/spss-veri-analizi-yaptirma-2) hizmeti; tez ve akademik makaleler için analizlerin uygulanması ve tabloların hazırlanmasına odaklanır. **SPSS danışmanlık** ise karar verme, çıktı yorumlama ve jüri/hakem savunmasına hazırlık odaklı metodolojik bir eşlik sürecidir.
 
-SPSS danışmanlık ise aynı sürece başka bir yerden yaklaşır. Burada asıl odak:
+| Destek Modeli | Temel Odak | Araştırmacının Rolü | En Uygun Kullanıcı |
+| --- | --- | --- | --- |
+| **SPSS Danışmanlık** | Test seçimi, varsayım kontrolü, çıktı yorumlama, savunma | Analizi kendisi yürütür; uzmanla kararları doğrular | Süreci öğrenmek ve jüri önünde savunmak isteyenler |
+| **SPSS Veri Analizi** | Veri temizliği, kapsamlı istatistik uygulaması ve raporlama | Kapsamı ve hipotezleri belirler; çıktıları inceler | Zamanı kısıtlı, kapsamlı çok değişkenli tez/makale ekipleri |
+| **SPSS Eğitimi** | Menü kullanımı ve temel/ileri istatistik becerisi kazanma | Uygulamalı derslerle yazılımı sıfırdan öğrenir | Kendi araştırmalarını bağımsız yürütmek isteyenler |
 
-- analizi neden o şekilde yaptığınız,
-- hangi yöntemi neden seçtiğiniz,
-- çıktıyı nasıl okuyup yorumladığınız,
-- savunmada ve hakem sürecinde bunu nasıl temellendireceğinizdir. 
+Bu ayrım sayesinde ihtiyacınıza en uygun çalışma modelini baştan netleştirebilir, gereksiz zaman kaybını önleyebilirsiniz.
 
-Kısacası:
+## Tez ve Makale Sürecinde Neden Metodolojik Rehberlik Alınır?
 
-- SPSS Veri Analizi Yaptırma daha çok uygulama ve teslim odaklıdır. 
-- SPSS Danışmanlık ise karar verme, anlamlandırma ve yöntemsel rehberlik odaklıdır. 
+Tez ve makale yazımında en çok zorlanılan noktalardan biri, veriye uygun analiz stratejisini kurmaktır. Birçok araştırmacı [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) arayüzünü teknik olarak açabilse de, hangi testin neden seçileceği ve hangi bulgunun APA 7 biçiminde nasıl raporlanacağı (Appelbaum vd., 2018) konusunda uzman değerlendirmesine ihtiyaç duyar.
 
-Bu nedenle çalışmasını tamamen dış destekle yürütmek isteyen biri ile süreci anlayarak ilerlemek isteyen biri aynı ihtiyaca sahip değildir.
-
-## Tez ve Makale Sürecinde Neden SPSS Danışmanlık Alınır?
-
-Tez ve makale yazımında en çok zorlanılan noktalardan biri, veriye uygun analiz stratejisini kurmaktır. Birçok araştırmacı SPSS programını teknik olarak açıp kullanabilse de, hangi testin neden seçileceği, hangi sırayla analiz yapılacağı ve hangi bulgunun nasıl raporlanacağı konusunda desteğe ihtiyaç duyar. SPSS danışmanlık tam da bu boşluğu doldurur.
-
-Özellikle şu durumlarda SPSS danışmanlık kritik hale gelir:
+Özellikle şu durumlarda rehberlik kritik hâle gelir:
 
 - Hipotezler net olsa da uygun analiz yapısı belirsizse,
-- Değişkenlerin ölçüm düzeyi ile analiz seçimi arasında kararsızlık varsa,
-- Varsayım kontrolleri konusunda emin olunamıyorsa,
-- Çıktıları tez veya makale metnine dönüştürmek zor geliyorsa,
+- Değişkenlerin ölçüm düzeyi ile test seçimi arasında kararsızlık varsa,
+- Varsayım kontrolleri ve normallik sınırları konusunda emin olunamıyorsa,
+- Çıktıları tez veya makale metnine APA 7 standartlarıyla aktarmak zor geliyorsa,
 - Jüri ya da hakem karşısında yöntemsel olarak daha güçlü görünmek isteniyorsa.
 
-Bu ihtiyaçlar, analiz yaptırma talebinden farklıdır; çünkü burada hedef yalnızca sonuç almak değil, süreci metodolojik olarak doğru kurmaktır.
+Bu ihtiyaçlar, yalnızca tablo teslimi istemekten farklıdır; hedef, süreci metodolojik olarak tutarlı biçimde kurmaktır.
 
-## SPSS Danışmanlık Hangi Aşamalarda Destek Sağlar?
+## Danışmanlık Hangi Aşamalarda Destek Sağlar?
 
-SPSS danışmanlık, yalnızca analiz ekranına geçildiğinde başlayan bir hizmet değildir. Aslında çoğu zaman en değerli katkısını, analiz öncesi ve analiz sonrası karar noktalarında sağlar. Kutup Akademi’nin tez, makale ve proje odaklı profesyonel destek sunması da bu çok aşamalı yapıyı destekler. 
+Bu destek, yalnızca analiz ekranına geçildiğinde başlamaz; en değerli katkısını çoğu zaman analiz öncesi tasarım ve analiz sonrası yorumlama karar noktalarında sağlar.
 
-Danışmanlık desteği özellikle şu aşamalarda önemlidir:
+### Analiz Öncesi Planlama ve Veri İnceleme
 
 - Araştırma sorularının ve hipotezlerin analize uygun biçimde netleştirilmesi,
-- Değişkenlerin sınıflandırılması ve veri yapısının gözden geçirilmesi,
-- Uygun istatistiksel testlerin seçilmesi,
-- Varsayım kontrollerinin planlanması,
-- SPSS çıktılarının akademik dille yorumlanması,
-- Bulgular bölümünün daha savunulabilir biçimde kurulması.
+- Değişkenlerin ölçüm düzeyine göre sınıflandırılması ve veri yapısının gözden geçirilmesi,
+- Uygun parametrik veya parametrik olmayan istatistiksel testlerin seçilmesi.
 
-Bu yapı sayesinde araştırmacı yalnızca sonucun ne çıktığını değil, o sonucun neden o şekilde elde edildiğini de kavrar.
+### Analiz Sonrası Yorumlama ve APA 7 Raporlama
 
-## Test Seçimi, Varsayım Kontrolü ve Çıktı Yorumlamada SPSS Danışmanlık Neden Önemlidir?
+- Varsayım kontrollerinin (normallik, varyans homojenliği, VIF) eksiksiz değerlendirilmesi,
+- SPSS çıktılarının yalnızca p değeriyle değil, etki büyüklüğü ve güven aralıklarıyla yorumlanması,
+- Bulgular bölümünün tez savunmasında rahatça açıklanabilir biçimde kurulması.
 
-Akademik çalışmalarda en büyük sorunlardan biri, yanlış testin doğru veri üzerinde uygulanması ya da doğru testin yanlış yorumlanmasıdır. Her iki durumda da görünürde bir tablo elde edilir; ancak bu tablo bilimsel olarak savunulabilir olmayabilir. Bu yüzden SPSS danışmanlığın en önemli değeri, analiz sürecini “otomatik işlem” olmaktan çıkarıp yöntemsel olarak tutarlı hale getirmesidir. 
+## Test Seçimi, Varsayım Kontrolü ve Çıktı Yorumlamada Metodolojik Destek Neden Önemlidir?
+
+Akademik çalışmalarda en büyük sorunlardan biri, yanlış testin doğru veri üzerinde uygulanması ya da doğru testin yanlış yorumlanmasıdır. Her iki durumda da görünürde bir tablo elde edilir; ancak bu tablo bilimsel olarak savunulabilir olmayabilir. Bu yüzden uzman rehberliğin en önemli değeri, analiz sürecini “otomatik işlem” olmaktan çıkarıp yöntemsel olarak tutarlı hale getirmesidir. 
 
 Özellikle tez ve makale çalışmalarında:
 
@@ -74,33 +69,44 @@ Akademik çalışmalarda en büyük sorunlardan biri, yanlış testin doğru ver
 - Varsayım kontrollerinin eksiksiz değerlendirilmesi,
 - Çıktıların yalnızca sayı olarak değil, bilimsel anlamı ile yorumlanması gerekir.
 
-Kutup Akademi’nin veri analizi ve araştırma metodolojisi alanında profesyonel destek sunduğunu belirtmesi, SPSS danışmanlığı yalnızca teknik değil aynı zamanda akademik bir destek olarak konumlandırdığını gösterir. Bu da danışmanlığın, araştırmacıyı yalnızca sonuçla değil, o sonucu savunabilecek bilgiyle güçlendirmesi açısından önemlidir. 
+Kutup Akademi’nin veri analizi ve araştırma metodolojisi alanında profesyonel destek sunduğunu belirtmesi, bu hizmeti yalnızca teknik değil aynı zamanda akademik bir destek olarak konumlandırdığını gösterir. Bu da araştırmacıyı yalnızca sonuçla değil, o sonucu savunabilecek bilgiyle güçlendirir.
 
-## Online SPSS Danışmanlık ile Türkiye Geneli Akademik Destek
+## Online Rehberlik ile Türkiye Geneli Akademik Destek
 
-SPSS danışmanlık hizmetinin önemli avantajlarından biri, tamamen online yürütülebilmesidir. Kutup Akademi’nin ana sayfası ve hizmet yapısı, tez, makale ve proje odaklı profesyonel desteği dijital ortamda organize eden bir sistem sunmaktadır. 
+Hizmetin önemli avantajlarından biri, tamamen çevrim içi yürütülebilmesidir. Ekran paylaşımı, güvenli dosya incelemesi, canlı toplantı ve çıktı değerlendirmesi sayesinde Türkiye'nin ve dünyanın her yerindeki araştırmacılar aynı hızda metodolojik geri bildirim alabilir.
 
-Bu durum, Türkiye’nin farklı şehirlerinde bulunan araştırmacılar için önemli bir kolaylık sağlar. Online SPSS danışmanlık; dosya paylaşımı, toplantı, çıktı değerlendirmesi ve yöntemsel geri bildirim süreçlerini daha erişilebilir hale getirir. Dolayısıyla SPSS danışmanlık, yalnızca büyük şehirlerde fiziksel destek alabilen araştırmacılar için değil, Türkiye geneline yayılan akademik kullanıcı kitlesi için de işlevsel bir çözümdür.
+## Kimler İçin Uygundur?
 
-## SPSS Danışmanlık Kimler İçin Uygundur?
-
-SPSS danışmanlık, özellikle analiz sürecini yalnızca “yaptırmak” istemeyen; ne yaptığını anlamak, tez veya makalesinde yöntemsel olarak daha güçlü görünmek ve çıktılarını savunabilecek düzeyde kavramak isteyen araştırmacılar için uygundur. 
-
-Bu hizmetten en çok yararlanabilecek gruplar şunlardır:
+Bu destek modeli özellikle ne yaptığını anlamak, tez veya makalesinde yöntemsel olarak güçlü görünmek ve çıktılarını jüri önünde rahatça savunmak isteyen araştırmacılar için uygundur:
 
 - Yüksek lisans ve doktora öğrencileri,
-- Hakemli dergiye makale hazırlayan akademisyenler,
-- Araştırma yöntemleri konusunda temel bilgisi olup uygulama kararlarında desteğe ihtiyaç duyanlar,
-- Tez savunmasında istatistik bölümünü daha rahat açıklamak isteyenler.
-
-Buna karşılık yalnızca analizlerin profesyonelce uygulanıp teslim edilmesini isteyen kullanıcılar için SPSS Veri Analizi Yaptırma sayfası daha uygun bir hizmet yapısı sunar. Bu ayrım, doğru kullanıcıyı doğru hizmete yönlendirmek açısından oldukça önemlidir. 
+- Hakemli dergiye makale hazırlayan veya hakem revizyonu yanıtlayan akademisyenler,
+- Temel istatistik bilgisi olup ileri test seçiminde karar desteği arayanlar,
+- Tez savunmasında analiz bölümünü gerekçeleriyle açıklamak isteyenler.
 
 Analizleri kendiniz yapmayı öğrenmek istiyorsanız [SPSS eğitimi](/spss-egitimi-ile-veri-analizi), veri toplamadan önce örneklem büyüklüğünü gerekçelendirmeniz gerekiyorsa [G\*Power ile örneklem büyüklüğü hesaplama](/g-power-ile-orneklem-buyuklugu-hesaplama-analizi) sayfası daha uygundur.
 
+## Sık Sorulan Sorular
+
+### SPSS danışmanlık sürecinde verilerim güvende kalır mı?
+
+Evet. Paylaşılan tüm veri setleri, ölçekler ve hipotez taslakları gizlilik ilkesiyle değerlendirilir ve üçüncü taraflarla paylaşılmaz.
+
+### Sadece test seçimi ve çıktı yorumlama için tek seans görüşme alabilir miyim?
+
+Evet. Çalışmanızın tamamı yerine yalnızca varsayım kontrolü, test seçimi veya hakem revizyonu gibi tek bir karar noktası için de planlama yapılabilir.
+
+### Danışmanlık sonrası APA 7 raporlamayı nasıl kontrol ediyorsunuz?
+
+Hazırladığınız bulgular metni ve tablolar; etki büyüklüğü, güven aralığı, anlamlılık düzeyi ve tutarlılık açısından APA 7 ilkelerine göre incelenip gerekçeli geri bildirimle sunulur.
+
 ## Sonuç: SPSS Danışmanlık ile Süreci Şansa Bırakmayın
 
-Tez ya da makale sürecinde SPSS kullanmak, tek başına yeterli değildir; önemli olan hangi analizi neden seçtiğinizi, bu analizin varsayımlarını nasıl değerlendirdiğinizi ve elde ettiğiniz sonuçları nasıl yorumladığınızı bilmektir. SPSS danışmanlık, tam da bu nedenle sadece teknik destek değil, aynı zamanda yöntemsel güvence sunar. Kutup Akademi’nin bu hizmeti veri analizi sürecinde rehberlik sağlayan özel bir sistem olarak tanımlaması, danışmanlığı sıradan bir işlem desteğinin ötesine taşımaktadır. 
+Tez ya da makale sürecinde yazılımı kullanmak tek başına yeterli değildir; önemli olan hangi analizi neden seçtiğinizi, varsayımları nasıl değerlendirdiğinizi ve sonuçları APA 7 standartlarıyla nasıl yorumladığınızı bilmektir. **SPSS danışmanlık**, tam da bu nedenle sadece teknik destek değil, bilimsel savunulabilirlik kazandıran bir yol arkadaşlığı sunar.
 
-Eğer siz de tezinizde veya makalenizde istatistiksel kararları şansa bırakmak istemiyorsanız, süreci yalnızca sonuç odaklı değil, anlayarak ve savunarak ilerletmek istiyorsanız, SPSS danışmanlık desteği almak doğru bir adımdır. Kutup Akademi’nin [Ücretsiz Fiyat Teklifi](/fiyat-talebi) formu üzerinden çalışmanızın kısa özetini ve ihtiyaç duyduğunuz danışmanlık kapsamını ileterek süreci başlatabilirsiniz. Özellikle tez teslimi, makale revizyonu veya savunma hazırlığı gibi kritik aşamalarda, gecikmeden profesyonel danışmanlık desteği almak çalışmanızın kalitesine doğrudan etki eder.
+Eğer siz de tezinizde veya makalenizde istatistiksel kararları şansa bırakmak istemiyorsanız, çalışmanızın kısa özetini [Ücretsiz Fiyat Teklifi](/fiyat-talebi) formu üzerinden paylaşabilir veya hızlı ön değerlendirme için doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) bize ulaşabilirsiniz. Ücretin hangi ölçütlere göre belirlendiğini [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazısında inceleyebilirsiniz.
 
-Ücretin hangi ölçütlere göre belirlendiğini [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazısında okuyabilirsiniz.
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Wilkinson, L., & Task Force on Statistical Inference. (1999). Statistical methods in psychology journals: Guidelines and explanations. *American Psychologist*, 54(8), 594–604. https://doi.org/10.1037/0003-066X.54.8.594

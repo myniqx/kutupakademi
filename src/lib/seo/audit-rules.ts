@@ -275,4 +275,34 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
       secondary: ['SPSS consulting', 'thesis data analysis', 'assumption checks', 'APA 7 reporting', 'pricing'],
     },
   },
+  'tez-danismanligi': {
+    tr: {
+      focus: 'tez danışmanlığı',
+      secondary: ['araştırma yöntemi', 'literatür taraması', 'analiz planı', 'savunma hazırlığı', 'akademik yazım', 'APA 7'],
+    },
+    en: {
+      focus: 'thesis consulting',
+      secondary: ['research method', 'literature review', 'analysis plan', 'defense preparation', 'academic writing', 'APA 7'],
+    },
+  },
+  'spss-odevi-yaptirma': {
+    tr: {
+      focus: 'SPSS ödevi',
+      secondary: ['veri analizi', 'varsayım kontrolü', 'test seçimi', 'çıktı yorumlama', 'APA 7 raporlama'],
+    },
+    en: {
+      focus: 'SPSS assignment',
+      secondary: ['data analysis', 'assumption checks', 'test selection', 'output interpretation', 'APA 7 reporting'],
+    },
+  },
+  'spss-danismanlik-hizmeti': {
+    tr: {
+      focus: 'SPSS danışmanlık',
+      secondary: ['test seçimi', 'varsayım kontrolü', 'çıktı yorumlama', 'APA 7', 'tez', 'makale'],
+    },
+    en: {
+      focus: 'SPSS consulting',
+      secondary: ['test selection', 'assumption checks', 'output interpretation', 'APA 7', 'thesis', 'article'],
+    },
+  },
 };

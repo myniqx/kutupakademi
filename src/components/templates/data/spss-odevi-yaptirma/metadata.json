@@ -1,15 +1,22 @@
 {
   "date": "2025-10-03T07:28:44+00:00",
-  "lastModified": "2026-12-04T00:00:00+03:00",
+  "lastModified": "2026-12-17T00:15:00+03:00",
   "slug": "spss-odevi-yaptirma",
+  "cover": "spss-odevi-yaptirma-kapak-tr.webp",
   "tr": {
     "title": "SPSS Ödevi Yaptırma: Veri Analizi Danışmanlığı",
-    "description": "SPSS ödevi yaptırma sürecinde veri hazırlama, uygun analiz seçimi, çıktı yorumlama ve akademik raporlama için danışmanlık desteği alın.",
+    "seoTitle": "SPSS Ödevi Yaptırma: Veri Analizi ve Raporlama Desteği",
+    "description": "SPSS ödevi veri analizi sürecinde test seçimi, varsayım kontrolü, SPSS menü adımları, çıktı yorumlama ve APA 7 raporlama için uzman danışmanlık alın.",
+    "cover": "spss-odevi-yaptirma-kapak-tr.webp",
+    "coverAlt": "SPSS ödevi veri analizi, varsayım kontrolü, test seçimi ve APA 7 raporlama danışmanlığı kapak görseli",
     "url": "https://www.kutupakademi.com/spss-odevi-yaptirma/"
   },
   "en": {
     "title": "SPSS Assignment Guidance: Data Analysis Consulting",
-    "description": "Get SPSS data analysis support for data preparation, selecting suitable methods, interpreting outputs, and academic reporting for your assignment.",
+    "seoTitle": "SPSS Assignment Guidance: Practical Data Analysis Help",
+    "description": "Get SPSS assignment guidance on data preparation, assumption checks, test selection, output interpretation, and APA 7 reporting from experienced analysts.",
+    "cover": "spss-assignment-guidance-cover-en.webp",
+    "coverAlt": "SPSS assignment data analysis, assumption checks, test selection, and APA 7 reporting guidance cover image",
     "url": "https://www.kutupakademi.com/en/spss-odevi-yaptirma"
   }
 }

@@ -1,15 +1,20 @@
 {
 	"date": "2025-10-28T10:38:22+00:00",
-	"lastModified": "2026-12-03T00:00:00+03:00",
+	"lastModified": "2026-12-17T00:15:00+03:00",
 	"slug": "tez-danismanligi",
+	"cover": "tez-danismanligi-kapak-tr.webp",
 	"tr": {
 		"title": "Tez Danışmanlığı",
 		"seoTitle": "Tez Danışmanlığı: Yöntem ve Analiz Rehberliği",
-		"description": "Kendi tezinizi yürütürken araştırma planlama, literatür tarama stratejisi, yöntem seçimi ve akademik yazım geri bildirimi alın."
+		"description": "Tez danışmanlığı ile araştırma planlama, literatür taraması, yöntem seçimi, veri analizi planı ve savunma hazırlığında akademik geri bildirim alın.",
+		"cover": "tez-danismanligi-kapak-tr.webp",
+		"coverAlt": "Tez danışmanlığı araştırma yöntemi, literatür taraması, veri analizi planı ve savunma rehberliği kapak görseli"
 	},
 	"en": {
 		"title": "Thesis Consulting",
-		"seoTitle": "Thesis Consulting: Method and Analysis Guidance",
-		"description": "Get research planning, literature review strategy, method selection, and academic writing feedback while conducting your own thesis."
+		"seoTitle": "Thesis Consulting: Practical Method & Analysis Guide",
+		"description": "Get thesis consulting for research planning, literature review, method selection, data analysis planning, and defense feedback while writing your thesis.",
+		"cover": "thesis-consulting-cover-en.webp",
+		"coverAlt": "Thesis consulting research methodology, literature review, data analysis planning, and defense guidance cover image"
 	}
 }

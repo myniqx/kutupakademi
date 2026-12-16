@@ -42,12 +42,14 @@ interface ServiceMetadataFile {
     title?: string;
     seoTitle?: string;
     description?: string;
+    cover?: string;
     coverAlt?: string;
   };
   en?: {
     title?: string;
     seoTitle?: string;
     description?: string;
+    cover?: string;
     coverAlt?: string;
   };
 }
@@ -327,9 +329,10 @@ function loadAllAuditInputs(): AuditPageInput[] {
       const seoTitle = locMeta.seoTitle || title;
       const description = locMeta.description || '';
       const coverImage =
-        locale === 'en' && slug === 'spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti'
+        locMeta.cover ||
+        (locale === 'en' && slug === 'spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti'
           ? 'scale-development-adaptation-cover-en.webp'
-          : meta.cover;
+          : meta.cover);
       const coverAlt = locMeta.coverAlt || meta.coverAlt || title;
 
       const defaults = DEFAULT_PAGE_KEYWORDS[slug]?.[locale];

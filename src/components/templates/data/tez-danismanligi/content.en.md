@@ -1,10 +1,10 @@
 # Thesis Consulting
 
-Thesis consulting provides methodological guidance, learning support, and structured feedback so researchers can conduct their own theses scientifically and systematically. The aim is to strengthen the researcher’s decision-making and academic writing skills.
+**Thesis consulting** provides master's and doctoral researchers with structured research method guidance, literature review strategy, data analysis planning, and academic writing feedback so they can conduct their own theses scientifically and systematically. The primary goal is to strengthen independent decision-making, transparent APA 7 reporting, and defense preparation skills.
 
 > **Clear scope:** We do not write a thesis or thesis chapters on behalf of a client. A thesis proposal, findings, discussion, or conclusion is not prepared as submission-ready work. Final decisions, interpretations, and text belong to the researcher.
 
-## Consulting Topics
+## Thesis Consulting Topics
 
 ### Research Question and Planning
 
@@ -53,13 +53,13 @@ Thesis consulting provides methodological guidance, learning support, and struct
 | Formatting and submission | Following the guidelines | A checklist and, if needed, a separate [formatting and language review](/en/tez-duzenleme-hizmetleri) |
 | Defense | Preparing for committee questions | Presentation flow and rehearsal |
 
-## Consulting Process
+## Thesis Consulting Process
 
-1. **Initial review:** The current work, need, and learning objective are identified.
-2. **Scope:** Session topics and researcher responsibilities are documented.
-3. **Applied sessions:** Concepts and methods are explained using the researcher’s own material.
+1. **Initial review:** The current work, research method need, and learning objective are identified.
+2. **Scope:** Thesis consulting session topics and researcher responsibilities are documented clearly.
+3. **Applied sessions:** Concepts, analysis plan choices, and APA 7 reporting standards (Appelbaum et al., 2018; Levitt et al., 2018) are explained using the researcher’s own material.
 4. **Feedback:** The researcher’s draft is assessed with reasoned improvement suggestions.
-5. **Progress review:** Revisions and next steps are reviewed together.
+5. **Progress review:** Revisions and defense preparation milestones are reviewed together, alongside official reporting guidelines from the [APA Journal Article Reporting Standards (JARS)](https://apastyle.apa.org/jars).
 
 ## Common Methodological Problems in Theses
 
@@ -109,4 +109,13 @@ Yes. Whether your thesis is written in Turkish or English, feedback is given on 
 
 Prepare your presentation early enough to do at least one full rehearsal. For presentation flow and possible committee questions, see [Improving Your Thesis Presentation and Defense Rehearsal](/en/blog/tez-sunumu-hazirlama).
 
-You can request consulting for methodological guidance and feedback while conducting your thesis yourself.
+## Plan Your Thesis Consulting Roadmap Together
+
+Progressing through a master's or doctoral study with structured feedback on research design, literature synthesis, statistical planning, and APA 7 reporting prevents costly methodological revisions later. At Kutup Akademi, our **thesis consulting** process keeps your own authorship at the center while giving you transparent, rigorous, and defensible academic guidance at every milestone.
+
+Share your current stage, discipline, and key methodological questions via our [free price quote form](/en/fiyat-talebi), or message our research team directly on [WhatsApp](https://wa.me/905078334417) for a quick scope assessment.
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Levitt, H. M., Bamberg, M., Creswell, J. W., Frost, D. M., Josselson, R., & Suárez-Orozco, C. (2018). Journal article reporting standards for qualitative primary, qualitative meta-analytic, and mixed methods research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 26–46. https://doi.org/10.1037/amp0000151
