@@ -1,140 +1,97 @@
-# Sample Size Calculation Analysis with G Power
+# Sample Size Calculation and Analysis with G Power
 
-![](./featured-image.webp)
+**G Power** (*G\*Power*) is a free statistical power analysis program developed at Heinrich Heine University Düsseldorf for computing minimum sample sizes and statistical power ([Faul, Erdfelder, Lang, & Buchner, 2007](https://doi.org/10.3758/BF03193146)). Before data collection begins, it determines defensible participant counts across t-tests, ANOVA, regression, correlation, and chi-square designs.
 
-**G\*Power** is a free program for computing statistical power analyses, published by the G\*Power team at Heinrich Heine University Düsseldorf. It calculates the sample size needed for many t, F, chi-square (χ²), z and some exact tests, computes effect sizes and displays the results graphically.
+**When is statistical power analysis used?**
 
-**When is G\*Power used?**
+- When ethics committees, thesis proposals, or grant reviewers require quantitative sample size justification (*a priori* power analysis)
+- When evaluating the smallest effect size detectable with an already fixed sample (*sensitivity* analysis)
+- When balancing Type I (false positive) and Type II (false negative) error risks to avoid wasted fieldwork resources
+- When planning minimum group sizes in experimental, quasi-experimental, or correlational studies
 
-- Before data collection, to find how many participants you need for an expected effect size, alpha and target power (a priori analysis)
-- When your thesis proposal or ethics application asks you to justify the sample size
-- To see which effect size your current sample can detect (sensitivity analysis)
-- When planning the sample for analyses such as t tests, ANOVA, regression or chi-square tests
+For choosing the right statistical test before estimating sample size, explore our [SPSS consulting service](/en/spss-danismanlik-hizmeti); for latent-variable models, see our [structural equation modeling](/en/yapisal-esitlik-modellemesi-analizi) hub.
 
-Sample size calculation with G Power is the process of scientifically determining how many participants are needed in a statistical analysis. This calculation is essential for research results to be reliable and valid. Analyses conducted with too few participants may miss important differences, while working with more participants than necessary can lead to waste of time and resources. Therefore, especially in academic studies, determining the correct sample size is a fundamental requirement.
+## 1. What Is G Power and Statistical Power Analysis?
 
-The remainder of this page explains the core steps of sample-size calculation in GPower, why the process matters, and which inputs are required for different test families.
+Statistical power is the probability of detecting a true population difference or relationship with your sample data ([Cohen, 1992](https://doi.org/10.1037/0033-2909.112.1.155)). Underpowered studies miss real effects (Type II error), whereas oversized samples waste time and budget while flagging trivial effects as statistically significant.
 
-> **Consulting scope:** Test family, effect-size rationale, alpha, power, and sample inputs are reviewed with the researcher. Research decisions, academic interpretation, and the final report belong to the researcher.
+Available free from the official [G\*Power documentation and download page](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower), the software solves for any one of four linked parameters when the other three are specified:
 
-## What is GPower Analysis?
+| Parameter | Definition | Common Reference | Practical Note |
+| :--- | :--- | :--- | :--- |
+| **Effect Size** | Expected magnitude of group difference or association (d, f, f², r, w) | Small / Medium / Large (e.g., d = 0.20 / 0.50 / 0.80) | Best justified from prior published studies or pilot data |
+| **Alpha Level (α)** | Probability of Type I error (false positive) | Typically 0.05 (or 0.01 under multiplicity) | Stricter alpha increases required sample size |
+| **Statistical Power (1 − β)** | Probability of detecting a true effect | Typically ≥ 0.80 (0.90–0.95 in clinical trials) | 0.80 corresponds to a 20% Type II error risk |
+| **Sample Size (N)** | Minimum required participants | Computed by the software | Add 10–15% buffer for attrition and missing responses |
 
-Power analysis evaluates the probability of detecting an effect of a specified size in a planned study. Sample size, effect size, alpha, and target power are considered together; the calculation alone does not guarantee study validity.
+![Why G Power sample size calculation and statistical power analysis matter diagram](./image-1.webp)
 
-[GPower](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower) is a software that has been developed for power analysis in statistical analyses and can be used free of charge. This software allows sample size calculation for various test types, while also enabling the assessment of analysis power in existing studies.
+## 2. Step-by-Step Sample Size Calculation in G Power
 
-GPower can be used for most basic statistical tests such as t-test, ANOVA, regression analysis, chi-square tests. The researcher can perform the calculation by selecting the type of analysis to be performed and entering the test parameters. With this feature, it is accessible and easy to use even for users who do not have advanced statistical knowledge.
+Follow these five steps to produce a complete, reproducible protocol for your thesis proposal or IRB submission ([Faul, Erdfelder, Buchner, & Lang, 2009](https://doi.org/10.3758/BRM.41.4.1149)):
 
-Especially in academic studies, it is very important to determine the scientific power of the study and to determine the minimum number of samples required for testing hypotheses. GPower is one of the most common and reliable software that meets this need.
+### 2.1 Selecting Test Family and Statistical Test
 
-## Why is Sample Calculation with Power Analysis Necessary?
+1. Under **Test family**, choose the family matching your primary hypothesis (`t tests`, `F tests`, `χ² tests`, `z tests`, or `Exact`).
+2. Under **Statistical test**, select the exact analysis (e.g., *Means: Difference between two independent means [two groups]* for an independent t-test, or *Linear multiple regression: Fixed model, R² deviation from zero* for multiple regression).
 
-Every scientific study needs an appropriate number of participants to be valid and reliable. Power analysis is the tool for determining this requirement systematically and on numerical foundations.
+### 2.2 Setting Analysis Type, Parameters, and Exporting Protocol
 
-Statistical reliability requires having enough data to understand whether a particular difference actually exists. Power analysis indicates how much data you need at minimum to obtain a measurable response. This provides savings in both time and resources.
+1. Under **Type of power analysis**, choose **A priori: Compute required sample size** for pre-study planning.
+2. In **Input Parameters**, enter tail direction (*One* or *Two-tailed*), effect size (click **Determine** to compute directly from published means/SDs or R²), α (`0.05`), power (`0.80` or `0.95`), and allocation ratio (`N2/N1 = 1`).
+3. Click **Calculate**; record **Total sample size** and **Actual power**, then copy the full reproducible record from the **Protocol of power analyses** tab.
 
-It also increases the statistical significance of the analysis result by balancing Type I (false positive) and Type II (false negative) error rates. Studies conducted with less sample than necessary may not see significant differences, while excessive sample also leads to unnecessary resource expenditure.
+![Step-by-step G Power statistical power analysis and sample size calculation interface](./image-2.webp)
 
-![Why is Sample Calculation with Power Analysis Necessary](./image-1.webp)
+## 3. Mapping Common Research Designs to Software Menus
 
-## How Does Power Analysis Help Calculate Sample Size?
+| Research Design | Test Family | Statistical Test Menu Option | Effect Size Metric |
+| :--- | :--- | :--- | :--- |
+| Two independent groups | `t tests` | Means: Difference between two independent means | Cohen's **d** (0.20 / 0.50 / 0.80) |
+| Pretest–posttest (paired samples) | `t tests` | Means: Difference between two dependent means | Cohen's **dz** |
+| Three or more groups (One-way ANOVA) | `F tests` | ANOVA: Fixed effects, omnibus, one-way | Cohen's **f** (0.10 / 0.25 / 0.40) |
+| Repeated measures ANOVA (Group × Time) | `F tests` | ANOVA: Repeated measures, within-between interaction | Cohen's **f** |
+| Multiple linear regression | `F tests` | Linear multiple regression: Fixed model, R² deviation from zero | Cohen's **f²** (0.02 / 0.15 / 0.35) |
+| Bivariate correlation | `Exact` | Correlation: Bivariate normal model | Correlation **r** (0.10 / 0.30 / 0.50) |
+| Categorical variables (Chi-square) | `χ² tests` | Goodness-of-fit / Contingency tables | Cohen's **w** (0.10 / 0.30 / 0.50) |
 
-There are important concepts in power analysis: "effect size", "alpha level" and "power level". Effect size indicates the magnitude of the expected difference; alpha, the accepted error rate; power level indicates the probability of finding the real difference.
+## 4. Best Practices for Ethics Committees and Thesis Proposals
 
-After these values are entered in GPower, the program calculates the number of samples based on these parameters. These values may vary depending on the selected test type and analysis method.
+- **Justify your effect size empirically:** Rather than writing *"a medium effect was assumed"* without citation, derive your effect size from prior literature means/SDs, meta-analyses, or pilot findings.
+- **Default to two-tailed tests:** Unless theory strictly rules out an effect in the opposite direction, use two-tailed testing; one-tailed assumptions draw strong reviewer scrutiny.
+- **Account for attrition:** Increase the computed minimum N by 10–20% to safeguard statistical power against incomplete surveys, dropouts, and multivariate outliers.
+- **Know software boundaries:** Standard menus do not directly compute power for latent SEM, CFA, or complex mediation; for measurement models, see the SEM sample size approach in our [confirmatory factor analysis](/en/blog/confirmatory-factor-analysis) guide.
 
-As a result, GPower presents the obtained calculations with tables and graphs. These outputs facilitate decision-making in research planning. Analyses performed with correct parameters form a valuable foundation both in terms of time and academic validity.
+## 5. Frequently Asked Questions (FAQ)
 
-Table 1. Concepts and Meanings Used in G Power Power Analysis Sample Size Calculation
+### How should a G Power sample size calculation be reported?
 
-**Concept**
+Report the software version (e.g., G\*Power 3.1.9.7), test family, exact statistical test, power analysis type (*a priori*), tail direction, effect size and its literature rationale, alpha (`α = 0.05`), target power (`1 − β = 0.80` or `0.95`), and the computed minimum N together in your methods section.
 
-**Definition**
+### Where do I obtain the effect size value?
 
-**Recommended Threshold Value**
+The strongest approach is extracting means and standard deviations (or R²/correlations) from a closely related published study and entering them into the **Determine** drawer. When no prior study exists, state a smallest effect size of interest or cite [Cohen's (1992)](https://doi.org/10.1037/0033-2909.112.1.155) conventions transparently.
 
-**Comment**
+### Should statistical power be set to 0.80 or 0.95?
 
-Effect Size
+In social and educational sciences, **0.80 (80%)** is the conventional minimum benchmark. In clinical trials, healthcare, and high-stakes intervention studies, institutional review boards frequently expect **0.90 or 0.95** power.
 
-Indicates the magnitude of the difference between two groups or variables. The greater the difference, the more pronounced the effect.
+### Can power analysis compute sample size for non-parametric tests?
 
-Small: 0.2, Medium: 0.5, Large: 0.8
+Yes. Under `t tests`, *Means: Wilcoxon-Mann-Whitney test (two groups)* is built in directly. For other rank-based tests such as Kruskal-Wallis or Friedman, researchers typically calculate the parametric equivalent and add an asymptotic relative efficiency adjustment (~15%).
 
-0.2 is considered small, 0.5 medium, 0.8 large effect. Effect size contributes to the significance of the research.
+### Is post-hoc power analysis recommended after collecting data?
 
-Alpha Level (α)
+Modern statistical guidelines discourage observed post-hoc power because it is merely a monotonic transformation of the obtained p-value. When working with a completed sample, report a **sensitivity analysis** showing the minimum effect size your sample could reliably detect.
 
-The probability of mistakenly rejecting the H0 hypothesis in the research. Also known as Type I error rate.
+## 6. Expert G Power Consulting and Support
 
-Generally 0.05
+Choosing the wrong test family, defaulting to one-tailed inputs without justification, or plugging in an unsupported effect size are among the most common reasons ethics boards and thesis committees return proposals for revision. At Kutup Akademi, our all-doctoral team of biostatistics and research methods specialists guides every step—from matching your design to the exact test and deriving literature-backed effect sizes to delivering reproducible protocols, power curves, and APA 7 methods paragraphs smoothly and on schedule.
 
-A value of 0.05 indicates a 5% margin of error risk of obtaining a false positive result.
+If your study design, primary hypotheses, and deadline are ready, share your scope to receive a tailored quote within 24 hours via our [free price quote form](/en/fiyat-talebi). For quick guidance on test selection, IRB requirements, or effect size sources, reach our specialists directly on [WhatsApp](https://wa.me/905078334417).
 
-Power Level (Power)
+## References
 
-The probability of correctly finding a real difference. Shows the power of not making a Type II error.
-
-Generally ≥ 0.80
-
-A power level of 0.80 means that a real effect can be found with 80% probability; preferred for reliable analyses.
-
-So how is power analysis performed? During the analysis process, basic parameters such as effect size, alpha level, test direction and target power level are determined. GPower software automatically calculates the number of samples using these values and shows the statistical power level for the selected test type. This approach offers the researcher an important scientific advantage both in the planning phase and in the evaluation of the obtained results.
-
-## How to Perform Power Analysis with GPower? (Step by Step)
-
-1. **Installation and Start:** After downloading GPower from the official website and completing the installation, the software is opened. The main screen consists of multiple selection menus where you can select the analysis type.
-2. **Determining the Test Type:** You select the appropriate analysis method (t-test, ANOVA, regression, etc.) according to the structure of the study you will conduct. Making the right choice at this stage will determine the significance of the results. If you are unsure which test fits your study, see [SPSS consulting](/en/spss-danismanlik-hizmeti) for support with test selection.
-3. **Parameter Entry:** Data such as effect size, error rate (alpha), predetermined power level and analysis direction are entered. The software automatically performs calculations based on the entered information.
-4. **Interpretation of Results:** The calculated minimum sample size is presented together with tables and graphs. This information is used to interpret the statistical power of your study.
-5. **Visual Outputs:** The software can present analysis results graphically. These graphs are suitable for use in presentations and reports.
-
-![How to Perform Power Analysis with GPower](./image-2.webp)
-
-## Advantages of Sample Size Calculation with G Power
-
-One of the most preferred reasons for GPower is that it can be used without dealing with technical details. It offers an intuitive interface especially for researchers with limited statistical knowledge.
-
-The calculation process is fast and provides reliable outputs. This is advantageous for a very wide user base from thesis level to publication level. It enables obtaining outputs that strengthen analysis reports, especially in project applications, ethics committee permissions and academic presentations.
-
-In addition, by supporting different analysis types, it offers flexibility to users from various scientific disciplines. It is a user-friendly option for anyone who wants to receive comprehensive and customizable reports.
-
-Power analysis eliminates the risk of missing significant results (Type II error) due to insufficient sample size or wasting resources due to unnecessarily large samples. For this reason, calculating sample size based on power analysis is one of the most reliable approaches in terms of the scientific validity of the research. GPower is widely preferred by researchers as it presents this calculation quickly and accessibly.
-
-## For Which Tests Can Sample Be Calculated with GPower?
-
-GPower responds to analysis needs in many different fields from social sciences to health sciences. The software supports sample size calculation for the following basic test types as well as correlation analyses:
-
-* **t-test:** Used to test the difference between two groups. Independent or paired t-test analyses are supported.
-* **One-way ANOVA:** Used to test mean differences between three or more groups.
-* **Chi-square test:** Used in frequency-based data analyses. Important in sampling categorical data.
-* **Regression Analysis:** Used to see the effect of independent variables on the dependent variable. Linear and non-linear models are supported.
-* **Correlation Test:** Used to examine the relationship between two variables. Especially in Pearson or Spearman correlation analyses, the sample size needed to test the strength of the relationship can be easily calculated with GPower.
-
-GPower has the ability to calculate samples, determine power value and report analysis results for all of these tests. It is commonly used especially in experimental designs and comparison-based studies.
-
-## Frequently Asked Questions (FAQ)
-
-## How to calculate sample size with G Power?
-
-Sample size indicates the minimum number of participants required for the research to produce statistically significant results. This calculation is based on statistical parameters such as effect size, alpha level (margin of error) and power level. With tools like GPower, the sample size can be determined quickly and accurately by entering these values.
-
-**What is G Power effect size?**
-
-"Effect size" in GPower is a statistical measure that shows the magnitude of the difference between variables. For example, Cohen's d value of 0.2 means small, 0.5 medium, 0.8 large effect. This value plays a critical role in interpreting the significance of the analysis result.
-
-**What should the effect size be in power analysis?**
-
-The effect size used in power analysis depends on the research question, test family, and measurement scale. It should be justified using previous studies, pilot data, or the smallest effect that is meaningful in the field whenever possible. Generic classifications should not be used without context.
-
-## How is power calculated?
-
-Power (statistical power) is the probability that a study will detect a real difference and is generally targeted at 80% (0.80) or higher. In GPower, analysis power can be calculated by entering effect size, alpha level and sample size. High power value reduces the risk of false negative results.
-
-## Applied GPower Consulting
-
-Although GPower may appear technically simple, selecting the correct test, tail, effect size, and error rates requires methodological justification. In applied consulting, researchers learn the software using their own design, justify each input, and document the calculation so it can be reproduced.
-
-Use the [contact form](/en/iletisim) to share the test family you want to learn and your research design.
-
-Quick Contact Line
+- Cohen, J. (1992). A power primer. *Psychological Bulletin*, 112(1), 155–159. https://doi.org/10.1037/0033-2909.112.1.155
+- Faul, F., Erdfelder, E., Buchner, A., & Lang, A.-G. (2009). Statistical power analyses using G*Power 3.1: Tests for correlation and regression analyses. *Behavior Research Methods*, 41(4), 1149–1160. https://doi.org/10.3758/BRM.41.4.1149
+- Faul, F., Erdfelder, E., Lang, A.-G., & Buchner, A. (2007). G*Power 3: A flexible statistical power analysis program for the social, behavioral, and biomedical sciences. *Behavior Research Methods*, 39(2), 175–191. https://doi.org/10.3758/BF03193146

@@ -50,8 +50,14 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
     },
   },
   'spss-analizi-yaptirma': {
-    tr: { seoTitle: 'SPSS Analizi Yaptırma: Doğru Desteği Seçme Rehberi' },
-    en: { seoTitle: 'Getting SPSS Analysis Done: Choosing the Right Support' },
+    tr: {
+      seoTitle: 'SPSS Analizi Yaptırma Rehberi: Doğru Desteği Seçme',
+      description: 'SPSS analizi yaptırma sürecinde doğru desteği nasıl seçersiniz? Kapsam, veri hazırlığı, kalite ölçütleri, fiyat etkenleri ve uzman danışmanlık rehberi.',
+    },
+    en: {
+      seoTitle: 'SPSS Analysis Support Guide: Choosing the Right Team',
+      description: 'How to choose reliable SPSS analysis support for theses and articles: scope planning, quality criteria, pricing factors, APA 7 reporting, and FAQs.',
+    },
   },
   'spss-analiz-ucretleri': {
     tr: { seoTitle: 'SPSS Analiz Ücretleri: Fiyatı Belirleyen Etkenler' },

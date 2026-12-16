@@ -1,147 +1,103 @@
 # Meta-Analysis Method and Application Consulting
 
-![](./featured-image.webp)
+**Meta-analysis** is a quantitative research synthesis method that statistically pools results from two or more independent primary studies examining the same question to estimate a combined effect size ([Borenstein, Hedges, Higgins, & Rothstein, 2010](https://doi.org/10.1002/jrsm.12)). By moving beyond single-sample limitations, it delivers higher statistical power and more generalizable evidence summaries.
 
-**Meta-analysis** is a method that statistically combines the results of two or more independent studies on the same research question to estimate an overall effect size. It goes beyond single studies to provide a more precise and generalizable summary of evidence. It is used in many fields, from clinical trials to educational research, to synthesize scientific evidence.
+**When is this method most appropriate?**
 
-**When is meta-analysis used?**
+- When multiple quantitative studies address the same intervention or relationship with conflicting results
+- When you need a single weighted summary effect size and confidence interval synthesizing an entire literature
+- When investigating why study findings differ (heterogeneity) through subgroup analysis or meta-regression
+- When strengthening a systematic review with quantitative synthesis aligned with [PRISMA 2020](https://www.prisma-statement.org/)
 
-- Several quantitative studies address the same question and their findings differ
-- You want to summarize the overall effect of an intervention or relationship in a single estimate
-- You want to explore the sources of between-study differences (heterogeneity) with moderator analysis
-- Your systematic review needs a quantitative synthesis
+If your objective is mapping publication, citation, and keyword networks rather than pooling numerical effect sizes, see our [VOSviewer bibliometric analysis](/en/vosviewer-ile-bibliyometrik-analiz-yaptirma) page.
 
-The included studies must report enough statistics to calculate effect sizes.
+## 1. Systematic Review vs. Meta-Analysis and Protocol Design
 
-What distinguishes it from other analysis types is that it works not with individual data but with statistical outputs of published studies. For this reason, meta-analysis both creates a higher impact in academic publications and systematically makes sense of the pile of information in the literature.
+While closely paired, the two methods serve distinct functions: a **systematic review** searches, screens, and critically appraises literature under explicit criteria, whereas a **meta-analysis** statistically aggregates numerical outcomes (means, SDs, correlations, odds ratios) into a pooled estimate.
 
-This page introduces the main stages of the method. Applied consulting is available for researchers who want guidance on search strategy, data extraction plans, model selection, and understanding the limits of their own outputs.
-
-## What is Meta-Analysis?
-
-Meta-analysis is usually mentioned together with systematic review. However, these two methods serve different purposes:
-
-- **Systematic review** scans the literature according to specific criteria, summarizes the contents of studies and offers a qualitative interpretation.
-- **Meta-analysis** produces a numerical general result by bringing together the statistical results (effect sizes) of these studies.
-
-Example: You systematically scan and summarize 30 studies examining the relationship between teachers' digital literacy and student achievement (systematic review). However, if you calculate a general correlation coefficient from their statistical outputs, this is a meta-analysis.
-
-Mapping the publication, citation and co-authorship networks of a field is a separate method; see [bibliometric analysis with VOSviewer](/en/vosviewer-ile-bibliyometrik-analiz-yaptirma).
+| Dimension | Systematic Review | Meta-Analysis |
+| :--- | :--- | :--- |
+| **Primary goal** | Transparently locate and appraise all studies on a defined question | Statistically pool effect sizes across eligible quantitative studies |
+| **Required data** | Qualitative or quantitative primary studies | Numerical statistics permitting effect size and variance calculation |
+| **Core guideline** | PRISMA 2020 search and screening workflow | PRISMA 2020 + model selection, heterogeneity, and bias tests |
+| **Key visuals** | PRISMA flow diagram and study characteristics table | Forest plot, funnel plot, subgroup and meta-regression tables |
 
 ### Inclusion and Exclusion Criteria
 
-Inclusion and exclusion criteria guide the determination of studies to be used in the analysis. These criteria may include:
+Before screening begins, define language, date range, population, study design, and minimum statistical reporting rules using PICOS/PECO. Documenting eligibility upfront (ideally via PROSPERO or OSF registration) guards against selection bias and meets [PRISMA 2020](https://doi.org/10.1136/bmj.n71) transparency standards.
 
-- **Publication Language and Date:** For example, only studies published after 2015 and in English or Turkish.
-- **Participant Characteristics:** Specific age range, occupational group or education level.
-- **Research Method:** Experimental, quasi-experimental, correlational, etc.
-- **Data Type:** Studies reporting numerical results are included, while those containing only interview data may be excluded.
+## 2. Core Meta-Analysis Outputs and Interpretation
 
-Predetermining these criteria increases the homogeneity of selected studies and analysis reliability.
+Sound interpretation never stops at a single p-value; it integrates model assumptions, heterogeneity indices, and publication bias diagnostics:
 
-## Meta-Analysis Interpretation Techniques
+![Meta-analysis interpretation techniques: forest plot, I² heterogeneity, and funnel plot publication bias summary](./image-1.webp)
 
-Correct interpretation of meta-analysis results is of great importance in terms of determining the reliability and scientific contribution of the findings obtained. The graphics and statistical measures used for this purpose not only present numerical data, but also provide strong clues about the quality and generalizability of the study.
+### 2.1 Fixed-Effect vs. Random-Effects Models
 
-![meta-analysis interpretation techniques](./image-1.webp)
+[Borenstein et al. (2010)](https://doi.org/10.1002/jrsm.12) emphasize choosing the pooling model based on substantive study structure rather than a single significance test:
 
-## 1. Forest Plot
+- **Fixed-effect model:** Assumes all studies share one identical true effect size and observed variance stems purely from within-study sampling error.
+- **Random-effects model:** Assumes true effects vary across populations, settings, or protocols; this is the default choice across most social, educational, and clinical sciences.
 
-Forest plot is the basic visualization tool in meta-analysis. The effect size and confidence interval of each study is shown with a horizontal line. This graph:
+### 2.2 Forest Plot and Effect Size Metrics
 
-- Clearly shows which studies reported larger or smaller effects,
-- The width of confidence intervals,
-- The direction of the general effect.
+A forest plot displays each study's effect size (Cohen's *d*, Hedges' *g*, Fisher's *z*, or Odds Ratio) and 95% confidence interval horizontally, with square size reflecting study weight. The bottom diamond summarizes the pooled estimate and its confidence interval; if the interval excludes the line of no effect (d = 0 or OR = 1), the overall effect is statistically significant.
 
-The center line in the graph generally represents the "no effect" boundary (e.g., d = 0). The overall effect size is summarized by the diamond figure at the bottom. This graph provides readers of the study with a quick and clear overview.
+### 2.3 Heterogeneity (Q, I², τ²) and Moderator Analysis
 
-## 2. Heterogeneity Analysis (I² and p-value)
+Between-study variability is evaluated through Cochran's Q, **I²**, and **τ²** (tau-squared). Following [Higgins, Thompson, Deeks, and Altman (2003)](https://doi.org/10.1136/bmj.327.7414.557), I² values around 25%, 50%, and 75% serve as rough benchmarks for low, moderate, and high inconsistency. When substantial heterogeneity appears, **subgroup analyses** (categorical moderators) or **meta-regression** (continuous moderators) test what drives the differences.
 
-Heterogeneity shows how much difference there is between the results of the studies included in the analysis. It is used to understand whether these differences are random or systematic:
+### 2.4 Publication Bias and Sensitivity Analysis
 
-- **I² value:** It is the percentage expression of the difference between studies. A high I² value indicates that the results are very different from each other.
+Because statistically significant studies are published more readily, pooled estimates can be upward-biased. Evaluating **Funnel Plot** symmetry alongside [Egger's regression test (1997)](https://doi.org/10.1136/bmj.315.7109.629), Duval & Tweedie *Trim-and-Fill*, and *leave-one-out* sensitivity checks ensures transparent appraisal.
 
-  - 25%: Low heterogeneity
-  - 50%: Medium level
-  - 75%+: High heterogeneity
+## 3. Worked Example and PRISMA 2020 Reporting
 
-- **Q test p-value:** Tests whether heterogeneity is statistically significant.
+Suppose 20 experimental studies on *"digital game-based learning and academic achievement"* are pooled under a random-effects model using Hedges' *g* *(illustrative values)*:
 
-These values are determinative when deciding whether to use a fixed effect model or a random effect model.
+- **Pooled effect:** Hedges' *g* = 0.48 (95% CI [0.35, 0.60], *p* < .001) — moderate positive overall effect.
+- **Heterogeneity:** Q(19) = 32.8, *p* = .025, I² = 42% — moderate variability (explored via age group and intervention duration moderators).
+- **Publication bias:** Symmetric funnel plot and non-significant Egger test (*p* = .34) — low evidence of small-study bias.
 
-## 3. Funnel Plot
+![PRISMA 2020 flow diagram and structured meta-analysis manuscript reporting stages](./image-2.webp)
 
-Funnel plot is used to check publication bias in meta-analysis. Especially more frequent publication of positive results can disrupt the balance in the literature. This graph:
+### Widely Used Software Packages
 
-- Reveals possible imbalances by showing study sample sizes and effect sizes on two axes.
-- Symmetrical structure → no publication bias
-- Asymmetrical structure → publication bias is possible
+Calculations are commonly executed in **R (`metafor` / `meta`)**, **CMA (Comprehensive Meta-Analysis)**, **Jamovi (`MAJOR`)**, **JASP**, or **RevMan**. Regardless of software, extraction sheets, PRISMA counts, forest/funnel graphics, and scripts should remain fully reproducible (for broader manuscript planning, see [academic consulting](/en/akademik-danismanlik); for primary quantitative analysis, see [SPSS consulting](/en/spss-danismanlik-hizmeti)).
 
-When detailed analysis is needed, advanced methods such as Egger's test and Duval & Tweedie are also used. If publication bias is detected, the reliability of the results can be questioned, so funnel plot is quite critical.
+![Meta-analysis consulting scope: search protocol, data extraction, model selection, and PRISMA reporting](./image-3.webp)
 
-- Used to test whether there is publication bias.
-- Symmetrical funnel: Low publication bias.
-- Asymmetry: Probably positive results were published more.
+## 4. Frequently Asked Questions (FAQ)
 
-If necessary, publication bias can be evaluated in more detail with Egger's test and Duval & Tweedie trim-and-fill method.
+### What is the minimum number of studies for a meta-analysis?
 
-## Meta-Analysis Study Example
+Mathematically two studies can be pooled, yet reliable heterogeneity estimation, moderator testing, and Egger's publication bias test (commonly requiring at least 10 studies) make datasets of **10–15 or more** independent studies much stronger in peer review.
 
-For example, suppose a meta-analysis study was conducted on "the effect of digital game-based learning methods on academic achievement". In this study, the following steps are followed:
+### What is the difference between Cohen's d and Hedges' g?
 
-1. **Literature Review:** Publications are scanned with specified keywords (e.g. "digital game-based learning", "academic achievement") in databases such as Scopus, Web of Science, ERIC.
-2. **Inclusion Criteria:** Only experimental studies, specific age groups and studies conducted with specific measurement tools are included.
-3. **Data Set:** 20 studies meeting the specified criteria are selected.
-4. **Effect Size Calculation:** Effect size values such as Cohen's d or Hedges' g are extracted from each study.
-5. **Model Selection:** Random effects model is preferred due to methodological and sample differences of studies.
-6. **Interpretation:**
+Both quantify standardized mean differences, but Cohen's *d* carries a slight upward bias in small samples. **Hedges' *g*** applies a small-sample correction factor and is therefore preferred in modern quantitative synthesis.
 
-   - Overall effect size is visualized with forest plot (example: d = 0.48 [0.35, 0.60], medium level effect).
-   - I² value 42% → medium level heterogeneity.
-   - Funnel plot symmetrical → low risk of publication bias.
+### Does high heterogeneity (I²) invalidate the synthesis?
 
-By interpreting these results, the following inferences can be made in the meta-analysis study:
+No. High I² indicates meaningful methodological or contextual variation across studies. Researchers adopt a random-effects model, avoid treating the pooled mean as a single universal constant, and investigate sources of variation via subgroup analysis or meta-regression.
 
-- Digital game-based learning methods have a positive and significant effect on academic achievement.
-- Publication bias or methodological diversity is limited.
-- These results can be taken into account in policies and practices related to educational technologies.
+### How should multiple effect sizes from the same study be handled?
 
-## How to Write a Meta-Analysis?
+Treating dependent outcomes from the same sample as independent artificially shrinks standard errors. Use three-level hierarchical modeling or robust variance estimation (RVE) to account for within-study dependence cleanly.
 
-**Introduction – How to determine the literature gap?**
+### What should be done if publication bias is detected?
 
-Studies conducted in the research area are scanned and if there are conflicting or incomplete results on a common topic, this gap is justified for meta-analysis.
+Report the funnel plot, Egger test, and *Trim-and-Fill* adjusted estimate transparently side by side, and discuss the potential upward inflation openly in the limitations section.
 
-**Method – How to prepare a PRISMA diagram?**
+## 5. Expert Meta-Analysis Consulting and Support
 
-The [PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses)](https://www.prisma-statement.org/) diagram visualizes the literature scanning and selection process. The diagram shows how many studies were found, how many were eliminated and why they were eliminated.
+Data extraction mistakes, improper handling of dependent effect sizes, unjustified fixed-effect assumptions, or missing PRISMA 2020 elements are the leading causes of rejection in quantitative synthesis submissions. At Kutup Akademi, our all-doctoral team of biostatistics and research methods specialists guides every stage—from search strategy and extraction sheets to R (`metafor`) / CMA / Jamovi estimation, publication-ready forest and funnel plots, and PRISMA 2020 reporting—delivering a fast, rigorous, and seamless workflow.
 
-**Findings and Interpretation – Which tables and graphs should be presented?**
+If your research question, coding sheet, or deadline is ready, share your scope to receive a tailored quote within 24 hours via our [free price quote form](/en/fiyat-talebi). For quick guidance on data extraction feasibility, software choice, or scheduling, message our specialists directly on [WhatsApp](https://wa.me/905078334417).
 
-Forest plot, effect size tables, heterogeneity test results and funnel plot should be presented. In addition, basic information of each study should also be given in table form.
+## References
 
-**Discussion – How to write limitations and contributions?**
-
-Limitations such as quality of studies included in the analysis, methodological differences and publication bias should be clearly stated. In addition, the contribution of the general findings obtained to the field should be interpreted.
-
-![how to write a meta-analysis](./image-2.webp)
-
-## Scope of Meta-Analysis Consulting
-
-Meta-analysis requires a protocol defined in advance and reported transparently. Consulting helps researchers learn this process and justify their own decisions.
-
-![meta-analysis service](./image-3.webp)
-
-Consulting can cover:
-
-- Review of the researcher’s search strategy
-- Assessment of consistency in inclusion and exclusion criteria
-- Explanation of data-extraction forms and double-checking approaches
-- Teaching assumptions behind effect sizes and model options
-- Demonstrating how to read heterogeneity and publication-bias outputs
-- Applied guidance for producing forest and funnel plots
-- Feedback on the researcher’s own report against PRISMA and transparency criteria
-
-we provide support.
-
-You can reach us through the **[contact](/en/iletisim)** page for methodological guidance while conducting your own meta-analysis.
+- Borenstein, M., Hedges, L. V., Higgins, J. P. T., & Rothstein, H. R. (2010). A basic introduction to fixed-effect and random-effects models for meta-analysis. *Research Synthesis Methods*, 1(2), 97–111. https://doi.org/10.1002/jrsm.12
+- Egger, M., Smith, G. D., Schneider, M., & Minder, C. (1997). Bias in meta-analysis detected by a simple, graphical test. *BMJ*, 315(7109), 629–634. https://doi.org/10.1136/bmj.315.7109.629
+- Higgins, J. P. T., Thompson, S. G., Deeks, J. J., & Altman, D. G. (2003). Measuring inconsistency in meta-analyses. *BMJ*, 327(7414), 557–560. https://doi.org/10.1136/bmj.327.7414.557
+- Page, M. J., McKenzie, J. E., Bossuyt, P. M., Boutron, I., Hoffmann, T. C., Mulrow, C. D., ... & Moher, D. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. *BMJ*, 372, n71. https://doi.org/10.1136/bmj.n71

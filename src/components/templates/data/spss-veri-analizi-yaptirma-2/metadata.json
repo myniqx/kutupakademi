@@ -1,17 +1,20 @@
 {
 	"date": "2025-10-03T07:28:50+00:00",
-	"lastModified": "2026-12-04T00:00:00+03:00",
+	"lastModified": "2026-12-16T08:05:00+03:00",
 	"slug": "spss-veri-analizi-yaptirma-2",
+	"cover": "spss-veri-analizi-danismanligi-kapak.webp",
 	"tr": {
 		"title": "SPSS Veri Analizi Yaptırma",
-		"seoTitle": "SPSS Veri Analizi Yaptırma: 7 Adımda Süreç | Kutup Akademi",
-		"description": "SPSS veri analizi yaptırmadan önce veri temizleme, varsayım kontrolleri ve test seçimini öğrenin. Tez ve makaleniz için ücretsiz fiyat teklifi alın.",
+		"seoTitle": "SPSS Veri Analizi: 7 Adımda Tez ve Makale Rehberi",
+		"description": "SPSS veri analizi nasıl yapılır? Veri temizleme, varsayım kontrolü, parametrik ve non-parametrik test seçimi, APA 7 raporlama ve uzman analiz desteği.",
+		"coverAlt": "SPSS veri analizi veri matrisi, normal dağılım, regresyon ve hipotez testi danışmanlığı kapak görseli",
 		"url": "https://www.kutupakademi.com/spss-veri-analizi-yaptirma-2/"
 	},
 	"en": {
 		"title": "SPSS Data Analysis Service",
-		"seoTitle": "SPSS Data Analysis Service: 7-Step Process | Kutup Akademi",
-		"description": "SPSS data analysis service for theses and articles: avoid coding, missing-data and test-selection mistakes. See the 7-step process and get a free quote.",
+		"seoTitle": "SPSS Data Analysis Guide: 7-Step Thesis & Article Flow",
+		"description": "Learn our 7-step SPSS data analysis workflow: data cleaning, assumption checks, parametric vs. non-parametric tests, APA 7 reporting, and expert help.",
+		"coverAlt": "SPSS data analysis spreadsheet matrix, normal distribution, regression, and hypothesis testing cover image",
 		"url": "https://www.kutupakademi.com/en/spss-data-analysis-service-2/"
 	}
 }

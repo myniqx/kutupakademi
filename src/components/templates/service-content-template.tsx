@@ -45,7 +45,7 @@ export async function ServiceContentTemplate({
     const coverImage =
     locale === 'en' &&
     metadata.slug === 'spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti'
-      ? `/blogs/${metadata.slug}/scale-development-adaptation-cover-en_.png`
+      ? `/blogs/${metadata.slug}/scale-development-adaptation-cover-en.webp`
       : getCoverImagePath(metadata);
   const readingTime = calculateReadingTime(articleContent, locale);
   const headings = extractHeadings(articleContent);
