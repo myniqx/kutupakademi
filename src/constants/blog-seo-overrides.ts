@@ -175,6 +175,22 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
       description: 'SPSS psychological motivation test data analysis: a detailed academic guide from Kutup Akademi on validity, reliability, factor and regression tests.',
     },
   },
+  'biyoistatistik-odevi-yapma': {
+    tr: {
+      seoTitle: 'Biyoistatistik Veri Analizi: Makale ve Tez Rehberi',
+    },
+    en: {
+      seoTitle: 'Biostatistics Data Analysis: Practical Journal Guide',
+    },
+  },
+  'intihal-dusurme': {
+    tr: {
+      seoTitle: 'Benzerlik Raporu, iThenticate ve Turnitin Etik Rehberi',
+    },
+    en: {
+      seoTitle: 'Similarity Report Guide: iThenticate & Turnitin Ethics',
+    },
+  },
 }
 
 function getLocalizedOverride(slug: string, locale: string): LocalizedBlogSeoOverride | undefined {

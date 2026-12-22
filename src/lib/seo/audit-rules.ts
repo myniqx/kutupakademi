@@ -335,4 +335,24 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
       secondary: ['polishing', 'proofreading', 'university guidelines', 'formatting', 'APA 7 citations', 'similarity report', 'reference list'],
     },
   },
+  'biyoistatistik-odevi-yapma': {
+    tr: {
+      focus: 'biyoistatistik veri analizi',
+      secondary: ['biyoistatistik', 'biyoistatistik nedir', 'biyoistatistik kongresi', 'biyoistatistik yüksek lisans', 'biyoistatistik analiz yöntemleri', 'biyoistatistik regresyon analizi', 'biyoistatistik ders notları', 'SAMPL', 'APA 7'],
+    },
+    en: {
+      focus: 'biostatistics data analysis',
+      secondary: ['biostatistics', 'clinical research', 'logistic regression', 'survival analysis', 'sample size', 'SAMPL', 'APA 7'],
+    },
+  },
+  'intihal-dusurme': {
+    tr: {
+      focus: 'benzerlik raporu',
+      secondary: ['intihal düşürme', 'iThenticate benzerlik raporu', 'Turnitin benzerlik oranı', 'benzerlik raporu DergiPark', 'tez benzerlik raporu', 'APA 7', 'COPE', 'özgün sentez'],
+    },
+    en: {
+      focus: 'similarity report',
+      secondary: ['iThenticate', 'Turnitin', 'ethical paraphrasing', 'APA 7', 'COPE', 'self-plagiarism'],
+    },
+  },
 };
