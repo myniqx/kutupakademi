@@ -14,10 +14,14 @@ This skill governs editorial structure, search-intent alignment, academic rigor,
 
 ## Core Editorial Principles
 
-### 1. Search Intent & "One Topic, One Page"
+### 1. Search Intent, Target Audience Priority & "One Topic, One Page"
+- **Mandatory Target Audience Priority Hierarchy (All Data Analysis & Academic Pages):**
+  1. **#1 Academic Faculty & Journal Authors:** Researchers targeting SCI/SSCI/Scopus/TR Dizin journal publication, academic promotion (*doçentlik*), congress presentations, and peer-review revisions.
+  2. **#2 Graduate & Medical Specialty Thesis Researchers:** PhD, medical specialty (*tıpta uzmanlık*), and master's thesis authors.
+  3. **#3 Coursework & Assignments (Last):** Undergraduate or graduate course assignments—always positioned as a supporting tier rather than dominating H1/focus strategy even when legacy slugs contain `-odevi-`.
 - Every topic has **one primary owner page** to prevent keyword cannibalization (e.g., SPSS PROCESS guide owns PROCESS menus/models; Mediation guide owns mediation theory/types; Moderation guide owns interaction/simple slopes; SEM page owns latent-variable SEM hub; DFA guide owns CFA).
 - Before drafting, verify the target query intent (informational guide vs. commercial service) and check existing pages in `src/components/templates/data/` and `src/constants/blog-content-revisions.ts` / `guidance-blog-revisions.ts` to avoid overlap.
-- Never alter existing URLs, `<title>`, or `H1` unless explicitly approved by the user.
+- Never alter existing URLs unless explicitly approved by the user.
 
 ### 2. Opening Structure (GEO + Hook)
 - Start with a **40–60 word direct definition paragraph** that clearly defines the core concept in plain, citable language (essential for AI Overviews and featured snippets) — avoid empty filler intros like *"Bu yazımızda ... temel bilgileri bulabilirsiniz."*
@@ -57,7 +61,10 @@ This skill governs editorial structure, search-intent alignment, academic rigor,
 
 Every new guide or page revision MUST follow this 3-stage loop before completion:
 
-1. **SERP & PAA Pre-Check:** Before writing or revising, inspect the focus keyword's Google SERP intent and **"People Also Ask" ("Kullanıcılar Bunları Da Sordu")** questions, and map those exact questions into the article's `H2`/`H3` subheadings and structured `###` FAQ block.
+1. **Ubersuggest Keyword/Volume & Outline Approval Gate (Before Full Text):**
+   - Before writing or revising full copy, query **Ubersuggest** (`Research Topics → Keyword Ideas / AI Keyword Overview / AI Prompt Ideas`, Turkey/Turkish) and inspect Google SERP intent & **"People Also Ask" ("Kullanıcılar Bunları Da Sordu")** questions.
+   - Filter out high-volume terms that fall outside our target researcher audience (e.g., association names, self-help lists, exam-question dumps, or piracy PDFs).
+   - Present a **Keyword + Volume/SD + Excluded Terms + H1/H2/H3 Outline Brief** for user approval **before drafting the full text**.
 2. **Local Audit Engine 90+ Loop (`audit-engine.ts`):**
    - Present the complete Turkish draft (with verified Crossref DOIs and link summary) for user approval, then produce the matching English version with localized `/en/...` links and English SEO alt texts.
    - Run `npm run seo:audit -- --slug=<slug> --details` (backed by `src/lib/seo/audit-engine.ts`) and verify the Dashboard live score panel.
