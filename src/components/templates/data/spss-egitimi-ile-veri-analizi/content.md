@@ -1,93 +1,90 @@
-**SPSS eğitimi**, araştırmacının kendi verisini IBM SPSS Statistics programında hazırlamayı, araştırma sorusuna uygun analizi seçip uygulamayı ve çıktıları yorumlamayı öğrendiği uygulamalı bir öğrenme sürecidir. Amaç analizi sizin yerinize yapmak değil, kendi analizinizi bilinçli biçimde yapabilmenizi sağlamaktır.
+# SPSS Eğitimi ile Veri Analizi
 
-**SPSS eğitimi kimler için uygundur?**
+**SPSS eğitimi**, araştırmacının kendi verisini IBM SPSS Statistics ortamında düzenli biçimde hazırlamayı, araştırma sorusuna uygun istatistiksel testi seçmeyi ve çıktıları APA 7 ilkeleriyle yorumlamayı öğrendiği uygulamalı bir öğrenme sürecidir. Amaç analizi sizin yerinize yapmak değil, kendi veri analizinizi bilinçli ve savunulabilir biçimde yürütebilmenizi sağlamaktır.
 
-- SPSS’i ilk kez kullanacak lisansüstü öğrenciler
-- Tez veya makale verisini kendisi analiz etmek isteyen araştırmacılar
-- Analiz çıktılarını yorumlamakta ve raporlamakta zorlananlar
-- Danışmanından gelen düzeltmeleri kendisi uygulamak isteyenler
+## Kimler İçin Uygundur?
 
-## SPSS Eğitimi ile Veri Analizi Öğrenme Süreci Neden Önemlidir?
+Birebir ve uygulamalı yürütülen bu program, yalnızca menü ezberletmek yerine hipotez testleri, varsayım kontrolü ve her adımın yöntemsel gerekçesini anlamak isteyen araştırmacılara yöneliktir:
 
-### SPSS ile Veri Analizi Yapmayı Öğrenmek Neden Gereklidir?
+- IBM SPSS Statistics yazılımını ilk kez kullanacak lisansüstü öğrenciler
+- Tez veya makale verisini başkasına devretmeden kendisi analiz etmek isteyen araştırmacılar
+- Çıktı tablolarındaki anlamlılık, etki büyüklüğü ve güven aralığı değerlerini yorumlamakta zorlananlar
+- Danışman veya hakem revizyonlarını kendi veri seti üzerinde doğrudan uygulamak isteyenler
 
-- **Veriye dayalı karar alma:** SPSS kullanarak verileri analiz edebilir, hipotezlerinizi test edebilir ve güvenilir sonuçlara ulaşabilirsiniz.
-- **Araştırmaların bilimsel geçerliliğini artırma:** Akademik çalışmalarda SPSS, doğru istatistiksel yöntemlerin kullanılmasını sağlar ve sonuçların bilimsel kriterlere uygun olmasına yardımcı olur.
-- **İş dünyasında avantaj sağlama:** Pazarlama, finans, insan kaynakları gibi birçok sektörde veri analizi becerisi önemli bir fark yaratır.
+## Eğitim Modülleri ve Kazanımlar
 
-### Akademik ve Profesyonel Dünyada SPSS'in Rolü
+Program, araştırmacının mevcut düzeyine ve veri yapısına göre temel seviyeden ileri modellemeye kadar modüler biçimde planlanır:
 
-SPSS, özellikle sosyal bilimler, ekonomi, sağlık bilimleri ve mühendislik gibi alanlarda sıklıkla kullanılmaktadır. Tez yazım sürecinde, pazar araştırmalarında ve kurumsal analizlerde SPSS eğitimi almak, veri yorumlama sürecini kolaylaştırır ve akademik yayın yapma sürecini hızlandırır.
+| Modül | Öğrenilen Temel Beceriler | Uygulama Çıktısı |
+|---|---|---|
+| Modül 1: Veri Hazırlama | Değişken tanımlama, ters madde kodlama, kayıp veri ve uç değer taraması | Analize hazır, temiz `.sav` veri dosyası |
+| Modül 2: Varsayım Kontrolleri | Normallik, çarpıklık-basıklık, homojenlik ve çoklu doğrusallık incelemesi | Test seçiminin yöntemsel gerekçesi |
+| Modül 3: Fark ve İlişki Testleri | Bağımsız/bağımlı t-testi, ANOVA, Mann-Whitney U, Kruskal-Wallis ve korelasyon | Etki büyüklüğü içeren özet tablolar |
+| Modül 4: Regresyon ve Güvenirlik | Çoklu doğrusal regresyon, Cronbach alfa ve madde-toplam analizi | Açıklayıcı model özeti ve yorum |
+| Modül 5: İleri Uygulamalar | Açımlayıcı faktör analizi (AFA) ve PROCESS makro aracılık/düzenleyicilik mantığı | Şema ve çıktı okuma pratiği |
+| Modül 6: APA 7 Raporlama | Tablo düzeni, güven aralığı, p değeri ve bulgular bölümünü yazma ilkeleri | Savunmaya hazır bulgu taslağı |
 
-## SPSS Programı Eğitimi ile Hangi Veri Analizi Becerilerini Kazanabilirsiniz?
+## Neden Kendi Verinizle SPSS Eğitimi Almalısınız?
 
-### Temel İstatistik Kavramları ve SPSS'te Veri Giriş İşlemleri
+### Menü Bilgisi ile İstatistiksel Muhakeme Farkı
 
-- **Veri giriş ve düzenleme:** SPSS'te veri seti oluşturmayı ve değişkenleri tanımlamayı öğrenirsiniz.
-- **Betimleyici istatistikler:** Ortalama, medyan, mod, standart sapma gibi temel istatistiksel ölçütleri hesaplayabilirsiniz.
-- **Veri temizleme:** Eksik verileri yönetme ve anormal değerleri ayıklama yöntemlerini öğrenirsiniz.
+Genel video kurslarında yalnızca örnek veri setleri üzerinden hangi düğmeye basılacağı gösterilir. Gerçek tez verisinde ise ters kodlanmış maddeler, eksik yanıtlar, çarpık dağılımlar veya ölçek düzeyi uyuşmazlıkları ortaya çıkar. Uygulamalı oturumlarda doğrudan sizin veri setinizle çalışıldığı için hangi durumda parametrik, hangi durumda parametrik olmayan test seçilmesi gerektiğini bizzat görürsünüz.
 
-### SPSS ile Hipotez Testleri ve İstatistiksel Analizler
+### Etki Büyüklüğü ve Şeffaf Raporlama Disiplini
 
-Aşağıdakilerle sınırlı olmamakla birlikte sıklıkla kullanılan testler:
+Akademik dergiler ve jüriler yalnızca `p < .05` ifadesini yeterli görmez. Wilkinson ve APA İstatistiksel Çıkarım Görev Gücü (1999) ile Appelbaum vd. (2018), anlamlılık düzeyiyle birlikte etki büyüklüklerinin ve güven aralıklarının da raporlanmasını önerir. Lakens (2013) ise t-testi ve ANOVA analizlerinde Cohen d veya kısmi eta kare gibi değerlerin pratik yorumunu açıklar. Program kapsamında [IBM SPSS Statistics](https://www.ibm.com/spss) çıktılarından bu değerleri doğru okuyup APA 7 tablolarına aktarmayı öğrenirsiniz.
 
-- **T-Testi:** İki grup arasındaki farklılıkları analiz etmek için kullanılır.
-- **ANOVA:** Üç veya daha fazla grubun karşılaştırılması için tercih edilir.
-- **Regresyon analizi:** Bağımlı ve bağımsız değişkenler arasındaki ilişkiyi belirlemek için uygulanır.
+## Eğitim Süreci Nasıl İlerler?
 
-### SPSS Kullanarak Grafikler ve Veri Görselleştirme Teknikleri
+### 1. Seviye ve Veri Yapısı Değerlendirmesi
 
-Aşağıdakilerle sınırlı olmamakla birlikte sıklıkla kullanılan grafikler:
+Araştırma sorunuz, hipotezleriniz ve kullandığınız ölçekler incelenir. Hangi modüllere öncelik verileceği ve tahmini oturum planı ilk görüşmede netleştirilir.
 
-- **Histogram ve dağılım grafikleri:** Verilerin dağılımını görselleştirmek için kullanılır.
-- **Kutu grafikleri (Boxplot):** Aykırı değerleri tespit etmek için ideal bir yöntemdir.
-- **Korelasyon matrisi:** Değişkenler arasındaki ilişkileri anlamaya yardımcı olur.
+### 2. Canlı, Ekran Paylaşımlı Uygulama
 
-## SPSS Programı Eğitimi ile Kendi Başınıza Veri Analizi Yapmayı Öğrenin!
+Oturumlar çevrim içi ortamda ekran paylaşımıyla gerçekleştirilir. Komutları eğitmen anlatırken siz kendi bilgisayarınızda bizzat uygularsınız; böylece süreç sonunda analiz adımlarını tek başınıza tekrarlayabilirsiniz.
 
-Bu eğitim, size analiz süreçlerini öğretse de uygulamalı pratik yapmadan uzmanlaşmak zordur.
+### 3. Çıktı Okuma ve Raporlama Kontrolü
 
-### SPSS Öğrenmek İçin Pratik Yapmanın Önemi
+Uygulama sonrasında kendi hazırladığınız APA 7 tabloları ve bulgu yorumları incelenir. Eksik raporlanan varsayım sonuçları veya hatalı yorumlanan katsayılar gerekçeleriyle açıklanır.
 
-- Kendi veri setlerinizi oluşturarak test analizleri yapmalısınız.
-- Online eğitimler ve akademik makalelerle öğrendiklerinizi pekiştirebilirsiniz.
-- [SPSS yazılımı](https://www.ibm.com/spss)nın sunduğu farklı istatistiksel araçları keşfetmelisiniz.
+## İhtiyacınıza Göre İlgili Rehber ve Hizmetler
 
-### SPSS ile Gerçek Veriler Üzerinde Analiz Yapmak
+Analiz sürecinizde farklı bir aşamadaysanız aşağıdaki sayfalar daha doğrudan bilgi sunar:
 
-Öğrendiğiniz istatistiksel yöntemleri gerçek araştırma verileri üzerinde uygulamak, analiz becerilerinizi geliştirir. Özellikle tez yazan öğrenciler ve akademisyenler için bu süreç oldukça önemlidir.
+- Kendi verinizde test seçimi ve yorum desteği için [SPSS Danışmanlık Hizmeti](/spss-danismanlik-hizmeti)
+- Analiz sürecini baştan sona planlamak için [SPSS Veri Analizi Desteği](/spss-veri-analizi-yaptirma-2)
+- Ders ve proje ödevlerinde yöntemsel rehberlik için [SPSS Ödevi Rehberliği](/spss-odevi-yaptirma)
+- Veri toplamadan önce örneklem büyüklüğü belirlemek için [G Power ile Örneklem Büyüklüğü Hesaplama](/g-power-ile-orneklem-buyuklugu-hesaplama-analizi)
+- Yapısal modeller ve gizil değişkenler için [Yapısal Eşitlik Modellemesi Analizi](/yapisal-esitlik-modellemesi-analizi)
+- Aracılık ve düzenleyicilik modelleri için [SPSS PROCESS Makro Rehberi](/blog/spss-process-makro-odev)
 
-### SPSS Eğitimi Sonrası Kariyer Olanakları
+## Sık Sorulan Sorular (SSS)
 
-SPSS bilen bireyler, **veri analisti, akademik araştırmacı, pazar araştırmacısı, iş zekâsı uzmanı** gibi çeşitli kariyer yollarına yönelebilir. Veri analizine dayalı sektörlerde SPSS kullanımı büyük bir avantaj sağlar.
+### Önceden istatistik bilmek gerekir mi?
 
-## SPSS Analizi Öğrenmeye Nereden Başlamalısınız?
+Hayır. Program araştırmacının seviyesine göre şekillendirilir. Temel düzeyden başlandığında değişken tanımlama, betimleyici istatistikler ve varsayım kontrolleriyle sağlam bir zemin oluşturulur.
 
-SPSS öğrenmeye başlarken, seviyenize uygun eğitim kaynaklarını seçmelisiniz.
+### Kendi tez veya makale verim üzerinden çalışabilir miyiz?
 
-### Temel SPSS Eğitimi ile Hangi Seviyeye Ulaşabilirsiniz?
+Evet. Katılımcı kimlik bilgilerini anonimleştirdikten sonra kendi araştırma veriniz üzerinden uygulama yapılması, eğitimi doğrudan teslim takviminizle uyumlu ve çok daha kalıcı hâle getirir.
 
-SPSS'in temel fonksiyonlarını öğrendikten sonra, istatistiksel analizleri daha bilinçli şekilde uygulayabilirsiniz.
+### Oturumlar çevrim içi mi ve kaç ders sürer?
 
-### Yeni Başlayanlar İçin En İyi Öğrenme Stratejileri
+Evet, tüm oturumlar çevrim içi ve birebir yürütülür. Ders sayısı öğrenmek istediğiniz testlerin kapsamına göre (genellikle temel paket için 2–4, ileri analizler dahil 4–8 oturum aralığında) planlanır.
 
-- **Adım adım ilerleyin:** Öncelikle SPSS'in temel özelliklerini öğrenerek başlayın.
-- **Online kurslara katılın:** Eğitim platformları sayesinde teorik bilgiyi pratikle birleştirin.
-- **Kendi projelerinizi oluşturun:** Kendi veri setlerinizi analiz ederek uygulamalı öğrenme sağlayın.
+### Süreç sonunda analizleri tek başıma savunabilir miyim?
 
-### SPSS Eğitimi Sonrası Profesyonel Analiz Yapma Yolları
+Programın temel amacı, her testin neden seçildiğini ve çıktıların ne anlama geldiğini kavramanızı sağlamaktır. Böylece jüri veya hakem sorularına kendi gerekçelerinizle yanıt verme yetkinliğiniz güçlenir.
 
-- **İleri düzey SPSS analizlerine yönelin:** MANOVA, faktör analizi gibi ileri düzey yöntemleri öğrenin.
-- **İstatistik danışmanlık hizmetlerinden faydalanın:** SPSS eğitimi sonrası akademik danışmanlık alarak gelişiminizi hızlandırabilirsiniz. SPSS hizmetlerimiz ile ilgili daha detaylı bilgi almak için hemen arayabilir veya [SPSS Danışmanlık Hizmeti](/spss-danismanlik-hizmeti) sayfamıza göz atabilirsiniz.
+## Veri Analizinde Özgüven Kazanın
 
-## Sonuç: SPSS Eğitimi ile Veri Analizi Yetkinliği Kazanın
+Veri analizi becerisi, yalnızca tek bir tezi tamamlamak için değil, sonraki tüm akademik makalelerinizde ve araştırma projelerinizde bağımsız hareket edebilmeniz için kalıcı bir yatırımdır. Kutup Akademi ekibi olarak **SPSS eğitimi** sürecinde ezbere değil, mantığını kavrayarak ve kendi verinizle uygulayarak öğrenmenize odaklanıyoruz.
 
-SPSS eğitimi, akademik ve profesyonel dünyada veri analizi yapabilmek için en önemli araçlardan biridir. Kendi başınıza SPSS öğrenerek analiz becerilerinizi geliştirebilir, bilimsel araştırmalarınızda daha güvenilir sonuçlar elde edebilir ve iş dünyasında rekabet avantajı sağlayabilirsiniz.
+Mevcut seviyenizi ve öğrenmek istediğiniz analizleri paylaşarak size özel oturum planı oluşturmak için [ücretsiz fiyat talebi formunu](/fiyat-talebi) doldurabilir veya hızlı ön görüşme için doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) bize ulaşabilirsiniz.
 
-**Siz de SPSS öğrenmeye başlayarak SPSS ile veri analizinde uzmanlaşabilirsiniz! SPSS eğitimlerimiz ile ilgili içeriklere ulaşmak isterseniz hemen arayın!**
+## Kaynakça
 
-SPSS veri analizi sürecinde yöntemsel desteğe ihtiyaç duyuyorsanız [SPSS Veri Analizi Desteği](/spss-veri-analizi-yaptirma-2) sayfamıza göz atabilirsiniz.
-
-Hazırlamanız gereken bir ödeviniz varsa uygun fiyatlı ve kaliteli hizmet almak için [SPSS Ödevi Yaptırma](https://www.kutupakademi.com/spss-odevi-yaptirma/) sayfamıza göz atın ya da hemen arayın.
-
-Daha kapsamlı bir rehberlik için [SPSS Danışmanlık Hizmeti](/spss-danismanlik-hizmeti) sayfamıza göz atabilirsiniz.
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. *Frontiers in Psychology*, 4, 863. https://doi.org/10.3389/fpsyg.2013.00863
+- Wilkinson, L., & Task Force on Statistical Inference. (1999). Statistical methods in psychology journals: Guidelines and explanations. *American Psychologist*, 54(8), 594–604. https://doi.org/10.1037/0003-066X.54.8.594

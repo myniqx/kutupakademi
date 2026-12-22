@@ -305,4 +305,34 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
       secondary: ['test selection', 'assumption checks', 'output interpretation', 'APA 7', 'thesis', 'article'],
     },
   },
+  'akademik-danismanlik': {
+    tr: {
+      focus: 'akademik danışmanlık',
+      secondary: ['araştırma yöntemi', 'literatür taraması', 'veri analizi planı', 'hakem yorumları', 'savunma hazırlığı', 'APA 7'],
+    },
+    en: {
+      focus: 'academic consulting',
+      secondary: ['research design', 'literature review', 'data analysis plan', 'reviewer comments', 'defense preparation', 'APA 7'],
+    },
+  },
+  'spss-egitimi-ile-veri-analizi': {
+    tr: {
+      focus: 'SPSS eğitimi',
+      secondary: ['veri analizi', 'hipotez testleri', 'varsayım kontrolü', 'APA 7 raporlama', 'regresyon', 'faktör analizi'],
+    },
+    en: {
+      focus: 'SPSS training',
+      secondary: ['data analysis', 'hypothesis testing', 'assumption checks', 'APA 7 reporting', 'regression', 'factor analysis'],
+    },
+  },
+  'tez-duzenleme-hizmetleri': {
+    tr: {
+      focus: 'tez düzenleme hizmetleri',
+      secondary: ['redaksiyon', 'yazım kılavuzu', 'biçimlendirme', 'APA 7 kaynakça', 'atıf kontrolü', 'dil ve anlatım', 'benzerlik raporu'],
+    },
+    en: {
+      focus: 'thesis editing services',
+      secondary: ['polishing', 'proofreading', 'university guidelines', 'formatting', 'APA 7 citations', 'similarity report', 'reference list'],
+    },
+  },
 };

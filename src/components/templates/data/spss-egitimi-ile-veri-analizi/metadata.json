@@ -1,16 +1,22 @@
 {
 	"date": "2025-10-03T07:28:17+00:00",
-	"lastModified": "2026-12-04T00:00:00+03:00",
+	"lastModified": "2026-12-22T09:00:00+03:00",
 	"slug": "spss-egitimi-ile-veri-analizi",
+	"cover": "spss-egitimi-ile-veri-analizi-kapak-tr.webp",
 	"tr": {
 		"title": "SPSS Eğitimi ile Veri Analizi",
-		"seoTitle": "SPSS Eğitimi: Kendi Verinizle Analiz Öğrenin | Kutup Akademi",
-		"description": "SPSS eğitimi ile veri analizi, katılımcıların verileri doğru şekilde analiz edebilme becerisi kazanmasını sağlar.",
-		"url": "https://www.kutupakademi.com/spss-egitimi-ile-veri-analizi/"
+		"seoTitle": "SPSS Eğitimi ile Veri Analizi: Uygulamalı Rehber",
+		"description": "SPSS eğitimi ile veri analizi öğrenin: veri hazırlama, hipotez testleri, çıktı yorumlama ve APA 7 raporlamada birebir uygulamalı rehberlik alın.",
+		"url": "https://www.kutupakademi.com/spss-egitimi-ile-veri-analizi/",
+		"cover": "spss-egitimi-ile-veri-analizi-kapak-tr.webp",
+		"coverAlt": "SPSS eğitimi ile veri analizi, hipotez testleri, regresyon, faktör analizi ve APA 7 raporlama kapak görseli"
 	},
 	"en": {
 		"title": "Data Analysis with SPSS Training",
-		"description": "Data analysis with SPSS training enables participants to gain the ability to analyze data correctly.",
-		"url": "https://www.kutupakademi.com/en/data-analysis-with-spss-training/"
+		"seoTitle": "SPSS Training & Data Analysis: Practical Study Guide",
+		"description": "Learn hands-on SPSS training and data analysis: data prep, hypothesis tests, output reading, and APA 7 reporting with your own dataset. Book a free call!",
+		"url": "https://www.kutupakademi.com/en/data-analysis-with-spss-training/",
+		"cover": "spss-training-data-analysis-cover-en.webp",
+		"coverAlt": "SPSS training and data analysis cover image featuring hypothesis testing, regression, factor analysis, and APA 7 reporting"
 	}
 }

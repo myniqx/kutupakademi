@@ -1,72 +1,92 @@
-# Thesis Formatting and Language Review
+# Thesis Editing Services
 
-Thesis formatting and language review is editorial support for a text completed by the researcher, checked against the university’s writing guide and the selected citation style. Scientific content, interpretation, and authorship remain with the researcher.
+**Thesis editing services** provide structured editorial support for a manuscript completed by the researcher—checking university formatting guidelines, citation consistency, and academic polishing. Scientific content, data interpretation, and authorship stay entirely with the researcher while technical presentation and language clarity are refined for submission.
 
-> **Editorial boundary:** This service is not thesis writing or thesis chapter production. Research questions, methods, findings, and conclusions are not replaced, and no new academic content is created on behalf of the researcher.
+## What Do Formatting, Citations, and Academic Polishing Cover?
 
-## Formatting Checks
+Before submission, the technical details most frequently flagged by graduate-school offices are reviewed systematically through one structured checklist:
 
-- Compliance of cover, approval, abstract, and other front matter with the guide
-- Structure of contents, tables, figures, abbreviations, and appendices lists
-- Page numbers, margins, fonts, line spacing, and paragraph settings
-- Numbering of tables and figures and alignment with references in the text
-- Section headings, footnotes, appendices, headers, and footers
+| Review Area | Key Elements Checked | Deliverable |
+|---|---|---|
+| Front Matter & Page Layout | Cover, approval, abstract, margins, line spacing, fonts, and pagination | Guide-aligned Word layout |
+| Automated Lists & TOC | Updating table of contents, lists of tables, figures, abbreviations, and appendices | Linked, consistent navigation lists |
+| Table & Figure Formatting | Caption numbering, in-text cross-references, headers, and alignment | Standardized visual presentation |
+| Citation & Reference Check | Matching in-text citations to reference entries, flagging missing years/DOIs | APA 7 or target-style check notes |
+| Proofreading & Academic Polishing | Grammar, punctuation, terminology consistency, tone, and sentence flow | Tracked-changes suggestions with notes |
 
 ## Citation and Reference Review
 
-- Comparing in-text citations with reference-list entries
-- Consistency with APA, Harvard, Chicago, MLA, IEEE, or Vancouver style
-- Flagging missing author, year, title, DOI, or access information for the researcher
-- Formatting checks for records exported from reference-management software
+Citation mismatches are among the most common reasons submissions are returned for technical revisions. Our APA 7 citations and reference checks include:
 
-The researcher verifies that each source exists and was actually used. We do not create nonexistent or unverifiable references.
+- Cross-checking every in-text citation against the reference list
+- Verifying consistency with [APA Style (APA 7)](https://apastyle.apa.org/), Harvard, Chicago, MLA, IEEE, or Vancouver rules (American Psychological Association, 2020; Appelbaum et al., 2018)
+- Flagging missing authors, publication years, journal details, page ranges, or DOIs for the researcher
+- Identifying formatting glitches exported from Zotero, Mendeley, or EndNote
 
-## Language Review
+The researcher remains responsible for verifying that every source exists and was actually read; unverifiable references are never added.
 
-- Spelling, punctuation, and grammar checks
-- Clarity and flow suggestions that preserve meaning
-- Flagging inconsistent concepts and terminology
-- Suggestions for long or ambiguous sentences
+## Academic Polishing and Proofreading
 
-Substantive suggestions are presented with tracked changes whenever possible. The researcher decides whether to accept or reject every suggestion.
+Effective academic polishing refines readability, grammatical accuracy, and scholarly register without altering scientific meaning. Within this scope:
+
+- Grammar, spelling, and punctuation errors are corrected systematically.
+- Awkward phrasing is smoothed to improve clarity and flow while preserving your voice.
+- Inconsistent terminology, variables, and abbreviations are aligned across chapters.
+- Substantive polishing suggestions are delivered via Word Track Changes so the researcher decides whether to accept or reject every edit.
+
+The most common technical issues caught during pre-submission review include in-text citations missing from the reference list, outdated table numbering and automated tables of contents, inconsistent terminology between the abstract and main chapters, and uneven margin or line-spacing settings across sections. Catching these details early helps prevent avoidable administrative rejections.
 
 ## Similarity Report Guidance
 
-A similarity percentage alone is not a plagiarism decision. If the institution provides a report, it can be reviewed with the researcher for proper quotations, citations, standard methodological phrases, and incorrect matches.
+A similarity percentage alone is not a plagiarism ruling. When your institution provides a report, we review proper quotations, bibliography matches, standard methodological phrasing, and false positives together under [COPE](https://publicationethics.org/) publication ethics principles:
 
-- No guarantee is given for reducing a text to a specific percentage.
-- Text is not rewritten to conceal sources or bypass detection systems.
-- Proper quotation, summarizing, and citation principles are explained for problematic passages.
-- Examples help the researcher improve their own wording ethically.
+- No target percentage reduction or guaranteed acceptance is offered.
+- Text is never paraphrased to conceal sources or evade detection tools.
+- Problematic passages are addressed by explaining proper quoting, summarizing, and attribution.
 
-## Workflow
+For further context on ethical source use, read our [Academic Similarity and Ethical Citation Guide](/en/blog/intihal-dusurme).
 
-1. **Scope check:** We confirm that the text was prepared by the researcher and identify requested editorial work.
-2. **Guide review:** The current university writing guide and any graduate-school template are reviewed.
-3. **Formatting and language check:** Technical changes and reasoned language suggestions are applied within scope.
-4. **Researcher review:** Changes are explained, and all content decisions are made by the researcher.
-5. **Final check:** Accepted changes are reviewed for formatting consistency.
+## Thesis Editing Services Workflow
 
-## Documents Needed
+1. **Scope confirmation:** Confirming the draft was written by the researcher and defining requested formatting, proofreading, or polishing tasks.
+2. **Guideline review:** Examining the university’s current thesis guide and template.
+3. **Formatting, citation, and polishing review:** Applying technical checks and reasoned language edits within scope.
+4. **Researcher approval:** Reviewing changes together; all content decisions remain yours.
+5. **Final consistency check:** Verifying overall layout, numbering, and automated lists after accepted edits.
 
-- The current Word file prepared by the researcher
-- The university or graduate school’s current writing guide
-- The citation style in use
-- Specific formatting or language points to be reviewed
-- A target date for consulting
+## Documents Needed and Related Pages
 
-## Frequently Asked Questions
+To begin, share your current `.docx` file, your institution’s latest formatting guide, the required citation style, and your submission deadline. If your thesis is still in progress, these guides may fit better:
 
-### Will my content be rewritten?
+- [Thesis Consulting](/en/tez-danismanligi) for methodology, structure, and chapter feedback
+- [Academic English Guide for Theses](/en/blog/ingilizce-tez-yazma) for scholarly writing conventions
+- [Thesis Presentation and Defense Rehearsal](/en/blog/tez-sunumu-hazirlama) for preparing your defense talk
 
-No. Content and academic interpretation belong to the researcher. Language suggestions preserve meaning; no new thesis chapter or argument is produced. If you want reasoned feedback on method or content, [thesis consulting](/en/tez-danismanligi) is the more suitable service.
+## Frequently Asked Questions (FAQ)
 
-### Is a similarity percentage guaranteed?
+### Is my scientific content rewritten during editing?
 
-No. There is no universal acceptable percentage. Your institution’s rules apply, and the report is reviewed from an ethical source-use perspective.
+No. Interpretation, discussion, and arguments belong solely to the researcher. Polishing and proofreading improve clarity, flow, and academic consistency without creating new chapters.
 
-### Which formats can be reviewed?
+### Do you guarantee a specific similarity percentage?
 
-University-specific thesis guides and common styles such as APA, Harvard, Chicago, MLA, IEEE, and Vancouver can be reviewed.
+No. Because no universal threshold exists across institutions, we never promise a specific percentage. Reports are reviewed strictly for ethical citation accuracy.
 
-You can submit a consulting request for formatting, reference, or language review of a thesis you prepared yourself.
+### Which university guides and citation styles are supported?
+
+We work with custom institutional thesis templates as well as APA 7, Harvard, Chicago, MLA, IEEE, and Vancouver styles.
+
+### How are turnaround time and fees determined?
+
+Pricing and timing depend on page count, table/figure density, reference length, and chosen scope (formatting only, polishing only, or full formatting, citations, and proofreading).
+
+## Request a Quote for Formatting and Polishing
+
+Months of research deserve clean formatting, careful polishing, and consistent citations that pass technical graduate-school screening without avoidable delays. At Kutup Akademi, our **thesis editing services** deliver transparent, university guidelines–driven editorial checks while preserving your authorship and academic voice.
+
+Submit your page count, target deadline, and university guide via our [free price quote form](/en/fiyat-talebi), or message us directly on [WhatsApp](https://wa.me/905078334417) for a quick initial review.
+
+## References
+
+- American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). https://doi.org/10.1037/0000165-000
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191

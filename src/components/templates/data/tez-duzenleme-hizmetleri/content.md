@@ -1,72 +1,92 @@
-# Tez Biçim ve Dil İncelemesi
+# Tez Düzenleme Hizmetleri
 
-Tez biçim ve dil incelemesi, araştırmacının tamamladığı metni üniversitenin yazım kılavuzu ve seçilen kaynak gösterme standardı bakımından gözden geçiren editoryal bir destektir. Çalışmanın bilimsel içeriği, yorumları ve yazarlığı araştırmacıya ait kalır.
+**Tez düzenleme hizmetleri**, araştırmacının kendi hazırladığı tez metnini üniversite yazım kılavuzu, seçilen atıf sistemi ve akademik redaksiyon ölçütleri bakımından gözden geçiren yapılandırılmış editoryal destektir. Bu süreçte çalışmanın bilimsel içeriği, veri yorumları ve yazarlığı araştırmacıya ait kalır; teslim öncesi teknik biçimlendirme ve dil bütünlüğü güçlendirilir.
 
-> **Editoryal sınır:** Bu hizmet tez yazımı veya tez bölümü üretimi değildir. Araştırma sorusu, yöntem, bulgu ve sonuçlar değiştirilmez; araştırmacı adına yeni akademik içerik oluşturulmaz.
+## Biçimlendirme, Atıf ve Akademik Redaksiyon Neleri Kapsar?
 
-## Biçimsel Kontroller
+Teslim öncesinde enstitülerin sıkça revizyon istediği teknik ayrıntılar tek bir sistematik kontrol listesi üzerinden gözden geçirilir:
 
-- Kapak, onay, özet ve diğer ön sayfaların kılavuza uygunluğu
-- İçindekiler, tablo, şekil, kısaltma ve ek listelerinin düzeni
-- Sayfa numarası, kenar boşluğu, yazı tipi, satır aralığı ve paragraf ayarları
-- Tablo ve şekil başlıklarının numaralandırılması ve metindeki yönlendirmelerle uyumu
-- Bölüm başlıkları, dipnotlar, ekler, üst bilgi ve alt bilgi düzeni
+| Kontrol Alanı | İncelenen Başlıca Unsurlar | Sunulan Çıktı |
+|---|---|---|
+| Ön Sayfalar ve Sayfa Düzeni | Kapak, onay, özet, kenar boşluğu, satır aralığı, yazı tipi ve sayfa numaralama | Enstitü kılavuzuna uyarlanmış Word düzeni |
+| Otomatik Dizinler | İçindekiler, tablolar, şekiller, kısaltmalar ve ekler listesinin güncellenmesi | Bağlantılı ve tutarlı dizin yapısı |
+| Tablo ve Şekil Biçimi | Başlık numaralandırması, metin içi yönlendirmeler, üst/alt başlık hizalaması | Standardize edilmiş tablo-şekil görünümü |
+| Kaynakça ve Atıf Kontrolü | Metin içi atıf-kaynakça çapraz kontrolü, eksik yıl/DOI/sayfa tespiti | APA 7 veya seçilen stile uygun raporlama notları |
+| Dil ve Akademik Redaksiyon | Yazım, noktalama, kavram tutarlılığı, üslup ve cümle akıcılığı | Değişiklikleri izle modunda gerekçeli öneriler |
 
 ## Kaynakça ve Atıf Kontrolü
 
-- Metin içi atıflarla kaynakça kayıtlarının karşılaştırılması
-- APA, Harvard, Chicago, MLA, IEEE veya Vancouver biçiminin tutarlılığı
-- Eksik yazar, yıl, başlık, DOI ve erişim bilgilerinin araştırmacıya bildirilmesi
-- Kaynak yönetim programlarından aktarılan kayıtların biçimsel kontrolü
+Atıf tutarsızlıkları, enstitü ön incelemelerinde ve hakem değerlendirmelerinde en sık geri dönüş alınan teknik sorundur. APA 7 kaynakça ve atıf incelemesi kapsamında:
 
-Kaynakların gerçekliği ve çalışmada gerçekten kullanılıp kullanılmadığı araştırmacı tarafından doğrulanır. Olmayan veya doğrulanamayan kaynak oluşturulmaz.
+- Metin içi atıflar ile kaynakça listesindeki kayıtlar tek tek karşılaştırılır.
+- [APA Style (APA 7)](https://apastyle.apa.org/), Harvard, Chicago, MLA, IEEE veya Vancouver kurallarına uygunluk kontrol edilir (American Psychological Association, 2020; Appelbaum vd., 2018).
+- Eksik yazar, yayın yılı, dergi adı, cilt/sayı, sayfa aralığı veya DOI bilgileri araştırmacıya bildirilir.
+- Zotero, Mendeley veya EndNote gibi araçlardan aktarılan kayıtlardaki biçim bozuklukları işaretlenir.
 
-## Dil ve Anlatım İncelemesi
+Kaynakların gerçekliği ve metinde gerçekten incelenip incelenmediği araştırmacı tarafından doğrulanır; doğrulanamayan kaynak eklenmez.
 
-- Yazım, noktalama ve dil bilgisi kontrolü
-- Anlamı değiştirmeden açıklık ve akıcılık önerileri
-- Kavram ve terim kullanımındaki tutarsızlıkların işaretlenmesi
-- Uzun veya belirsiz cümleler için düzeltme önerileri
+## Akademik Redaksiyon ve Dil ve Anlatım İncelemesi
 
-Esaslı değişiklikler mümkün olduğunda değişiklikleri izle yöntemiyle sunulur. Araştırmacı her öneriyi kabul etme veya reddetme kararını kendisi verir.
+Profesyonel redaksiyon, metnin bilimsel anlamını değiştirmeden okunabilirliğini, dil bilimsel doğruluğunu ve akademik tonunu olgunlaştıran aşamadır. Bu kapsamda:
 
-## Benzerlik Raporu Desteği
+- Yazım, noktalama ve dil bilgisi hataları düzeltilir.
+- Anlamı koruyarak anlatım bozuklukları giderilir ve cümle akıcılığı güçlendirilir.
+- Bölümler boyunca farklı yazılan kavramlar, terimler ve kısaltmalar tutarlı hâle getirilir.
+- Önemli redaksiyon önerileri "Değişiklikleri İzle" (Track Changes) modunda gerekçeleriyle sunulur; kabul veya red kararı araştırmacıya aittir.
 
-Benzerlik yüzdesi tek başına intihal kararı değildir. Varsa kurum tarafından sağlanan rapor; doğru alıntı, kaynak gösterimi, yöntemsel kalıp ifadeler ve hatalı eşleşmeler bakımından araştırmacıyla birlikte yorumlanır.
+Teslim öncesi incelemelerde en sık karşılaşılan pratik hatalar şunlardır: metinde anılan ancak kaynakçada eksik kalan ikincil kaynaklar, tablo numaraları ile İçindekiler dizininin güncellenmemesi, Türkçe ve İngilizce özetlerde tutarsız kavram kullanımları ile farklı bölümlerde değişen kenar boşluğu veya satır aralığı ayarlarıdır. Bu ayrıntıların sistematik biçimde taranması enstitüden geri dönüş riskini belirgin ölçüde azaltır.
 
-- Belirli bir benzerlik oranına düşürme garantisi verilmez.
-- Kaynak gizlemek veya tespit sistemlerini atlatmak amacıyla yeniden yazım yapılmaz.
-- Sorunlu bölümlerde doğru alıntı, özetleme ve kaynak gösterme ilkeleri açıklanır.
-- Araştırmacının kendi cümlesini etik biçimde geliştirmesi için örnekli geri bildirim verilir.
+## Benzerlik Raporu Değerlendirmesi
 
-## Çalışma Akışı
+Benzerlik oranı tek başına intihal kararı anlamına gelmez. Kurumunuzun sağladığı rapor; doğru alıntı, kaynakça eşleşmeleri, yöntemsel kalıp ifadeler ve hatalı eşleşmeler açısından [COPE](https://publicationethics.org/) yayın etiği ilkeleri çerçevesinde birlikte yorumlanır:
 
-1. **Kapsam kontrolü:** Metnin araştırmacı tarafından hazırlanmış olduğu ve istenen editoryal işlemler doğrulanır.
-2. **Kılavuz incelemesi:** Üniversitenin güncel tez yazım kılavuzu ve varsa enstitü şablonu değerlendirilir.
-3. **Biçim ve dil kontrolü:** Belirlenen kapsamda teknik düzenlemeler ve gerekçeli dil önerileri uygulanır.
-4. **Araştırmacı incelemesi:** Değişiklikler araştırmacıya açıklanır ve içerik kararları araştırmacı tarafından verilir.
-5. **Son kontrol:** Kabul edilen düzeltmelerin biçimsel tutarlılığı kontrol edilir.
+- Belirli bir yüzdeye düşürme veya kesin kabul taahhüdü verilmez.
+- Kaynak gizlemek ya da tespit yazılımlarını atlatmak amacıyla yeniden yazım yapılmaz.
+- Sorunlu pasajlarda doğru doğrudan/dolaylı alıntı ve kaynak gösterimi ilkeleri açıklanır.
 
-## Hizmet İçin Gerekli Belgeler
+Ayrıntılı etik değerlendirme için [Akademik Metinlerde Benzerlik ve Etik Kaynak Kullanımı](/blog/intihal-dusurme) rehberimizi inceleyebilirsiniz.
 
-- Araştırmacının hazırladığı güncel Word dosyası
-- Üniversite veya enstitünün güncel yazım kılavuzu
-- Kullanılan atıf sistemi
-- Özellikle kontrol edilmesi istenen biçim ve dil başlıkları
-- Danışmanlık için hedef tarih
+## Tez Düzenleme Hizmetleri Çalışma Akışı
 
-## Sıkça Sorulan Sorular
+1. **Kapsam doğrulaması:** Metnin araştırmacı tarafından hazırlandığı ve talep edilen biçimlendirme/redaksiyon işlemleri netleştirilir.
+2. **Kılavuz analizi:** İlgili üniversitenin güncel tez yazım kılavuzu ve şablonu incelenir.
+3. **Biçim, atıf ve redaksiyon kontrolü:** Belirlenen kapsamda teknik düzenlemeler ve gerekçeli dil önerileri uygulanır.
+4. **Araştırmacı onayı:** Değişiklikler açıklanır; içerik ve ifade kararlarını araştırmacı verir.
+5. **Son kontrol:** Kabul edilen düzeltmelerin belge genelindeki görsel ve dizinsel tutarlılığı doğrulanır.
 
-### Metnimin içeriği yeniden yazılır mı?
+## Hizmet İçin Gerekli Belgeler ve İlgili Sayfalar
 
-Hayır. İçerik ve akademik yorum araştırmacıya aittir. Dil önerileri anlamı koruyacak şekilde sunulur; yeni tez bölümü veya argüman üretilmez. Yöntem veya içerik konusunda gerekçeli geri bildirim istiyorsanız [tez danışmanlığı](/tez-danismanligi) daha uygun hizmettir.
+Başlangıç için araştırmacının hazırladığı güncel `.docx` dosyası, üniversitenin güncel yazım kılavuzu, kullanılan atıf sistemi ve hedef teslim tarihi yeterlidir. Teziniz henüz tamamlanmadıysa şu sayfalar size daha uygun olabilir:
 
-### Benzerlik oranı için garanti veriliyor mu?
+- Araştırma planı, yöntem ve bölüm geri bildirimi için [Tez Danışmanlığı](/tez-danismanligi)
+- İngilizce akademik dil kuralları için [İngilizce Tez Yazımında Akademik Dil Rehberi](/blog/ingilizce-tez-yazma)
+- Savunma öncesi sunum akışı için [Tez Sunumu Hazırlama ve Savunma Provası](/blog/tez-sunumu-hazirlama)
 
-Hayır. Evrensel bir kabul oranı bulunmadığından yüzde garantisi verilmez. Kurumunuzun kuralları esas alınır ve rapor etik kaynak kullanımı açısından değerlendirilir.
+## Sık Sorulan Sorular (SSS)
 
-### Hangi biçimler incelenebilir?
+### Bilimsel içerik bu süreçte yeniden yazılır mı?
 
-Üniversiteye özgü tez kılavuzlarının yanı sıra APA, Harvard, Chicago, MLA, IEEE ve Vancouver gibi yaygın sistemler incelenebilir.
+Hayır. İçerik, tartışma ve yorumlar tamamen araştırmacıya aittir. Redaksiyon ve dil önerileri yalnızca açıklık, akıcılık ve akademik tutarlılık amacıyla sunulur; yeni tez bölümü üretilmez.
 
-Kendi hazırladığınız tezin biçim, kaynakça veya dil bakımından incelenmesi için danışmanlık talebi oluşturabilirsiniz.
+### Benzerlik oranı için yüzde garantisi veriliyor mu?
+
+Hayır. Evrensel bir kabul sınırı bulunmadığından belirli bir yüzde taahhüdü verilmez. Rapor, kurumunuzun kılavuzu ve etik atıf ilkeleri doğrultusunda değerlendirilir.
+
+### Hangi enstitü kılavuzları ve atıf sistemleri inceleniyor?
+
+Türkiye ve yurt dışındaki üniversitelere özgü tez yazım kılavuzlarının yanı sıra APA 7, Harvard, Chicago, MLA, IEEE ve Vancouver standartları incelenebilir.
+
+### Süre ve ücret nasıl belirlenir?
+
+Sayfa sayısı, tablo/şekil yoğunluğu, kaynakça uzunluğu ve seçilen kontrol kapsamına (yalnızca biçim, yalnızca redaksiyon veya kapsamlı biçim+atıf+redaksiyon) göre belirlenir.
+
+## Biçim, Redaksiyon ve Düzenleme İçin Teklif Alın
+
+Aylarca emek verdiğiniz çalışmanızın teknik biçimlendirme eksikleri, dil pürüzleri veya atıf tutarsızlıkları yüzünden enstitü incelemesinden geri dönmesini önlemek, teslim sürecini çok daha öngörülebilir kılar. Kutup Akademi ekibi olarak **tez düzenleme hizmetleri** kapsamında özgün yazarlığınızı koruyan, şeffaf ve kılavuza dayalı bir redaksiyon ve biçim kontrolü sunuyoruz.
+
+Çalışmanızın sayfa sayısını, hedef teslim tarihini ve üniversitenizin yazım kılavuzunu paylaşmak için [ücretsiz fiyat talebi formunu](/fiyat-talebi) doldurabilir veya hızlı ön değerlendirme için doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) bize ulaşabilirsiniz.
+
+## Kaynakça
+
+- American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). https://doi.org/10.1037/0000165-000
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
