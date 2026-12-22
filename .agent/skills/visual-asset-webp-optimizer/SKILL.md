@@ -41,9 +41,18 @@ This skill enforces the permanent visual and media standards documented in `CLAU
    - Registered infographics render centered (`display: 'block'`, `width: 'auto'`, `height: 'auto'`, `maxWidth: '100%'`, `maxHeight: 'min(65vh, 560px)'`, `marginInline: 'auto'`, `objectFit: 'contain'`) and wrapped in `<a href={imageUrl} target="_blank" rel="noopener noreferrer">` so clicking opens the full-resolution image in a new tab.
    - Leave regular non-infographic images untouched with their standard styling (`rounded-lg w-full h-auto`).
 
+6. **HTML/SVG Priority for Quantitative & Statistical Diagrams**
+   - **Where required:** For numeric charts, statistical threshold cards, and path diagrams (e.g., SEM/YEM, DFA/CFA, PROCESS models, EFA rotation plots), author verified **HTML/SVG** with `tabular-nums`, proper Unicode subscripts/superscripts, and exact geometry rendered at **2×** (making TR/EN label swaps clean and typo-free). Keep comparison/spec tables strictly native Markdown—never raster PNG/WebP tables.
+   - **Exempt assets:** Authentic software UI screenshots (SPSS, AMOS, MAXQDA, VOSviewer, G*Power) and editorial service/blog cover graphics are exempt from this HTML/SVG requirement.
+
+7. **Subtractive Craft & Mandatory Pre-WebP Visual Audit (In-Article Infographics Only)**
+   - **Scope:** Apply clean subtractive styling strictly to **in-article educational infographics and diagrams**—preserve the existing corporate dark navy–gold/teal aesthetic on service and blog hero covers.
+   - **Craft:** Use a clean flat ground (`#FFFFFF` or cool `#F5F5F7`, with crisp contrast and clean framing compatible with dark-mode pages), neutral grays for secondary structure, and one restrained accent color; avoid unnecessary decorative boxes, heavy shadows, gradients, or marketing buzzwords.
+   - **Mandatory Pre-WebP Inspection:** Open and visually inspect every generated or edited graphic before converting to `.webp`, verifying spelling, Turkish diacritics (`ç, ğ, ı, İ, ö, ş, ü`), arrow directions, statistical units, and exact verbatim match with numbers in the article prose. If an AI raster fails text/arrow accuracy, rebuild cleanly in HTML/SVG.
+
 ## Step-by-Step Procedure
 
-1. **Inspect raw assets** (dimensions, aspect ratio, unwanted artifacts/icons, embedded text language).
+1. **Inspect raw assets** (dimensions, aspect ratio, unwanted artifacts/icons, embedded text language, spelling, Turkish diacritics, arrow directions, units, and exact number alignment with article text).
 2. **Convert to `.webp`** into `public/blogs/<slug>/<seo-filename>.webp` using Pillow or `sharp`, and verify size reduction + visual sharpness by reading back any cropped asset.
 3. **Present an approval table** to the user listing: placement, render type (cover / normal / infographic), `.webp` filename, KB size & dimensions, TR `alt`, and EN `alt`.
 4. **Wire into code** after approval:

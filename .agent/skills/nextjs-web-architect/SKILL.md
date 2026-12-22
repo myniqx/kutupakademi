@@ -17,6 +17,8 @@ This skill documents the architectural conventions, bilingual rendering model, a
 ### 1. App Router, SSR & ISR
 - Default to **React Server Components (RSC)** for pages, templates, and data fetching (`async` components using `getTranslations` from `next-intl/server`).
 - Only add `'use client'` to leaf interactive components (forms, theme toggle, language switcher, `WhatsAppContentLink`, drawers/dropdowns).
+- **Per-request deduplication (`React.cache()`):** Wrap shared server-side DB or metadata lookups called by both `generateMetadata` and the page component (e.g., `getBlogBySlug`, service content loaders) in `React.cache()` so the server never fetches or parses the same record twice within a single request.
+- **Minimal RSC → Client serialization:** Pass only the exact primitive/scalar fields a client component needs (e.g., `slug`, `title`, `locale`) rather than serializing full PostgreSQL rows, raw markdown bodies, or unused metadata objects across the Server-to-Client boundary.
 - Keep static navigation/service links rendered in server HTML (e.g., footer service links) so Googlebot discovers all 14 service URLs without hover/JS interaction.
 - Use explicit `revalidate` windows where appropriate (e.g., `sitemap.ts` uses `export const revalidate = 86400`).
 
