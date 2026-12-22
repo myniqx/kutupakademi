@@ -26,6 +26,10 @@ This skill defines strict performance engineering rules to keep `www.kutupakadem
 
 ## 3. Interaction to Next Paint (INP) & Client JS Budget
 - **Server-first rendering:** Keep content pages (`ServiceContentTemplate`, `BlogContentTemplate`, `MDXContent`) rendered on the server. Never convert whole templates or markdown renderers to `'use client'` just for one small interactive button.
+- **Non-blocking interactive updates (`startTransition` / `useDeferredValue`):** Wrap non-urgent client state recalculations (such as blog search/filtering, category tabs, or the Dashboard live `SeoScorePanel` 100-point calculation while typing) in `startTransition` or `useDeferredValue` so typing and clicks never stall the main thread (INP).
+- **Off-screen rendering & passive listeners:**
+  - When applying CSS `content-visibility: auto` to long below-the-fold card grids, FAQ lists, or reference sections to cut initial paint cost, always pair it with an explicit `contain-intrinsic-size` estimate to prevent CLS, and verify in-page anchor navigation (`#heading-id`) and crawler visibility remain intact.
+  - Register all `scroll`, `touchstart`, and `touchmove` event listeners with `{ passive: true }` so browser scrolling never waits on JS.
 - **Bundle & Icon Discipline:**
   - Import icons selectively (no wildcard `import * as Icons` that defeats tree-shaking). Reuse `src/components/icons/phosphor-icon-map.ts` for Phosphor icons.
   - Keep heavy animation libraries (`framer-motion`, `gsap`) confined strictly to the specific client components that need them, and never load particle effects (`snake-particles`) or heavy interactive widgets on blog/service reading pages.

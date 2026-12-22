@@ -1,3 +1,7 @@
+---
+trigger: always_on
+---
+
 # Görsel ve Sayfa Düzenleme Standartları (Kalıcı Kural)
 
 Bu kurallar, Kutup Akademi projesinde bundan sonra eklenecek tüm metin içi görseller, infografikler ve kapak görselleri için kalıcı standarttır.
