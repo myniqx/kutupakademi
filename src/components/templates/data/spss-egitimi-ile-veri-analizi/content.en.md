@@ -1,93 +1,90 @@
-**SPSS training** is a hands-on learning process in which researchers learn to prepare their own data in IBM SPSS Statistics, choose and run the analysis that fits their research question, and interpret the outputs. The aim is not to run the analysis for you, but to help you run your own analysis with confidence.
+# Data Analysis with SPSS Training
 
-**Who is SPSS training for?**
+**SPSS training** is a hands-on learning process in which researchers learn to prepare their own datasets in IBM SPSS Statistics, select statistical tests that match their research questions, and interpret outputs according to APA 7 reporting standards. Our goal is not to run analyses for you, but to help you conduct and defend your own data analysis with confidence.
 
-- Graduate students using SPSS for the first time
-- Researchers who want to analyse their own thesis or article data
-- Those who find it hard to interpret and report analysis outputs
-- Those who want to apply their supervisor’s corrections themselves
+## Who Is This Program For?
 
-## Why is the Process of Learning Data Analysis with SPSS Training Important?
+Delivered through live, one-on-one practice, this program covers hypothesis testing, assumption checks, and output interpretation for researchers who want to understand the methodological reasoning behind every step:
 
-### Why is it Necessary to Learn Data Analysis with SPSS?
+- Graduate students using IBM SPSS Statistics for the first time
+- Researchers who prefer to analyze their own thesis or journal article dataset
+- Authors who find it challenging to interpret p-values, effect sizes, and confidence intervals
+- Scholars who want to apply supervisor or reviewer revisions independently
 
-- **Data-driven decision making:** Using SPSS, you can analyze data, test your hypotheses and reach reliable results.
-- **Increasing the scientific validity of research:** In academic studies, SPSS ensures the use of correct statistical methods and helps the results comply with scientific criteria.
-- **Providing an advantage in the business world:** Data analysis skills make a significant difference in many sectors such as marketing, finance, human resources.
+## Training Modules and Learning Outcomes
 
-### The Role of SPSS in the Academic and Professional World
+The curriculum is structured modularly around your current skill level, study design, and dataset:
 
-SPSS is frequently used especially in fields such as social sciences, economics, health sciences and engineering. Taking SPSS training facilitates the data interpretation process and speeds up the academic publication process in the thesis writing process, market research and corporate analyses.
+| Module | Core Skills Covered | Practical Outcome |
+|---|---|---|
+| Module 1: Data Preparation | Variable coding, reverse-scoring, missing data, and outlier screening | Clean, analysis-ready `.sav` dataset |
+| Module 2: Assumption Checks | Normality, skewness/kurtosis, variance homogeneity, and multicollinearity | Documented rationale for test choice |
+| Module 3: Group & Relationship Tests | Independent/paired t-tests, ANOVA, Mann-Whitney U, Kruskal-Wallis, correlation | Summary tables with effect sizes |
+| Module 4: Regression & Reliability | Multiple linear regression, Cronbach's alpha, and item-total diagnostics | Interpreted model summary |
+| Module 5: Advanced Applications | Exploratory factor analysis (EFA) and PROCESS macro mediation/moderation logic | Output reading and diagram practice |
+| Module 6: APA 7 Reporting | Table formatting, confidence intervals, p-values, and results-section writing | Defense-ready results draft |
 
-## What Data Analysis Skills Can You Gain with SPSS Program Training?
+## Why Take Hands-On SPSS Training with Your Own Dataset?
 
-### Basic Statistical Concepts and Data Entry Operations in SPSS
+### Menu Navigation vs. Statistical Reasoning
 
-- **Data entry and editing:** You learn to create a data set in SPSS and define variables.
-- **Descriptive statistics:** You can calculate basic statistical measures such as mean, median, mode, standard deviation.
-- **Data cleaning:** You learn methods to manage missing data and eliminate outliers.
+Generic video courses rely on idealized textbook files and show only where to click. Real research datasets bring reverse-coded items, missing responses, skewed distributions, and scale-level mismatches. Working directly with your own data clarifies when parametric tests apply and when non-parametric alternatives are warranted.
 
-### Hypothesis Testing and Statistical Analyses with SPSS
+### Effect Sizes and Transparent Reporting Standards
 
-Although not limited to the following, frequently used tests:
+Academic journals and thesis committees expect more than `p < .05`. Both Wilkinson and the APA Task Force on Statistical Inference (1999) and Appelbaum et al. (2018) recommend reporting effect sizes and confidence intervals alongside significance levels. Lakens (2013) provides a practical guide to interpreting indices such as Cohen's d and partial eta squared for t-tests and ANOVAs. Throughout these live sessions, you will practice extracting those metrics from [IBM SPSS Statistics](https://www.ibm.com/spss) outputs and formatting clean APA 7 tables.
 
-- **T-Test:** Used to analyze differences between two groups.
-- **ANOVA:** Preferred for comparing three or more groups.
-- **Regression analysis:** Applied to determine the relationship between dependent and independent variables.
+## How the Training Process Works
 
-### Graphs and Data Visualization Techniques Using SPSS
+### 1. Skill Level and Dataset Review
 
-Although not limited to the following, frequently used graphs:
+We review your research question, hypotheses, and measurement instruments during an initial discussion to prioritize modules and map out a realistic schedule.
 
-- **Histogram and distribution graphs:** Used to visualize the distribution of data.
-- **Box plots (Boxplot):** An ideal method for detecting outliers.
-- **Correlation matrix:** Helps understand relationships between variables.
+### 2. Live, Screen-Shared Practice
 
-## Learn to Do Data Analysis on Your Own with SPSS Program Training!
+Sessions run online via screen sharing. As each step is explained, you execute the commands on your own machine so you can replicate every procedure independently later.
 
-Although this training teaches you the analysis processes, it is difficult to specialize without practical practice.
+### 3. Output Reading and Reporting Feedback
 
-### The Importance of Practicing to Learn SPSS
+After practice sessions, we review the APA 7 tables and interpretations you draft, explaining any missing assumption checks or misread coefficients with clear reasoning.
 
-- You should do test analyses by creating your own data sets.
-- You can consolidate what you have learned with online trainings and academic articles.
-- You should discover the different statistical tools offered by the [SPSS software](https://www.ibm.com/spss).
+## Related Guides and Services
 
-### Analyzing Real Data with SPSS
+Depending on your current stage, these dedicated pages may also be helpful:
 
-Applying the statistical methods you have learned on real research data improves your analysis skills. This process is especially important for thesis-writing students and academics.
+- [SPSS Consulting Service](/en/spss-danismanlik-hizmeti) for test selection and assumption feedback
+- [SPSS Data Analysis Support](/en/spss-veri-analizi-yaptirma-2) for structured end-to-end analysis guidance
+- [SPSS Assignment Guidance](/en/spss-odevi-yaptirma) for methodological coaching on coursework
+- [Sample Size Calculation with G Power](/en/g-power-ile-orneklem-buyuklugu-hesaplama-analizi) for a priori power analysis
+- [Structural Equation Modeling Analysis](/en/yapisal-esitlik-modellemesi-analizi) for latent-variable models
+- [SPSS PROCESS Macro Guide](/en/blog/spss-process-makro-odev) for mediation and moderation workflows
 
-### Career Opportunities After SPSS Training
+## Frequently Asked Questions (FAQ)
 
-Individuals who know SPSS can turn to various career paths such as **data analyst, academic researcher, market researcher, business intelligence specialist**. SPSS use in data analysis-based sectors provides a great advantage.
+### Do I need prior statistics experience before starting?
 
-## Where Should You Start Learning SPSS Analysis?
+No. The syllabus adapts to your baseline. Starting from foundational concepts ensures you build solid habits around variable setup, descriptive statistics, and assumption checks.
 
-When starting to learn SPSS, you should choose training resources suitable for your level.
+### Can we work directly with my thesis or manuscript dataset?
 
-### What Level Can You Reach with Basic SPSS Training?
+Yes. Once participant identifiers are anonymized, practicing on your real dataset aligns the sessions with your timeline and makes every concept stick far better.
 
-After learning the basic functions of SPSS, you can apply statistical analyses more consciously.
+### Are sessions online, and how many lessons are typically needed?
 
-### Best Learning Strategies for Beginners
+Yes, all sessions are live, online, and one-on-one. Total session count depends on scope—typically 2–4 sessions for core tests and 4–8 sessions when advanced models are included.
 
-- **Proceed step by step:** Start by learning the basic features of SPSS first.
-- **Join online courses:** Combine theoretical knowledge with practice through training platforms.
-- **Create your own projects:** Provide applied learning by analyzing your own data sets.
+### Will I be able to defend my analysis choices afterward?
 
-### Ways to Do Professional Analysis After SPSS Training
+That is the primary objective. By learning why each test is chosen and how to read every key output, you gain the clarity needed to answer supervisor, committee, and reviewer questions.
 
-- **Turn to advanced SPSS analyses:** Learn advanced methods such as MANOVA, factor analysis.
-- **Benefit from statistical consulting:** You can build confidence after SPSS training through guided methodological support. For details, visit our [SPSS Consulting Service](/en/spss-danismanlik-hizmeti) page.
+## Build Lasting Confidence in Data Analysis
 
-## Conclusion: Gain Data Analysis Competency with SPSS Training
+Statistical fluency is a long-term asset—not only for finishing a single thesis, but for leading independent research projects throughout your academic career. At Kutup Akademi, our **SPSS training** emphasizes real understanding and hands-on practice with your own dataset rather than rote memorization.
 
-SPSS training is one of the most important tools for doing data analysis in the academic and professional world. By learning SPSS on your own, you can develop your analysis skills, obtain more reliable results in your scientific research and provide a competitive advantage in the business world.
+Share your current skill level and target analyses through our [free price quote form](/en/fiyat-talebi) to receive a tailored syllabus, or reach us directly on [WhatsApp](https://wa.me/905078334417) for a quick initial call.
 
-**You can also start learning SPSS and specialize in data analysis with SPSS! If you want to access our SPSS trainings, call immediately!**
+## References
 
-If you need methodological support during SPSS data analysis, visit our [SPSS Data Analysis Support](/en/spss-veri-analizi-yaptirma-2) page.
-
-If you have an assignment to prepare, visit our [SPSS Assignment Service](/en/spss-odevi-yaptirma) page to get affordable and quality service or call immediately.
-
-For broader guidance, visit our [SPSS Consulting Service](/en/spss-danismanlik-hizmeti) page.
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. *Frontiers in Psychology*, 4, 863. https://doi.org/10.3389/fpsyg.2013.00863
+- Wilkinson, L., & Task Force on Statistical Inference. (1999). Statistical methods in psychology journals: Guidelines and explanations. *American Psychologist*, 54(8), 594–604. https://doi.org/10.1037/0003-066X.54.8.594

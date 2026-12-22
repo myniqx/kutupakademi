@@ -1,18 +1,22 @@
 {
 	"date": "2025-09-18T10:30:00+00:00",
-	"lastModified": "2026-12-04T00:00:00+03:00",
-
+	"lastModified": "2026-12-22T09:00:00+03:00",
 	"slug": "akademik-danismanlik",
+	"cover": "akademik-danismanlik-kapak-tr.webp",
 	"tr": {
 		"title": "Akademik Danışmanlık",
-		"seoTitle": "Akademik Danışmanlık: Araştırma ve Yöntem | Kutup Akademi",
-		"description": "Araştırma planlama, literatür tarama stratejisi, yöntem seçimi ve araştırmacının kendi metnini geliştirmesine yönelik akademik danışmanlık.",
-		"url": "https://www.kutupakademi.com/akademik-danismanlik/"
+		"seoTitle": "Akademik Danışmanlık: Araştırma ve Yöntem Rehberi",
+		"description": "Akademik danışmanlık ile araştırma planı, literatür tarama stratejisi, yöntem seçimi ve savunma hazırlığında uzman rehberlik alın. Ücretsiz teklif isteyin!",
+		"url": "https://www.kutupakademi.com/akademik-danismanlik/",
+		"cover": "akademik-danismanlik-kapak-tr.webp",
+		"coverAlt": "Akademik danışmanlık kapsamında konu seçimi, literatür taraması, araştırma yöntemi, veri analizi ve savunma hazırlığı kapak görseli"
 	},
 	"en": {
 		"title": "Academic Consulting",
-		"seoTitle": "Academic Consulting for Research Design | Kutup Akademi",
-		"description": "Academic consulting for research planning, literature review strategy, method selection, and improving the researcher’s own writing.",
-		"url": "https://www.kutupakademi.com/en/academic-consulting/"
+		"seoTitle": "Academic Consulting: Practical Research Design Guide",
+		"description": "Get academic consulting for research design, literature review strategy, methodology selection, and defense feedback. Request a free quote today!",
+		"url": "https://www.kutupakademi.com/en/academic-consulting/",
+		"cover": "academic-consulting-cover-en.webp",
+		"coverAlt": "Academic consulting cover visual showing topic selection, literature review, research methodology, data analysis, and defense preparation"
 	}
 }

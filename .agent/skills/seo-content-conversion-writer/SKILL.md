@@ -25,6 +25,7 @@ This skill governs editorial structure, search-intent alignment, academic rigor,
 
 ### 3. Keyword Placement & Terminology Discipline
 - Integrate the page's **focus keyword** naturally in the opening paragraph, key `H2`/`H3` headings, comparison tables, image `alt` tags, and conclusion — zero keyword stuffing.
+- **Mandatory draft metric table:** For every new article or content revision, always include a **Focus Keyword Density (%) & Placement Table** in the draft presented to the user, showing exact word count, focus keyword count, density percentage (target **0.8%–1.5%**, penalty **> 2.0%**), and placement checkmarks (`<title>` first half, `meta description`, `H1`, first 100 words, at least one `H2`, image `alt`, and 3-part distribution ≥ 2/3).
 - Weave **LSI / semantic terms** naturally (e.g., for SEM: *gizil değişken*, *ölçüm modeli*, *yapısal model*, *uyum indeksleri*, *CFI*, *TLI*, *RMSEA*, *SRMR*, *doğrulayıcı faktör analizi*).
 - **Terminology rules:**
   - Always write **"gizil değişken / gizil yapılar"** (never *"gizli yapılar"*).
