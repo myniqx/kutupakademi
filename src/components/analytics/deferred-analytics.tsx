@@ -13,14 +13,81 @@ declare global {
   }
 }
 
+export function trackAnalyticsEvent(
+  eventName: string,
+  params: Record<string, string | number | boolean | undefined> = {}
+) {
+  if (typeof window === 'undefined') return;
+  const cleanParams: Record<string, string | number | boolean> = {};
+  for (const [k, v] of Object.entries(params)) {
+    if (v !== undefined) cleanParams[k] = v;
+  }
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: eventName,
+    ...cleanParams,
+  });
+  if (typeof window.gtag === 'function') {
+    window.gtag('event', eventName, cleanParams);
+  }
+}
+
 /**
  * Defers GTM and GA4 script injection until first user interaction or browser idle
  * so third-party analytics never block initial hydration, TBT, or INP.
+ * Also binds a lightweight passive click delegator for core conversion events
+ * (whatsapp_click, phone_click, pdf_download, quote_cta_click).
  */
 export function DeferredAnalytics() {
   useEffect(() => {
-    if (typeof window === 'undefined' || window.__kutupAnalyticsLoaded) {
+    if (typeof window === 'undefined') {
       return;
+    }
+
+    const handleDelegatedClick = (event: MouseEvent) => {
+      const target = event.target as HTMLElement | null;
+      const anchor = target?.closest('a[href]') as HTMLAnchorElement | null;
+      if (!anchor) return;
+
+      const href = anchor.getAttribute('href') || '';
+      const pagePath = window.location.pathname;
+      const locale = pagePath.startsWith('/en') ? 'en' : 'tr';
+
+      if (/wa\.me|whatsapp\.com/i.test(href)) {
+        trackAnalyticsEvent('whatsapp_click', {
+          page_path: pagePath,
+          link_url: href,
+          locale,
+        });
+      } else if (/^tel:/i.test(href)) {
+        trackAnalyticsEvent('phone_click', {
+          page_path: pagePath,
+          link_url: href,
+          locale,
+        });
+      } else if (/\.pdf(?:[?#].*)?$/i.test(href)) {
+        const fileName = href.split('/').pop()?.split(/[?#]/)[0] || href;
+        trackAnalyticsEvent('pdf_download', {
+          page_path: pagePath,
+          file_name: fileName,
+          link_url: href,
+          locale,
+        });
+      } else if (/^(\/en)?\/fiyat-talebi\/?([?#].*)?$/i.test(href)) {
+        trackAnalyticsEvent('quote_cta_click', {
+          source_page_path: pagePath,
+          link_url: href,
+          locale,
+        });
+      }
+    };
+
+    document.addEventListener('click', handleDelegatedClick, { passive: true });
+
+    if (window.__kutupAnalyticsLoaded) {
+      return () => {
+        document.removeEventListener('click', handleDelegatedClick);
+      };
     }
 
     let triggered = false;
@@ -31,7 +98,7 @@ export function DeferredAnalytics() {
       if (triggered || window.__kutupAnalyticsLoaded) return;
       triggered = true;
       window.__kutupAnalyticsLoaded = true;
-      cleanup();
+      cleanupLoadListeners();
 
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({
@@ -69,7 +136,7 @@ export function DeferredAnalytics() {
       cancelIdleCallback?: (id: number) => void;
     };
 
-    const cleanup = () => {
+    const cleanupLoadListeners = () => {
       for (const evt of interactionEvents) {
         window.removeEventListener(evt, loadAnalytics);
       }
@@ -91,7 +158,10 @@ export function DeferredAnalytics() {
       fallbackTimer = window.setTimeout(loadAnalytics, 3500);
     }
 
-    return cleanup;
+    return () => {
+      cleanupLoadListeners();
+      document.removeEventListener('click', handleDelegatedClick);
+    };
   }, []);
 
   return null;

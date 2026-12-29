@@ -5,6 +5,7 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { GlowButton } from '@/components/ui/glow-button';
+import { trackAnalyticsEvent } from '@/components/analytics/deferred-analytics';
 
 const priceRequestSchema = z.object({
   name: z.string().min(2, 'İsim en az 2 karakter olmalıdır / Name must be at least 2 characters'),
@@ -58,6 +59,13 @@ export function PriceRequestForm({ locale }: PriceRequestFormProps) {
 
       if (response.ok) {
         setSubmitStatus('success');
+        trackAnalyticsEvent('generate_lead', {
+          form_type: 'price_request',
+          study_level: data.studyLevel,
+          service_type: data.serviceType,
+          locale,
+          page_path: typeof window !== 'undefined' ? window.location.pathname : '/fiyat-talebi',
+        });
         reset();
       } else {
         setSubmitStatus('error');

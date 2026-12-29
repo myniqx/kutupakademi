@@ -365,4 +365,264 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
       secondary: ['iThenticate', 'Turnitin', 'ethical paraphrasing', 'APA 7', 'COPE', 'self-plagiarism'],
     },
   },
+  'dogrulayici-faktor-analizi': {
+    tr: {
+      focus: 'doğrulayıcı faktör analizi',
+      secondary: ['DFA', 'AMOS', 'uyum indeksleri', 'CFI', 'RMSEA', 'AVE', 'CR', 'modifikasyon indeksleri'],
+    },
+    en: {
+      focus: 'confirmatory factor analysis',
+      secondary: ['CFA', 'AMOS', 'fit indices', 'CFI', 'RMSEA', 'AVE', 'CR', 'modification indices'],
+    },
+  },
+  'spss-ile-stres-ve-basa-cikma-stratejileri-analizi': {
+    tr: {
+      focus: 'algılanan stres ölçeği',
+      secondary: ['stresle başa çıkma tarzları ölçeği', 'PSS-10', 'Brief COPE', 'ters madde kodlama', 'hiyerarşik regresyon', 'SPSS', 'APA 7'],
+    },
+    en: {
+      focus: 'perceived stress scale SPSS',
+      secondary: ['PSS-10', 'Brief COPE', 'coping strategies', 'reverse coding', 'hierarchical regression', 'Cronbach alpha', 'APA 7'],
+    },
+  },
+  'spss-ile-kaygi-duzeyi-analizi': {
+    tr: {
+      focus: 'beck anksiyete ölçeği puanlama',
+      secondary: ['durumluk ve sürekli kaygı ölçeği', 'STAI', 'kesme puanı', 'ön-test son-test', 'karma ANOVA', 'SPSS', 'APA 7'],
+    },
+    en: {
+      focus: 'anxiety scale SPSS analysis',
+      secondary: ['Beck Anxiety Inventory', 'STAI', 'clinical cutoffs', 'pre-post test', 'mixed ANOVA', 'SPSS', 'APA 7'],
+    },
+  },
+  'spss-ile-duygularin-analizi': {
+    tr: {
+      focus: 'duygu ölçeği SPSS analizi',
+      secondary: ['PANAS', 'duygu düzenleme', 'DERS', 'PROCESS makro', 'aracılık', 'SPSS', 'APA 7'],
+    },
+    en: {
+      focus: 'emotion scale SPSS analysis',
+      secondary: ['PANAS', 'emotion regulation', 'DERS', 'PROCESS macro', 'mediation', 'SPSS', 'APA 7'],
+    },
+  },
+  'spss-ile-psikolojide-benlik-algisi-testi-veri-analizi': {
+    tr: {
+      focus: 'benlik saygısı ölçeği SPSS',
+      secondary: ['Rosenberg', 'benlik algısı', 'öz-yeterlik', 'ANOVA', 'Welch', 'post-hoc', 'APA 7'],
+    },
+    en: {
+      focus: 'self-esteem scale SPSS',
+      secondary: ['Rosenberg', 'self-perception', 'self-efficacy', 'ANOVA', 'Welch', 'post-hoc', 'APA 7'],
+    },
+  },
+  'spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir': {
+    tr: {
+      focus: 'motivasyon ölçeği SPSS analizi',
+      secondary: ['akademik motivasyon', 'içsel motivasyon', 'AFA', 'DFA', 'güvenirlik', 'SPSS', 'APA 7'],
+    },
+    en: {
+      focus: 'motivation scale SPSS analysis',
+      secondary: ['academic motivation', 'intrinsic motivation', 'EFA', 'CFA', 'reliability', 'SPSS', 'APA 7'],
+    },
+  },
+  'spss-ile-saglik-psikolojisi-testleri-analizleri': {
+    tr: {
+      focus: 'sağlık psikolojisi SPSS analizi',
+      secondary: ['SF-36', 'WHOQOL', 'HADS', 'lojistik regresyon', 'yaşam kalitesi', 'SPSS', 'APA 7'],
+    },
+    en: {
+      focus: 'health psychology SPSS analysis',
+      secondary: ['SF-36', 'WHOQOL', 'HADS', 'logistic regression', 'quality of life', 'SPSS', 'APA 7'],
+    },
+  },
+  'spss-ile-sosyal-beceriler-ve-etkilesim-analizi': {
+    tr: {
+      focus: 'sosyal beceri ölçeği SPSS',
+      secondary: ['empati ölçeği', 'iletişim becerileri', 'MANOVA', 'korelasyon', 'alt boyut', 'SPSS', 'APA 7'],
+    },
+    en: {
+      focus: 'social skills scale SPSS',
+      secondary: ['empathy scale', 'communication skills', 'MANOVA', 'correlation', 'subscales', 'SPSS', 'APA 7'],
+    },
+  },
+  'spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir': {
+    tr: {
+      focus: 'zeka ve yetenek testi SPSS',
+      secondary: ['madde güçlüğü', 'ayırt edicilik', 'KR-20', 'norm puanı', 'psikometri', 'SPSS', 'APA 7'],
+    },
+    en: {
+      focus: 'intelligence aptitude test SPSS',
+      secondary: ['item difficulty', 'discrimination', 'KR-20', 'standardized norms', 'psychometrics', 'SPSS', 'APA 7'],
+    },
+  },
+  'norolojik-rehabilitasyon-arastirmalarinda-spss-analizi-yaptirmak': {
+    tr: {
+      focus: 'nörolojik rehabilitasyon SPSS analizi',
+      secondary: ['klinik ölçek', 'ön-test son-test', 'Wilcoxon', 'tekrarlı ölçümler', 'biyoistatistik', 'SPSS', 'APA 7'],
+    },
+    en: {
+      focus: 'neurological rehabilitation SPSS analysis',
+      secondary: ['clinical outcome', 'pre-post test', 'Wilcoxon', 'repeated measures', 'biostatistics', 'SPSS', 'APA 7'],
+    },
+  },
+  'ortopedi-arastirmalarinda-spss-analizi-yaptirmak': {
+    tr: {
+      focus: 'ortopedi SPSS analizi',
+      secondary: ['klinik araştırma', 'ODI', 'VAS', 'Wilcoxon', 'regresyon', 'biyoistatistik', 'SPSS'],
+    },
+    en: {
+      focus: 'orthopedic research SPSS analysis',
+      secondary: ['clinical study', 'ODI', 'VAS', 'Wilcoxon', 'regression', 'biostatistics', 'SPSS'],
+    },
+  },
+  'spss-anket-verisi-analizi': {
+    tr: {
+      focus: 'SPSS anket verisi analizi',
+      secondary: ['Likert ölçeği', 'veri girişi', 'ters kodlama', 'normallik', 'hipotez testi', 'APA 7'],
+    },
+    en: {
+      focus: 'SPSS survey data analysis',
+      secondary: ['Likert scale', 'data entry', 'reverse coding', 'normality', 'hypothesis testing', 'APA 7'],
+    },
+  },
+  'spss-ile-egitimde-ogrenme-duzeylerini-analiz-etme': {
+    tr: {
+      focus: 'eğitimde öğrenme düzeyi SPSS',
+      secondary: ['başarı testi', 'ön-test son-test', 'ANCOVA', 'etki büyüklüğü', 'eğitim araştırmaları', 'SPSS'],
+    },
+    en: {
+      focus: 'learning outcomes SPSS analysis',
+      secondary: ['achievement test', 'pre-post test', 'ANCOVA', 'effect size', 'educational research', 'SPSS'],
+    },
+  },
+  'spss-ile-isletmeniz-uzerine-analizler': {
+    tr: {
+      focus: 'işletme veri analizi SPSS',
+      secondary: ['performans analizi', 'regresyon', 'korelasyon', 'örgütsel davranış', 'anket', 'SPSS'],
+    },
+    en: {
+      focus: 'business data analysis SPSS',
+      secondary: ['performance analysis', 'regression', 'correlation', 'organizational research', 'survey', 'SPSS'],
+    },
+  },
+  'spss-ile-firmanizin-verimlilik-analizleri': {
+    tr: {
+      focus: 'verimlilik analizi SPSS',
+      secondary: ['işletme performansı', 'KPI', 'regresyon', 'ANOVA', 'karşılaştırma', 'SPSS'],
+    },
+    en: {
+      focus: 'productivity analysis SPSS',
+      secondary: ['operational efficiency', 'KPI', 'regression', 'ANOVA', 'benchmarking', 'SPSS'],
+    },
+  },
+  'spss-ile-rakip-firma-analizleri': {
+    tr: {
+      focus: 'rakip firma analizi SPSS',
+      secondary: ['pazar konumlandırma', 'kümeleme analizi', 'faktör analizi', 'rekabet', 'SPSS'],
+    },
+    en: {
+      focus: 'competitor analysis SPSS',
+      secondary: ['market positioning', 'cluster analysis', 'factor analysis', 'benchmarking', 'SPSS'],
+    },
+  },
+  'piyasa-arastirmasi-icin-spss-analizi': {
+    tr: {
+      focus: 'piyasa araştırması SPSS analizi',
+      secondary: ['pazar araştırması', 'segmentasyon', 'anket analizi', 'ki-kare', 'regresyon', 'SPSS'],
+    },
+    en: {
+      focus: 'market research SPSS analysis',
+      secondary: ['segmentation', 'survey analysis', 'chi-square', 'regression', 'consumer insights', 'SPSS'],
+    },
+  },
+  'tuketici-arastirmalari-icin-spss-analizi': {
+    tr: {
+      focus: 'tüketici araştırmaları SPSS analizi',
+      secondary: ['tüketici davranışı', 'müşteri memnuniyeti', 'regresyon', 'faktör analizi', 'SPSS'],
+    },
+    en: {
+      focus: 'consumer research SPSS analysis',
+      secondary: ['consumer behavior', 'customer satisfaction', 'regression', 'factor analysis', 'SPSS'],
+    },
+  },
+  'ingilizce-tez-yazma': {
+    tr: {
+      focus: 'İngilizce tez yazma',
+      secondary: ['akademik İngilizce', 'literatür taraması', 'redaksiyon', 'APA 7', 'tez danışmanlığı'],
+    },
+    en: {
+      focus: 'English thesis writing',
+      secondary: ['academic English', 'literature review', 'editing', 'APA 7', 'thesis consulting'],
+    },
+  },
+  'ingilizce-odev-yaptirma': {
+    tr: {
+      focus: 'İngilizce akademik ödev',
+      secondary: ['akademik yazım', 'redaksiyon', 'kaynakça', 'APA 7', 'danışmanlık'],
+    },
+    en: {
+      focus: 'English academic assignment',
+      secondary: ['academic writing', 'proofreading', 'citations', 'APA 7', 'consulting'],
+    },
+  },
+  'seminer-odevi-yaptirma': {
+    tr: {
+      focus: 'yüksek lisans seminer ödevi',
+      secondary: ['seminer çalışması', 'literatür taraması', 'akademik sunum', 'APA 7', 'danışmanlık'],
+    },
+    en: {
+      focus: 'graduate seminar paper',
+      secondary: ['literature review', 'academic presentation', 'research synthesis', 'APA 7', 'consulting'],
+    },
+  },
+  'tez-sunumu-hazirlama': {
+    tr: {
+      focus: 'tez sunumu hazırlama',
+      secondary: ['tez savunması', 'slayt yapısı', 'jüri soruları', 'bulgular sunumu', 'danışmanlık'],
+    },
+    en: {
+      focus: 'thesis defense presentation',
+      secondary: ['defense slides', 'committee questions', 'findings visuals', 'academic speaking', 'consulting'],
+    },
+  },
+  'yuksek-lisans-odev-yaptirma': {
+    tr: {
+      focus: 'yüksek lisans ödev desteği',
+      secondary: ['lisansüstü araştırma', 'literatür taraması', 'veri analizi', 'APA 7', 'danışmanlık'],
+    },
+    en: {
+      focus: 'master coursework guidance',
+      secondary: ['graduate research', 'literature review', 'data analysis', 'APA 7', 'consulting'],
+    },
+  },
+  'spss-odevi-yapanlar': {
+    tr: {
+      focus: 'SPSS ödevi yapanlar',
+      secondary: ['SPSS destek', 'varsayım kontrolü', 'çıktı yorumlama', 'APA 7', 'danışmanlık'],
+    },
+    en: {
+      focus: 'SPSS assignment help',
+      secondary: ['SPSS support', 'assumption checks', 'output interpretation', 'APA 7', 'consulting'],
+    },
+  },
+  'yapay-zeka-ile-odev-yaptirma': {
+    tr: {
+      focus: 'yapay zeka akademik etik',
+      secondary: ['akademik yazım', 'kaynak doğrulama', 'COPE', 'benzerlik raporu', 'danışmanlık'],
+    },
+    en: {
+      focus: 'AI academic integrity',
+      secondary: ['academic writing', 'citation verification', 'COPE', 'similarity report', 'consulting'],
+    },
+  },
+  'yapay-zeka-bypass': {
+    tr: {
+      focus: 'yapay zeka tespit raporu',
+      secondary: ['Turnitin AI', 'akademik etik', 'özgün yazım', 'redaksiyon', 'benzerlik raporu'],
+    },
+    en: {
+      focus: 'AI detection report',
+      secondary: ['Turnitin AI', 'academic integrity', 'original writing', 'editing', 'similarity report'],
+    },
+  },
 };

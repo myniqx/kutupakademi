@@ -101,8 +101,25 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
       summaryReplacements: [['Kutup Academy', 'Kutup Akademi']],
     },
   },
+  'spss-ile-stres-ve-basa-cikma-stratejileri-analizi': {
+    tr: {
+      seoTitle: 'Algılanan Stres Ölçeği (PSS) ve Başa Çıkma SPSS Analizi',
+      description: 'Algılanan stres ölçeği (PSS-10) puanlama, ters madde kodlama, SBTÖ/Brief COPE ve hiyerarşik regresyon SPSS analizi ile APA 7 raporlama rehberini inceleyin.',
+    },
+    en: {
+      seoTitle: 'Perceived Stress Scale SPSS: Scoring & Regression Guide',
+      description: 'Master perceived stress scale SPSS workflows: PSS-10 reverse coding, Brief COPE subscales, reliability checks, hierarchical regression, and APA 7 tables.',
+    },
+  },
   'spss-ile-kaygi-duzeyi-analizi': {
-    tr: { seoTitle: 'SPSS ile Kaygı Düzeyi Analizi: Ölçekler ve Testler' },
+    tr: {
+      seoTitle: 'Beck Anksiyete Ölçeği Puanlama, STAI ve SPSS Analizi',
+      description: 'Beck anksiyete ölçeği puanlama (0–63 kesme değerleri), STAI ters kodlama, ön-test son-test ve karma ANOVA SPSS analizi ile APA 7 raporlama rehberini okuyun.',
+    },
+    en: {
+      seoTitle: 'Anxiety Scale SPSS Analysis: BAI, STAI & Pre-Post Guide',
+      description: 'Learn anxiety scale SPSS analysis for BAI and STAI: clinical cutoffs, reverse scoring, paired t-tests, mixed ANOVA interaction, and APA 7 reporting guide.',
+    },
   },
   'spss-odevi-yapanlar': {
     tr: { seoTitle: 'SPSS Ödevi Yapanlar: Doğru Destek Nasıl Seçilir?' },
