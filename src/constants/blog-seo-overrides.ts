@@ -197,8 +197,13 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
     },
   },
   'spss-ile-saglik-psikolojisi-testleri-analizleri': {
+    tr: {
+      seoTitle: 'SF 36 Yaşam Kalitesi Ölçeği, HADS ve SPSS Analizi',
+      description: 'SF 36 yaşam kalitesi ölçeği (0–100 puanlama), WHOQOL-BREF, HADS kesme puanları, SPSS ikili lojistik regresyon (Odds Ratio) ve APA 7 rehberi.',
+    },
     en: {
-      // Çeviri hatası: "düzenleyici etki" = moderation effect.
+      seoTitle: 'Health Psychology SPSS Analysis: SF-36 & HADS Guide',
+      description: 'Learn health psychology SPSS analysis for SF-36 (0–100), WHOQOL-BREF, HADS clinical cutoffs, binary logistic regression (OR), and APA 7 tables.',
       contentReplacements: [
         ['Mediation / Regulatory Effect Analysis', 'Mediation / Moderation Effect Analysis'],
         ['mediation and regulatory effect analyses', 'mediation and moderation effect analyses'],
@@ -206,9 +211,13 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
     },
   },
   'spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir': {
+    tr: {
+      seoTitle: 'Akademik Motivasyon Ölçeği (AMS), AFA/DFA ve SPSS',
+      description: 'Akademik motivasyon ölçeği (AMS-C 28) puanlama, Öz-Belirleme İndeksi (SDI), SPSS AFA (Promax), AMOS 7 faktörlü DFA ve APA 7 rehberini okuyun.',
+    },
     en: {
-      // Marka adı yanlış çevrilmişti ("Kutup Academy").
-      description: 'SPSS psychological motivation test data analysis: a detailed academic guide from Kutup Akademi on validity, reliability, factor and regression tests.',
+      seoTitle: 'Academic Motivation Scale SPSS: Scoring & Factor Guide',
+      description: 'Master academic motivation scale SPSS workflows: AMS-28 scoring, Self-Determination Index, Promax EFA, 7-factor AMOS CFA, and APA 7 tables.',
     },
   },
   'biyoistatistik-odevi-yapma': {

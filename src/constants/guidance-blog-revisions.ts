@@ -1341,6 +1341,434 @@ Review deliverables on our [SPSS analysis service](/en/spss-analizi-yaptirma) pa
     },
   },
   {
+    slug: 'spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir',
+    keywords: 'akademik motivasyon ölçeği, öz belirleme kuramı, içsel motivasyon, motivasyon ölçeği, AMS, AFA, DFA, SPSS, APA 7, academic motivation scale SPSS',
+    lastModified: '2026-12-29T17:50:00.000Z',
+    coverImage: 'akademik-motivasyon-olcegi-ams-spss-kapak-tr.webp',
+    coverImageEn: 'academic-motivation-scale-ams-spss-cover-en.webp',
+    tr: {
+      title: 'Akademik Motivasyon Ölçeği (AMS) ve Psikolojik Motivasyon SPSS Analizi',
+      description: 'Akademik motivasyon ölçeği (AMS-C 28) puanlama, Öz-Belirleme İndeksi (SDI), SPSS AFA (Promax), AMOS 7 faktörlü DFA ve APA 7 rehberini okuyun.',
+      summary: '- Eğitim psikolojisi, örgütsel davranış ve lisansüstü tezlerde AMS-C 28 ve Öz-Belirleme Kuramı temelli 7 alt boyutun SPSS puanlama adımlarını açıklar.\n- 28 maddenin neden tek toplam yapılmadığını ve ağırlıklı Öz-Belirleme İndeksi (SDI) formülünü sunar.\n- İlişkili motivasyon faktörleri için SPSS AFA (Promax), AMOS 7 faktörlü DFA (KMO, CFI, RMSEA) ve APA 7 raporlama tablosunu gösterir.',
+      coverAlt: 'Akademik motivasyon ölçeği (AMS), Öz-Belirleme Kuramı, SPSS AFA Promax ve AMOS 7 faktörlü DFA analizi kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Akademik Motivasyon Ölçeği (AMS) ve Psikolojik Motivasyon SPSS Analizi
+
+**Akademik motivasyon ölçeği** (AMS-C 28) ve Öz-Belirleme Kuramı temelli psikolojik motivasyon verilerinin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile analizi; yedi ayrı alt boyutun doğru hesaplanması, ağırlıklı Öz-Belirleme İndeksi (SDI) puanının oluşturulması ve eğik döndürmeli Açımlayıcı Faktör Analizi (AFA) ile AMOS Doğrulayıcı Faktör Analizi (DFA) yapı geçerliğinin doğrulanması sürecidir. Hakemli eğitim ve psikoloji dergilerinde çok boyutlu yapının korunması temel değerlendirme ölçütüdür.
+
+## 1. Öz-Belirleme Kuramı ve AMS-C 28 Ölçeğinin 7 Alt Boyut Yapısı
+
+Ryan ve Deci (2000) tarafından geliştirilen **öz belirleme kuramı**, motivasyonu tek bir "yüksek–düşük" çizgisi yerine özerklik düzeyine göre üç ana kümede ele alır: içsel motivasyon, dışsal motivasyon ve motivasyonsuzluk. Vallerand ve arkadaşları (1992) tarafından geliştirilip Karagüven (2012) tarafından Türkçeye uyarlanan AMS-C 28 ölçeği bu sürekliliği yedi alt boyutta ölçer.
+
+| Üst Kuramsal Küme | Alt Boyut (4'er Madde, 1–7 Likert) | Puan Aralığı | Ölçtüğü Motivasyon Kaynağı |
+| :--- | :--- | :---: | :--- |
+| **İçsel Motivasyon** | Bilme (IM-Bilme) | 4–28 | Yeni kavramları öğrenme ve keşfetme keyfi |
+| **İçsel Motivasyon** | Başarma (IM-Başarma) | 4–28 | Zor görevlerin üstesinden gelme ve ustalaşma hazzı |
+| **İçsel Motivasyon** | Uyarım Yaşama (IM-Uyarım) | 4–28 | Ders ve tartışmalardan duyusal/entelektüel heyecan alma |
+| **Dışsal Motivasyon** | Özdeşimle Düzenleme (EM-Özdeşim) | 4–28 | Eğitimin kişisel kariyer hedefleri için anlamlı görülmesi |
+| **Dışsal Motivasyon** | İçe Yansıtılmış Düzenleme (EM-İçe Yansıtma) | 4–28 | Kendini kanıtlama, suçluluktan veya mahcubiyetten kaçınma |
+| **Dışsal Motivasyon** | Dışsal Düzenleme (EM-Dışsal) | 4–28 | Maaş, statü, diploma veya dış ödül odaklı katılım |
+| **Motivasyonsuzluk** | Motivasyonsuzluk (Amotivation) | 4–28 | Çalışma ile sonuç arasında bağ kuramama ve anlam kaybı |
+
+Karagüven (2012), Türk üniversite öğrencileri örnekleminde yedi faktörlü yapının yüksek güvenirlikle doğrulandığını ve ölçekte ters kodlanan madde bulunmadığını raporlamıştır. Bununla birlikte motivasyonsuzluk maddeleri kuramsal olarak içsel motivasyonla negatif korelasyon gösterir.
+
+## 2. SPSS'te Akademik Motivasyon Ölçeği Puanlama ve SDI Hesabı
+
+Motivasyon ölçeklerinde yapılan en sık metodolojik hata, 28 maddenin tamamını doğrudan toplayıp tek bir "genel motivasyon puanı" üretmektir. Motivasyonsuzluk ile **içsel motivasyon** zıt psikolojik yönleri ölçtüğünden, düz toplam almak hem iç tutarlılığı bozar hem de gerçek grup farklarını görünmez kılar.
+
+### Adım 1: Yedi Alt Boyutu Ayrı Hesaplama (Compute Variable)
+
+1. Ham verideki 1–7 Likert yanıt aralığını **Analyze > Descriptive Statistics > Frequencies** ile kontrol edin ve kodlama dışı değerleri temizleyin.
+2. **Transform > Compute Variable** penceresini açarak her alt boyutun kendi 4 maddesini ayrı değişkenlere atayın (ör. IM_Bilme = MEAN(ams2, ams9, ams16, ams23); aynı şekilde diğer 6 boyut).
+3. Ortalama (MEAN) yerine toplam (SUM) tercih ediliyorsa tüm alt boyutlarda aynı ölçek birimini koruyun ve bulgular tablosunda 4–28 ya da 1–7 aralığını açıkça belirtin.
+
+### Adım 2: Ağırlıklı Öz-Belirleme İndeksi (SDI / RAI) Formülü
+
+Çalışmanız tek bir bileşik özerk motivasyon göstergesi gerektiriyorsa, literatürde yaygın kabul gören Öz-Belirleme İndeksi (Self-Determination Index) formülünü **Compute Variable** içine tanımlayın:
+
+- **SDI = 2 × ((IM_Bilme + IM_Başarma + IM_Uyarım) / 3) + 1 × (EM_Özdeşim) − 1 × ((EM_İçeYansıtma + EM_Dışsal) / 2) − 2 × (Motivasyonsuzluk)**
+- Pozitif SDI değeri özerk ve içsel yönelimli motivasyonu, negatif SDI değeri ise dışsal baskı veya motivasyonsuzluk baskınlığını yansıtır.
+
+## 3. Motivasyon Ölçeklerinde AFA (Promax) ve AMOS 7 Faktörlü DFA
+
+Yeni bir fakülte, meslek grubu veya iş motivasyonu ölçeği uyarlamasında alt boyutların örnekleminizde kuramsal yapıyla örtüşüp örtüşmediğini göstermek için faktör analizi şarttır.
+
+1. **Örneklem ve Küresellik Kontrolü:** **Analyze > Dimension Reduction > Factor** menüsünde KMO (≥ .80 iyi) ve Bartlett Küresellik Testi (p < .05) değerlerini doğrulayın.
+2. **Varimax Yerine Promax / Direct Oblimin Kullanın:** Öz-Belirleme Kuramı'ndaki motivasyon boyutları (ör. Bilme ile Başarma) kuramsal olarak birbirleriyle ilişkilidir (r = .40–.65). Dik (Varimax) döndürme faktörler arası korelasyonu yapay biçimde sıfırladığı için psikometrik makalelerde **eğik döndürme (Promax veya Oblimin)** seçilmelidir; ayrıntılı uygulama adımları için [açımlayıcı faktör analizi](/blog/acimlayici-faktor-analizi) rehberimize bakabilirsiniz.
+3. **AMOS 7 Faktörlü DFA Doğrulaması:** Mevcut uyarlanmış ölçekle çalışıyorsanız doğrudan AMOS'ta 7 ilişkili gizil değişkenli ölçüm modelini test edin. Her alt boyut için en az 3 madde (AMS'de 4 madde) ve standartlaştırılmış faktör yüklerinin ≥ .50 olmasını denetleyin; uyum indeksleri ve modifikasyon kuralları için [doğrulayıcı faktör analizi](/blog/dogrulayici-faktor-analizi) yazımızı inceleyebilirsiniz.
+
+## 4. Örnek Araştırma Senaryosu (N = 340) ve APA 7 Yapı Geçerliği Tablosu
+
+Aşağıdaki gösterim amaçlı üniversite örneklemi (N = 340 lisans ve lisansüstü öğrenci), AMS-C 28'in yedi alt boyutunun betimsel istatistiklerini, güvenirlik katsayılarını ve AMOS 7 faktörlü DFA uyum indekslerini özetler.
+
+| AMS Alt Boyutu (4'er Madde, 1–7) | Ort. | SS | Cronbach α | McDonald ω | Standart Yük Aralığı |
+| :--- | ---: | ---: | ---: | ---: | :--- |
+| **IM – Bilme** | 5.42 | 1.08 | .86 | .87 | .71 – .84 |
+| **IM – Başarma** | 5.18 | 1.14 | .84 | .85 | .68 – .81 |
+| **IM – Uyarım Yaşama** | 4.65 | 1.26 | .81 | .82 | .64 – .79 |
+| **EM – Özdeşimle Düzenleme** | 5.74 | 1.02 | .83 | .84 | .69 – .80 |
+| **EM – İçe Yansıtılmış Düzenleme** | 4.89 | 1.29 | .79 | .80 | .62 – .77 |
+| **EM – Dışsal Düzenleme** | 5.36 | 1.19 | .82 | .83 | .67 – .82 |
+| **Motivasyonsuzluk** | 2.14 | 1.18 | .85 | .86 | .72 – .85 |
+
+*Not.* AFA örnekleme yeterliliği KMO = .91, Bartlett χ²(378) = 4912.40, p < .001 (Promax 7 faktör, açıklanan varyans %66.4). AMOS 7 faktörlü DFA uyum değerleri: χ²(329) = 704.06, CMIN/DF = 2.14, CFI = .94, TLI = .93, RMSEA = .058 (%90 GA [.052, .064]), SRMR = .047.
+
+**APA 7 Örnek Raporlama Cümlesi:** AMS-C 28 ölçek yapısının mevcut örneklemdeki geçerliğini doğrulamak amacıyla AMOS ile yedi faktörlü doğrulayıcı faktör analizi yürütülmüştür (Appelbaum vd., 2018). Model uyum indeksleri kuramsal yedi faktörlü yapının verilerle kabul edilebilir–iyi düzeyde örtüştüğünü göstermiştir, χ²(329) = 704.06, CMIN/DF = 2.14, CFI = .94, TLI = .93, RMSEA = .058 (%90 GA [.052, .064]), SRMR = .047. Tüm alt boyutların iç tutarlılık katsayıları .79 ile .86 arasında değişmiş ve tüm standartlaştırılmış faktör yükleri .62'nin üzerinde gerçekleşmiştir.
+
+Motivasyon bulgularını benlik saygısı ve öz-yeterlikle karşılaştırmak için [Rosenberg benlik saygısı ölçeği SPSS analizi](/blog/spss-ile-psikolojide-benlik-algisi-testi-veri-analizi) rehberimize, bilişsel başarı ve yetenek testleriyle ilişkilendirmek için ise [zeka ve yetenek testleri SPSS analizi](/blog/spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir) yazımıza göz atabilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### AMS-C 28'de ters kodlanan madde var mıdır?
+
+Hayır. AMS-C 28'deki 28 maddenin tamamı 1–7 aralığında düz puanlanır; ancak motivasyonsuzluk alt boyutu yüksek puan aldığında motivasyon eksikliğini ifade ettiğinden diğer boyutlarla düz toplam alınmaz.
+
+### Aynı örneklemde hem AFA hem de DFA yapılabilir mi?
+
+Hayır. Aynı veri seti üzerinde önce AFA yapıp ardından aynı gözlemlerle DFA çalıştırmak uyum indekslerini yapay olarak şişirir. Uyarlanmış standart bir ölçek kullanıyorsanız doğrudan DFA uygulamanız, yeni ölçek geliştiriyorsanız bağımsız iki ayrı örneklem toplamanız gerekir.
+
+### Faktör analizinde neden Varimax yerine Promax seçilmelidir?
+
+İçsel ve dışsal motivasyon alt boyutları kuramsal olarak korelasyonludur (Ryan & Deci, 2000). Promax gibi eğik döndürme yöntemleri faktörler arasındaki gerçek ilişkiye izin verir ve daha temiz çapraz yük tablosu üretir.
+
+### Motivasyon alt boyutlarını gruplar arasında nasıl karşılaştırabilirim?
+
+Üç veya daha fazla bağımsız grupta tek bir alt boyut (veya SDI) karşılaştırılacaksa Tek Yönlü / Welch ANOVA, yedi alt boyutun tamamı eşzamanlı incelenecekse çoklu hata oranını kontrol etmek için MANOVA veya Bonferroni düzeltmeli karşılaştırmalar tercih edilmelidir.
+
+## 6. Eğitim ve Psikoloji Araştırmalarınız İçin Uzman SPSS & AMOS Desteği
+
+Hakemli dergi makaleleri, doçentlik dosyaları ve lisansüstü tezlerde **akademik motivasyon ölçeği** puanlaması, SDI indeksi, Promax AFA, AMOS 7 faktörlü DFA ve APA 7 yapı geçerliği raporlaması dikkatli psikometrik doğrulama gerektirir. Kutup Akademi doktora düzeyindeki analiz ekibi; temizlenmiş .sav dosyası, tam .spv ve AMOS çıktı dosyaları, tekrar üretilebilir syntax ile yayıma hazır APA 7 tablolarını zamanında teslim eder.
+
+Teslim kapsamını incelemek için [SPSS analizi yaptırma](/spss-analizi-yaptirma) sayfamızı ziyaret edebilir, projenize özel net teklif için [fiyat talebi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Karagüven, M. H. Ü. (2012). Akademik motivasyon ölçeğinin Türkçeye adaptasyonu. *Kuram ve Uygulamada Eğitim Bilimleri*, 12(4), 2599–2620.
+- Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist*, 55(1), 68–78. https://doi.org/10.1037/0003-066X.55.1.68
+- Vallerand, R. J., Pelletier, L. G., Blais, M. R., Brière, N. M., Senécal, C., & Vallières, E. F. (1992). The Academic Motivation Scale: A measure of intrinsic, extrinsic, and amotivation in education. *Educational and Psychological Measurement*, 52(4), 1003–1017. https://doi.org/10.1177/0013164492052004025`,
+    },
+    en: {
+      title: 'Academic Motivation Scale SPSS: Scoring, SDI & Factor Analysis Guide',
+      description: 'Master academic motivation scale SPSS workflows: AMS-28 scoring, Self-Determination Index, Promax EFA, 7-factor AMOS CFA, and APA 7 tables.',
+      summary: '- Explains AMS-C 28 seven-subscale scoring grounded in Self-Determination Theory (Ryan & Deci, 2000; Vallerand et al., 1992) inside IBM SPSS.\n- Provides the weighted Self-Determination Index (SDI) Compute Variable formula and clarifies why raw 28-item totals distort results.\n- Walks through oblique Promax EFA, 7-factor AMOS CFA fit indices (CFI, RMSEA, SRMR), and an APA 7 psychometric reporting table.',
+      coverAlt: 'Academic motivation scale SPSS guide cover featuring 1–7 Likert items, Promax EFA, and 7-factor AMOS CFA fit summary',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Academic Motivation Scale SPSS: Scoring, SDI & Factor Analysis Guide
+
+Running an **academic motivation scale SPSS** workflow for educational psychology manuscripts, higher-education dissertations, and behavioral research requires computing seven distinct Self-Determination Theory subscales, applying the weighted Self-Determination Index (SDI) when a composite metric is needed, and validating construct structure via oblique Promax EFA and 7-factor AMOS CFA in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics). Preserving dimensionality is critical for peer review.
+
+## 1. Self-Determination Theory and the 7-Factor AMS-C 28 Structure
+
+Grounded in Self-Determination Theory (Ryan & Deci, 2000), the 28-item Academic Motivation Scale (Vallerand et al., 1992) assesses seven distinct regulatory styles along an autonomy continuum spanning intrinsic motivation, extrinsic motivation, and amotivation.
+
+| Broad Domain | Subscale (4 Items Each, 1–7 Likert) | Score Range | Psychological Driver |
+| :--- | :--- | :---: | :--- |
+| **Intrinsic Motivation** | To Know (IM-Know) | 4–28 | Pleasure in learning and exploring new ideas |
+| **Intrinsic Motivation** | Toward Accomplishment (IM-Accomplish) | 4–28 | Satisfaction from mastering challenging tasks |
+| **Intrinsic Motivation** | To Experience Stimulation (IM-Stimulation) | 4–28 | Intellectual excitement during coursework |
+| **Extrinsic Motivation** | Identified Regulation (EM-Identified) | 4–28 | Valuing education as personally meaningful |
+| **Extrinsic Motivation** | Introjected Regulation (EM-Introjected) | 4–28 | Self-worth proof or avoiding guilt |
+| **Extrinsic Motivation** | External Regulation (EM-External) | 4–28 | Pursuing salary, prestige, or external rewards |
+| **Amotivation** | Amotivation | 4–28 | Perceived disconnect between effort and outcomes |
+
+None of the 28 AMS items require reverse coding, yet amotivation correlates negatively with intrinsic subscales. Consequently, summing all 28 items into an unweighted total score violates the instrument's theoretical structure.
+
+## 2. Academic Motivation Scale SPSS Scoring and the SDI Formula
+
+Accurate scoring begins by checking item bounds (1–7) and screening straight-lining responses before calculating subscale composites.
+
+### Step 1: Compute All Seven Subscales Separately
+
+1. Inspect **Analyze > Descriptive Statistics > Frequencies** to confirm every item falls strictly between 1 and 7 with no out-of-range codes.
+2. Open **Transform > Compute Variable** and build each four-item subscale separately using MEAN(...) or SUM(...) (for example, IM_Know = MEAN(ams2, ams9, ams16, ams23)).
+3. Maintain consistent scaling (either 1–7 means or 4–28 sums) across all seven subscales and report the chosen metric explicitly in your Methods section.
+
+### Step 2: Calculate the Weighted Self-Determination Index (SDI)
+
+When regression or ANOVA models require a single summary indicator of autonomous motivation, enter the weighted SDI formula inside **Compute Variable**:
+
+- **SDI = 2 × ((IM_Know + IM_Accomplish + IM_Stimulation) / 3) + 1 × (EM_Identified) − 1 × ((EM_Introjected + EM_External) / 2) − 2 × (Amotivation)**
+- Higher positive values represent autonomous intrinsic motivation, whereas negative values reflect controlled regulation or amotivation.
+
+## 3. Oblique EFA (Promax) and 7-Factor AMOS CFA Validation
+
+Demonstrating structural validity in your own cohort strengthens manuscript credibility and satisfies journal psychometric standards.
+
+1. **Sampling Adequacy:** Under **Analyze > Dimension Reduction > Factor**, verify KMO ≥ .80 and a significant Bartlett's Test of Sphericity (p < .05).
+2. **Choose Oblique Rotation (Promax / Direct Oblimin):** Because adjacent motivation styles on the self-determination simplex correlate meaningfully (r = .40–.65), orthogonal Varimax rotation distorts factor loadings. Use Promax rotation and inspect the Pattern Matrix—see our [exploratory factor analysis guide](/en/blog/exploratory-factor-analysis) for full SPSS rotation steps.
+3. **Run 7-Factor CFA in AMOS:** When administering an established AMS language version, test the correlated 7-factor measurement model directly in AMOS and report CMIN/DF, CFI, TLI, RMSEA (with 90% CI), and SRMR; review complete fit thresholds in our [confirmatory factor analysis guide](/en/blog/confirmatory-factor-analysis).
+
+## 4. Worked Example (N = 340) and APA 7 Psychometric Table
+
+The illustrative university cohort below (N = 340 undergraduate and graduate students) summarizes descriptive statistics, reliability estimates, and 7-factor AMOS CFA model fit for AMS-C 28.
+
+| AMS Subscale (4 Items, 1–7 Scale) | M | SD | Cronbach α | McDonald ω | Std. Loading Range |
+| :--- | ---: | ---: | ---: | ---: | :--- |
+| **IM – To Know** | 5.42 | 1.08 | .86 | .87 | .71 – .84 |
+| **IM – Toward Accomplishment** | 5.18 | 1.14 | .84 | .85 | .68 – .81 |
+| **IM – Experience Stimulation** | 4.65 | 1.26 | .81 | .82 | .64 – .79 |
+| **EM – Identified** | 5.74 | 1.02 | .83 | .84 | .69 – .80 |
+| **EM – Introjected** | 4.89 | 1.29 | .79 | .80 | .62 – .77 |
+| **EM – External** | 5.36 | 1.19 | .82 | .83 | .67 – .82 |
+| **Amotivation** | 2.14 | 1.18 | .85 | .86 | .72 – .85 |
+
+*Note.* EFA diagnostics: KMO = .91, Bartlett χ²(378) = 4912.40, p < .001 (Promax 7 factors, 66.4% variance explained). AMOS 7-factor CFA fit: χ²(329) = 704.06, CMIN/DF = 2.14, CFI = .94, TLI = .93, RMSEA = .058 (90% CI [.052, .064]), SRMR = .047.
+
+**Sample APA 7 Results Paragraph:** A seven-factor confirmatory factor analysis in AMOS evaluated the structural validity of the AMS-C 28 in the study sample (Appelbaum et al., 2018). Global fit indices supported the hypothesized seven-dimensional model, χ²(329) = 704.06, CMIN/DF = 2.14, CFI = .94, TLI = .93, RMSEA = .058 (90% CI [.052, .064]), SRMR = .047. Subscale internal consistency ranged from α = .79 to .86 (ω = .80–.87), with all standardized loadings exceeding .62.
+
+To pair motivation subscales with self-worth group analyses, see our [Rosenberg self-esteem scale SPSS guide](/en/blog/spss-ile-psikolojide-benlik-algisi-testi-veri-analizi); for cognitive and aptitude testing workflows, explore our [intelligence and aptitude SPSS guide](/en/blog/spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### Are any items on the Academic Motivation Scale reverse scored?
+
+No. All 28 items are scored on a 1–7 scale without reverse coding. However, amotivation represents absence of motivation and must never be summed directly with intrinsic subscales.
+
+### Should I run both EFA and CFA on the same sample?
+
+No. Running EFA and CFA on identical observations overfits the sample and inflates fit indices. Use CFA directly for established validated translations, or collect two independent samples when developing a new instrument.
+
+### Why is Promax rotation preferred over Varimax for motivation scales?
+
+Self-Determination Theory predicts correlated factors across adjacent regulatory styles (Ryan & Deci, 2000). Oblique Promax rotation allows inter-factor correlations and yields cleaner, more interpretable pattern loadings.
+
+### How should I compare all seven motivation subscales across multiple groups?
+
+When testing a single composite such as SDI across three or more groups, use One-Way or Welch ANOVA; when testing all seven subscales simultaneously, run MANOVA or apply Bonferroni corrections to control familywise error.
+
+## 6. Expert SPSS & AMOS Support for Educational and Psychology Research
+
+Delivering a rigorous **academic motivation scale SPSS** and AMOS package—from verified 7-subscale scoring and SDI formulas to Promax EFA, 7-factor CFA, and APA 7 tables—requires specialized psychometric care. Kutup Akademi's doctoral team provides cleaned .sav files, complete .spv and AMOS outputs, reproducible syntax, and publication-ready Word tables.
+
+Review deliverables on our [SPSS analysis service](/en/spss-analizi-yaptirma) page, request a clear quote via our [price quote form](/en/fiyat-talebi), or message our specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. *American Psychologist*, 55(1), 68–78. https://doi.org/10.1037/0003-066X.55.1.68
+- Vallerand, R. J., Pelletier, L. G., Blais, M. R., Brière, N. M., Senécal, C., & Vallières, E. F. (1992). The Academic Motivation Scale: A measure of intrinsic, extrinsic, and amotivation in education. *Educational and Psychological Measurement*, 52(4), 1003–1017. https://doi.org/10.1177/0013164492052004025`,
+    },
+  },
+  {
+    slug: 'spss-ile-saglik-psikolojisi-testleri-analizleri',
+    keywords: 'sf 36 yaşam kalitesi ölçeği, sağlık psikolojisi, yaşam kalitesi ölçeği, hastane anksiyete ve depresyon ölçeği, HADS ölçeği, WHOQOL-BREF, odds ratio nedir, lojistik regresyon, APA 7, health psychology SPSS analysis',
+    lastModified: '2026-12-29T17:50:00.000Z',
+    coverImage: 'sf36-yasam-kalitesi-hads-lojistik-spss-kapak-tr.webp',
+    coverImageEn: 'health-psychology-sf36-hads-spss-cover-en.webp',
+    tr: {
+      title: 'SF 36 Yaşam Kalitesi Ölçeği, HADS ve Sağlık Psikolojisi SPSS Analizi',
+      description: 'SF 36 yaşam kalitesi ölçeği (0–100 puanlama), WHOQOL-BREF, HADS kesme puanları, SPSS ikili lojistik regresyon (Odds Ratio) ve APA 7 rehberi.',
+      summary: '- Tıp uzmanlık tezleri, hemşirelik, fizyoterapi ve sağlık psikolojisi makalelerinde SF-36 (0–100), WHOQOL-BREF ve HADS puanlama kurallarını açıklar.\n- HADS Türkçe klinik kesme değerlerini (Anksiyete > 10, Depresyon > 7) ve SF-36 sekiz alt boyut dönüştürmesini sunar.\n- İkili lojistik regresyon (Odds Ratio / Exp(B), %95 GA, Hosmer–Lemeshow, Nagelkerke R²) ile non-parametrik karar matrisini APA 7 tablosuyla verir.',
+      coverAlt: 'SF 36 yaşam kalitesi ölçeği, hastane anksiyete ve depresyon ölçeği (HADS) ve SPSS ikili lojistik regresyon analizi kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# SF 36 Yaşam Kalitesi Ölçeği, HADS ve Sağlık Psikolojisi SPSS Analizi
+
+**SF 36 yaşam kalitesi ölçeği**, WHOQOL-BREF ve Hastane Anksiyete ve Depresyon Ölçeği (HADS) verilerinin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile analizi; ham maddelerin 0–100 puan aralığına dönüştürülmesi, klinik risk kesme değerlerinin kodlanması ve ikili lojistik regresyonla Odds Ratio (%95 GA) tahminlerinin raporlanması sürecidir. Tıp uzmanlık tezleri, hemşirelik ve sağlık psikolojisi yayınlarında doğru ölçek dönüşümü klinik yorumun temelidir.
+
+## 1. Sağlık Psikolojisinde Temel Ölçekler: SF-36, WHOQOL-BREF ve HADS
+
+Kronik hastalıklar, onkoloji, kardiyoloji, cerrahi sonrası iyileşme ve **sağlık psikolojisi** çalışmalarında yaşam kalitesi ile psikolojik sıkıntıyı birlikte değerlendirmek için üç standart araç öne çıkar. Her aracın puan aralığı, alt boyut sayısı ve Türkçe klinik kesme kuralları farklıdır.
+
+| Ölçek | Özgün Kaynak | Türkçe Uyarlama | Madde ve Alt Boyutlar | Puanlama / Klinik Kesme |
+| :--- | :--- | :--- | :--- | :--- |
+| **SF-36 (Kısa Form-36)** | Ware & Sherbourne (1992) | Koçyiğit vd. (1999) | 36 madde, 8 alt boyut (Fiziksel, Ağrı, Ruhsal vb.) | Her alt boyut **0–100** (tek toplam puan alınmaz!) |
+| **WHOQOL-BREF** | The WHOQOL Group (1998) | Eser vd. (1999) | 26 (+1 TR) madde, 4 yaşam alanı | 4–20 veya **0–100** dönüşümü (alan bazlı) |
+| **HADS (Hastane Anksiyete ve Depresyon)** | Zigmond & Snaith (1983) | Aydemir vd. (1997) | 14 madde (7 Anksiyete + 7 Depresyon) | 0–21; TR kesme: **HADS-A > 10**, **HADS-D > 7** |
+
+Özellikle **hastane anksiyete ve depresyon ölçeği**, bedensel hastalıkların yarattığı yorgunluk veya uykusuzluk gibi somatik belirtileri dışarıda bırakarak yatan ve ayaktan hastalarda gerçek psikolojik riski taradığı için tıp dergilerinde en sık tercih edilen tarama ölçeğidir.
+
+## 2. SPSS'te SF 36 Yaşam Kalitesi Ölçeği (0–100) ve HADS Puanlama
+
+Ham hastane anketlerinde seçenek sayıları maddeden maddeye değiştiği için (ör. SF-36'da bazı maddeler 2'li, bazıları 3'lü, 5'li veya 6'lı yanıtlıdır) doğrudan ham toplam almak ciddi bir hesaplama hatasıdır.
+
+### SF-36 Maddelerini 0–100 Ölçeğine Dönüştürme (Recode & Compute)
+
+1. Önce her maddeyi kendi yanıt seçeneğine göre 0–100 puanına yeniden kodlayın (**Transform > Recode into Different Variables**): örneğin 5'li olumlu maddelerde 1 → 100, 2 → 75, 3 → 50, 4 → 25, 5 → 0; 3'lü fiziksel kısıtlılık maddelerinde 1 → 0, 2 → 50, 3 → 100.
+2. Tüm alt boyutlarda **yüksek puanın daha iyi yaşam kalitesini** (ağrı boyutunda daha az ağrıyı) temsil ettiğini kontrol edin.
+3. Sekiz alt boyutu (Fiziksel İşlevsellik, Fiziksel Rol, Ağrı, Genel Sağlık, Vitalite/Enerji, Sosyal İşlevsellik, Emosyonel Rol, Ruhsal Sağlık) **Transform > Compute Variable** ile kendi madde ortalamaları üzerinden hesaplayın; asla 36 maddenin tamamından tek bir toplam puan üretmeyin.
+
+### HADS Ters Maddeleri ve İkili Klinik Risk Değişkeni (0 / 1)
+
+1. **HADS ölçeği** 0–3 puanlı 14 maddeden oluşur; tek numaralı maddeler Anksiyete (1, 3, 5, 7, 9, 11, 13), çift numaralı maddeler Depresyon (2, 4, 6, 8, 10, 12, 14) boyutunu ölçer.
+2. Formdaki ters yönlü maddeleri (1, 3, 5, 6, 8, 10, 11, 13 — Türkçe form anahtarını doğrulayarak) **Recode into Different Variables** ile çevirin ve HADS_A ile HADS_D toplamlarını (0–21) hesaplayın.
+3. Aydemir ve arkadaşlarının (1997) Türkiye kesme değerlerine göre lojistik regresyon bağımlı değişkenini oluşturun: **Depresyon_Risk = 1 (HADS_D > 7)**, **0 (HADS_D ≤ 7)**; **Anksiyete_Risk = 1 (HADS_A > 10)**, **0 (HADS_A ≤ 10)**.
+
+## 3. İkili Lojistik Regresyon (Odds Ratio) ve Çarpık Klinik Veri Stratejisi
+
+Klinik araştırmalarda bağımlı değişken iki kategorili olduğunda (ör. HADS-D > 7 depresyon riski var/yok, tedaviye uyum var/yok) doğrusal regresyon yerine **ikili lojistik regresyon** kurulur.
+
+1. **Analyze > Regression > Binary Logistic** penceresini açın; Depresyon_Risk (0/1) değişkenini Dependent kutusuna, SF-36 alt boyutları ve klinik değişkenleri (yaş, hastalık süresi) Covariates kutusuna yerleştirin.
+2. **Options** penceresinde **Hosmer–Lemeshow goodness-of-fit** (p > .05 iyi kalibrasyon), **CI for exp(B) 95%** ve Classification plots seçeneklerini işaretleyin.
+3. Çıktıdaki Variables in the Equation tablosunda **Exp(B)** sütunu **Odds Ratio (OR)** değerini verir. Peki **odds ratio nedir**? Diğer değişkenler sabit tutulduğunda yordayıcıdaki 1 birimlik artışın olayın gerçekleşme olasılık oranını kaç kat değiştirdiğini gösterir: OR > 1 risk artışı, OR < 1 koruyucu etki, %95 GA'nın 1.00 değerini içermemesi ise istatistiksel anlamlılık kanıtıdır.
+4. Klinik yaşam kalitesi alt boyutları (özellikle Fiziksel Rol ve Emosyonel Rol) sıklıkla tavan/taban etkisiyle aşırı çarpık dağıldığından, iki grup karşılaştırmasında ortalama ± SS yerine **Medyan (IQR)** ve **Mann–Whitney U** veya **Spearman rho** tercih edin; ileri klinik biyoistatistik modelleri için [biyoistatistik veri analizi rehberimizi](/blog/biyoistatistik-odevi-yapma) inceleyebilirsiniz.
+
+## 4. Örnek Klinik Senaryo (N = 210) ve APA 7 Lojistik Regresyon Tablosu
+
+Aşağıdaki gösterim amaçlı klinik veri setinde (N = 210 kronik hastalıklı yetişkin; 78 hasta HADS-D > 7 risk grubunda), yaş ve SF-36 yaşam kalitesi alt boyutlarının depresyon riskini yordama gücü ikili lojistik regresyonla incelenmiştir.
+
+| Yordayıcı Değişken | B | SH | Wald | p | Odds Ratio (Exp(B)) | %95 GA [Alt, Üst] |
+| :--- | ---: | ---: | ---: | :--- | ---: | :--- |
+| **Yaş (yıl)** | 0.03 | 0.01 | 4.82 | .028 | 1.03 | [1.00, 1.06] |
+| **SF-36 Fiziksel İşlevsellik (0–100)** | −0.06 | 0.02 | 13.45 | < .001 | **0.94** | **[0.91, 0.97]** |
+| **SF-36 Sosyal İşlevsellik (0–100)** | −0.04 | 0.01 | 9.64 | .002 | 0.96 | [0.94, 0.99] |
+| **SF-36 Ağrı (0–100)** | −0.02 | 0.01 | 2.71 | .100 | 0.98 | [0.96, 1.00] |
+
+*Not.* Omnibus Model χ²(4) = 54.18, p < .001; Hosmer–Lemeshow χ²(8) = 6.31, p = .612; Nagelkerke R² = .31; Doğru sınıflandırma oranı %78.6.
+
+**APA 7 Örnek Raporlama Cümlesi:** Kronik hastalarda klinik depresyon riskini (HADS-D > 7) yordayan yaşam kalitesi boyutlarını belirlemek amacıyla ikili lojistik regresyon analizi yürütülmüştür (Appelbaum vd., 2018). Model istatistiksel olarak anlamlı (χ²(4) = 54.18, p < .001) ve veriyle iyi kalibre edilmiştir (Hosmer–Lemeshow p = .612, Nagelkerke R² = .31). Yaş kontrol edildiğinde daha yüksek SF-36 Fiziksel İşlevsellik (OR = 0.94, %95 GA [0.91, 0.97], p < .001) ve Sosyal İşlevsellik (OR = 0.96, %95 GA [0.94, 0.99], p = .002) puanları depresyon riskini anlamlı biçimde azaltmıştır.
+
+Klinik kaygı değerlendirmesinde BAI ve STAI ön-test/son-test adımları için [Beck Anksiyete Ölçeği puanlama ve SPSS analizi](/blog/spss-ile-kaygi-duzeyi-analizi) rehberimizi, stres ve başa çıkma modelleri için [algılanan stres ölçeği SPSS analizi](/blog/spss-ile-stres-ve-basa-cikma-stratejileri-analizi) yazımızı okuyabilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### SF-36 ölçeğinden tek bir genel yaşam kalitesi puanı hesaplanır mı?
+
+Hayır. Ware ve Sherbourne (1992) ile Koçyiğit ve arkadaşları (1999) SF-36'nın sekiz ayrı alt boyut (veya standartlaştırılmış Fiziksel/Mental Özet Bileşenleri) hâlinde raporlanmasını önerir; tek bir ham toplam puan bilimsel olarak geçersizdir.
+
+### HADS için Türkiye'de hangi kesme puanları kullanılmalıdır?
+
+Aydemir ve arkadaşlarının (1997) Türkçe geçerlik çalışmasında Anksiyete alt ölçeği (HADS-A) için 10/11, Depresyon alt ölçeği (HADS-D) için 7/8 kesme değerleri belirlenmiştir; buna göre HADS-A > 10 ve HADS-D > 7 risk grubu sayılır.
+
+### Odds Ratio 1'den küçük çıktığında (ör. OR = 0.94) nasıl yorumlanır?
+
+OR < 1 koruyucu etkiyi gösterir. Örneğin SF-36 Fiziksel İşlevsellik puanındaki her 1 puanlık artış, diğer değişkenler sabitken klinik depresyon riski olasılık oranını yaklaşık %6 (1 − 0.94) oranında azaltır.
+
+### Çarpık SF-36 alt boyutlarında ortalama mı yoksa medyan mı raporlanmalıdır?
+
+Rol kısıtlılığı gibi alt boyutlar sıkça 0 ve 100 uçlarında yığılır. Dağılım normallikten belirgin biçimde sapıyorsa Medyan (Çeyrekler Arası Aralık — IQR) raporlamak ve Mann–Whitney U ya da Kruskal–Wallis testi uygulamak en doğru klinik yaklaşımdır.
+
+## 6. Tıp ve Sağlık Bilimleri Araştırmalarınız İçin Uzman SPSS Desteği
+
+Tıp uzmanlık tezleri, hemşirelik, fizyoterapi ve klinik makalelerde **SF 36 yaşam kalitesi ölçeği** 0–100 dönüştürmesi, WHOQOL-BREF / HADS kesme kodlaması, ikili lojistik regresyon (Odds Ratio & %95 GA) ve non-parametrik klinik analizler titiz metodolojik kontrol gerektirir. Kutup Akademi doktora düzeyindeki analiz ekibi; temizlenmiş .sav dosyası, tam .spv çıktısı, tekrar üretilebilir syntax ve hakem standartlarında APA 7 tablolarını zamanında teslim eder.
+
+Uçtan uca teknik akışımızı görmek için [SPSS veri analizi](/spss-veri-analizi-yaptirma-2) sayfamızı inceleyebilir, projenize özel net teklif için [fiyat talebi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize yazabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Aydemir, Ö., Güvenir, T., Küey, L., & Kültür, S. (1997). Hastane Anksiyete ve Depresyon Ölçeği Türkçe formunun geçerlilik ve güvenilirlik çalışması. *Türk Psikiyatri Dergisi*, 8(4), 280–287.
+- Koçyiğit, H., Aydemir, Ö., Fişek, G., Ölmez, N., & Memiş, A. (1999). Kısa Form-36'nın (SF-36) Türkçe versiyonunun güvenilirliği ve geçerliliği. *İlaç ve Tedavi Dergisi*, 12(2), 102–106.
+- The WHOQOL Group. (1998). Development of the World Health Organization WHOQOL-BREF quality of life assessment. *Psychological Medicine*, 28(3), 551–558. https://doi.org/10.1017/S0033291798006667
+- Ware, J. E., & Sherbourne, C. D. (1992). The MOS 36-item short-form health survey (SF-36): I. Conceptual framework and item selection. *Medical Care*, 30(6), 473–483. https://doi.org/10.1097/00005650-199206000-00002
+- Zigmond, A. S., & Snaith, R. P. (1983). The Hospital Anxiety and Depression Scale. *Acta Psychiatrica Scandinavica*, 67(6), 361–370. https://doi.org/10.1111/j.1600-0447.1983.tb09716.x`,
+    },
+    en: {
+      title: 'Health Psychology SPSS Analysis: SF-36, WHOQOL-BREF & HADS Guide',
+      description: 'Learn health psychology SPSS analysis for SF-36 (0–100), WHOQOL-BREF, HADS clinical cutoffs, binary logistic regression (OR), and APA 7 tables.',
+      summary: '- Covers SF-36 (0–100 transformation), WHOQOL-BREF, and Hospital Anxiety and Depression Scale (HADS) scoring in IBM SPSS for medical and clinical papers.\n- Explains binary risk cutoff coding, skewed quality-of-life diagnostics (Mann–Whitney U / Spearman), and Binary Logistic Regression.\n- Includes a worked clinical dataset (N = 210) with Odds Ratios (Exp(B)), 95% CI, Hosmer–Lemeshow fit, and APA 7 reporting.',
+      coverAlt: 'Health psychology SPSS analysis guide cover showing SF-36 and HADS items alongside binary logistic regression odds ratios',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Health Psychology SPSS Analysis: SF-36, WHOQOL-BREF & HADS Guide
+
+Executing a **health psychology SPSS analysis** for medical theses, nursing studies, and clinical manuscripts requires transforming SF-36 and WHOQOL-BREF items onto 0–100 scales, applying validated Hospital Anxiety and Depression Scale (HADS) cutoffs, and modeling binary clinical risk via logistic regression (Odds Ratios and 95% CI) in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics). Accurate scoring safeguards every clinical recommendation.
+
+## 1. Core Clinical Instruments: SF-36, WHOQOL-BREF, and HADS
+
+Hospital and outpatient cohorts commonly combine health-related quality-of-life inventories with non-somatic distress screeners so physical illness symptoms do not confound psychiatric scores.
+
+| Instrument | Original Source | Items & Domains | Scoring Metric / Clinical Cutoffs |
+| :--- | :--- | :--- | :--- |
+| **SF-36 (Short-Form 36)** | Ware & Sherbourne (1992) | 36 items, 8 health domains | **0–100** per domain (never compute a single raw sum) |
+| **WHOQOL-BREF** | The WHOQOL Group (1998) | 26 items, 4 quality-of-life domains | **4–20** or **0–100** transformed domain scores |
+| **HADS** | Zigmond & Snaith (1983) | 14 items (7 Anxiety + 7 Depression) | 0–21 per scale; standard ≥ 8 borderline / ≥ 11 case |
+
+Because Zigmond and Snaith (1983) excluded somatic complaints such as fatigue and insomnia from HADS, it remains the preferred screening tool in cardiology, oncology, and chronic disease cohorts.
+
+## 2. SF-36 0–100 Transformation and HADS Coding in SPSS
+
+Raw SF-36 items span mixed response formats (2-, 3-, 5-, and 6-point options). Summing raw codes directly invalidates domain comparisons.
+
+### Transforming SF-36 Items to 0–100
+
+1. Use **Transform > Recode into Different Variables** to map every item to a 0–100 scale so that **higher values consistently reflect better health** (for example, 5-point positive items: 1 → 100, 2 → 75, 3 → 50, 4 → 25, 5 → 0; 3-point physical limitation items: 1 → 0, 2 → 50, 3 → 100).
+2. Compute all eight domains (Physical Functioning, Role Physical, Bodily Pain, General Health, Vitality, Social Functioning, Role Emotional, Mental Health) separately via **Transform > Compute Variable** using domain item means.
+3. Verify domain distributions with **Explore** before selecting parametric versus non-parametric tests, as role-limitation scales frequently exhibit floor or ceiling effects.
+
+### Scoring HADS and Defining Binary Clinical Risk (0 / 1)
+
+1. Verify reverse-scored items on your validated HADS form, apply **Recode into Different Variables**, and compute HADS_A (odd items) and HADS_D (even items) on the 0–21 scale.
+2. Create binary outcome variables for logistic modeling using your cohort's validated clinical threshold (for example, Depression_Risk = 1 above clinical cutoff, 0 otherwise).
+
+## 3. Health Psychology SPSS Analysis: Binary Logistic Regression & Skewed Data
+
+When predicting a dichotomous clinical outcome (such as depression risk or treatment adherence), **binary logistic regression** models odds ratios while controlling for clinical covariates.
+
+1. Open **Analyze > Regression > Binary Logistic**, move Depression_Risk (0/1) into Dependent, and enter SF-36 domain scores and age into Covariates.
+2. Under **Options**, check **Hosmer–Lemeshow goodness-of-fit** (p > .05 supports calibration), **CI for exp(B) 95%**, and Classification plots.
+3. Interpret **Exp(B)** as the **Odds Ratio (OR)**: OR > 1 indicates increased risk per unit rise, OR < 1 indicates protective effect, and a 95% CI excluding 1.00 confirms statistical significance.
+4. For severely skewed quality-of-life domains between two clinical groups, report **Median (IQR)** with **Mann–Whitney U** or **Spearman rho**; for broader survival and epidemiological tests, see our [biostatistics data analysis guide](/en/blog/biyoistatistik-odevi-yapma).
+
+## 4. Worked Clinical Example (N = 210) and APA 7 Table
+
+The illustrative clinical cohort below (N = 210 adults with chronic illness; 78 classified in the HADS-D risk group) tests whether SF-36 domains predict depression risk after controlling for age.
+
+| Predictor Variable | B | SE | Wald | p | Odds Ratio (Exp(B)) | 95% CI [LL, UL] |
+| :--- | ---: | ---: | ---: | :--- | ---: | :--- |
+| **Age (years)** | 0.03 | 0.01 | 4.82 | .028 | 1.03 | [1.00, 1.06] |
+| **SF-36 Physical Functioning (0–100)** | −0.06 | 0.02 | 13.45 | < .001 | **0.94** | **[0.91, 0.97]** |
+| **SF-36 Social Functioning (0–100)** | −0.04 | 0.01 | 9.64 | .002 | 0.96 | [0.94, 0.99] |
+| **SF-36 Bodily Pain (0–100)** | −0.02 | 0.01 | 2.71 | .100 | 0.98 | [0.96, 1.00] |
+
+*Note.* Omnibus χ²(4) = 54.18, p < .001; Hosmer–Lemeshow χ²(8) = 6.31, p = .612; Nagelkerke R² = .31; Overall classification accuracy = 78.6%.
+
+**Sample APA 7 Results Paragraph:** A binary logistic regression evaluated whether SF-36 quality-of-life domains predicted clinical depression risk on HADS-D (Appelbaum et al., 2018). The overall model was statistically significant, χ²(4) = 54.18, p < .001, demonstrated good calibration (Hosmer–Lemeshow p = .612), and explained 31% of variance (Nagelkerke R² = .31). Controlling for age, higher Physical Functioning (OR = 0.94, 95% CI [0.91, 0.97], p < .001) and Social Functioning (OR = 0.96, 95% CI [0.94, 0.99], p = .002) significantly lowered the odds of clinical depression.
+
+For pre–post clinical anxiety intervention workflows, visit our [anxiety scale SPSS analysis guide](/en/blog/spss-ile-kaygi-duzeyi-analizi); for stress and coping regression models, see our [perceived stress scale SPSS guide](/en/blog/spss-ile-stres-ve-basa-cikma-stratejileri-analizi).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### Can I compute a single overall total score from the SF-36?
+
+No. Ware and Sherbourne (1992) designed the SF-36 as eight distinct domain profiles (or standardized Physical and Mental Component Summaries); summing all 36 items into one raw score is methodologically invalid.
+
+### Which HADS cutoff score should be used for clinical screening?
+
+Zigmond and Snaith (1983) defined 8–10 as borderline and ≥ 11 as probable clinical cases, while regional validation studies may establish slightly different optimal ROC thresholds; always cite the cutoff validated for your study population.
+
+### How is an Odds Ratio below 1.00 (such as OR = 0.94) interpreted?
+
+An OR below 1 reflects a protective association. Holding other predictors constant, each 1-point gain in SF-36 Physical Functioning reduces the odds of depression risk by approximately 6% (1 − 0.94).
+
+### Should skewed SF-36 domains be summarized with means or medians?
+
+When floor or ceiling clustering causes pronounced skewness, reporting Median (IQR) alongside Mann–Whitney U or Kruskal–Wallis tests communicates clinical distributions far more accurately than parametric means.
+
+## 6. Expert SPSS Support for Medical and Health Psychology Research
+
+Delivering a publication-ready **health psychology SPSS analysis**—from verified SF-36 0–100 syntax and HADS risk coding to binary logistic regression and non-parametric diagnostics—demands disciplined biostatistical precision. Kutup Akademi's doctoral team provides cleaned .sav datasets, complete .spv outputs, reproducible syntax, and journal-ready APA 7 tables for medical theses and peer-reviewed papers.
+
+Explore our workflow on the [SPSS data analysis](/en/spss-veri-analizi-yaptirma-2) page, submit your project details via our [price quote form](/en/fiyat-talebi), or message our specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- The WHOQOL Group. (1998). Development of the World Health Organization WHOQOL-BREF quality of life assessment. *Psychological Medicine*, 28(3), 551–558. https://doi.org/10.1017/S0033291798006667
+- Ware, J. E., & Sherbourne, C. D. (1992). The MOS 36-item short-form health survey (SF-36): I. Conceptual framework and item selection. *Medical Care*, 30(6), 473–483. https://doi.org/10.1097/00005650-199206000-00002
+- Zigmond, A. S., & Snaith, R. P. (1983). The Hospital Anxiety and Depression Scale. *Acta Psychiatrica Scandinavica*, 67(6), 361–370. https://doi.org/10.1111/j.1600-0447.1983.tb09716.x`,
+    },
+  },
+  {
     slug: 'ingilizce-tez-yazma',
     keywords: 'İngilizce tez yazımı, akademik İngilizce, tez danışmanlığı, akademik dil, English thesis writing',
     lastModified: '2026-12-04T00:00:00.000Z',

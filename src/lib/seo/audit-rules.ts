@@ -417,22 +417,22 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
   },
   'spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir': {
     tr: {
-      focus: 'motivasyon ölçeği SPSS analizi',
-      secondary: ['akademik motivasyon', 'içsel motivasyon', 'AFA', 'DFA', 'güvenirlik', 'SPSS', 'APA 7'],
+      focus: 'akademik motivasyon ölçeği',
+      secondary: ['öz belirleme kuramı', 'içsel motivasyon', 'motivasyon ölçeği', 'AMS', 'AFA', 'DFA', 'SPSS', 'APA 7'],
     },
     en: {
-      focus: 'motivation scale SPSS analysis',
-      secondary: ['academic motivation', 'intrinsic motivation', 'EFA', 'CFA', 'reliability', 'SPSS', 'APA 7'],
+      focus: 'academic motivation scale SPSS',
+      secondary: ['self-determination theory', 'intrinsic motivation', 'AMS-28', 'Promax EFA', 'CFA', 'AMOS', 'APA 7'],
     },
   },
   'spss-ile-saglik-psikolojisi-testleri-analizleri': {
     tr: {
-      focus: 'sağlık psikolojisi SPSS analizi',
-      secondary: ['SF-36', 'WHOQOL', 'HADS', 'lojistik regresyon', 'yaşam kalitesi', 'SPSS', 'APA 7'],
+      focus: 'sf 36 yaşam kalitesi ölçeği',
+      secondary: ['sağlık psikolojisi', 'yaşam kalitesi ölçeği', 'hastane anksiyete ve depresyon ölçeği', 'HADS ölçeği', 'WHOQOL-BREF', 'odds ratio nedir', 'lojistik regresyon', 'APA 7'],
     },
     en: {
       focus: 'health psychology SPSS analysis',
-      secondary: ['SF-36', 'WHOQOL', 'HADS', 'logistic regression', 'quality of life', 'SPSS', 'APA 7'],
+      secondary: ['SF-36', 'WHOQOL-BREF', 'HADS', 'binary logistic regression', 'odds ratio', 'quality of life', 'APA 7'],
     },
   },
   'spss-ile-sosyal-beceriler-ve-etkilesim-analizi': {
