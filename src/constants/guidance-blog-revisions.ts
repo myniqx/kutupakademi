@@ -1194,7 +1194,7 @@ Aşağıdaki gösterim amaçlı çalışmada (N = 260 yetişkin), dört farklı 
 
 **APA 7 Örnek Raporlama Cümlesi:** Mesleki deneyim gruplarına göre benlik saygısı puanlarının farklılaşıp farklılaşmadığını incelemek amacıyla Tek Yönlü ANOVA planlanmıştır (Appelbaum vd., 2018). Levene testi varyans homojenliği varsayımının ihlal edildiğini gösterdiğinden (p = .007), gruplar Welch ANOVA ile karşılaştırılmıştır (Delacre vd., 2019). Sonuçlar mesleki deneyime göre anlamlı ve orta-büyük düzeyde bir fark ortaya koymuştur, Welch F(3, 138.4) = 8.72, p < .001, ω² = .09 (Lakens, 2013). Games–Howell post-hoc karşılaştırmaları (Games & Howell, 1976), 11 yıl ve üzeri deneyime sahip katılımcıların benlik saygısı puanlarının (Ort. = 31.05, SS = 3.48) hem 0–2 yıl (Ort. = 26.40, p < .001) hem de 3–5 yıl (Ort. = 28.15, p = .014) gruplarından anlamlı biçimde yüksek olduğunu göstermiştir.
 
-Benlik saygısını duygu düzenleme mekanizmalarıyla ilişkilendirmek için [duygu düzenleme güçlüğü ölçeği ve PANAS SPSS analizi](/blog/spss-ile-duygularin-analizi) rehberimize, akademik ve içsel motivasyon modelleri için ise [motivasyon testi SPSS analizi](/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir) yazımıza göz atabilirsiniz.
+Benlik saygısını duygu düzenleme mekanizmalarıyla ilişkilendirmek için [duygu düzenleme güçlüğü ölçeği ve PANAS SPSS analizi](/blog/spss-ile-duygularin-analizi) rehberimize, çok boyutlu kişilerarası etkileşim profillerinde MANOVA kullanımı için [sosyal beceri ve empati SPSS MANOVA analizi](/blog/spss-ile-sosyal-beceriler-ve-etkilesim-analizi) yazımıza, akademik ve içsel motivasyon modelleri için ise [motivasyon testi SPSS analizi](/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir) yazımıza göz atabilirsiniz.
 
 ## 5. Sık Sorulan Sorular (SSS)
 
@@ -1304,7 +1304,7 @@ The illustrative dataset below (N = 260 adults) compares Rosenberg self-esteem s
 
 **Sample APA 7 Results Paragraph:** A one-way ANOVA was planned to compare global self-esteem across four experience groups (Appelbaum et al., 2018). Because Levene's test indicated unequal variances (p = .007), Welch's F-test was applied (Delacre et al., 2019). Results revealed a statistically significant moderate-to-large group difference, Welch F(3, 138.4) = 8.72, p < .001, ω² = .09 (Lakens, 2013). Games–Howell post-hoc comparisons (Games & Howell, 1976) showed that professionals with 11+ years of experience (M = 31.05, SD = 3.48) scored significantly higher than both the 0–2 years (M = 26.40, p < .001) and 3–5 years (M = 28.15, p = .014) cohorts.
 
-To connect self-esteem findings with affective regulation mechanisms, review our [emotion regulation scale SPSS guide](/en/blog/spss-ile-duygularin-analizi); for academic motivation factor models, explore our [psychological motivation SPSS guide](/en/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir).
+To connect self-esteem findings with affective regulation mechanisms, review our [emotion regulation scale SPSS guide](/en/blog/spss-ile-duygularin-analizi); for multivariate interpersonal profiles, visit our [social skills scale SPSS MANOVA guide](/en/blog/spss-ile-sosyal-beceriler-ve-etkilesim-analizi); and for academic motivation factor models, explore our [psychological motivation SPSS guide](/en/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir).
 
 ## 5. Frequently Asked Questions (FAQ)
 
@@ -1766,6 +1766,406 @@ Explore our workflow on the [SPSS data analysis](/en/spss-veri-analizi-yaptirma-
 - The WHOQOL Group. (1998). Development of the World Health Organization WHOQOL-BREF quality of life assessment. *Psychological Medicine*, 28(3), 551–558. https://doi.org/10.1017/S0033291798006667
 - Ware, J. E., & Sherbourne, C. D. (1992). The MOS 36-item short-form health survey (SF-36): I. Conceptual framework and item selection. *Medical Care*, 30(6), 473–483. https://doi.org/10.1097/00005650-199206000-00002
 - Zigmond, A. S., & Snaith, R. P. (1983). The Hospital Anxiety and Depression Scale. *Acta Psychiatrica Scandinavica*, 67(6), 361–370. https://doi.org/10.1111/j.1600-0447.1983.tb09716.x`,
+    },
+  },
+  {
+    slug: 'spss-ile-sosyal-beceriler-ve-etkilesim-analizi',
+    keywords: 'sosyal beceri ölçeği, iletişim becerileri ölçeği, empati ölçeği, manova nedir, manova analizi, box m testi, Pillai, SPSS, APA 7, social skills scale SPSS',
+    lastModified: '2026-12-29T19:00:00.000Z',
+    coverImage: 'sosyal-beceri-olcegi-empati-manova-spss-kapak-tr.webp',
+    coverImageEn: 'social-skills-scale-empathy-manova-spss-cover-en.webp',
+    tr: {
+      title: 'Sosyal Beceri Ölçeği, İletişim, Empati ve SPSS MANOVA Analizi Rehberi',
+      description: "Sosyal beceri ölçeği (SSI), İBDÖ, Empati Ölçeği (EQ), SPSS MANOVA, Box's M, Pillai's Trace ve APA 7 raporlama rehberini hemen inceleyin.",
+      summary: '- PDR, sosyal psikoloji ve eğitim araştırmalarında Sosyal Beceri Envanteri (SSI), İBDÖ ve Empati Ölçeği (EQ) puanlama kurallarını açıklar.\n- İlişkili çoklu alt boyutlarda neden ayrı ANOVA yerine MANOVA kullanılması gerektiğini ve Tip I hata kontrolünü sunar.\n- SPSS GLM Multivariate (Box M testi, Pillai Trace vs. Wilks Lambda, Bonferroni takip ANOVA ve η²p) ile APA 7 raporlama tablosunu içerir.',
+      coverAlt: 'Sosyal beceri ölçeği, iletişim becerileri, empati ölçeği ve SPSS MANOVA Pillai Trace analizi kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Sosyal Beceri Ölçeği, İletişim, Empati ve SPSS MANOVA Analizi Rehberi
+
+**Sosyal beceri ölçeği** (SSI), İletişim Becerilerini Değerlendirme Ölçeği (İBDÖ) ve Empati Ölçeği (EQ) gibi çok boyutlu etkileşim verilerinin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile analizi; ilişkili alt boyutların tek çatı altında **MANOVA** ile sınanması, Box's M kovaryans eşitliği denetimi, Pillai's Trace yorumu ve Bonferroni düzeltmeli takip testlerinin raporlanması sürecidir. Hakemli PDR ve psikoloji dergilerinde çoklu test hata kontrolü temel ölçüttür.
+
+## 1. Sosyal Beceri, İletişim ve Empati Ölçeklerinin Karşılaştırması
+
+Kişilerarası etkileşim çalışmalarında araştırmacılar genellikle sözel/sözel olmayan anlatım, sosyal duyarlılık ve empati gibi birbiriyle orta düzeyde ilişkili birden fazla boyutu eşzamanlı ölçer.
+
+| Ölçek | Özgün Kaynak | Türkçe Uyarlama | Madde ve Puanlama | Alt Boyut Yapısı |
+| :--- | :--- | :--- | :--- | :--- |
+| **Sosyal Beceri Envanteri (SSI)** | Riggio (1986) | Yüksel (1998) | 90 madde, 1–5 Likert | 6 alt boyut (Duyuşsal & Sosyal Anlatım, Duyarlılık, Kontrol) |
+| **İBDÖ (İletişim Becerileri)** | Korkut (1996) | Özgün Türkçe | 25 madde, 1–5 Likert | Tek faktörlü genel iletişim becerisi (ters madde yok) |
+| **Empati Ölçeği (EQ)** | Baron-Cohen & Wheelwright (2004) | Bora & Baysan-Arabacı (2009) | 60 (40 puanlı + 20 dolgu) | 3 boyut (Bilişsel, Duygusal, Sosyal Beceri); 0–1–2 ağırlıklı puan |
+
+Empati Ölçeği'nde (EQ) 4'lü Likert yanıtları doğrudan 1–4 toplanmaz; empatik yönlü seçeneklere **2 ve 1**, diğer iki seçeneğe **0** puan verilir ve 20 dolgu maddesi puanlamaya dâhil edilmez (Bora & Baysan-Arabacı, 2009). Bu puanlama adımı **Transform > Recode into Different Variables** ile yapılmalıdır.
+
+## 2. Çoklu Alt Boyutlarda Neden Ayrı ANOVA Yerine MANOVA?
+
+Peki **manova nedir** ve sosyal etkileşim çalışmalarında neden kritik bir rol oynar? MANOVA (Multivariate Analysis of Variance — Çok Değişkenli Varyans Analizi), bir veya daha fazla bağımsız grup değişkeninin birbiriyle ilişkili birden fazla sürekli bağımlı değişken üzerindeki eşzamanlı etkisini tek bir genel testte inceler.
+
+- **Tip I Hata Enflasyonunu Önler:** Sosyal Beceri Envanteri'nin 6 alt boyutu için ayrı ayrı 6 Tek Yönlü ANOVA çalıştırıldığında aile-içi hata oranı 0.05 yerine yaklaşık **0.26** düzeyine fırlar; gerçekte olmayan farkların anlamlı çıkma olasılığı beş kat artar.
+- **Korelasyon Penceresini Kontrol Edin:** MANOVA, bağımlı değişkenler orta düzeyde ilişkili olduğunda (r = .20–.80) en güçlüdür. Boyutlar arasında hiç ilişki yoksa (r < .15) ayrı ANOVA + Bonferroni, aşırı yüksek ilişki varsa (r > .90) çoklu bağlantı nedeniyle tek bileşik puan tercih edilir.
+
+## 3. SPSS'te Sosyal Beceri Ölçeği İçin MANOVA Uygulaması (Box's M & Pillai)
+
+SPSS'te **manova analizi** yürütmeden önce Mahalanobis uzaklığı (Regression > Save > Mahalanobis) ile çok değişkenli uç değerler taranmalı, ardından GLM Multivariate adımları izlenmelidir:
+
+1. **Analyze > General Linear Model > Multivariate** penceresini açın; ilişkili alt boyutları (ör. Duyuşsal Anlatım, Sosyal Duyarlılık ve Empati) Dependent Variables kutusuna, grup değişkenini (ör. Eğitim / Bölüm Grubu) Fixed Factor(s) alanına yerleştirin.
+2. **Options** penceresinde Descriptive statistics, **Estimates of effect size (η²p)** ve **Homogeneity tests** (Box's M ve Levene) seçeneklerini işaretleyin.
+3. **EM Means** penceresinden grup ortalamalarını aktarıp **Compare main effects > Bonferroni** seçin; ayrıca Post Hoc sekmesinden Tukey veya Games–Howell testini ekleyin.
+4. **Box's M Testi ve Çok Değişkenli İstatistik Seçimi:** Çıktıdaki Box's Test of Equality of Covariance Matrices tablosunda **p > .001** ise kovaryans homojenliği sağlanmıştır ve **Wilks' Lambda** raporlanabilir. Box's M p < .001 çıktığında veya grup büyüklükleri dengesiz olduğunda Olson (1976) önerisi gereği ihlallere en dayanıklı istatistik olan **Pillai's Trace (V)** raporlanmalıdır.
+5. **Takip (Follow-Up) ANOVA Eşiği:** Genel MANOVA anlamlıysa Tests of Between-Subjects Effects tablosuna geçilir ve k bağımlı değişken için Bonferroni düzeltmeli anlamlılık düzeyi (ör. 3 boyut için α = .05 / 3 = **.017**) uygulanır.
+
+## 4. Örnek Araştırma Senaryosu (N = 216) ve APA 7 MANOVA Tablosu
+
+Aşağıdaki gösterim amaçlı çalışmada (N = 216; üç farklı lisansüstü program: Klinik Psikoloji, PDR ve İşletme), öğrencilerin sosyal beceri ve empati profilleri tek yönlü MANOVA ile karşılaştırılmıştır.
+
+| Bağımlı Değişken (Alt Boyut) | Klinik Psikoloji (n = 72) Ort. (SS) | PDR (n = 74) Ort. (SS) | İşletme (n = 70) Ort. (SS) | Takip F(2, 213) | p | Kısmi η²p |
+| :--- | :---: | :---: | :---: | :---: | :---: | ---: |
+| **Duyuşsal Anlatım (SSI)** | 52.40 (6.80) | 54.10 (6.45) | 48.20 (7.10) | 14.32 | < .001 | .12 |
+| **Sosyal Duyarlılık (SSI)** | 55.80 (6.12) | 53.95 (6.30) | 49.60 (6.95) | 17.48 | < .001 | .14 |
+| **Empati Puanı (EQ)** | 46.90 (7.40) | 48.20 (6.90) | 39.80 (8.10) | 25.14 | < .001 | .19 |
+
+*Not.* Box's M = 29.40, F(12, 214500) = 2.41, p = .004 (sağlandı); Çok değişkenli test: **Pillai's Trace V = 0.24, F(6, 424) = 9.65, p < .001, η²p = .12** (Wilks' Λ = 0.77). Takip ANOVA Bonferroni eşiği α = .017.
+
+**APA 7 Örnek Raporlama Cümlesi:** Üç lisansüstü programın kişilerarası etkileşim profillerini eşzamanlı karşılaştırmak amacıyla tek yönlü MANOVA uygulanmıştır (Appelbaum vd., 2018; Olson, 1976). Box's M testi kovaryans matrislerinin eşitliği varsayımının karşılandığını göstermiştir (p = .004). Çok değişkenli analiz, program grubunun birleşik bağımlı değişkenler üzerinde anlamlı ve orta–büyük etkiye sahip olduğunu ortaya koymuştur, Pillai's Trace V = 0.24, F(6, 424) = 9.65, p < .001, η²p = .12. Bonferroni düzeltmeli (α = .017) takip ANOVA'ları Klinik Psikoloji ve PDR gruplarının Duyuşsal Anlatım (p < .001, η²p = .12), Sosyal Duyarlılık (p < .001, η²p = .14) ve Empati (p < .001, η²p = .19) puanlarında İşletme grubundan anlamlı biçimde yüksek olduğunu göstermiştir.
+
+Benlik saygısında tek bağımlı değişkenli Welch ANOVA adımları için [Rosenberg benlik saygısı ölçeği SPSS analizi](/blog/spss-ile-psikolojide-benlik-algisi-testi-veri-analizi), duygu düzenleme aracılık modelleri için [duygu düzenleme güçlüğü ölçeği SPSS analizi](/blog/spss-ile-duygularin-analizi) ve çok boyutlu gizil modeller için [yapısal eşitlik modellemesi analizi](/yapisal-esitlik-modellemesi-analizi) sayfalarımızı inceleyebilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### Box's M testi anlamlı (p < .001) çıkarsa MANOVA iptal mi edilir?
+
+Hayır. Box's M testi büyük örneklemlerde aşırı duyarlıdır; p < .001 çıktığında özellikle grup sayıları dengeliyse MANOVA iptal edilmez, bunun yerine Wilks' Lambda yerine ihlallere dayanıklı **Pillai's Trace** istatistiği raporlanır (Olson, 1976).
+
+### MANOVA anlamlı çıkmazsa takip ANOVA tabloları yorumlanır mı?
+
+Hayır. Çok değişkenli genel test (Pillai's Trace / Wilks' Lambda) anlamlı değilse tek tek alt boyut ANOVA'larına bakıp anlamlı p değeri aramak Tip I hata kontrolünü bozar; istisna yalnızca önceden kuramsal olarak belirlenmiş planlı karşılaştırmalardır.
+
+### Empati Ölçeği (EQ) neden 1–4 yerine 0–1–2 puanlanır?
+
+Baron-Cohen ve Wheelwright (2004), uç empatik yanıtları (Kesinlikle katılıyorum = 2, Biraz katılıyorum = 1) empati yokluğundan (Katılmıyorum seçenekleri = 0) klinik olarak daha keskin ayırmak için bu ağırlıklı anahtarı tanımlamıştır.
+
+### Çok değişkenli uç değerler SPSS'te nasıl saptanır?
+
+Bağımlı değişkenlerinizi doğrusal regresyon penceresinde bağımsız kutusuna koyup Save > Mahalanobis seçeneğini işaretleyin; oluşan MAH_1 değeri, bağımlı değişken sayısı serbestlik derecesi olmak üzere χ² (p < .001) kritik değerini aşan gözlemleri gösterir (3 değişken için 16.27).
+
+## 6. PDR ve Sosyal Psikoloji Araştırmalarınız İçin Uzman SPSS Desteği
+
+Hakemli dergi makaleleri, doçentlik dosyaları ve tezlerde **sosyal beceri ölçeği** puanlaması, EQ 0–1–2 dönüşümü, Mahalanobis uç değer taraması, SPSS MANOVA (Pillai's Trace / Bonferroni) ve APA 7 raporlaması yüksek metodolojik titizlik gerektirir. Kutup Akademi doktora düzeyindeki ekibi; temizlenmiş .sav dosyası, eksiksiz .spv çıktısı, syntax ve hakem standartlarında APA 7 tablolarını şeffaf takvimle sunar.
+
+Yöntem ve analiz desteği için [SPSS danışmanlık hizmeti](/spss-danismanlik-hizmeti) sayfamızı inceleyebilir, projenize özel net teklif için [fiyat talebi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Baron-Cohen, S., & Wheelwright, S. (2004). The Empathy Quotient: An investigation of adults with Asperger syndrome or high functioning autism, and normal sex differences. *Journal of Autism and Developmental Disorders*, 34(2), 163–175. https://doi.org/10.1023/B:JADD.0000022607.19833.00
+- Bora, E., & Baysan-Arabacı, L. (2009). Empati ölçeği-Türkçe formunun üniversite öğrencilerinde psikometrik özellikleri. *Klinik Psikofarmakoloji Bülteni*, 19(1), 39–47.
+- Korkut, F. (1996). İletişim Becerileri Değerlendirme Ölçeğinin geliştirilmesi: Güvenirlik ve geçerlik çalışmaları. *Türk Psikolojik Danışma ve Rehberlik Dergisi*, 2(7), 18–23.
+- Olson, C. L. (1976). On choosing a test statistic in multivariate analysis of variance. *Psychological Bulletin*, 83(4), 579–586. https://doi.org/10.1037/0033-2909.83.4.579
+- Riggio, R. E. (1986). Assessment of basic social skills. *Journal of Personality and Social Psychology*, 51(3), 649–660. https://doi.org/10.1037/0022-3514.51.3.649
+- Yüksel, G. (1998). Sosyal Beceri Envanterinin Türkçe'ye uyarlanması: Geçerlik ve güvenirlik çalışmaları. *Türk Psikolojik Danışma ve Rehberlik Dergisi*, 2(9), 39–48.`,
+    },
+    en: {
+      title: 'Social Skills Scale SPSS: Empathy, Communication & MANOVA Guide',
+      description: "Master social skills scale SPSS analysis for SSI and Empathy Quotient: Box's M, Pillai's Trace MANOVA, Bonferroni follow-ups, and APA 7 tables.",
+      summary: '- Covers Social Skills Inventory (SSI) and Empathy Quotient (EQ 0–1–2 weighted scoring) preparation inside IBM SPSS.\n- Explains why correlated interpersonal subscales require MANOVA instead of separate ANOVAs to protect familywise Type I error.\n- Details Mahalanobis outlier checks, Box M test, Pillai Trace vs. Wilks Lambda, Bonferroni follow-ups, and an APA 7 MANOVA table.',
+      coverAlt: 'Social skills scale SPSS guide cover featuring SSI and Empathy Quotient items alongside MANOVA Pillai Trace output',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Social Skills Scale SPSS: Empathy, Communication & MANOVA Guide
+
+Running a **social skills scale SPSS** workflow for counseling psychology papers, educational studies, and social behavior dissertations requires scoring multi-dimensional instruments such as the Social Skills Inventory (SSI) and Empathy Quotient (EQ), screening multivariate outliers, and testing correlated subscales simultaneously via **MANOVA** in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics). Multivariate testing protects manuscripts against inflated false-positive rates.
+
+## 1. Comparing Social Skills and Empathy Instruments
+
+Interpersonal competence research typically captures correlated dimensions—such as emotional expressivity, social sensitivity, and cognitive empathy—that share moderate covariance.
+
+| Instrument | Original Source | Items & Scoring Format | Subscale Structure |
+| :--- | :--- | :--- | :--- |
+| **Social Skills Inventory (SSI)** | Riggio (1986) | 90 items, 1–5 Likert | 6 subscales (Emotional & Social Expressivity, Sensitivity, Control) |
+| **Empathy Quotient (EQ)** | Baron-Cohen & Wheelwright (2004) | 60 items (40 scored + 20 filler) | Weighted **0–1–2** scoring across cognitive, affective, and social empathy |
+
+When preparing Empathy Quotient data in SPSS, never sum raw 1–4 Likert codes: apply **Transform > Recode into Different Variables** so strongly empathic responses receive 2, mildly empathic responses receive 1, non-empathic responses receive 0, and the 20 filler items are excluded.
+
+## 2. Why MANOVA Replaces Separate ANOVAs for Correlated Subscales
+
+Running six separate One-Way ANOVAs across SSI subscales inflates familywise Type I error from .05 to roughly **.26**, dramatically increasing spurious findings.
+
+- **Optimal Correlation Window:** MANOVA delivers maximum power when dependent subscales correlate moderately (r = .20–.80). Uncorrelated outcomes (r < .15) suit separate Bonferroni-adjusted ANOVAs, whereas near-redundant outcomes (r > .90) signal multicollinearity.
+- **Multivariate Outlier Screening:** Before running GLM Multivariate, enter all dependent subscales as predictors in Regression and save **Mahalanobis distance**; flag cases exceeding the critical χ² value at p < .001 (16.27 for 3 dependent variables).
+
+## 3. Social Skills Scale SPSS MANOVA Steps: Box's M and Pillai's Trace
+
+Follow this reproducible menu workflow inside IBM SPSS to run and diagnose a one-way MANOVA:
+
+1. Open **Analyze > General Linear Model > Multivariate**, move the correlated subscales (such as Emotional Expressivity, Social Sensitivity, and Empathy) into Dependent Variables, and place your grouping factor in Fixed Factor(s).
+2. Under **Options**, check Descriptive statistics, **Estimates of effect size (η²p)**, and **Homogeneity tests** (Box's M and Levene's tests).
+3. Under **EM Means**, move your factor and enable **Compare main effects > Bonferroni**; optionally select Tukey or Games–Howell under Post Hoc.
+4. **Choosing Pillai's Trace vs. Wilks' Lambda:** When Box's M yields p > .001 with balanced cells, Wilks' Lambda is appropriate. When Box's M is significant (p < .001) or group sizes diverge, report **Pillai's Trace (V)**, which Olson (1976) demonstrated is most robust to assumption departures.
+5. **Bonferroni Follow-Up Threshold:** Interpret univariate Tests of Between-Subjects Effects only after a significant multivariate omnibus test, applying α / k (for 3 outcomes, α = .017).
+
+## 4. Worked Group Example (N = 216) and APA 7 MANOVA Table
+
+The illustrative dataset below (N = 216 graduate students across Clinical Psychology, Counseling, and Business programs) compares three correlated interpersonal competence outcomes simultaneously.
+
+| Dependent Subscale | Clinical Psych (n = 72) M (SD) | Counseling (n = 74) M (SD) | Business (n = 70) M (SD) | Follow-Up F(2, 213) | p | Partial η²p |
+| :--- | :---: | :---: | :---: | :---: | :---: | ---: |
+| **Emotional Expressivity (SSI)** | 52.40 (6.80) | 54.10 (6.45) | 48.20 (7.10) | 14.32 | < .001 | .12 |
+| **Social Sensitivity (SSI)** | 55.80 (6.12) | 53.95 (6.30) | 49.60 (6.95) | 17.48 | < .001 | .14 |
+| **Empathy Quotient (EQ)** | 46.90 (7.40) | 48.20 (6.90) | 39.80 (8.10) | 25.14 | < .001 | .19 |
+
+*Note.* Box's M = 29.40, F(12, 214500) = 2.41, p = .004; Multivariate test: **Pillai's Trace V = 0.24, F(6, 424) = 9.65, p < .001, η²p = .12** (Wilks' Λ = 0.77). Bonferroni-adjusted follow-up threshold α = .017.
+
+**Sample APA 7 Results Paragraph:** A one-way MANOVA tested group differences across three graduate cohorts on Emotional Expressivity, Social Sensitivity, and Empathy (Appelbaum et al., 2018; Olson, 1976). Box's M confirmed equality of covariance matrices (p = .004). The multivariate effect of program group was statistically significant with a moderate-to-large effect size, Pillai's Trace V = 0.24, F(6, 424) = 9.65, p < .001, η²p = .12. Bonferroni-adjusted univariate ANOVAs (α = .017) revealed significantly higher scores among Clinical Psychology and Counseling cohorts than Business students across Emotional Expressivity (p < .001, η²p = .12), Social Sensitivity (p < .001, η²p = .14), and Empathy (p < .001, η²p = .19).
+
+For single-outcome Welch ANOVA workflows, see our [Rosenberg self-esteem scale SPSS guide](/en/blog/spss-ile-psikolojide-benlik-algisi-testi-veri-analizi); for emotion regulation mediation models, visit our [emotion regulation scale SPSS guide](/en/blog/spss-ile-duygularin-analizi); and for latent structural paths, review our [structural equation modeling service](/en/yapisal-esitlik-modellemesi-analizi).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### Does a significant Box's M test (p < .001) invalidate MANOVA?
+
+No. Box's M is overly sensitive in larger samples; when p < .001 occurs, retain MANOVA (especially with balanced cells) and report **Pillai's Trace** instead of Wilks' Lambda (Olson, 1976).
+
+### Can I interpret individual univariate ANOVAs if the omnibus MANOVA is non-significant?
+
+No. Inspecting univariate follow-up tests after a non-significant multivariate test reintroduces Type I error inflation unless hypotheses were pre-registered as planned contrasts.
+
+### Why does the Empathy Quotient use 0–1–2 scoring instead of 1–4?
+
+Baron-Cohen and Wheelwright (2004) designed the 0–1–2 weighting so non-empathic responses collapse cleanly to zero while strong versus moderate empathic endorsements remain differentiated.
+
+### How many participants are needed per cell for MANOVA?
+
+Every cell must contain more observations than the number of dependent variables, and methodological texts recommend at least 20–30 participants per group for stable covariance estimates and adequate statistical power.
+
+## 6. Expert Support for Counseling and Social Psychology Studies
+
+Executing a publication-ready **social skills scale SPSS** and MANOVA package—from EQ 0–1–2 recoding and Mahalanobis diagnostics to Pillai's Trace, Bonferroni follow-ups, and APA 7 tables—requires specialized multivariate expertise. Kutup Akademi's doctoral team delivers cleaned .sav datasets, complete .spv outputs, reproducible syntax, and journal-ready Word tables.
+
+Explore methodological support on our [SPSS consulting service](/en/spss-danismanlik-hizmeti) page, request a custom scope via our [price quote form](/en/fiyat-talebi), or message our specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Baron-Cohen, S., & Wheelwright, S. (2004). The Empathy Quotient: An investigation of adults with Asperger syndrome or high functioning autism, and normal sex differences. *Journal of Autism and Developmental Disorders*, 34(2), 163–175. https://doi.org/10.1023/B:JADD.0000022607.19833.00
+- Olson, C. L. (1976). On choosing a test statistic in multivariate analysis of variance. *Psychological Bulletin*, 83(4), 579–586. https://doi.org/10.1037/0033-2909.83.4.579
+- Riggio, R. E. (1986). Assessment of basic social skills. *Journal of Personality and Social Psychology*, 51(3), 649–660. https://doi.org/10.1037/0022-3514.51.3.649`,
+    },
+  },
+  {
+    slug: 'spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir',
+    keywords: 'madde güçlük indeksi, madde ayırt edicilik indeksi, z puanı hesaplama, t puanı hesaplama, z ve t puanı, KR-20, Kuder Richardson, madde analizi, APA 7, item analysis SPSS',
+    lastModified: '2026-12-29T19:00:00.000Z',
+    coverImage: 'madde-gucluk-indeksi-kr20-zt-puani-spss-kapak-tr.webp',
+    coverImageEn: 'item-analysis-kr20-zt-score-spss-cover-en.webp',
+    tr: {
+      title: 'Zeka ve Yetenek Testlerinde Madde Güçlük İndeksi, KR-20 ve Z/T SPSS Analizi',
+      description: 'Madde güçlük indeksi (p), madde ayırt edicilik (r), KR-20 güvenirlik, SPSS Z/T puanı hesaplama ve zeka-yetenek testi APA 7 analiz rehberi.',
+      summary: '- Bilişsel yetenek, zeka (Raven) ve çoktan seçmeli başarı testlerindeki 0–1 (doğru–yanlış) verilerin SPSS madde analizi adımlarını açıklar.\n- Madde güçlük indeksi (p), madde ayırt edicilik indeksi (r) ve KR-20 (Kuder–Richardson 20) karar eşiklerini tablo hâlinde sunar.\n- SPSS Z puanı ve T puanı (50 + 10Z) norm dönüşümü ile örnek 25 maddelik APA 7 madde analizi tablosunu içerir.',
+      coverAlt: 'Madde güçlük indeksi, madde ayırt edicilik, KR-20 güvenirlik ve SPSS Z ve T puanı hesaplama kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Zeka ve Yetenek Testlerinde Madde Güçlük İndeksi, KR-20 ve Z/T SPSS Analizi
+
+**Madde güçlük indeksi** (*p*), madde ayırt edicilik indeksi (*r*), **KR-20** güvenirliği ve standart **Z / T puanı** dönüşümleri; zeka, bilişsel yetenek ve çoktan seçmeli başarı testlerindeki 0–1 (doğru–yanlış) kodlu verilerin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile psikometrik olarak analiz edilmesi sürecidir. Eğitimde ölçme–değerlendirme, psikometri ve tez çalışmalarında 0–1 test verileri Likert ölçeklerden farklı kurallarla incelenir.
+
+## 1. Likert Ölçekler ile 0–1 Puanlı Zeka ve Yetenek Testlerinin Farkı
+
+Tutum ölçeklerinde doğru ya da yanlış yanıt yoktur; buna karşın Raven İlerleyen Matrisler (Raven, 2000), sayısal/sözel yetenek bataryaları ve akademik başarı testlerinde her madde **1 (Doğru)** veya **0 (Yanlış/Boş)** biçiminde iki kategorili puanlanır.
+
+| Ölçüt | Tutum / Kişilik Ölçeği (Likert 1–5) | Zeka, Yetenek & Başarı Testi (0–1 İkili) |
+| :--- | :--- | :--- |
+| **Veri Yapısı** | Sıralı / çok kategorili dereceleme | İkili (dichotomous): 1 = Doğru, 0 = Yanlış |
+| **Madde Düzeyi Göstergesi** | Madde ortalaması ve standart sapması | **Güçlük değeri (*p*)** + **Ayırt edicilik (*r*)** |
+| **İç Tutarlılık Katsayısı** | Cronbach Alfa (α) / McDonald Omega (ω) | **KR-20** (Kuder & Richardson, 1937) |
+| **Norm Karşılaştırması** | Ham veya alt boyut ortalaması | **Z puanı**, **T puanı (50 + 10Z)** ve yüzdelik dilim |
+
+## 2. SPSS'te Madde Güçlük İndeksi (*p*), Ayırt Edicilik (*r*) ve KR-20
+
+SPSS arayüzünde ayrı bir "KR-20" düğmesi yer almaz; ancak Kuder ve Richardson (1937) formülü 0–1 puanlı verilerde matematiksel olarak **Cronbach Alfa ile birebir özdeştir**. Bu nedenle tüm klasik **madde analizi** göstergeleri iki hızlı SPSS adımıyla eksiksiz hesaplanır:
+
+1. **Güçlük (*p*) Hesabı:** Tüm maddeler 0–1 kodlandıktan sonra **Analyze > Descriptive Statistics > Descriptives** yolunu izleyin. Her maddenin **Mean (Ortalama)** değeri, o maddeyi doğru yanıtlayan katılımcı oranını yani doğrudan ***p* güçlük değerini** verir (0.00 ile 1.00 arası).
+2. **KR-20 ve Madde Ayırt Edicilik İndeksi (*r*) Hesabı:** **Analyze > Scale > Reliability Analysis** penceresine tüm 0–1 maddeleri ekleyin, Model = Alpha bırakın ve **Statistics** içinden **Scale if item deleted** kutusunu işaretleyin.
+3. Çıktıdaki Cronbach's Alpha değeri doğrudan **KR-20** katsayısıdır; Item-Total Statistics tablosundaki **Corrected Item-Total Correlation** sütunu ise nokta-çift serili **madde ayırt edicilik indeksi (*rjx*)** değerini verir.
+
+| Gösterge | Değer Aralığı | Psikometrik Karar (Crocker & Algina, 1986) |
+| :--- | :--- | :--- |
+| **Güçlük (*p*)** | .40 – .60 (geniş aralık .30 – .70) | İdeal orta güçlük; seçme ve sıralama testleri için en yüksek bilgi |
+| **Güçlük (*p*)** | < .20 (çok zor) veya > .85 (çok kolay) | Özel tanı/tavan amacı yoksa gözden geçirilir |
+| **Ayırt Edicilik (*rjx*)** | ≥ .40 | Çok iyi ayırt edici madde (testte doğrudan korunur) |
+| **Ayırt Edicilik (*rjx*)** | .30 – .39 | İyi madde (küçük iyileştirme opsiyonel) |
+| **Ayırt Edicilik (*rjx*)** | .20 – .29 | Düzeltilerek yeniden denenmeli |
+| **Ayırt Edicilik (*rjx*)** | < .20 (veya negatif) | Testten çıkarılmalı (bilenle bilmeyeni ayırmıyor) |
+
+Kapsamlı test geliştirme ve güvenirlik eşikleri için [ölçek geliştirme ve uyarlama hizmeti](/spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti) ile [geçerlik ve güvenirlik analizi](/blog/gecerlik-ve-guvenirlik-analizi) sayfalarımızı inceleyebilirsiniz.
+
+## 3. Z Puanı Hesaplama ve T Puanı Hesaplama (SPSS Norm Dönüşümü)
+
+Farklı madde sayılarına veya güçlük düzeylerine sahip iki yetenek/başarı testinin ham doğru sayıları doğrudan kıyaslanamaz. Standart norm karşılaştırması için **z ve t puanı** dönüşümü gerekir:
+
+1. **Toplam Doğru Puanı:** **Transform > Compute Variable** ile Ham_Toplam = SUM(m1 to m25) değişkenini oluşturun.
+2. **SPSS'te Z Puanı Hesaplama:** **Analyze > Descriptive Statistics > Descriptives** penceresinde Ham_Toplam değişkenini aktarın ve sol alttaki **Save standardized values as variables** kutusunu işaretleyip OK'a basın. SPSS veri setinin en sağına otomatik olarak **ZHam_Toplam** (Ort. = 0, SS = 1) sütununu ekler.
+3. **SPSS'te T Puanı Hesaplama:** Negatif ve ondalıklı Z değerlerini raporlaması kolay pozitif bir ölçeğe taşımak için **Transform > Compute Variable** penceresinde **T_Puani = 50 + (10 * ZHam_Toplam)** formülünü çalıştırın (Ort. = 50, SS = 10; bilişsel IQ-tipi norm gerekiyorsa 100 + 15 × Z kullanılır).
+
+## 4. Örnek Bilişsel Test Senaryosu (N = 310, 25 Madde) ve APA 7 Tablosu
+
+Aşağıdaki gösterim amaçlı bilişsel yetenek testi verisi (N = 310; 25 doğru–yanlış madde, test geneli Ort. = 15.80, SS = 4.20, **KR-20 = .84**), örnek altı maddenin klasik test kuramı analiz sonuçlarını özetler.
+
+| Madde No | Madde Güçlük (*p*) | Ayırt Edicilik (*rjx*) | Silinirse KR-20 | Psikometrik Karar |
+| :---: | ---: | ---: | ---: | :--- |
+| **M03** | .54 | .48 | .83 | Çok iyi madde — Korunur |
+| **M07** | .49 | .44 | .83 | Çok iyi madde — Korunur |
+| **M12** | .61 | .36 | .84 | İyi madde — Korunur |
+| **M16** | .28 | .24 | .84 | Zor & orta ayırt edici — Revize |
+| **M19** | .91 | .11 | .85 | Çok kolay & düşük ayırt edicilik — Çıkarılır |
+| **M24** | .17 | −.06 | .86 | Hatalı/ters çeldirici — Çıkarılır |
+
+**APA 7 Örnek Raporlama Cümlesi:** Bilişsel yetenek testinin (25 madde, 0–1 puanlama) psikometrik nitelikleri Klasik Test Kuramı çerçevesinde incelenmiştir (Appelbaum vd., 2018; Kuder & Richardson, 1937). Testin ortalama güçlüğü p = .52, ortalama ayırt ediciliği r = .46 ve iç tutarlılığı KR-20 = .84 olarak hesaplanmıştır. Ayırt edicilik indeksi .20'nin altında kalan iki madde (M19 ve M24) çıkarıldığında KR-20 katsayısı .86'ya yükselmiştir. Katılımcı ham puanları (Ort. = 15.80, SS = 4.20) standart Z ve T puanlarına (T = 50 + 10Z) dönüştürülerek norm profili oluşturulmuştur; örneğin 20 doğru yanıt Z = +1.00 ve T = 60.0 puanına karşılık gelmektedir.
+
+Yetenek testlerini akademik motivasyon faktörleriyle ilişkilendirmek için [akademik motivasyon ölçeği SPSS analizi](/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir), klinik sağlık çıktılarıyla eşleştirmek için [SF-36 ve HADS sağlık psikolojisi SPSS analizi](/blog/spss-ile-saglik-psikolojisi-testleri-analizleri) rehberlerimizi okuyabilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### SPSS'te Kuder–Richardson 20 (KR-20) nasıl hesaplanır?
+
+Maddeleriniz 0 (Yanlış) ve 1 (Doğru) biçiminde kodlandığında **Analyze > Scale > Reliability Analysis > Alpha** yolundan elde edilen değer matematiksel olarak birebir KR-20 katsayısına eşittir; ayrıca ek eklenti gerekmez.
+
+### Güçlük değeri (*p*) .90 çıkan bir soru mutlaka testten atılmalı mıdır?
+
+Seçme ve sıralama amaçlı yetenek testlerinde p > .85 maddeler öğrencileri ayırt etmediği için genellikle çıkarılır. Ancak bir başarı testinde temel kazanımı yoklayan ısınma sorusu olarak bilinçli konulduysa ve ayırt ediciliği pozitifse uzman görüşüyle korunabilir.
+
+### Z puanı neden negatif çıkar ve T puanına neden dönüştürülür?
+
+Z puanı ortalamanın altındaki gözlemler için eksi değer üretir (ör. Z = −1.20). T = 50 + 10Z dönüşümü eksi işaretleri ve ondalık karışıklığını ortadan kaldırarak veli, öğretmen ve klinik raporlarda anlaşılır bir norm ölçeği sunar.
+
+### 0–1 puanlı yetenek testlerinde yapı geçerliği için standart SPSS AFA yeterli midir?
+
+Standart Pearson korelasyonuna dayalı AFA, ikili (0–1) verilerde faktör yüklerini yapay olarak küçültebilir. Hakemli psikometri dergileri 0–1 testlerde tetrakorik korelasyon matrisi veya R (lavaan/mirt) ortamında WLSMV doğrulayıcı faktör analizi ile Madde Tepki Kuramı (MTK / IRT) raporlanmasını önerir.
+
+## 6. Psikometri ve Ölçme–Değerlendirme Çalışmalarınız İçin Uzman Destek
+
+Eğitim bilimleri, psikometri ve bilişsel değerlendirme araştırmalarında **madde güçlük indeksi**, ayırt edicilik analizi, KR-20, Z/T norm tablosu ve ileri tetrakorik/IRT modelleri uzman metodolojik kontrol ister. Kutup Akademi doktora düzeyindeki ekibi; temizlenmiş .sav veri dosyası, tam .spv çıktısı, syntax ve hakem standartlarında APA 7 madde analizi tablolarını zamanında teslim eder.
+
+Çalışmanız için net kapsam ve takvim almak üzere [fiyat talebi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Crocker, L., & Algina, J. (1986). *Introduction to classical and modern test theory*. Holt, Rinehart and Winston.
+- Kuder, G. F., & Richardson, M. W. (1937). The theory of the estimation of test reliability. *Psychometrika*, 2(3), 151–160. https://doi.org/10.1007/BF02288391
+- Raven, J. (2000). The Raven's progressive matrices: Change and stability over culture and time. *Cognitive Psychology*, 41(1), 1–48. https://doi.org/10.1006/cogp.1999.0735`,
+    },
+    en: {
+      title: 'Item Analysis SPSS: Cognitive & Aptitude Test Difficulty, KR-20 and Z/T Guide',
+      description: 'Learn item analysis SPSS workflows for aptitude and cognitive tests: difficulty (p), point-biserial r, KR-20 reliability, Z/T norms, and APA 7.',
+      summary: '- Walks through Classical Test Theory item analysis for 0–1 (right/wrong) cognitive, aptitude, and achievement tests inside IBM SPSS.\n- Explains Item Difficulty (p), Point-Biserial Discrimination (rjx), and KR-20 equivalence with Cronbach Alpha.\n- Covers Z-score and T-score (50 + 10Z) norm transformations plus a worked 25-item APA 7 item-analysis table.',
+      coverAlt: 'Item analysis SPSS guide cover featuring 0–1 cognitive test items, KR-20 reliability, and Z/T norm transformation output',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Item Analysis SPSS: Cognitive & Aptitude Test Difficulty, KR-20 and Z/T Guide
+
+Conducting an **item analysis SPSS** workflow for cognitive ability, aptitude, and multiple-choice achievement tests involves coding items dichotomously (1 = correct, 0 = incorrect), calculating item difficulty (*p*) and point-biserial discrimination (*r*), computing **KR-20** reliability, and transforming raw totals into standardized **Z and T norm scores** inside [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics). Dichotomous ability tests follow different rules from Likert scales.
+
+## 1. How 0–1 Cognitive and Aptitude Tests Differ from Likert Scales
+
+Unlike attitude surveys with no right or wrong answers, instruments such as Raven's Progressive Matrices (Raven, 2000) and standardized aptitude tests produce binary accuracy responses.
+
+| Criterion | Attitude / Personality Scale (1–5 Likert) | Cognitive & Aptitude Test (0–1 Binary) |
+| :--- | :--- | :--- |
+| **Response Metric** | Polytomous ordinal rating | Dichotomous accuracy (1 = Correct, 0 = Incorrect) |
+| **Item-Level Metrics** | Item mean and SD | **Item Difficulty (*p*)** + **Discrimination (*rjx*)** |
+| **Internal Consistency** | Cronbach's Alpha / McDonald's Omega | **KR-20** (Kuder & Richardson, 1937) |
+| **Normative Scoring** | Raw or subscale average | **Z-scores**, **T-scores (50 + 10Z)**, percentiles |
+
+## 2. Item Analysis SPSS Steps: Difficulty (*p*), Discrimination (*r*), and KR-20
+
+Although SPSS does not display a separate "KR-20" menu label, Kuder and Richardson's (1937) KR-20 formula is mathematically identical to Cronbach's Alpha whenever every item is scored 0 or 1. Run two quick SPSS procedures to obtain all Classical Test Theory diagnostics:
+
+1. **Item Difficulty (*p*):** Open **Analyze > Descriptive Statistics > Descriptives**, move all 0–1 items into Variable(s), and click OK. Each item's **Mean** equals the exact proportion of examinees answering correctly (*p*, ranging from 0.00 to 1.00).
+2. **KR-20 and Point-Biserial Discrimination (*rjx*):** Navigate to **Analyze > Scale > Reliability Analysis**, enter all 0–1 items with Model = Alpha, and check **Scale if item deleted** under Statistics.
+3. Read the overall Cronbach's Alpha row as **KR-20**, and read **Corrected Item-Total Correlation** as each item's point-biserial discrimination index (*rjx*).
+
+| Psychometric Index | Range | Decision Benchmark (Crocker & Algina, 1986) |
+| :--- | :--- | :--- |
+| **Item Difficulty (*p*)** | .40 – .60 (acceptable .30 – .70) | Ideal medium difficulty maximizing test information |
+| **Item Difficulty (*p*)** | < .20 (very hard) or > .85 (very easy) | Review unless designed as floor/ceiling screening |
+| **Discrimination (*rjx*)** | ≥ .40 | Very good discriminating item — retain |
+| **Discrimination (*rjx*)** | .30 – .39 | Good item — retain or minor polish |
+| **Discrimination (*rjx*)** | .20 – .29 | Marginal — revise stem or distractors |
+| **Discrimination (*rjx*)** | < .20 (or negative) | Remove — fails to separate high vs. low performers |
+
+For broader validation workflows, review our [scale development and adaptation service](/en/spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti) and [validity and reliability analysis guide](/en/blog/validity-and-reliability-analysis).
+
+## 3. Standardizing Raw Scores into Z and T Norms in SPSS
+
+Raw correct counts cannot be compared across tests with different lengths or difficulties. Standard norm conversion takes two steps in SPSS:
+
+1. **Compute Raw Total:** Open **Transform > Compute Variable** and calculate Raw_Total = SUM(item1 to item25).
+2. **Generate Z-Scores Automatically:** Go to **Analyze > Descriptive Statistics > Descriptives**, insert Raw_Total, and check **Save standardized values as variables**. SPSS appends **ZRaw_Total** (M = 0, SD = 1) directly to your dataset.
+3. **Convert to Positive T-Scores:** Open **Transform > Compute Variable** and run **T_Score = 50 + (10 * ZRaw_Total)** (M = 50, SD = 10; for IQ-style cognitive norms, apply 100 + 15 × Z).
+
+## 4. Worked Aptitude Test Example (N = 310, 25 Items) and APA 7 Table
+
+The illustrative cognitive test dataset below (N = 310; 25 binary items, M = 15.80, SD = 4.20, **KR-20 = .84**) summarizes six representative items from an **item analysis SPSS** output.
+
+| Item | Difficulty (*p*) | Discrimination (*rjx*) | KR-20 if Deleted | Psychometric Decision |
+| :---: | ---: | ---: | ---: | :--- |
+| **Item 03** | .54 | .48 | .83 | Very good item — Retain |
+| **Item 07** | .49 | .44 | .83 | Very good item — Retain |
+| **Item 12** | .61 | .36 | .84 | Good item — Retain |
+| **Item 16** | .28 | .24 | .84 | Difficult & marginal — Revise |
+| **Item 19** | .91 | .11 | .85 | Too easy & weak discrimination — Remove |
+| **Item 24** | .17 | −.06 | .86 | Flawed key/distractor — Remove |
+
+**Sample APA 7 Results Paragraph:** Classical Test Theory diagnostics evaluated the 25-item cognitive aptitude test (N = 310; Appelbaum et al., 2018; Kuder & Richardson, 1937). Mean item difficulty was p = .52, mean point-biserial discrimination was r = .46, and overall internal consistency reached KR-20 = .84. Removing two non-discriminating items (Items 19 and 24, r < .20) increased reliability to KR-20 = .86. Raw totals (M = 15.80, SD = 4.20) were standardized into Z and T norms (T = 50 + 10Z), where a raw score of 20 corresponds to Z = +1.00 and T = 60.0.
+
+To relate aptitude scores with academic motivation factors, read our [academic motivation scale SPSS guide](/en/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir); for medical and clinical psychometric outcomes, see our [health psychology SPSS analysis guide](/en/blog/spss-ile-saglik-psikolojisi-testleri-analizleri).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### Does SPSS calculate KR-20 directly without extra plugins?
+
+Yes. When all test items are coded 0 (incorrect) and 1 (correct), **Analyze > Scale > Reliability Analysis > Alpha** computes the exact KR-20 coefficient mathematically.
+
+### Should an item with difficulty p = .90 always be deleted?
+
+In norm-referenced selection tests, items above .85 contribute little discrimination and are usually removed. In criterion-referenced mastery exams, an easy foundational item may be retained if content validity justifies it.
+
+### Why convert Z-scores into T-scores for psychological reports?
+
+Z-scores contain negative values and decimals that are easy to misread in clinical or educational summaries. Transforming via T = 50 + 10Z yields strictly positive, intuitive norm scores centered at 50.
+
+### Is standard Pearson EFA appropriate for 0–1 dichotomous test items?
+
+Standard Pearson-based EFA in SPSS can underestimate factor loadings and create artificial difficulty factors on binary data. Peer-reviewed psychometrics journals recommend tetrachoric correlation matrices, WLSMV CFA (in R lavaan), or Item Response Theory (IRT) models.
+
+## 6. Expert Psychometric Support for Educational and Cognitive Studies
+
+Delivering a rigorous **item analysis SPSS** report—covering difficulty (*p*), discrimination (*r*), KR-20, Z/T norm tables, and advanced tetrachoric/IRT checks—requires specialized psychometric oversight. Kutup Akademi's doctoral team provides cleaned .sav files, full .spv outputs, reproducible syntax, and publication-ready APA 7 tables.
+
+Request a tailored scope via our [price quote form](/en/fiyat-talebi) or message our methodology specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Crocker, L., & Algina, J. (1986). *Introduction to classical and modern test theory*. Holt, Rinehart and Winston.
+- Kuder, G. F., & Richardson, M. W. (1937). The theory of the estimation of test reliability. *Psychometrika*, 2(3), 151–160. https://doi.org/10.1007/BF02288391
+- Raven, J. (2000). The Raven's progressive matrices: Change and stability over culture and time. *Cognitive Psychology*, 41(1), 1–48. https://doi.org/10.1006/cogp.1999.0735`,
     },
   },
   {

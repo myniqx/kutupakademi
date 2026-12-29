@@ -21,10 +21,8 @@ export const SITE_CONFIG = {
     },
   },
   social: {
-    twitter: "https://twitter.com/kutupakademi",
-    linkedin: "https://linkedin.com/company/kutupakademi",
-    instagram: "https://instagram.com/kutupakademi",
-    facebook: "https://facebook.com/kutupakademi",
+    instagram: "https://www.instagram.com/kutupakademi/",
+    youtube: "https://www.youtube.com/@KutupAkademi",
   },
   url: "https://www.kutupakademi.com",
 } as const;
