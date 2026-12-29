@@ -32,9 +32,21 @@ Güvenilir ve hakem sürecinden sorunsuz geçecek haritalar üretmek, veriyi pro
 
 Önce araştırma sorusuna uygun anahtar kavramlar Boolean operatörleriyle (`AND`, `OR`, tırnak işaretleri) tanımlanır. Web of Science Core Collection (*Full Record and Cited References*, düz metin `.txt`) veya Scopus (`.csv` formatında tüm atıf ve anahtar kelime alanları seçili) veri tabanlarından kayıtlar dışa aktarılır. Arama tarihi, belge türü (makale, derleme vb.) ve dil filtreleri yöntem bölümünde eksiksiz raporlanmak üzere not edilir.
 
-### 2.2 Veri Temizleme ve Eş Anlamlılar Dosyası (`thesaurus_terms.txt`)
+### 2.2 Veri Temizleme, Örnek Arama Dizisi ve Eş Anlamlılar Dosyası (`thesaurus_terms.txt`)
 
-Ham veri tabanı çıktıları doğrudan haritalandığında aynı kavramın tekil-çoğul biçimleri (*"artificial intelligence"* vs. *"AI"*), farklı yazımlar veya yazar adı kısaltmaları ağı böler. VOSviewer'ın desteklediği iki sütunlu `thesaurus` metin dosyası hazırlanarak eş anlamlı anahtar kelimeler, kurum adları ve yazar varyasyonları birleştirilir; yinelenen kayıtlar ayıklanır.
+Hakemli dergilerde tekrarlanabilirlik için tam Boolean arama dizisinin Yöntem bölümünde açıkça paylaşılması gerekir. Örneğin eğitim teknolojilerinde yapay zekâ temalı bir tarama için örnek sözdizimi:
+
+- **Web of Science (Topic):** `TS=(("artificial intelligence" OR "generative AI") AND ("higher education" OR "university students"))`
+- **Scopus (Title-Abs-Key):** `TITLE-ABS-KEY(("artificial intelligence" OR "generative AI") AND ("higher education" OR "university students"))`
+
+Ham veri tabanı çıktıları doğrudan haritalandığında aynı kavramın tekil-çoğul biçimleri (*"artificial intelligence"* vs. *"AI"*), farklı yazımlar veya yazar adı kısaltmaları ağı böler. VOSviewer'ın desteklediği iki sütunlu (`tab` ile ayrılmış) `thesaurus_terms.txt` şablonuyla eş anlamlılar tek düğümde birleştirilir:
+
+| `label` (Ham Terim) | `replace by` (Birleştirilecek Standart Terim) |
+| :--- | :--- |
+| `ai` | `artificial intelligence` |
+| `artificial intelligences` | `artificial intelligence` |
+| `e-learning` | `online learning` |
+| `higher-education` | `higher education` |
 
 ### 2.3 Ağ Kurulumu, Sayım Yöntemi ve Eşik Değerleri
 
@@ -111,6 +123,10 @@ Sabit bir alt sınır olmamakla birlikte, anlamlı kümeleme ve ağ yapısı gö
 ### VOSviewer sonuçları hakemli dergi makalesinde nasıl raporlanır?
 
 Yöntem bölümünde kullanılan veri tabanı, tam arama dizesi, tarama tarihi, dahil etme-dışlama ölçütleri (tercihen akış şemasıyla), temizlenen kayıt sayısı, kullanılan VOSviewer sürümü, sayım yöntemi ve eşik değerleri şeffaf biçimde yazılmalıdır. Bulgular bölümünde ise yalnızca harita görselini koymak yerine her kümenin teması, toplam bağlantı gücü ve alan için anlamı yorumlanmalıdır.
+
+### VOSviewer ücretsiz mi ve hangi işletim sistemlerinde çalışır?
+
+Evet, **VOSviewer** tamamen ücretsiz ve açık erişimlidir; Leiden Üniversitesi CWTS resmî sitesinden indirilebilir. Java tabanlı olduğu için Windows, macOS ve Linux işletim sistemlerinin tamamında sorunsuz çalışır.
 
 ## 7. VOSviewer ile Bibliyometrik Analiz Danışmanlığı ve Destek
 

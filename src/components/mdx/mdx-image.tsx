@@ -74,6 +74,12 @@ export function MDXImage({ src, alt = '', slug }: MDXImageProps) {
     '/blogs/meta-analiz-yaptirma/image-1.webp': 'min(65vh, 560px)',
     '/blogs/meta-analiz-yaptirma/image-2.webp': 'min(65vh, 560px)',
     '/blogs/meta-analiz-yaptirma/image-3.webp': 'min(65vh, 560px)',
+    '/blogs/aracilik-etkisi-analizi-yaptirma/aracilik-etkisi-analizi-model-4-yol-diyagrami.webp': 'min(65vh, 560px)',
+    '/blogs/aracilik-etkisi-analizi-yaptirma/mediation-analysis-model-4-path-diagram-en.webp': 'min(65vh, 560px)',
+    '/blogs/aracilik-etkisi-analizi-yaptirma/spss-process-makro-aracilik-duzenleyicili-modeller.webp': 'min(65vh, 560px)',
+    '/blogs/duzenleyici-degisken-analizi/duzenleyici-degisken-analizi-model-1-etkilesim-diyagrami.webp': 'min(65vh, 560px)',
+    '/blogs/duzenleyici-degisken-analizi/moderation-analysis-model-1-interaction-diagram-en.webp': 'min(65vh, 560px)',
+    '/blogs/duzenleyici-degisken-analizi/spss-process-model-1-options-merkezleme-ekrani.webp': 'min(65vh, 560px)',
   };
   const guideMaxHeight = guideInfographics[imageUrl];
 

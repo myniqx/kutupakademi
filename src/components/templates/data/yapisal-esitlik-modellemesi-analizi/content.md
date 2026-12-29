@@ -1,4 +1,4 @@
-# Yapısal Eşitlik Modellemesi Analizi
+# Yapısal Eşitlik Modellemesi (YEM / SEM) Nedir? AMOS ve SmartPLS Rehberi
 
 **Yapısal eşitlik modellemesi** (yapısal eşitlik modeli, YEM; İng. *structural equation modeling*, SEM), gözlenen ve gizil (*latent*) değişkenler arasındaki ilişkileri tek bir model içinde test eden çok değişkenli bir istatistik yöntemidir. Doğrulayıcı faktör analizine dayanan ölçüm modelini ve yol analizine dayanan yapısal modeli birleştirir. Sosyal bilimler, psikometri, pazarlama ve sağlık bilimlerinde yaygın olarak kullanılır.
 
@@ -52,11 +52,15 @@ Araştırmanızda tek bir gözlenen ölçümden fazlası varsa —yani birden ç
 
 ## SEM model uyum indeksleri ve yorumlanması
 
-Uyum indeksleri, modelin veriye ne ölçüde uyduğunu gösterir ve birlikte değerlendirilir. Alanyazında sık kullanılan değerler yol gösterici niteliktedir, kesin kural değildir:
+Uyum indeksleri, kuramsal modelin gözlenen kovaryans matrisine ne ölçüde uyduğunu gösterir ve tek bir eşik yerine birlikte değerlendirilir. Alanyazında sık referans verilen aralıklar yol gösterici niteliktedir:
 
-- **CFI (Comparative Fit Index) ve TLI (Tucker-Lewis Index):** 0,90 ve üzeri kabul edilebilir, 0,95'e yakın değerler iyi uyum olarak yorumlanır.
-- **RMSEA (Root Mean Square Error of Approximation):** 0,06–0,08 civarı ve altı kabul edilebilir uyuma işaret eder; güven aralığıyla birlikte raporlanır.
-- **SRMR (Standardized Root Mean Square Residual):** 0,08 ve altı iyi uyum olarak yorumlanır.
+| Uyum İndeksi | İyi Uyum Referansı | Kabul Edilebilir Referans | Raporlama ve Yorumlama Notu |
+| :--- | :---: | :---: | :--- |
+| **χ² / sd (CMIN/DF)** | ≤ 2,00 – 3,00 | ≤ 5,00 | Örneklem büyüklüğüne duyarlıdır; χ², sd ve p değeriyle birlikte verilir |
+| **CFI** (*Comparative Fit Index*) | ≥ 0,95 | ≥ 0,90 | Bağımsızlık modeline kıyasla artımlı uyumu ölçer |
+| **TLI** (*Tucker-Lewis Index*) | ≥ 0,95 | ≥ 0,90 | Model karmaşıklığına (serbestlik derecesine) duyarlı ceza uygular |
+| **RMSEA** | ≤ 0,05 – 0,06 | ≤ 0,08 | Mutlaka %90 güven aralığıyla birlikte raporlanır |
+| **SRMR** | ≤ 0,05 | ≤ 0,08 | Gözlenen ve tahmin edilen korelasyonlar arası ortalama kalıntıyı gösterir |
 
 ![Yapısal eşitlik modellemesi AMOS Model Fit Summary çıktısında CFI, TLI, RMSEA ve SRMR uyum indeksleri yorumlama tablosu](./yapisal-esitlik-modellemesi-uyum-indeksleri-yorumlama.webp)
 
@@ -72,35 +76,44 @@ Yapısal eşitlik modellemesi ile analiz yaparken en çok kullanılan teknikler 
 - **Düzenleyici Değişken Analizi:** Bir değişkenin iki değişken arasındaki ilişkinin gücünü veya yönünü nasıl değiştirdiğini belirler. Ayrıntı için [düzenleyici değişken analizi](/blog/duzenleyici-degisken-analizi) yazımızı inceleyebilirsiniz.
 - **Çoklu Grup Analizi:** Modelin farklı gruplarda (örneğin kadın ve erkek) aynı biçimde işleyip işlemediğini karşılaştırır.
 
-## SEM Analizi İçin Kullanılan Yazılımlar
+## SEM Analizi İçin Kullanılan Yazılımlar: AMOS vs. SmartPLS
 
-- **SPSS AMOS:** En yaygın kullanılan yazılımlardan biridir; görsel yol diyagramlarıyla grafiksel modelleme imkânı sunar.
-- **LISREL:** Özellikle doğrulayıcı faktör analizi ve kovaryans temelli yapısal eşitlik modellemesi için köklü bir yazılımdır.
-- **Mplus:** İleri düzey, kategorik/sıralı göstergeli ve çok düzeyli yapısal eşitlik modelleri için geniş kestirim imkânları sunar.
-- **SmartPLS:** Kısmi en küçük kareler (PLS-SEM) yöntemiyle özellikle tahmin odaklı ve karmaşık modellerde kestirim yapar.
-- **R (lavaan paketi):** Açık kaynaklı, ücretsiz ve tekrar üretilebilir SEM analizleri için yaygın olarak tercih edilen bir pakettir (Rosseel, 2012).
+Araştırmacıların en sık karşılaştığı karar, kovaryans temelli **SPSS AMOS (CB-SEM)** ile kısmi en küçük kareler temelli **SmartPLS (PLS-SEM)** arasında doğru aracı seçmektir:
+
+| Ölçüt | SPSS AMOS / LISREL / R `lavaan` (CB-SEM) | SmartPLS (PLS-SEM) |
+| :--- | :--- | :--- |
+| **Temel araştırma amacı** | Kuramsal modeli doğrulama ve küresel uyum testi | Varyans açıklama (R²) ve tahmin odaklı modelleme |
+| **Normallik varsayımı** | Çok değişkenli normallik (veya WLSMV / bootstrap) arar | Dağılım serbesttir; çarpık veride esnektir |
+| **Örneklem gereksinimi** | Genellikle orta ve büyük örneklemler (N ≥ 200 önerilir) | Daha küçük örneklemler ve çok karmaşık modellerde çalışabilir |
+| **Ölçüm yapısı** | Ağırlıklı olarak reflektif (yansıtıcı) ölçekler | Hem reflektif hem formatif (biçimlendirici) yapıları kolayca destekler |
+| **Model değerlendirmesi** | CFI, TLI, RMSEA, SRMR küresel uyum indeksleri | R², Q², f², HTMT ve SRMR değerlendirmesi |
+
+- **SPSS AMOS:** Görsel yol diyagramlarıyla grafiksel modelleme sunan en yaygın CB-SEM yazılımıdır.
+- **LISREL ve Mplus:** Köklü kovaryans temelli analizler, kategorik/sıralı göstergeler ve çok düzeyli modeller için güçlü alternatiflerdir.
+- **SmartPLS:** Özellikle işletme, pazarlama ve yönetim bilişim sistemlerinde tahmin odaklı PLS-SEM modellerinde öne çıkar.
+- **R (`lavaan` paketi):** Açık kaynaklı, ücretsiz ve tekrar üretilebilir SEM analizleri için yaygın olarak tercih edilir (Rosseel, 2012).
 
 ## SEM Hakkında Sıkça Sorulan Sorular (SSS)
 
-**Yapısal eşitlik modellemesi hangi araştırmalar için uygundur?**
+### Yapısal eşitlik modellemesi hangi araştırmalar için uygundur?
 
 Sosyal bilimler, işletme, ekonomi ve sağlık bilimlerinde, özellikle doğrudan ölçülemeyen kavramlar arasındaki çoklu ilişkilerin incelendiği araştırmalarda kullanılır.
 
-**Hangi yazılım yapısal eşitlik modellemesi için en iyisidir?**
+### Hangi yazılım SEM analizleri için daha uygundur?
 
-Tek bir en iyi yazılım yoktur. SPSS AMOS, LISREL, Mplus, SmartPLS ve R (lavaan) en çok tercih edilen yazılımlardır; seçim modelin türüne, veri dağılımına ve enstitü/dergi beklentisine göre yapılır.
+Tek bir en iyi yazılım yoktur. SPSS AMOS, LISREL, Mplus, SmartPLS ve R (`lavaan`) en çok tercih edilen yazılımlardır; seçim kuram testi mi yoksa tahmin odaklı modelleme mi yapıldığına, veri dağılımına ve hedef dergi beklentisine göre belirlenir.
 
-**SEM analizinde veri seti büyük olmalı mı?**
+### SEM analizinde veri seti büyük olmalı mı?
 
 Yeterli örneklem gerekir, ancak tek bir sabit sayı yoktur. Gereken örneklem; faktör ve madde sayısına, faktör yüklerinin büyüklüğüne ve eksik veriye göre değişir. [Wolf ve arkadaşları (2013)](https://doi.org/10.1177/0013164413495237), basit modellerde 30 ile karmaşık modellerde 460 arasında değişen örneklem gereksinimleri bildirmiştir.
 
-**Yapısal modelleme ile regresyon analizi arasındaki fark nedir?**
+### Yapısal modelleme ile regresyon analizi arasındaki fark nedir?
 
 SEM, yalnızca gözlenen değişkenleri değil **gizil değişkenleri** de analiz edebilir, ölçüm hatasını modele katar ve model uyumunu raporlar. Modelinizde gizil değişken veya uyum indeksi gerekmiyor, yalnızca gözlenen ölçek puanlarıyla regresyon temelli aracılık/düzenleyicilik testi hedefliyorsanız [SPSS PROCESS makro](/blog/spss-process-makro-odev) daha pratik bir alternatif olabilir.
 
-**SEM uyum indeksleri nasıl yorumlanır?**
+### SEM uyum indeksleri nasıl yorumlanır?
 
-CFI, TLI, RMSEA ve SRMR birlikte değerlendirilir. Değerler yol gösterici niteliktedir; ayrıntı yukarıdaki uyum indeksleri bölümündedir.
+CFI, TLI, RMSEA ve SRMR birlikte değerlendirilir. Değerler kesin kural değil yol gösterici referans aralıklarıdır; ayrıntılı eşikler yukarıdaki uyum indeksleri tablosunda yer almaktadır.
 
 ## Sonuç: SEM Analizinizde Hata Riskini Azaltın, Yayın Şansınızı Artırın
 

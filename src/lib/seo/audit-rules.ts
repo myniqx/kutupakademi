@@ -227,12 +227,12 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
   },
   'g-power-ile-orneklem-buyuklugu-hesaplama-analizi': {
     tr: {
-      focus: 'G Power',
-      secondary: ['örneklem büyüklüğü', 'güç analizi', 'etki büyüklüğü', 'alfa', 'power', 'a priori'],
+      focus: 'G*Power örneklem büyüklüğü hesaplama',
+      secondary: ['güç analizi', 'a priori', 'etki büyüklüğü', 'Cohen d', 'kayıp payı', 'etik kurul', 'APA 7'],
     },
     en: {
-      focus: 'G Power',
-      secondary: ['sample size', 'power analysis', 'effect size', 'alpha', 'statistical power', 'a priori'],
+      focus: 'G*Power sample size calculation',
+      secondary: ['power analysis', 'a priori', 'effect size', 'Cohen d', 'attrition', 'IRB', 'APA 7'],
     },
   },
   'meta-analiz-yaptirma': {

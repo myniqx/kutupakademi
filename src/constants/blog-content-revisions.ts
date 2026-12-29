@@ -22,7 +22,7 @@ export type BlogContentRevision = {
 const revisions: BlogContentRevision[] = [
   {
     slug: 'aracilik-etkisi-analizi-yaptirma',
-    lastModified: '2026-12-16T18:00:00.000Z',
+    lastModified: '2026-12-29T14:00:00.000Z',
     tr: `**Aracılık etkisi analizi**, bağımsız bir değişkenin (X) bağımlı değişken (Y) üzerindeki etkisinin ne kadarının üçüncü bir değişken (M, aracı değişken) üzerinden aktarıldığını test eden bir analizdir. Temel soru "X, Y'yi etkiliyor mu?" değil, "X, Y ile M aracılığıyla nasıl ilişkili?" sorusudur. Bugün en yaygın test yolu, dolaylı etkiyi (a × b) bootstrap güven aralığıyla değerlendirmektir.
 
 Bu yazıda aracılık etkisi analizi modelinin mantığını, SPSS PROCESS ve AMOS ile test adımlarını, gösterim amaçlı bir örnek üzerinden sonuçların nasıl okunup raporlanacağını ve analiz desteği alırken nelerin hazırlanması gerektiğini bulabilirsiniz.
@@ -43,7 +43,16 @@ Basit aracılık modelinde şu etkiler bulunur:
 
 ## Aracı ve Düzenleyici Değişken Farkı
 
-Aracı değişken, etkinin nasıl veya neden ortaya çıktığını açıklar (X → M → Y). Düzenleyici değişken ise etkinin kimde veya hangi koşulda güçlendiğini ya da zayıfladığını gösterir (X × W → Y). Bu ayrım [Baron ve Kenny'nin (1986) makalesinde](https://doi.org/10.1037/0022-3514.51.6.1173) ayrıntılı biçimde ele alınır. Düzenleyici değişkenler için [düzenleyici değişken analizi](/blog/duzenleyici-degisken-analizi) yazımıza bakabilirsiniz.
+| Ölçüt | Aracı Değişken (M — Mediasyon) | Düzenleyici Değişken (W — Moderasyon) |
+| --- | --- | --- |
+| Yanıtladığı soru | X'in Y üzerindeki etkisi **nasıl / neden** oluşur? | X ile Y ilişkisi **kimde / hangi koşulda** değişir? |
+| Kavramsal yol | X → M → Y | X × W → Y |
+| Test edilen parametre | Dolaylı etki (a × b) ve %95 Bootstrap GA | Etkileşim terimi (Int_1: X × W) ve ΔR² |
+| SPSS PROCESS modeli | Model 4 (paralel) / Model 6 (seri) | Model 1 (basit moderasyon) |
+
+Bu ayrım [Baron ve Kenny'nin (1986) makalesinde](https://doi.org/10.1037/0022-3514.51.6.1173) ayrıntılı biçimde ele alınır. Düzenleyici değişkenler için [düzenleyici değişken analizi](/blog/duzenleyici-degisken-analizi) yazımıza bakabilirsiniz.
+
+![Aracılık etkisi analizi PROCESS Model 4 kavramsal yol diyagramı: a, b, c üssü yolları ve bootstrap dolaylı etki özeti](/blogs/aracilik-etkisi-analizi-yaptirma/aracilik-etkisi-analizi-model-4-yol-diyagrami.webp)
 
 ## Baron ve Kenny Adımlarından Dolaylı Etki Testine
 
@@ -75,14 +84,24 @@ Danışmanınız veya hedef dergi "tam" ve "kısmi" aracılık terimlerini bekli
 
 PROCESS, Andrew F. Hayes'in geliştirdiği ve [kendi sitesinden](https://www.afhayes.com/) indirilen ücretsiz bir eklentidir. Basit aracılık etkisi analizi için Model 4 kullanılır.
 
-1. PROCESS'i SPSS'e kurun ve Analyze > Regression menüsünden açın.
-2. Bağımlı değişkeni Y, bağımsız değişkeni X, aracıyı M alanına yerleştirin. Kontrol değişkenleri varsa ilgili alana ekleyin.
-3. Model numarası olarak 4'ü seçin.
-4. Bootstrap örnek sayısını kontrol edin. Hayes'in belgelerine göre PROCESS dolaylı etki için varsayılan olarak 5.000 örnekli yüzdelik bootstrap güven aralığı üretir ([PROCESS ek belgesi](https://www.afhayes.com/public/RaLM2appS1.pdf)).
-5. Sonuçların tekrar üretilebilmesi için rastgele sayı çekirdeğini (seed) sabitleyin ve raporlayın.
-6. Gerekirse toplam etki ve standartlaştırılmış etki çıktılarını isteyin.
+1. PROCESS'i SPSS'e kurun ve Analyze > Regression > PROCESS v4.x menüsünden açın.
+2. **8 karakter değişken adı kontrolü:** SPSS veri dosyanızdaki değişken adları 8 karakterden uzunsa PROCESS uyarı verir; ya değişkenleri kısaltın (ör. Istek, Tatmin) ya da sağ üstteki Long variable names düğmesinden onay verin.
+3. Bağımlı değişkeni Y, bağımsız değişkeni X, aracıyı Mediator(s) M alanına yerleştirin. Kontrol değişkenleri varsa Covariate(s) alanına ekleyin.
+4. Model number olarak 4'ü seçin; Confidence intervals 95 ve Number of bootstrap samples 5000 (varsayılan yüzdelik bootstrap güven aralığı, [PROCESS ek belgesi](https://www.afhayes.com/public/RaLM2appS1.pdf)) olarak kalsın.
+5. Options penceresinde Show total effect model (Model 4, 6, 80, 81, 82) ve Standardized effects seçeneklerini işaretleyin; tekrar üretilebilirlik için Seed değerini sabitleyip not alın.
+6. OK düğmesine basarak çıktıyı üretin (Do not use PASTE button uyarısına dikkat edin).
 
-Dolaylı etkinin %95 bootstrap güven aralığı sıfırı içermiyorsa dolaylı etki anlamlı kabul edilir. Menü adları PROCESS sürümüne göre küçük farklılıklar gösterebilir. Diğer modeller ve menü ayrıntıları için [SPSS PROCESS makro rehberimize](/blog/spss-process-makro-odev) bakabilirsiniz.
+### BootLLCI ve BootULCI Sıfır Kontrolü Karar Tablosu
+
+PROCESS çıktısının en altındaki Indirect effect(s) of X on Y tablosunda anlamlılık p değeriyle değil, BootLLCI (alt sınır) ve BootULCI (üst sınır) değerlerinin sıfırı içerip içermemesiyle değerlendirilir:
+
+| BootLLCI | BootULCI | Sıfırı İçeriyor mu? | Karar |
+| --- | --- | --- | --- |
+| Pozitif (+) | Pozitif (+) | Hayır | Anlamlı pozitif dolaylı etki (aracılık var) |
+| Negatif (−) | Negatif (−) | Hayır | Anlamlı negatif dolaylı etki (aracılık var) |
+| Negatif (−) | Pozitif (+) | Evet (0 aralıkta) | Dolaylı etki anlamlı değil (aracılık yok) |
+
+Menü adları PROCESS sürümüne göre küçük farklılıklar gösterebilir. Kurulum ve diğer modellerin tam rehberi için [SPSS PROCESS makro rehberimize](/blog/spss-process-makro-odev) bakabilirsiniz.
 
 ## AMOS veya Diğer YEM Programlarıyla Aracılık Etkisi Analizi
 
@@ -100,6 +119,8 @@ Gizil değişkenler, ölçüm modeli veya karmaşık yol yapıları olduğunda [
 Bazı modellerde X'in Y ile ilişkisi birden fazla aracı üzerinden açıklanır. Aracılar birbirinden bağımsız çalışıyorsa paralel aracılık, biri diğerini etkiliyorsa (X → M₁ → M₂ → Y) seri aracılık söz konusudur. Her aracının dolaylı etkisi ayrı ayrı raporlanır; ayrıca dolaylı etkiler arasındaki fark test edilebilir.
 
 Dolaylı etkinin büyüklüğü üçüncü bir değişkene göre değişiyorsa düzenleyicili aracılıktan söz edilir. Örneğin desteğin iş tatmini üzerinden ayrılma niyetine aktarılan etkisi, kıdeme göre farklılaşabilir. Bu durumda karar, [Hayes (2015)](https://doi.org/10.1080/00273171.2014.962683) tarafından önerilen düzenleyicili aracılık indeksine ve bu indeksin bootstrap güven aralığına göre verilir.
+
+![SPSS PROCESS makro aracılık ve düzenleyicili aracılık modelleri yol diyagramları: Model 1, 4, 6, 7, 8, 14, 58 ve 59](/blogs/aracilik-etkisi-analizi-yaptirma/spss-process-makro-aracilik-duzenleyicili-modeller.webp)
 
 ## Örnek Senaryo: Sonuçları Okumak
 
@@ -122,7 +143,9 @@ Okuma adımları:
 3. Toplam etki, doğrudan ve dolaylı etkinin toplamıdır: -0.10 + (-0.15) ≈ -0.25.
 4. Veri kesitsel olduğu için yorum "yordar" ve "ilişkilidir" diliyle yapılır; nedensellik iddiası sınırlılık olarak belirtilir.
 
-Örnek raporlama cümlesi: "İşyerinde algılanan desteğin işten ayrılma niyeti üzerindeki dolaylı etkisi iş tatmini üzerinden anlamlıydı, ab = -0.15, %95 bootstrap GA [-0.22, -0.08] (5.000 örnek). Doğrudan etki anlamlı değildi, c' = -0.10, SE = 0.06, p = .096."
+### Kopyala-Yapıştır APA 7 Raporlama Şablonu (Model 4)
+
+> *"İşyerinde algılanan desteğin (X) işten ayrılma niyeti (Y) üzerindeki etkisinde iş tatmininin (M) aracı rolü, SPSS PROCESS makrosu (Model 4; 5.000 bootstrap örneği, %95 güven aralığı) ile incelenmiştir (Hayes, 2022). Algılanan destek iş tatminini pozitif yönde (b = 0.42, SE = 0.06, p < .001), iş tatmini ise ayrılma niyetini negatif yönde yordamıştır (b = -0.35, SE = 0.07, p < .001). Bootstrap analizi iş tatmini üzerinden anlamlı bir dolaylı etki ortaya koymuştur, ab = -0.15, %95 bootstrap GA [-0.22, -0.08]. İş tatmini kontrol edildiğinde doğrudan etki anlamlı kalmamış (c' = -0.10, SE = 0.06, p = .096), bu durum yalnızca dolaylı aracılık örüntüsüne işaret etmiştir."*
 
 ## Sık Yapılan Hatalar
 
@@ -194,7 +217,16 @@ A simple mediation model contains the following effects:
 
 ## Mediator vs. Moderator Variables
 
-A mediator explains how or why an effect occurs (X → M → Y). A moderator shows for whom or under which conditions an effect becomes stronger or weaker (X × W → Y). This distinction is discussed in detail in [Baron and Kenny’s (1986) article](https://doi.org/10.1037/0022-3514.51.6.1173). For moderators, see our article on [moderator variable analysis](/en/blog/duzenleyici-degisken-analizi).
+| Criterion | Mediator (M — Mediation) | Moderator (W — Moderation) |
+| --- | --- | --- |
+| Core question | **How / why** does X affect Y? | **For whom / under what condition** does X → Y change? |
+| Conceptual path | X → M → Y | X × W → Y |
+| Parameter tested | Indirect effect (a × b) & 95% Bootstrap CI | Interaction term (Int_1: X × W) & ΔR² |
+| SPSS PROCESS model | Model 4 (parallel) / Model 6 (serial) | Model 1 (simple moderation) |
+
+This distinction is discussed in detail in [Baron and Kenny’s (1986) article](https://doi.org/10.1037/0022-3514.51.6.1173). For moderators, see our article on [moderator variable analysis](/en/blog/duzenleyici-degisken-analizi).
+
+![Mediation analysis PROCESS Model 4 conceptual path diagram showing paths a, b, c prime, and bootstrap indirect effect](/blogs/aracilik-etkisi-analizi-yaptirma/mediation-analysis-model-4-path-diagram-en.webp)
 
 ## From Baron and Kenny’s Steps to Testing the Indirect Effect
 
@@ -226,18 +258,28 @@ If your supervisor or target journal expects the terms "full" and "partial" medi
 
 PROCESS is a free add-on developed by Andrew F. Hayes and downloaded from [his website](https://www.afhayes.com/). Model 4 is used for simple mediation.
 
-1. Install PROCESS in SPSS and open it from the Analyze > Regression menu.
-2. Place the dependent variable in the Y field, the independent variable in the X field and the mediator in the M field. If there are control variables, add them to the relevant field.
-3. Choose 4 as the model number.
-4. Check the number of bootstrap samples. According to Hayes’s documentation, PROCESS produces a percentile bootstrap confidence interval based on 5,000 samples for the indirect effect by default ([PROCESS appendix](https://www.afhayes.com/public/RaLM2appS1.pdf)).
-5. Fix the random number seed and report it so that the results can be reproduced.
-6. If needed, request the total effect and standardized effect output.
+1. Install PROCESS in SPSS and open it from Analyze > Regression > PROCESS v4.x.
+2. **8-character variable name check:** If any variable name exceeds 8 characters, PROCESS flags a warning—either shorten names (e.g., Support, JobSat) or enable confirmation via the Long variable names button.
+3. Place the dependent variable in Y, independent variable in X, and mediator in Mediator(s) M. Add control variables under Covariate(s).
+4. Set Model number to 4; keep Confidence intervals at 95 and Number of bootstrap samples at 5,000 (default percentile bootstrap CI, [PROCESS appendix](https://www.afhayes.com/public/RaLM2appS1.pdf)).
+5. In Options, check Show total effect model and Standardized effects, and fix the random seed so results remain reproducible.
+6. Click OK to execute (avoid the PASTE button as noted inside the dialog).
 
-If the 95% bootstrap confidence interval for the indirect effect does not include zero, the indirect effect is considered significant. Menu names may differ slightly between PROCESS versions. For other models and menu details, see our [SPSS PROCESS macro guide](/en/blog/spss-process-makro-odev).
+### BootLLCI & BootULCI Zero-Exclusion Decision Table
 
-## Mediation with AMOS or Other SEM Software
+In the Indirect effect(s) of X on Y table at the bottom of the PROCESS output, significance is evaluated by whether the 95% interval between BootLLCI and BootULCI excludes zero:
 
-When there are latent variables, a measurement model or complex path structures, [structural equation modeling](/en/yapisal-esitlik-modellemesi-analizi) may be preferred. In software such as AMOS, lavaan or Mplus, indirect effects are again tested with bootstrapping, and model fit is reported as well. Fit indices (CFI, TLI, RMSEA, SRMR) should be evaluated together rather than relying on a single cut-off value.
+| BootLLCI | BootULCI | Includes Zero? | Conclusion |
+| --- | --- | --- | --- |
+| Positive (+) | Positive (+) | No | Significant positive indirect effect (mediation supported) |
+| Negative (−) | Negative (−) | No | Significant negative indirect effect (mediation supported) |
+| Negative (−) | Positive (+) | Yes (crosses 0) | Non-significant indirect effect (no mediation) |
+
+Menu names may differ slightly between PROCESS versions. For installation and additional models, see our [SPSS PROCESS macro guide](/en/blog/spss-process-makro-odev).
+
+## Mediation Analysis with AMOS or Other SEM Software
+
+When there are latent variables, a measurement model or complex path structures, [structural equation modeling](/en/yapisal-esitlik-modellemesi-analizi) may be preferred for mediation analysis. In software such as AMOS, lavaan or Mplus, indirect effects are again tested with bootstrapping, and model fit is reported as well. Fit indices (CFI, TLI, RMSEA, SRMR) should be evaluated together rather than relying on a single cut-off value.
 
 | Situation | PROCESS (regression) | SEM (AMOS, lavaan, Mplus) |
 | --- | --- | --- |
@@ -252,11 +294,13 @@ In some models, the relationship between X and Y operates through more than one 
 
 When the size of an indirect effect depends on a third variable, the model is moderated mediation. For example, the indirect effect of workplace support on turnover intention through job satisfaction may differ by tenure. In such cases, the decision is based on the index of moderated mediation proposed by [Hayes (2015)](https://doi.org/10.1080/00273171.2014.962683) and its bootstrap confidence interval.
 
-## Example Scenario: Reading the Results
+![Andrew F. Hayes SPSS PROCESS macro mediation and moderated mediation path diagrams covering Models 1, 4, 6, 7, 8, 14, 58, and 59](/blogs/aracilik-etkisi-analizi-yaptirma/spss-process-makro-aracilik-duzenleyicili-modeller.webp)
+
+## Example Scenario: Reading Mediation Analysis Results
 
 This scenario is not a real study; the values are for illustration only.
 
-In a cross-sectional survey of 240 employees, the question is whether the relationship between perceived workplace support (X) and turnover intention (Y) is explained through job satisfaction (M). The analysis is run with PROCESS Model 4 and 5,000 bootstrap samples.
+In a cross-sectional survey of 240 employees, mediation analysis tests whether the relationship between perceived workplace support (X) and turnover intention (Y) is explained through job satisfaction (M). The analysis is run with PROCESS Model 4 and 5,000 bootstrap samples.
 
 | Effect | b | SE | p | 95% CI |
 | --- | --- | --- | --- | --- |
@@ -273,7 +317,9 @@ How to read it:
 3. The total effect is the sum of the direct and indirect effects: -0.10 + (-0.15) ≈ -0.25.
 4. Because the data are cross-sectional, the interpretation uses wording such as "predicts" and "is associated with"; any causal claim is noted as a limitation.
 
-Example reporting sentence: "The indirect effect of perceived workplace support on turnover intention through job satisfaction was significant, ab = -0.15, 95% bootstrap CI [-0.22, -0.08] (5,000 samples). The direct effect was not significant, c' = -0.10, SE = 0.06, p = .096."
+### Copy-and-Paste APA 7 Reporting Template (Model 4)
+
+> *"The mediating role of job satisfaction (M) in the relationship between perceived workplace support (X) and turnover intention (Y) was tested using the SPSS PROCESS macro (Model 4; 5,000 bootstrap samples, 95% CI). Workplace support positively predicted job satisfaction (b = 0.42, SE = 0.06, p < .001), which in turn negatively predicted turnover intention (b = -0.35, SE = 0.07, p < .001). Bootstrap testing revealed a significant indirect effect, ab = -0.15, 95% bootstrap CI [-0.22, -0.08]. Controlling for job satisfaction, the direct effect was non-significant (c' = -0.10, SE = 0.06, p = .096), indicating indirect-only mediation."*
 
 ## Common Mistakes
 
@@ -328,7 +374,7 @@ Yes, you should. The tables and explanations are prepared so that you can interp
   },
   {
     slug: 'duzenleyici-degisken-analizi',
-    lastModified: '2026-12-16T18:00:00.000Z',
+    lastModified: '2026-12-29T14:00:00.000Z',
     tr: `**Düzenleyici değişken analizi** (moderasyon analizi), bağımsız değişken (X) ile bağımlı değişken (Y) arasındaki ilişkinin gücünün veya yönünün üçüncü bir değişkenin (W, düzenleyici değişken) düzeyine göre değişip değişmediğini test eder. Temel soru "X ile Y arasındaki ilişki hangi koşulda veya kimde daha güçlü?" sorusudur. Analiz genellikle regresyon modeline X × W etkileşim teriminin eklenmesiyle yapılır.
 
 Bu yazıda düzenleyici değişken analizi mantığını, etkileşimin nasıl test edildiğini, SPSS PROCESS Model 1 adımlarını, gösterim amaçlı bir örnek üzerinden sonuçların nasıl okunup raporlanacağını ve sık yapılan hataları bulabilirsiniz.
@@ -374,11 +420,23 @@ Etkileşim anlamlı çıktığında sonraki soru şudur: X'in etkisi W'nin hangi
 
 PROCESS, Andrew F. Hayes'in geliştirdiği ve [kendi sitesinden](https://www.afhayes.com/) indirilen ücretsiz bir eklentidir. Basit moderasyon için Model 1 kullanılır.
 
-1. PROCESS'i Analyze > Regression menüsünden açın.
-2. Y ve X değişkenlerini yerleştirin. Düzenleyiciyi, PROCESS sürümüne göre W veya M alanına koyun. Model 1'i seçin.
-3. Sürekli değişkenler için ortalamaya göre merkezleme seçeneğini işaretleyin. Bu seçenek yorumu kolaylaştırır.
-4. Koşullu etkiler için -1 SS, ortalama ve +1 SS ya da yüzdelik değerleri seçin. Sürekli düzenleyicide Johnson-Neyman çıktısını isteyin.
-5. Grafik çizmek için PROCESS'in ürettiği görselleştirme verisini isteyin.
+1. PROCESS'i Analyze > Regression > PROCESS v4.x menüsünden açın.
+2. **8 karakter değişken adı kontrolü:** Değişken adlarınız 8 karakterden uzunsa kısaltın (ör. Stres, Destek, Tuken) veya sağ üstteki Long variable names sekmesinden onaylayın.
+3. Y, X ve Moderator variable W alanlarını doldurup Model number olarak 1'i seçin.
+4. **Options penceresinde şu üç kritik ayarı işaretleyin:** (a) Generate code for visualizing interactions (etkileşim grafiği verisi), (b) Mean center for construction of products > Only continuous variables that define products (sürekli değişkenleri merkezleme), (c) Conditioning values > -1SD, Mean, +1SD ve sürekli düzenleyicide Johnson-Neyman output kutucuğu.
+5. Continue ve ardından OK düğmesine basarak çıktıyı üretin.
+
+![SPSS PROCESS Model 1 Options penceresinde etkileşim grafiği kodu, sürekli değişkenleri ortalamaya merkezleme, -1SD Mean +1SD ve Johnson-Neyman ayarları](/blogs/duzenleyici-degisken-analizi/spss-process-model-1-options-merkezleme-ekrani.webp)
+
+### Çıktıda Int_1 ve ΔR² Nasıl Okunur?
+
+PROCESS Model 1 çıktısında düzenleyici etkinin varlığını doğrulayan iki temel tablo satırı vardır:
+
+| Çıktı Bölümü | Kontrol Edilen Satır | Anlamlılık Ölçütü |
+| --- | --- | --- |
+| **Model Summary & Model Tablosu** | Int_1 (X × W etkileşim katsayısı b₃) | p < .05 ve %95 GA (LLCI–ULCI) sıfırı içermiyorsa düzenleyici etki anlamlıdır |
+| **Test(s) of highest order unconditional interaction(s)** | X*W satırındaki R2-chng (ΔR²), F ve p | Etkileşim teriminin modele kattığı ek açıklanan varyans anlamlı mı? |
+| **Conditional effects of the focal predictor** | -1 SS, Ortalama ve +1 SS satırları | X'in Y üzerindeki etkisinin W'nin hangi düzeylerinde anlamlı olduğunu gösterir |
 
 Basit moderasyonda etkileşim katsayısı olağan regresyon testleriyle değerlendirilir. Bootstrap, esas olarak dolaylı etkiler gibi örneklem dağılımı normal olmayan büyüklükler için gerekir. Menü ayrıntıları ve diğer modeller için [SPSS PROCESS makro rehberimize](/blog/spss-process-makro-odev) bakabilirsiniz.
 
@@ -387,6 +445,8 @@ Basit moderasyonda etkileşim katsayısı olağan regresyon testleriyle değerle
 ## Etkileşim Grafiği Nasıl Okunur?
 
 Etkileşim grafiğinde yatay eksende X, dikey eksende Y yer alır ve W'nin düşük, ortalama ve yüksek düzeyleri için ayrı çizgiler çizilir. Çizgiler paralelse düzenleyici etki yoktur. Çizgilerin eğimi farklılaşıyorsa X'in etkisi W'ye göre değişiyor demektir. Çizgiler gözlenen veri aralığı içinde kesişiyorsa etkinin yönü de değişebilir. Grafik, okura etkileşimin anlamını tablodan daha hızlı anlatır; ancak hangi düzeylerde etkinin anlamlı olduğu basit eğimler veya Johnson-Neyman çıktısıyla gösterilmelidir.
+
+![Düzenleyici değişken analizi PROCESS Model 1 kavramsal etkileşim diyagramı ve düşük, ortalama, yüksek sosyal destek düzeylerinde basit eğimler grafiği](/blogs/duzenleyici-degisken-analizi/duzenleyici-degisken-analizi-model-1-etkilesim-diyagrami.webp)
 
 ## Örnek Senaryo: Sonuçları Okumak
 
@@ -417,7 +477,9 @@ Okuma adımları:
 3. Johnson-Neyman çıktısı, etkinin anlamlılığını yitirdiği bir destek düzeyi olup olmadığını gösterir. Bu değer örneklemde gözlenen aralık içinde yorumlanmalıdır.
 4. Veri kesitsel olduğu için nedensel dil kullanılmaz.
 
-Örnek raporlama cümlesi: "Sosyal desteğin iş stresi ile tükenmişlik arasındaki ilişkiyi düzenlediği görüldü, b = -0.15, SE = 0.05, t(236) = -3.00, p = .003, ΔR² = .03. İş stresinin tükenmişlik üzerindeki koşullu etkisi, sosyal desteğin düşük düzeyinde (-1 SS) b = 0.63, yüksek düzeyinde (+1 SS) b = 0.33 idi."
+### Kopyala-Yapıştır APA 7 Raporlama Şablonu (Model 1)
+
+> *"İş stresi (X) ile tükenmişlik (Y) arasındaki ilişkide algılanan sosyal desteğin (W) düzenleyici rolü, SPSS PROCESS makrosu (Model 1; sürekli değişkenler ortalamaya göre merkezlenmiş) ile sınanmıştır. Etkileşim terimi istatistiksel olarak anlamlı bulunmuş (Int_1: b = -0.15, SE = 0.05, t(236) = -3.00, p = .003) ve açıklanan varyansa anlamlı katkı sağlamıştır (ΔR² = .03, F(1, 236) = 9.00, p = .003). Basit eğimler analizi, iş stresinin tükenmişlik üzerindeki pozitif etkisinin düşük sosyal destek düzeyinde (-1 SS; b = 0.63) daha güçlü, yüksek sosyal destek düzeyinde (+1 SS; b = 0.33) ise belirgin biçimde zayıfladığını göstermiştir."*
 
 ## Sık Yapılan Hatalar
 
@@ -504,15 +566,27 @@ When the interaction is significant, the next question is: at which levels of W 
 - **Johnson-Neyman technique:** Without choosing values in advance, it finds the range of W in which the effect of X is and is not significant (the region of significance). It is used for continuous moderators.
 - **Interaction plot:** Shows the relationship between X and Y with separate lines for low, medium and high levels of W. It is the clearest summary for the reader.
 
-## Applying SPSS PROCESS Model 1
+## Applying SPSS PROCESS Model 1 for Moderator Variable Analysis
 
 PROCESS is a free add-on developed by Andrew F. Hayes and downloaded from [his website](https://www.afhayes.com/). Model 1 is used for simple moderation.
 
-1. Open PROCESS from the Analyze > Regression menu.
-2. Place the Y and X variables. Depending on your PROCESS version, put the moderator in the W or M field. Choose Model 1.
-3. For continuous variables, tick the mean-centering option. This option makes interpretation easier.
-4. For conditional effects, choose -1 SD, the mean and +1 SD, or percentile values. For a continuous moderator, request the Johnson-Neyman output.
-5. To draw a plot, request the visualization data that PROCESS produces.
+1. Open PROCESS from Analyze > Regression > PROCESS v4.x.
+2. **8-character variable name check:** If any variable name exceeds 8 characters, shorten it (e.g., Stress, Support, Burnout) or confirm via the Long variable names button.
+3. Assign Y, X, and Moderator variable W, then set Model number to 1.
+4. **Configure three key settings inside Options:** (a) check Generate code for visualizing interactions, (b) under Mean center for construction of products choose Only continuous variables that define products, and (c) under Conditioning values choose -1SD, Mean, +1SD plus Johnson-Neyman output for continuous moderators.
+5. Click Continue and then OK to generate the output.
+
+![SPSS PROCESS Model 1 Options dialog showing visualization code, mean centering for continuous predictors, -1SD Mean +1SD conditioning, and Johnson-Neyman settings](/blogs/duzenleyici-degisken-analizi/spss-process-model-1-options-merkezleme-ekrani.webp)
+
+### How to Read Int_1 and ΔR² in PROCESS Model 1 Output
+
+Two core output lines confirm whether moderation holds:
+
+| Output Section | Key Row to Inspect | Significance Criterion |
+| --- | --- | --- |
+| **Model Table** | Int_1 (X × W interaction slope b₃) | Significant moderation when p < .05 and 95% CI (LLCI–ULCI) excludes zero |
+| **Test(s) of highest order unconditional interaction(s)** | X*W row: R2-chng (ΔR²), F, and p | Tests whether adding the interaction increases explained variance significantly |
+| **Conditional effects of the focal predictor** | -1 SD, Mean, and +1 SD rows | Shows the exact slope and significance of X → Y at each level of W |
 
 In simple moderation, the interaction coefficient is evaluated with ordinary regression tests. Bootstrapping is mainly needed for quantities whose sampling distribution is not normal, such as indirect effects. For menu details and other models, see our [SPSS PROCESS macro guide](/en/blog/spss-process-makro-odev).
 
@@ -521,6 +595,8 @@ In simple moderation, the interaction coefficient is evaluated with ordinary reg
 ## How to Read an Interaction Plot
 
 In an interaction plot, X is placed on the horizontal axis, Y on the vertical axis, and separate lines are drawn for low, mean, and high levels of W. Parallel lines indicate no moderation effect. When the slopes diverge, the effect of X changes across levels of W; if the lines cross within the observed range of the data, the direction of the effect may also change. An interaction plot communicates the pattern faster than a table alone, but simple slopes or Johnson-Neyman output should still be reported to show at which levels of W the effect is statistically significant.
+
+![Moderator variable analysis PROCESS Model 1 conceptual interaction diagram and simple slopes across low, mean, and high social support](/blogs/duzenleyici-degisken-analizi/moderation-analysis-model-1-interaction-diagram-en.webp)
 
 ## Example Scenario: Reading the Results
 
@@ -551,7 +627,9 @@ How to read it:
 3. The Johnson-Neyman output shows whether there is a level of support at which the effect loses significance. This value should be interpreted within the range observed in the sample.
 4. Because the data are cross-sectional, causal language is not used.
 
-Example reporting sentence: "Social support moderated the relationship between job stress and burnout, b = -0.15, SE = 0.05, t(236) = -3.00, p = .003, ΔR² = .03. The conditional effect of job stress on burnout was b = 0.63 at a low level of social support (-1 SD) and b = 0.33 at a high level (+1 SD)."
+### Copy-and-Paste APA 7 Reporting Template (Model 1)
+
+> *"The moderating role of perceived social support (W) in the relationship between job stress (X) and burnout (Y) was tested using the SPSS PROCESS macro (Model 1; continuous predictors mean-centered). The interaction term was statistically significant (Int_1: b = -0.15, SE = 0.05, t(236) = -3.00, p = .003), accounting for a significant increase in explained variance (ΔR² = .03, F(1, 236) = 9.00, p = .003). Simple slopes analysis revealed that the positive effect of job stress on burnout was stronger at low social support (-1 SD; b = 0.63) and attenuated noticeably at high social support (+1 SD; b = 0.33)."*
 
 ## Common Mistakes
 
@@ -564,7 +642,7 @@ Example reporting sentence: "Social support moderated the relationship between j
 
 ## What Does Moderator Variable Analysis Support Include?
 
-Analyses are carried out by our experts who hold doctoral degrees in psychometrics and biostatistics. Support covers the following steps:
+Our doctoral specialists in psychometrics and biostatistics deliver end-to-end moderator variable analysis support covering the following steps:
 
 - Checking whether the hypothesis is correctly framed as moderation.
 - Data preparation, centering and coding of categorical moderators.
