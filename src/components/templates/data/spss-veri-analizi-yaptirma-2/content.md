@@ -1,4 +1,4 @@
-# SPSS Veri Analizi Yaptırma
+# SPSS Veri Analizi Nasıl Yapılır? 7 Adımlık Uygulama Rehberi
 
 **SPSS veri analizi**, araştırma verilerinin [IBM SPSS Statistics](https://www.ibm.com/docs/en/spss-statistics/32.0.0?topic=values-introduction-missing) ortamında temizlenmesi, dağılım ve varsayım kontrollerinin yapılması, hipotezlere uygun testlerin çalıştırılması ve bulguların tez ya da makale için APA 7 düzeninde raporlanması sürecidir. Güvenilir sonuç, menüden test seçmeden önce kurulan doğru hazırlık ve varsayım zincirine dayanır.
 
@@ -52,7 +52,7 @@ Sürecin hızlı ve pürüzsüz ilerlemesi için şu dokümanları paylaşmanız
 - Araştırma soruları, hipotezler ve varsa danışman/hakem notları
 - Üniversitenizin tez yazım kılavuzu veya hedef derginin formatı ve teslim tarihi
 
-Doğru analiz desteğini seçerken nelere dikkat etmeniz gerektiğini adım adım incelemek için [SPSS analizi yaptırma](/spss-analizi-yaptirma) rehberimize ve [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazımıza da göz atabilirsiniz.
+Doğrudan uzman ekiple çalışma kapsamı ve teslimat detayları için [SPSS analizi yaptırma](/spss-analizi-yaptirma) hizmet sayfamıza, maliyet ölçütleri için [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) rehberimize göz atabilirsiniz.
 
 ## 3. Sık Sorulan Sorular (SSS)
 
@@ -74,7 +74,7 @@ Evet. Analiz sonrası jüri veya dergi hakemlerinden gelen ek tablo, etki büyü
 
 ### Aracılık, düzenleyici etki veya yapısal eşitlik analizi de yapılabilir mi?
 
-Evet. Gözlenen değişkenlerle aracılık/moderasyon için SPSS PROCESS makrosu, gizil değişkenli ölçüm ve yapısal modeller için ise AMOS, Mplus, SmartPLS veya R (`lavaan`) üzerinden analiz yürütülür.
+Evet. Gözlenen değişkenlerle aracılık/moderasyon için [SPSS PROCESS makro rehberimizde](/blog/spss-process-makro-odev) detaylandırılan modeller, gizil değişkenli ölçüm ve yapısal modeller için ise AMOS, Mplus, SmartPLS veya R (`lavaan`) üzerinden analiz yürütülür.
 
 ## 4. Uzman Ekiple SPSS Veri Analizi Desteği
 

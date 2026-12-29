@@ -52,8 +52,9 @@ Uygulama sonrasında kendi hazırladığınız APA 7 tabloları ve bulgu yorumla
 
 Analiz sürecinizde farklı bir aşamadaysanız aşağıdaki sayfalar daha doğrudan bilgi sunar:
 
+- Tez veya makale analizinizi doğrudan uzman ekibe yaptırmak için [SPSS Analizi Yaptırma](/spss-analizi-yaptirma)
 - Kendi verinizde test seçimi ve yorum desteği için [SPSS Danışmanlık Hizmeti](/spss-danismanlik-hizmeti)
-- Analiz sürecini baştan sona planlamak için [SPSS Veri Analizi Desteği](/spss-veri-analizi-yaptirma-2)
+- Analiz adımlarını 7 aşamada incelemek için [SPSS Veri Analizi Rehberi](/spss-veri-analizi-yaptirma-2)
 - Ders ve proje ödevlerinde yöntemsel rehberlik için [SPSS Ödevi Rehberliği](/spss-odevi-yaptirma)
 - Veri toplamadan önce örneklem büyüklüğü belirlemek için [G Power ile Örneklem Büyüklüğü Hesaplama](/g-power-ile-orneklem-buyuklugu-hesaplama-analizi)
 - Yapısal modeller ve gizil değişkenler için [Yapısal Eşitlik Modellemesi Analizi](/yapisal-esitlik-modellemesi-analizi)

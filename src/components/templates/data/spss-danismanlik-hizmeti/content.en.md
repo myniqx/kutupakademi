@@ -17,14 +17,14 @@ At the center of this service is not only “performing the analysis,” but als
 
 In this respect, methodological guidance acts as a companion that helps researchers conduct the analysis process consciously.
 
-## What Is the Difference Between SPSS Consulting and Full SPSS Data Analysis?
+## What Is the Difference Between SPSS Consulting and Full SPSS Analysis Service?
 
-Kutup Akademi’s [SPSS Data Analysis](/en/spss-veri-analizi-yaptirma-2) service focuses on operational execution and table preparation for complex datasets. **SPSS consulting**, by contrast, centers on decision-making, output interpretation, and committee or peer-review readiness.
+Kutup Akademi’s [SPSS Analysis Service](/en/spss-analizi-yaptirma) focuses on end-to-end operational execution and APA 7 table preparation for journal articles and doctoral/master's theses. **SPSS consulting**, by contrast, centers on decision-making, output interpretation, and committee or peer-review readiness.
 
 | Support Model | Core Focus | Researcher's Role | Best Suited For |
 | --- | --- | --- | --- |
 | **SPSS Consulting** | Test selection, assumption checks, output interpretation, defense prep | Runs the workflow while validating decisions with an expert | Researchers who want full command during defense or review |
-| **SPSS Data Analysis** | Data cleaning, multivariate execution, comprehensive tables | Defines scope and hypotheses; reviews deliverables | Time-constrained thesis or multi-scale journal projects |
+| **SPSS Analysis Service** | Data cleaning, multivariate execution, comprehensive APA 7 tables | Defines scope and hypotheses; reviews deliverables | Time-constrained journal or multi-scale thesis projects |
 | **SPSS Training** | Software navigation and applied statistical literacy | Learns methods step by step through guided lessons | Scholars building long-term independent analysis skills |
 
 Clarifying this distinction upfront ensures you choose the format that matches your academic timeline and learning goals.

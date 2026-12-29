@@ -51,17 +51,23 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
   },
   'spss-analizi-yaptirma': {
     tr: {
-      seoTitle: 'SPSS Analizi Yaptırma Rehberi: Doğru Desteği Seçme',
-      description: 'SPSS analizi yaptırma sürecinde doğru desteği nasıl seçersiniz? Kapsam, veri hazırlığı, kalite ölçütleri, fiyat etkenleri ve uzman danışmanlık rehberi.',
+      seoTitle: 'SPSS Analizi Yaptırma: Tez & Makale İstatistik Hizmeti',
+      description: 'SPSS analizi yaptırma hizmeti ile tez ve makale verilerinizi doktora düzeyinde uzman ekiple analiz ettirin. .sav, .spv ve APA 7 teslimatı için teklif alın.',
     },
     en: {
-      seoTitle: 'SPSS Analysis Support Guide: Choosing the Right Team',
-      description: 'How to choose reliable SPSS analysis support for theses and articles: scope planning, quality criteria, pricing factors, APA 7 reporting, and FAQs.',
+      seoTitle: 'SPSS Analysis Service: Expert Thesis & Journal Support',
+      description: 'Get expert SPSS analysis service for your thesis or journal article. Receive cleaned .sav, .spv outputs, and APA 7 tables from our doctoral team. Get a quote!',
     },
   },
   'spss-analiz-ucretleri': {
-    tr: { seoTitle: 'SPSS Analiz Ücretleri: Fiyatı Belirleyen Etkenler' },
-    en: { seoTitle: 'SPSS Analysis Pricing: Factors That Shape the Cost' },
+    tr: {
+      seoTitle: 'SPSS Analiz Ücretleri 2026: Tez ve Makale Fiyat Aralıkları',
+      description: 'SPSS analiz ücretleri 2026: Lisans, YL, doktora ve YEM/PROCESS için tahmini fiyat aralıkları, teslim süresi ve APA 7 dosya kapsamını hemen inceleyin.',
+    },
+    en: {
+      seoTitle: 'SPSS Analysis Pricing 2026: Practical Cost & Scope Guide',
+      description: "Explore 2026 SPSS analysis pricing ranges for coursework, master's theses, dissertations, and SEM/PROCESS models, including turnaround times and APA 7 files.",
+    },
   },
   'duzenleyici-degisken-analizi': {
     tr: {
