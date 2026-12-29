@@ -194,7 +194,7 @@ Deliverables include the cleaned .sav dataset, complete .spv output file, reprod
 
 ### Can you work with a raw Excel export from Google Forms or Qualtrics?
 
-Yes. Raw survey exports are coded, reverse-scored, screened for duplicates, missing data, and outliers, and converted into a properly labeled `.sav` file before testing.
+Yes. Raw survey exports are coded, reverse-scored, screened for duplicates, missing data, and outliers, and converted into a properly labeled .sav file before testing.
 
 ### What if I am unsure which statistical tests fit my hypotheses?
 
