@@ -424,47 +424,481 @@ To receive exact **SPSS analysis pricing** for your manuscript or thesis the sam
   },
   {
     slug: 'spss-ile-stres-ve-basa-cikma-stratejileri-analizi',
-    keywords: 'stres ölçeği analizi, başa çıkma stratejileri, SPSS veri analizi, psikoloji araştırmaları, stress and coping analysis',
-    lastModified: '2026-12-04T00:00:00.000Z',
+    keywords: 'algılanan stres ölçeği, stresle başa çıkma tarzları ölçeği, PSS-10, Brief COPE, ters madde kodlama, hiyerarşik regresyon, SPSS, APA 7, perceived stress scale SPSS',
+    lastModified: '2026-12-29T15:00:00.000Z',
+    coverImage: 'algilanan-stres-olcegi-spss-analizi-kapak-tr.webp',
+    coverImageEn: 'perceived-stress-scale-spss-analysis-cover-en.webp',
     tr: {
-      title: 'SPSS ile Stres ve Başa Çıkma Stratejileri Analizi',
-      description: 'Stres ve başa çıkma verilerini SPSS ile değerlendirirken ölçek yapısı, varsayımlar, test seçimi ve sonuç yorumlama ilkelerini öğrenin.',
-      summary: '- Ölçek puanları araştırma sorusuna göre yapılandırılır.\n- Test seçimi veri yapısı ve varsayımlarla gerekçelendirilir.\n- Akademik yorum ve nihai metin araştırmacıya aittir.',
-      introduction: 'Stres ve başa çıkma stratejilerini inceleyen araştırmalarda yalnızca toplam puanları karşılaştırmak yeterli değildir. Ölçeklerin yönü, alt boyutları, güvenirliği ve araştırma tasarımı birlikte değerlendirilmelidir.',
-      goal: 'Amaç, araştırmacının veri yapısını tanıması, uygun analiz seçeneklerini gerekçelendirmesi ve çıktıları araştırma sorusunun sınırları içinde yorumlayabilmesidir. Test seçimi ve varsayım kararlarında destek almak isterseniz [SPSS danışmanlık](/spss-danismanlik-hizmeti) sayfasına bakabilirsiniz.',
-      steps: [
-        'Ölçekteki ters maddeleri, alt boyutları ve puanlama yönergesini doğrulayın.',
-        'Eksik veri, aykırı değer ve dağılım özelliklerini analizden önce inceleyin.',
-        'Araştırma sorusuna göre grup karşılaştırması, ilişki veya yordama yaklaşımını belirleyin.',
-        'Seçilen testin varsayımlarını ve gerekli alternatifleri değerlendirin.',
-        'Etki büyüklüğü, güven aralığı ve sınırlılıkları sonuçlarla birlikte açıklayın.',
-      ],
-      checks: ['Ölçek puanlama yönergesi doğru uygulandı.', 'Test seçimi değişken ve örneklem yapısıyla uyumlu.', 'Varsayım kontrolleri raporlandı.', 'Sonuçlar nedensellik sınırları aşılmadan yorumlandı.'],
-      mistakes: ['Yalnızca p-değerine göre karar vermek.', 'Ters maddeleri ve alt boyutları kontrol etmemek.', 'Kesitsel ilişkileri nedensel etki olarak sunmak.'],
-      faq: [
-        { question: 'Hangi SPSS testi kullanılmalıdır?', answer: 'Tek bir standart test yoktur. Araştırma sorusu, ölçüm düzeyi, grup yapısı ve varsayımlar birlikte değerlendirilmelidir.' },
-        { question: 'Analiz sonuçları araştırmacı adına yazılır mı?', answer: 'Hayır. Test mantığı ve çıktıların nasıl okunacağı açıklanır; akademik yorum ve nihai metin araştırmacıya aittir.' },
-      ],
+      title: 'Algılanan Stres Ölçeği (PSS) ve Stresle Başa Çıkma SPSS Analizi Rehberi',
+      description: 'Algılanan stres ölçeği (PSS-10) puanlama, ters madde kodlama, SBTÖ/Brief COPE ve hiyerarşik regresyon SPSS analizi ile APA 7 raporlama rehberini inceleyin.',
+      summary: '- Akademik makaleler, doçentlik dosyaları ve psikoloji tezlerinde PSS-10, PSS-14, SBTÖ ve Brief COPE ölçeklerinin SPSS puanlama kurallarını açıklar.\n- Ters madde dönüştürme (4, 5, 7, 8), alt boyut Compute Variable formülleri ve Cronbach alfa / McDonald omega güvenirlik adımlarını sunar.\n- Hiyerarşik çoklu regresyon (ΔR², β, VIF) uygulama sırası ve kopyala-yapıştır APA 7 raporlama tablosunu içerir.',
+      coverAlt: 'Algılanan stres ölçeği (PSS-10), stresle başa çıkma tarzları ölçeği, ters madde kodlama ve hiyerarşik regresyon SPSS analizi kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Algılanan Stres Ölçeği (PSS) ve Stresle Başa Çıkma SPSS Analizi Rehberi
+
+**Algılanan stres ölçeği** ve başa çıkma stratejileri verilerinin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile analizi; ters maddelerin doğru dönüştürülmesi, alt boyut toplam puanlarının hesaplanması, örneklem içi güvenirlik doğrulaması ve araştırma hipotezine uygun hiyerarşik çoklu regresyon modellerinin kurulması sürecidir. Hakemli dergi makaleleri, doçentlik yayınları ve psikoloji tezlerinde her aşamanın denetlenebilir raporlanması gerekir.
+
+## 1. Akademik Çalışmalarda Kullanılan Stres ve Başa Çıkma Ölçekleri
+
+Psikoloji, sağlık bilimleri, eğitim ve örgütsel davranış araştırmalarında stres algısını ve başa çıkma tepkilerini ölçmek için standart psikometrik araçlar kullanılır. Doğru istatistiksel stratejiyi seçmeden önce kullanılan ölçeğin puan aralığı, alt boyut yapısı ve Türkçe uyarlama kanıtı netleştirilmelidir.
+
+| Ölçek | Özgün Kaynak | Türkçe Uyarlama | Madde ve Puanlama | Temel Alt Boyutlar / Çıktı |
+| :--- | :--- | :--- | :--- | :--- |
+| **PSS-14 (Algılanan Stres Ölçeği)** | Cohen vd. (1983) | Eskin vd. (2013) | 14 madde, 0–4 Likert (0–56) | Yetersiz öz-yeterlik algısı + Stres/rahatsızlık algısı |
+| **PSS-10 (Kısa Form)** | Cohen & Williamson (1988) | Eskin vd. (2013) | 10 madde, 0–4 Likert (0–40) | Tek toplam puan veya 2 alt boyut (4 ters madde) |
+| **SBTÖ (Stresle Başa Çıkma Tarzları Ölçeği)** | Folkman & Lazarus (1980) | Şahin & Durak (1995) | 30 madde, 0–3 Likert | Kendine güvenli, iyimser, çaresiz, boyun eğici, sosyal destek arama |
+| **Brief COPE** | Carver (1997) | Bacanlı vd. (2013) | 28 madde, 1–4 Likert | 14 ikişer maddelik strateji (problem ve duygu odaklı kümeler) |
+
+Hakemli dergilerde ölçek seçimi kadar, ölçeğin orijinal ve Türkçe uyarlama makalelerinin eksiksiz atıflanması da değerlendirme ölçütüdür. Örneğin Eskin ve arkadaşları (2013), PSS-14 ve PSS-10 formlarının Türk örneklemlerinde yüksek iç tutarlılık gösterdiğini raporlarken, Şahin ve Durak (1995) SBTÖ alt boyutlarının etkili (problem odaklı) ve etkisiz (duygu/çaresizlik odaklı) başa çıkma tarzlarını ayırdığını ortaya koymuştur.
+
+## 2. SPSS'te Algılanan Stres Ölçeği Puanlama ve Ters Madde Kodlama
+
+Stres ölçeklerinde yapılan en sık metodolojik hata, olumlu ifadeli maddeleri ters çevirmeden doğrudan toplam puan almaktır. PSS-10 formunda **4, 5, 7 ve 8. maddeler** (PSS-14'te 4, 5, 6, 7, 9, 10 ve 13. maddeler) olumlu başa çıkma algısını ölçer ve ters puanlanmalıdır.
+
+### Adım 1: Ters Maddeleri Yeni Değişkene Dönüştürme (Recode)
+
+1. Ham veriyi korumak için **Transform > Recode into Different Variables** yolunu izleyin (asla Recode into Same Variables kullanarak orijinal sütunların üzerine yazmayın).
+2. PSS-10 için pss4, pss5, pss7 ve pss8 değişkenlerini sağ panele aktarın ve yeni adlar verin (ör. pss4_r, pss5_r, pss7_r, pss8_r).
+3. **Old and New Values** penceresinde 0–4 Likert kodlaması için 0 → 4, 1 → 3, 2 → 2, 3 → 1 ve 4 → 0 eşleşmelerini tanımlayıp **Continue > OK** adımıyla uygulayın.
+
+### Adım 2: Toplam ve Alt Boyut Puanlarını Hesaplama (Compute Variable)
+
+1. **Transform > Compute Variable** penceresini açın ve Target Variable kutusuna PSS10_Toplam yazın.
+2. Eksik yanıtı olmayan katılımcılarda doğrudan SUM(pss1, pss2, pss3, pss4_r, pss5_r, pss6, pss7_r, pss8_r, pss9, pss10) formülünü kullanın.
+3. SBTÖ için beş alt boyutun her birini ayrı ayrı tanımlayın; örneğin kendine güvenli yaklaşım ile çaresiz yaklaşım puanlarını ayrı değişkenler hâlinde hesaplayıp genel tek bir toplam puan almaktan kaçının. Çünkü **stresle başa çıkma tarzları ölçeği** zıt yönlü stratejileri barındırır ve tüm maddelerin tek toplamda toplanması kuramsal olarak hatalıdır.
+
+## 3. Örnekleminizde Güvenirlik ve Yapı Geçerliği Kontrolü
+
+Bir ölçeğin uyarlama makalesinde yüksek güvenirlik raporlanmış olması, sizin örnekleminizde de aynı iç tutarlılığın sağlandığını kanıtlamaz. Hem SCI/SSCI dergileri hem de tez jürileri, mevcut çalışma verisi üzerinden hesaplanan Cronbach alfa ve madde-toplam korelasyonlarını görmek ister.
+
+- **Analyze > Scale > Reliability Analysis** menüsüne ters çevrilmiş maddelerle birlikte ölçek maddelerini ekleyin.
+- **Statistics** penceresinde Item, Scale, Scale if item deleted ve Correlations seçeneklerini işaretleyin; iç tutarlılık eşiği genellikle .70 ve üzeri olarak değerlendirilir.
+- Çok boyutlu Brief COPE veya SBTÖ verilerinde Cronbach alfa değerini tüm ölçek için değil, her bir alt boyut için ayrı ayrı raporlayın. Tau-eşdeğerlik varsayımı zedeleniyorsa McDonald omega katsayısını ekleyin; ayrıntılı psikometrik eşikler için [geçerlik ve güvenirlik analizi](/blog/gecerlik-ve-guvenirlik-analizi) rehberimizi inceleyebilirsiniz.
+
+## 4. Hiyerarşik Çoklu Regresyon Analizi (SPSS Uygulama Adımları)
+
+Stres ve başa çıkma araştırmalarında temel soru genellikle şudur: Demografik faktörler kontrol edildiğinde, algılanan stres ve başa çıkma stratejileri psikolojik iyi oluşu, tükenmişliği veya akademik performansı ne düzeyde yordar? Bu soruyu sınamanın en güçlü yolu **hiyerarşik çoklu regresyon** modelidir.
+
+1. **Varsayım Ön Kontrolü:** Sürekli bağımlı değişkenin artık dağılımını (P-P plot), eşvaryanslılığı (ZRESID × ZPRED saçılım grafiği), otokorelasyonu (Durbin–Watson ≈ 1.50–2.50) ve çoklu doğrusal bağlantıyı (VIF < 5, Tolerans > .20) kontrol edin.
+2. **Blok Yapısını Kurma:** **Analyze > Regression > Linear** penceresinde bağımlı değişkeni Dependent kutusuna yerleştirin.
+3. **Blok 1 (Kontrol Değişkenleri):** Yaş, cinsiyet (kukla kodlu) veya çalışma süresi gibi kontrol değişkenlerini Independent(s) alanına koyun ve **Next** düğmesine basın.
+4. **Blok 2 (Algılanan Stres):** PSS10_Toplam değişkenini ekleyin ve tekrar **Next** düğmesine basın.
+5. **Blok 3 (Başa Çıkma Stratejileri):** Problem odaklı (kendine güvenli, iyimser) ve duygu odaklı (çaresiz, boyun eğici) başa çıkma alt boyutlarını ekleyin.
+6. **İstatistik Seçenekleri:** **Statistics** düğmesinden R squared change, Descriptives, Part and partial correlations, Collinearity diagnostics ve Confidence intervals (95%) kutularını işaretleyerek çalıştırın.
+
+Eğer hipoteziniz başa çıkma stratejisinin stres ile sonuç değişkeni arasındaki ilişkide aracı (M) veya düzenleyici (W) rol üstlendiğini öne sürüyorsa, standart hiyerarşik regresyon yerine [SPSS PROCESS makro rehberi](/blog/spss-process-makro-odev) sayfasındaki Model 4 veya Model 1 adımlarını izlemelisiniz.
+
+## 5. Örnek Senaryo ve Kopyala-Yapıştır APA 7 Raporlama Tablosu
+
+Aşağıdaki gösterim amaçlı senaryo, sağlık çalışanlarında (N = 240) algılanan stres ve başa çıkma tarzlarının mesleki tükenmişliği yordamasını hiyerarşik çoklu regresyonla inceleyen bir makale veya tez bulgusunu özetler.
+
+| Model ve Yordayıcı Değişken | B | SH | β | t | p | VIF | ΔR² |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **Adım 1 (Kontrol)** | | | | | | | .04* |
+| Yaş | −0.18 | 0.08 | −.14 | −2.25 | .025 | 1.04 | |
+| Çalışma yılı | 0.24 | 0.11 | .13 | 2.18 | .030 | 1.04 | |
+| **Adım 2 (+ Stres)** | | | | | | | .29*** |
+| Algılanan stres (PSS-10) | 0.72 | 0.07 | .54 | 10.29 | < .001 | 1.18 | |
+| **Adım 3 (+ Başa Çıkma)** | | | | | | | .11*** |
+| Kendine güvenli yaklaşım | −0.41 | 0.09 | −.24 | −4.56 | < .001 | 1.42 | |
+| Çaresiz yaklaşım | 0.36 | 0.10 | .21 | 3.60 | < .001 | 1.49 | |
+
+*Not.* Toplam açıklanan varyans R² = .44, Düzeltilmiş R² = .43, F(5, 234) = 36.74, p < .001. * p < .05, *** p < .001.
+
+**APA 7 Örnek Raporlama Cümlesi:** Mesleki tükenmişliği yordayan değişkenleri belirlemek amacıyla üç aşamalı hiyerarşik çoklu regresyon analizi yürütülmüştür (Appelbaum vd., 2018). İlk adımda kontrol değişkenleri varyansın %4'ünü açıklamıştır (F(2, 237) = 4.94, p = .008). İkinci adımda **algılanan stres ölçeği** toplam puanı eklendiğinde açıklanan varyans anlamlı biçimde %29 artmıştır (ΔR² = .29, β = .54, p < .001). Üçüncü adımda başa çıkma tarzlarının eklenmesi modele %11 ek katkı sağlamıştır (ΔR² = .11, F(5, 234) = 36.74, p < .001); kendine güvenli yaklaşım tükenmişliği negatif (β = −.24, p < .001), çaresiz yaklaşım ise pozitif (β = .21, p < .001) yordamıştır.
+
+Stres bulgularını klinik kaygı ölçekleriyle birlikte ele alıyorsanız [kaygı düzeyi SPSS analizi](/blog/spss-ile-kaygi-duzeyi-analizi) yazımızı, pozitif–negatif duygu ve duygu düzenleme modellerini ekliyorsanız [duyguların SPSS analizi](/blog/spss-ile-duygularin-analizi) rehberimizi inceleyebilirsiniz.
+
+## 6. Sık Sorulan Sorular (SSS)
+
+### PSS-10 mu yoksa PSS-14 mü kullanmalıyım?
+
+Çoğu güncel hakemli dergi ve tez çalışması, psikometrik tutarlılığı daha yüksek ve katılımcı yükü daha düşük olduğu için 10 maddelik kısa formu (PSS-10) tercih eder. Önemli olan seçilen formun Türkçe uyarlama puanlama anahtarına sadık kalmak ve 4, 5, 7, 8. maddeleri eksiksiz ters kodlamaktır.
+
+### Stresle Başa Çıkma Tarzları Ölçeği'nden tek bir toplam puan hesaplanır mı?
+
+Hayır. SBTÖ ve Brief COPE birbirine zıt işlevli stratejileri (örneğin kendine güvenli yaklaşım ile çaresiz/boyun eğici yaklaşımı) birlikte içerir. Tüm maddeleri toplamak anlamlı farkları birbirini sıfırlayarak gizler; analizler mutlaka her alt boyut ayrı değişken olarak yürütülmelidir.
+
+### Algılanan stres puanları normal dağılmıyorsa regresyon yapılabilir mi?
+
+Çoklu regresyonda aranan temel koşul ham bağımsız değişkenin değil, regresyon artıklarının yaklaşık normal dağılması ve aşırı uç değerlerin modeli bozmamasıdır. Şiddetli çarpıklık veya eşvaryanslılık ihlali varsa SPSS'te 5.000 örneklemli bootstrap güven aralığı veya dayanıklı (robust) standart hatalar raporlanmalıdır.
+
+### Kesitsel anket verisinde "stres tükenmişliğe neden olur" yazabilir miyim?
+
+Hayır. Tek zamanlı kesitsel ölçümlerde regresyon katsayıları nedensel kanıt değil, istatistiksel yordama ve eşzamanlı ilişki gösterir. Bulgular "anlamlı yordayıcıdır" veya "pozitif ilişkilidir" diliyle raporlanmalı, nedensellik sınırlılığı tartışma bölümünde açıkça belirtilmelidir.
+
+## 7. Akademik Çalışmanız İçin Uzman SPSS Analiz Desteği
+
+Hakemli dergi makaleleri, doçentlik dosyaları, psikoloji tezleri ve uygulamalı ders araştırmaları için veri temizliği, ters kodlama doğrulaması, varsayım kontrolleri ve APA 7 bulgular tablolarının eksiksiz hazırlanması zaman ve metodolojik titizlik ister. Kutup Akademi doktora düzeyindeki uzman kadrosuyla temizlenmiş .sav dosyası, tam .spv çıktısı, tekrar üretilebilir syntax ve yayıma hazır APA 7 tablolarını şeffaf takvimle teslim eder.
+
+Hizmet kapsamını ve teslim standartlarını incelemek için [SPSS analizi yaptırma](/spss-analizi-yaptirma) sayfamızı ziyaret edebilir, projenize özel net süre ve ücret bilgisi için [fiyat teklifi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize yazabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Carver, C. S. (1997). You want to measure coping but your protocol's too long: Consider the brief COPE. *International Journal of Behavioral Medicine*, 4(1), 92–100. https://doi.org/10.1207/s15327558ijbm0401_6
+- Cohen, S., Kamarck, T., & Mermelstein, R. (1983). A global measure of perceived stress. *Journal of Health and Social Behavior*, 24(4), 385–396. https://doi.org/10.2307/2136404
+- Eskin, M., Harlak, H., Demirkıran, F., & Dereboy, Ç. (2013). Algılanan Stres Ölçeğinin Türkçeye uyarlanması: Güvenirlik ve geçerlik analizi. *Yeni Symposium*, 51(3), 132–140.
+- Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. *Frontiers in Psychology*, 4, 863. https://doi.org/10.3389/fpsyg.2013.00863
+- Şahin, N. H., & Durak, A. (1995). Stresle Başa Çıkma Tarzları Ölçeği: Üniversite öğrencileri için uyarlanması. *Türk Psikoloji Dergisi*, 10(34), 56–73.`,
     },
     en: {
-      title: 'Analyzing Stress and Coping Strategies with SPSS',
-      description: 'Learn how scale structure, assumptions, test selection, and interpretation should be handled when analyzing stress and coping data in SPSS.',
-      summary: '- Scale scores are structured around the research question.\n- Test selection is justified by the data and assumptions.\n- Academic interpretation and the final text remain the researcher’s responsibility.',
-      introduction: 'Comparing total scores alone is not enough in research on stress and coping strategies. Scale direction, subscales, reliability, and study design need to be evaluated together.',
-      goal: 'The goal is to help researchers understand their data, justify appropriate analysis options, and interpret output within the limits of the research question. If you would like support with test selection and assumption decisions, see [SPSS consulting](/en/spss-danismanlik-hizmeti).',
-      steps: [
-        'Verify reverse-coded items, subscales, and scoring instructions.',
-        'Review missing data, outliers, and distributional properties before analysis.',
-        'Choose a comparison, association, or prediction approach based on the research question.',
-        'Evaluate assumptions and suitable alternatives for the selected test.',
-        'Explain effect sizes, confidence intervals, and limitations with the results.',
-      ],
-      checks: ['Scoring instructions were applied correctly.', 'The test matches the variables and sample structure.', 'Assumption checks were reported.', 'Interpretation stays within causal limits.'],
-      mistakes: ['Making decisions from p-values alone.', 'Ignoring reverse-coded items or subscales.', 'Presenting cross-sectional associations as causal effects.'],
-      faq: [
-        { question: 'Which SPSS test should be used?', answer: 'There is no single standard test. The research question, measurement level, group structure, and assumptions must be considered together.' },
-        { question: 'Will the analysis results be written for the researcher?', answer: 'No. The method and output-reading process are explained; academic interpretation and the final text remain the researcher’s responsibility.' },
-      ],
+      title: 'Perceived Stress Scale SPSS: Scoring & Hierarchical Regression Guide',
+      description: 'Master perceived stress scale SPSS workflows: PSS-10 reverse coding, Brief COPE subscales, reliability checks, hierarchical regression, and APA 7 tables.',
+      summary: '- Covers PSS-10, PSS-14, Ways of Coping, and Brief COPE scoring rules in IBM SPSS for journal articles and psychology theses.\n- Provides step-by-step Recode into Different Variables, Compute Variable syntax, and Cronbach alpha / McDonald omega reliability checks.\n- Includes a three-block hierarchical multiple regression workflow and a copy-paste APA 7 reporting table.',
+      coverAlt: 'Perceived stress scale SPSS workflow cover showing PSS-10 reverse coding, Brief COPE subscales, and hierarchical regression output',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Perceived Stress Scale SPSS: Scoring & Hierarchical Regression Guide
+
+Running a **perceived stress scale SPSS** analysis in peer-reviewed articles, clinical dissertations, and graduate theses requires accurate reverse coding of positively worded items, separate subscale computation for coping inventories, sample-specific reliability verification, and assumption-checked hierarchical multiple regression in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics). Clear documentation ensures every decision survives peer review.
+
+## 1. Standard Stress and Coping Scales in Empirical Research
+
+Before selecting an inferential test, researchers must verify item scaling, reverse-scored item numbers, and the psychometric dimensionality of each instrument. Combining opposite coping dimensions into one total score is a frequent source of reviewer rejection.
+
+| Instrument | Original Citation | Items & Scale | Reverse Items | Recommended Scoring Output |
+| :--- | :--- | :--- | :--- | :--- |
+| **PSS-14** | Cohen et al. (1983) | 14 items, 0–4 Likert (0–56) | 4, 5, 6, 7, 9, 10, 13 | Total perceived stress score or two subscales |
+| **PSS-10 (Short Form)** | Cohen & Williamson (1988) | 10 items, 0–4 Likert (0–40) | 4, 5, 7, 8 | Single total score (preferred in journal studies) |
+| **Brief COPE** | Carver (1997) | 28 items, 1–4 Likert | None | 14 two-item strategies (problem vs. emotion clusters) |
+| **Ways of Coping (SBTÖ)** | Folkman & Lazarus (1980) | 30 items, 0–3 Likert | Subscale-specific | 5 distinct adaptive and maladaptive subscales |
+
+In international journals, reviewers expect both the original validation source (Cohen et al., 1983; Carver, 1997) and the local language adaptation reference when non-English forms are administered. Documenting exact item ranges (0–4 vs. 1–5) also prevents misinterpretation of descriptive means.
+
+## 2. Perceived Stress Scale SPSS Scoring and Reverse Coding
+
+The single most common scoring error on the PSS-10 is summing all ten items before inverting the four positively stated items (**items 4, 5, 7, and 8**). Always preserve raw responses by creating newly named reverse-coded variables rather than overwriting original columns.
+
+### Step 1: Reverse Code Positive Items
+
+1. Navigate to **Transform > Recode into Different Variables** in IBM SPSS.
+2. Move pss4, pss5, pss7, and pss8 into the input box and assign clear output names (for example, pss4_r, pss5_r, pss7_r, pss8_r).
+3. Click **Old and New Values** and map 0 → 4, 1 → 3, 2 → 2, 3 → 1, and 4 → 0 (or 1–5 to 5–1 if your survey platform exported 1-based integers), then click **Continue > OK**.
+
+### Step 2: Compute Total and Coping Subscale Scores
+
+1. Open **Transform > Compute Variable** and enter PSS10_Total as the target variable.
+2. Apply SUM(pss1, pss2, pss3, pss4_r, pss5_r, pss6, pss7_r, pss8_r, pss9, pss10) after screening missing responses; if a participant skipped one item, use a rule-based prorated mean only when pre-specified in your protocol.
+3. Compute each Brief COPE or Ways of Coping dimension as its own variable. Never sum problem-focused coping and avoidant coping into a single composite score, as opposing mechanisms cancel each other out.
+
+## 3. Sample-Specific Reliability and Psychometric Verification
+
+High reliability published in a prior validation study does not guarantee acceptable internal consistency in your own dataset. APA Journal Article Reporting Standards (Appelbaum et al., 2018) require reporting reliability estimates computed directly from your study sample.
+
+- Go to **Analyze > Scale > Reliability Analysis**, enter the six standard PSS items plus the four reverse-coded items, and select **Alpha** (and **Omega** in SPSS 27+ when tau-equivalence is doubtful).
+- Open **Statistics** and request Item, Scale, Scale if item deleted, and Inter-Item Correlations to spot coding mistakes immediately—any negative item-total correlation usually signals a missed reverse item.
+- Compute internal consistency separately for every coping subscale. For full psychometric thresholds and construct validation workflows, consult our [validity and reliability analysis guide](/en/blog/validity-and-reliability-analysis).
+
+## 4. Hierarchical Multiple Regression Steps in SPSS
+
+When testing whether perceived stress and coping styles predict burnout, psychological distress, or academic performance beyond demographic covariates, **hierarchical multiple regression** isolates each theoretical block's incremental variance (ΔR²).
+
+1. **Check Regression Assumptions:** Inspect residual normality (P-P plot), homoscedasticity (ZRESID vs. ZPRED plot), independence of residuals (Durbin–Watson near 2.0), and multicollinearity (VIF < 5, Tolerance > .20).
+2. **Configure Model Blocks:** Open **Analyze > Regression > Linear** and place your continuous outcome in the Dependent box.
+3. **Block 1 (Covariates):** Add age, sex (dummy coded), or tenure in Independent(s), then click **Next**.
+4. **Block 2 (Perceived Stress):** Add PSS10_Total and click **Next**.
+5. **Block 3 (Coping Subscales):** Enter problem-focused and avoidant coping subscales into the third block.
+6. **Request Diagnostics:** Under **Statistics**, enable R squared change, Descriptives, Part and partial correlations, Collinearity diagnostics, and 95% Confidence intervals before clicking **OK**.
+
+If your theoretical framework posits that coping mediates (M) or moderates (W) the relationship between stress and an outcome, use bootstrap indirect-effect or interaction testing instead of standard hierarchical blocks—see our [SPSS PROCESS macro guide](/en/blog/spss-process-makro-odev) for Model 4 and Model 1 instructions.
+
+## 5. Worked Example and APA 7 Reporting Table
+
+The illustrative output below models occupational burnout among healthcare professionals (N = 240) across three hierarchical blocks, matching standard journal formatting.
+
+| Step and Predictor | B | SE | β | t | p | VIF | ΔR² |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| **Step 1 (Covariates)** | | | | | | | .04* |
+| Age | −0.18 | 0.08 | −.14 | −2.25 | .025 | 1.04 | |
+| Years of experience | 0.24 | 0.11 | .13 | 2.18 | .030 | 1.04 | |
+| **Step 2 (+ Stress)** | | | | | | | .29*** |
+| Perceived stress (PSS-10) | 0.72 | 0.07 | .54 | 10.29 | < .001 | 1.18 | |
+| **Step 3 (+ Coping)** | | | | | | | .11*** |
+| Problem-focused coping | −0.41 | 0.09 | −.24 | −4.56 | < .001 | 1.42 | |
+| Avoidant coping | 0.36 | 0.10 | .21 | 3.60 | < .001 | 1.49 | |
+
+*Note.* Final model R² = .44, Adjusted R² = .43, F(5, 234) = 36.74, p < .001. * p < .05, *** p < .001.
+
+**Sample APA 7 Results Paragraph:** A three-step hierarchical multiple regression evaluated predictors of occupational burnout (Appelbaum et al., 2018). In Step 1, demographic covariates explained 4% of variance, F(2, 237) = 4.94, p = .008. Adding perceived stress in Step 2 accounted for an additional 29% of variance, ΔR² = .29, β = .54, p < .001. In Step 3, coping subscales contributed a further 11% incremental variance, ΔR² = .11, F(5, 234) = 36.74, p < .001, with problem-focused coping predicting lower burnout (β = −.24, p < .001) and avoidant coping predicting higher burnout (β = .21, p < .001).
+
+When extending stress models to clinical anxiety endpoints, review our [anxiety scale SPSS analysis guide](/en/blog/spss-ile-kaygi-duzeyi-analizi); for affect and emotion-regulation constructs, explore our [emotion scale SPSS guide](/en/blog/spss-ile-duygularin-analizi).
+
+## 6. Frequently Asked Questions (FAQ)
+
+### Should I choose PSS-10 or PSS-14 for a journal manuscript?
+
+PSS-10 is recommended for most contemporary journal articles and dissertations because it demonstrates superior psychometric stability and lower respondent burden. Ensure your scoring script matches the exact 0–4 coding and reverse codes items 4, 5, 7, and 8.
+
+### Can I calculate a single total score for Brief COPE?
+
+No. Brief COPE captures conceptually distinct and often opposing strategies such as active coping versus behavioral disengagement. Summing all 28 items obscures meaningful relationships; always analyze individual subscales or theoretically justified problem-focused and avoidant clusters.
+
+### What if my perceived stress scores are skewed?
+
+Linear regression assumes approximately normal residuals rather than normally distributed raw predictors. When residuals show notable skewness or heteroscedasticity, request 5,000-sample bias-corrected bootstrap confidence intervals in SPSS and report them alongside standard OLS estimates.
+
+### Does a significant regression beta prove that stress causes burnout?
+
+No. Cross-sectional survey data demonstrate statistical prediction and association rather than causal sequence. Phrase conclusions using predictive terminology and acknowledge temporal limitations explicitly in your discussion section.
+
+## 7. Expert Support for Your Psychology and Health Research
+
+Preparing publication-ready datasets, verifying every reverse-coded item, diagnosing regression assumptions, and building clean APA 7 tables requires rigorous methodological oversight. At Kutup Akademi, our doctoral statisticians deliver cleaned .sav files, complete .spv outputs, reproducible SPSS syntax, and transparent APA 7 reporting packages for journal articles, dissertations, and graduate studies.
+
+If you need hands-on execution for a **perceived stress scale SPSS** project, review our [SPSS analysis service](/en/spss-analizi-yaptirma), request a tailored timeline via our [price quote form](/en/fiyat-talebi), or message our methodology specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Carver, C. S. (1997). You want to measure coping but your protocol's too long: Consider the brief COPE. *International Journal of Behavioral Medicine*, 4(1), 92–100. https://doi.org/10.1207/s15327558ijbm0401_6
+- Cohen, S., Kamarck, T., & Mermelstein, R. (1983). A global measure of perceived stress. *Journal of Health and Social Behavior*, 24(4), 385–396. https://doi.org/10.2307/2136404
+- Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. *Frontiers in Psychology*, 4, 863. https://doi.org/10.3389/fpsyg.2013.00863`,
+    },
+  },
+  {
+    slug: 'spss-ile-kaygi-duzeyi-analizi',
+    keywords: 'beck anksiyete ölçeği puanlama, durumluk ve sürekli kaygı ölçeği, STAI, kesme puanı, ön-test son-test, karma ANOVA, SPSS, APA 7, anxiety scale SPSS analysis',
+    lastModified: '2026-12-29T15:00:00.000Z',
+    coverImage: 'beck-anksiyete-olcegi-puanlama-stai-spss-kapak-tr.webp',
+    coverImageEn: 'anxiety-scale-bai-stai-spss-analysis-cover-en.webp',
+    tr: {
+      title: 'Beck Anksiyete Ölçeği Puanlama, STAI ve Kaygı Düzeyi SPSS Analizi Rehberi',
+      description: 'Beck anksiyete ölçeği puanlama (0–63 kesme değerleri), STAI ters kodlama, ön-test son-test ve karma ANOVA SPSS analizi ile APA 7 raporlama rehberini okuyun.',
+      summary: '- Klinik psikoloji, tıp, hemşirelik ve eğitim çalışmalarında Beck Anksiyete Ölçeği (BAI) ve STAI ölçeklerinin SPSS puanlama adımlarını açıklar.\n- 0–63 BAI şiddet kesme puanları ile STAI-I (+50) ve STAI-II (+35) sabit değer ve ters madde formüllerini sunar.\n- Ön-test/son-test (eşleştirilmiş t, Wilcoxon) ile Grup × Zaman Karma ANOVA (η²p) uygulaması ve APA 7 raporlama şablonunu içerir.',
+      coverAlt: 'Beck anksiyete ölçeği puanlama, durumluk ve sürekli kaygı ölçeği (STAI), ön-test son-test ve karma ANOVA SPSS analizi kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Beck Anksiyete Ölçeği Puanlama, STAI ve Kaygı Düzeyi SPSS Analizi Rehberi
+
+**Beck anksiyete ölçeği puanlama** ve Durumluk–Sürekli Kaygı Ölçeği (STAI) verilerinin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile analizi; 0–63 şiddet kesme puanlarının doğru sınıflandırılması, STAI ters maddeleriyle sabit değerlerin hesaplanması ve deney–kontrol ön-test/son-test modellerinin Karma ANOVA veya eşleştirilmiş testlerle sınanması sürecidir. Hakemli tıp, klinik psikoloji ve tez çalışmalarında puanlama hatası tüm bulguları geçersiz kılar.
+
+## 1. Beck Anksiyete Ölçeği (BAI) ve STAI Karşılaştırması
+
+Kaygı araştırmalarında en sık kullanılan iki standart araç, klinik somatik belirtilere odaklanan Beck Anksiyete Ölçeği (BAI) ile durumsal ve yapısal kaygıyı ayıran Durumluk–Sürekli Kaygı Ölçeği (STAI) envanteridir. Araştırma desenine göre doğru ölçeğin seçilmesi, sonraki SPSS analizlerinin geçerliğini belirler.
+
+| Ölçüt | Beck Anksiyete Ölçeği (BAI) | Durumluk Kaygı (STAI-I / TX-1) | Sürekli Kaygı (STAI-II / TX-2) |
+| :--- | :--- | :--- | :--- |
+| **Özgün Kaynak** | Beck vd. (1988) | Spielberger vd. (1970) | Spielberger vd. (1970) |
+| **Türkçe Uyarlama** | Ulusoy, Şahin & Erkmen (1998) | Öner & Le Compte (1983) | Öner & Le Compte (1983) |
+| **Madde ve Puanlama** | 21 madde, 0–3 Likert (0–63) | 20 madde, 1–4 Likert (20–80) | 20 madde, 1–4 Likert (20–80) |
+| **Ters Madde Sayısı** | Yok (tüm maddeler düz) | 10 ters madde (1, 2, 5, 8, 10, 11, 15, 16, 19, 20) | 7 ters madde (21, 26, 27, 30, 33, 36, 39) |
+| **Ölçtüğü Yapı** | Son 1 haftadaki somatik ve bilişsel anksiyete | O anki geçici gerginlik / endişe | Kalıcı bireysel kaygı eğilimi |
+
+Klinik müdahale, cerrahi öncesi kaygı veya psikoterapi etkililiği makalelerinde genellikle hem BAI hem de STAI-I birlikte uygulanır; çünkü BAI bedensel belirtileri yakalarken **durumluk ve sürekli kaygı ölçeği** kısa süreli değişimi yapısal eğilimden ayırır.
+
+## 2. SPSS'te Beck Anksiyete Ölçeği Puanlama, Kesme Puanları ve STAI Formülü
+
+Anket platformları (Google Forms, Qualtrics) sıklıkla 0–3 ölçeğini 1–4 olarak dışa aktarır. Bu nedenle analizden önce mutlaka frekans tablosu kontrol edilmeli ve minimum/maksimum değerler doğrulanmalıdır.
+
+### BAI 0–63 Şiddet Kesme Puanları ve SPSS Sınıflaması
+
+BAI maddeleri 0 (Hiç) ile 3 (Ciddi düzeyde) arasında kodlandıktan sonra **Transform > Compute Variable** ile 21 maddenin toplamı alınır (BAI_Toplam = SUM(bai1 to bai21)). Kategorik klinik dağılım raporlamak için **Transform > Recode into Different Variables** ile şiddet grubu oluşturulur:
+
+| BAI Toplam Puan Aralığı | Klinik Şiddet Düzeyi | İstatistiksel Kullanım Notu |
+| :--- | :--- | :--- |
+| **0 – 7** | Minimal düzeyde anksiyete | Tanımlayıcı frekans ve yüzde (%) tablosunda sunulur |
+| **8 – 15** | Hafif düzeyde anksiyete | Grup karşılaştırmasında sürekli ham puan korunur |
+| **16 – 25** | Orta düzeyde anksiyete | Klinik kesme üstü oranlar Ki-Kare ile karşılaştırılabilir |
+| **26 – 63** | Şiddetli düzeyde anksiyete | Uç değer değil, klinik şiddet göstergesi olarak korunur |
+
+*Önemli Metodolojik Uyarı:* **Beck anksiyete ölçeği puanlama** kategorileri tanımlayıcı tablolarda çok değerlidir; ancak ana hipotez testlerinde (t-testi, ANOVA, regresyon) sürekli 0–63 toplam puanı kategorilere bölmek istatistiksel gücü ciddi biçimde düşürür. Sürekli puanla test yapın, şiddet sınıflarını ek klinik bilgi olarak raporlayın.
+
+### STAI-I ve STAI-II Sabit Değer ve Ters Kodlama Hesabı
+
+Öner ve Le Compte (1983) Türkçe el kitabına göre **durumluk ve sürekli kaygı ölçeği** iki eşdeğer yolla hesaplanabilir:
+
+1. **Klasik El Kitabı Yöntemi:** Doğrudan ifadelerin toplamından ters ifadelerin toplamı çıkarılır; elde edilen farka **Durumluk Kaygı (STAI-I) için +50**, **Sürekli Kaygı (STAI-II) için +35** sabit değeri eklenir.
+2. **SPSS Recode Yöntemi (Önerilen):** Ters maddeler (1 → 4, 2 → 3, 3 → 2, 4 → 1) yeni değişkenlere dönüştürülür ve 20 maddenin tamamı toplanır. İki yöntem matematiksel olarak birebir aynı 20–80 puanını üretir; ancak Recode yöntemi sonrasında **Analyze > Scale > Reliability Analysis** ile Cronbach alfa hesaplamasını doğrudan mümkün kılar. Örneklem içi güvenirlik eşikleri için [geçerlik ve güvenirlik analizi](/blog/gecerlik-ve-guvenirlik-analizi) rehberimize bakabilirsiniz.
+
+## 3. Ön-Test / Son-Test ve Karma ANOVA Analiz Stratejisi
+
+Klinik psikoloji, hemşirelik ve tıp tezlerinde kaygı çoğunlukla bir müdahale (BDT oturumu, nefes egzersizi, ameliyat öncesi eğitim) öncesinde ve sonrasında ölçülür. Araştırma desenine göre doğru SPSS testi aşağıdaki matristen seçilmelidir:
+
+| Araştırma Deseni | Varsayım Sağlanıyorsa (Parametrik) | Varsayım İhlali / Küçük N (Non-Parametrik) | Zorunlu Etki Büyüklüğü |
+| :--- | :--- | :--- | :--- |
+| **Tek grup ön-test / son-test** | Eşleştirilmiş Örneklem t-Testi | Wilcoxon İşaretli Sıralar Testi | Cohen d (veya r = Z / √N) |
+| **Deney–Kontrol (2 zaman noktası)** | 2 × 2 Karma Desen ANOVA (Grup × Zaman) | Fark puanlarında Mann–Whitney U | Kısmi Eta-Kare (η²p) |
+| **Deney–Kontrol (3+ ölçüm: izlem dâhil)** | Tekrarlı Ölçümler Karma ANOVA | Friedman + Bonferroni Wilcoxon | Kısmi Eta-Kare (η²p) + Greenhouse–Geisser |
+| **Ön-test farklarını kontrol etme** | ANCOVA (Ön-test ortak değişken) | Sıralı / Bootstrap ANCOVA | Düzeltilmiş ortalama + η²p |
+
+### SPSS'te 2 × 2 Karma Desen ANOVA Adımları
+
+1. Veri dosyasını geniş (wide) formatta düzenleyin: Her katılımcı tek satırda, Grup (1 = Deney, 2 = Kontrol), BAI_OnTest ve BAI_SonTest ayrı sütunlarda yer alsın.
+2. **Analyze > General Linear Model > Repeated Measures** menüsünü açın; Within-Subject Factor Name alanına Zaman, Number of Levels kutusuna 2 yazıp **Add > Define** tıklayın.
+3. BAI_OnTest ve BAI_SonTest sütunlarını Within-Subjects Variables alanına, Grup değişkenini Between-Subjects Factor(s) kutusuna yerleştirin.
+4. **Options** penceresinde Descriptive statistics, Estimates of effect size (η²p) ve Homogeneity tests seçeneklerini işaretleyin; **EM Means** altından Grup*Zaman etkileşimi için Bonferroni basit etki karşılaştırmasını etkinleştirip çalıştırın.
+
+## 4. Örnek Müdahale Senaryosu ve Kopyala-Yapıştır APA 7 Raporlama
+
+Aşağıdaki gösterim amaçlı klinik çalışma (N = 120; 60 deney, 60 kontrol), sekiz haftalık yapılandırılmış kaygı yönetimi programının BAI puanları üzerindeki etkisini 2 × 2 Karma Desen ANOVA ile değerlendirmektedir.
+
+| Grup | Ön-Test Ort. (SS) | Son-Test Ort. (SS) | Grup İçi Değişim | Grup × Zaman Etkileşimi | Kısmi η²p |
+| :--- | ---: | ---: | ---: | :--- | ---: |
+| **Deney Grubu (n = 60)** | 24.80 (5.42) | 11.40 (4.18) | −13.40 (p < .001) | F(1, 118) = 19.40, p < .001 | .14 |
+| **Kontrol Grubu (n = 60)** | 24.20 (5.15) | 23.10 (5.08) | −1.10 (p = .240) | | |
+
+**APA 7 Örnek Raporlama Cümlesi:** Sekiz haftalık müdahale programının kaygı düzeyine etkisini incelemek amacıyla 2 (Grup: Deney, Kontrol) × 2 (Zaman: Ön-Test, Son-Test) Karma Desen ANOVA uygulanmıştır (Appelbaum vd., 2018). Ön-test ölçümlerinde deney (Ort. = 24.80, SS = 5.42) ve kontrol (Ort. = 24.20, SS = 5.15) grupları arasında anlamlı başlangıç farkı bulunmamıştır (p = .534). Grup × Zaman etkileşimi istatistiksel olarak anlamlı ve büyük etki büyüklüğüne sahiptir, F(1, 118) = 19.40, p < .001, η²p = .14 (Lakens, 2013). Bonferroni düzeltmeli basit etki analizleri, deney grubunun son-test puanında anlamlı düşüş olduğunu (Ort. = 11.40, SS = 4.18, p < .001), kontrol grubunda ise anlamlı değişim görülmediğini (Ort. = 23.10, SS = 5.08, p = .240) göstermiştir.
+
+Kaygıyı algılanan stres ve başa çıkma mekanizmalarıyla birlikte modellemek için [algılanan stres ölçeği SPSS analizi](/blog/spss-ile-stres-ve-basa-cikma-stratejileri-analizi) rehberimizi, klinik sağlık davranışlarıyla ilişkilendirmek için ise [sağlık psikolojisi testleri SPSS analizi](/blog/spss-ile-saglik-psikolojisi-testleri-analizleri) yazımızı inceleyebilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### Beck Anksiyete Ölçeği'nde ters kodlanan madde var mıdır?
+
+Hayır. Beck Anksiyete Ölçeği'ndeki 21 maddenin tamamı aynı yönde (0 = Hiç, 3 = Ciddi düzeyde) puanlanır; ters kodlama gerekmez. Buna karşın STAI-I'de 10 madde, STAI-II'de ise 7 madde ters kodlanmalıdır.
+
+### Beck Anksiyete Ölçeği 1–4 kodlandıysa ne yapmalıyım?
+
+Çevrim içi anket formlarında 0–3 yerine 1–4 kodlama yapıldığında toplam puan 21 puan yüksek çıkar ve 0–63 şiddet kesme tablosu bozulur. Analiz öncesinde tüm maddelerden 1 çıkararak (veya Recode ile 1→0, 2→1, 3→2, 4→3 dönüştürerek) ölçeği 0–3 aralığına çekmelisiniz.
+
+### Deney ve kontrol grubunda sadece son-testleri karşılaştırmak yeterli mi?
+
+Hayır. Yalnızca son-test bağımsız örneklem t-testi yapmak, ön-test başlangıç düzeylerini ve grup içi değişim eğimini göz ardı eder. Hakemli tıp ve psikoloji dergileri 2 × 2 Karma ANOVA veya ön-testin kontrol edildiği ANCOVA raporlamasını bekler.
+
+### BAI puanları sağa çarpık çıkarsa parametrik test kullanabilir miyim?
+
+Toplum örneklemlerinde BAI puanlarının sağa çarpık olması sık görülür. Büyük örneklemlerde (n ≥ 30/grup) çarpıklık ve basıklık ±1.5–±2.0 sınırındaysa Karma ANOVA ve ANCOVA oldukça dayanıklıdır; şiddetli çarpıklık ve küçük örneklemde ise Wilcoxon, Mann–Whitney U veya bootstrap güven aralıklarıyla bulguyu doğrulamak en güvenli yoldur.
+
+## 6. Klinik ve Akademik Araştırmalarınız İçin Uzman SPSS Desteği
+
+Tıp uzmanlık tezleri, klinik psikoloji ve hemşirelik araştırmaları ile hakemli makalelerde ölçek puanlama, ters madde doğrulaması, Karma ANOVA / ANCOVA varsayım denetimi ve APA 7 raporlaması yüksek metodolojik özen gerektirir. Kutup Akademi doktora düzeyindeki analiz ekibi; temizlenmiş .sav veri dosyası, tam .spv çıktısı, tekrar üretilebilir syntax ve yayıma hazır APA 7 tablolarını zamanında ve şeffaf biçimde teslim eder.
+
+Çalışmanızda **beck anksiyete ölçeği puanlama**, STAI ve ön-test/son-test analizleri için profesyonel destek almak üzere [SPSS analizi yaptırma](/spss-analizi-yaptirma) sayfamızı inceleyebilir, [fiyat teklifi formundan](/fiyat-talebi) kapsamınızı iletebilir veya [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize doğrudan ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Beck, A. T., Epstein, N., Brown, G., & Steer, R. A. (1988). An inventory for measuring clinical anxiety: Psychometric properties. *Journal of Consulting and Clinical Psychology*, 56(6), 893–897. https://doi.org/10.1037/0022-006X.56.6.893
+- Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. *Frontiers in Psychology*, 4, 863. https://doi.org/10.3389/fpsyg.2013.00863
+- Öner, N., & Le Compte, A. (1983). *Durumluk-Sürekli Kaygı Envanteri El Kitabı*. Boğaziçi Üniversitesi Yayınları.
+- Ulusoy, M., Şahin, N. H., & Erkmen, H. (1998). Turkish version of the Beck Anxiety Inventory: Psychometric properties. *Journal of Cognitive Psychotherapy*, 12(2), 163–172.`,
+    },
+    en: {
+      title: 'Anxiety Scale SPSS Analysis: BAI, STAI & Pre–Post Mixed ANOVA Guide',
+      description: 'Learn anxiety scale SPSS analysis for BAI and STAI: clinical cutoffs, reverse scoring, paired t-tests, mixed ANOVA interaction, and APA 7 reporting guide.',
+      summary: '- Covers Beck Anxiety Inventory (BAI) and State-Trait Anxiety Inventory (STAI) scoring rules in IBM SPSS for clinical articles and theses.\n- Details BAI 0–63 severity cutoffs, STAI reverse-scored items, and sample-level reliability checks.\n- Walks through Pre–Post paired t-tests, Wilcoxon, 2 × 2 Mixed ANOVA (Group × Time, η²p), and APA 7 reporting templates.',
+      coverAlt: 'Anxiety scale SPSS analysis guide cover showing BAI clinical cutoffs, STAI reverse scoring, and 2x2 Mixed ANOVA results',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Anxiety Scale SPSS Analysis: BAI, STAI & Pre–Post Mixed ANOVA Guide
+
+Conducting an **anxiety scale SPSS analysis** for clinical trials, medical theses, and psychology manuscripts involves verifying 0–3 versus 1–4 response coding, applying Beck Anxiety Inventory (BAI) clinical severity cutoffs, reverse coding State-Trait Anxiety Inventory (STAI) items, and running pre–post paired tests or Group × Time Mixed ANOVA in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics). Accurate scoring protects every downstream inference.
+
+## 1. Comparing BAI and STAI in Clinical and Academic Research
+
+Researchers typically select between the Beck Anxiety Inventory (BAI) and the State-Trait Anxiety Inventory (STAI) depending on whether their study targets somatic clinical anxiety symptoms or distinguishes transient state tension from enduring trait disposition.
+
+| Feature | Beck Anxiety Inventory (BAI) | State Anxiety (STAI-S / Form Y-1) | Trait Anxiety (STAI-T / Form Y-2) |
+| :--- | :--- | :--- | :--- |
+| **Original Source** | Beck et al. (1988) | Spielberger et al. (1970) | Spielberger et al. (1970) |
+| **Items & Scale** | 21 items, 0–3 Likert (0–63) | 20 items, 1–4 Likert (20–80) | 20 items, 1–4 Likert (20–80) |
+| **Reverse-Scored Items** | None (all positively keyed) | 10 items (1, 2, 5, 8, 10, 11, 15, 16, 19, 20) | 7–9 items depending on language form |
+| **Primary Construct** | Past-week somatic and cognitive anxiety | Momentary situational anxiety | Stable baseline anxiety proneness |
+
+Clinical intervention manuscripts frequently administer both instruments together: BAI documents clinically meaningful symptom reduction across severity bands, whereas STAI separates situational intervention effects from baseline personality differences.
+
+## 2. BAI Clinical Cutoffs and STAI Reverse Coding in SPSS
+
+Online survey tools often export 0–3 scales as 1–4 integers by default. Always inspect item minimum and maximum values via **Analyze > Descriptive Statistics > Frequencies** before computing total scores.
+
+### BAI 0–63 Severity Cutoffs
+
+Once all 21 items are verified on the 0–3 metric, open **Transform > Compute Variable** and calculate BAI_Total = SUM(bai1 to bai21). To report clinical severity distributions, use **Transform > Recode into Different Variables**:
+
+| BAI Total Score | Clinical Severity Category | Analytical Guidance |
+| :--- | :--- | :--- |
+| **0 – 7** | Minimal anxiety | Report as descriptive counts and percentages |
+| **8 – 15** | Mild anxiety | Keep continuous 0–63 score for primary hypothesis tests |
+| **16 – 25** | Moderate anxiety | Compare clinical threshold rates via Chi-square if pre-specified |
+| **26 – 63** | Severe anxiety | Retain as valid clinical scores rather than trimming as outliers |
+
+*Methodological Note:* Severity categories enhance clinical interpretability in descriptive tables, but dichotomizing continuous BAI scores for primary t-tests or ANOVA discards statistical power. Test primary hypotheses on the continuous 0–63 total score and present severity shifts alongside it.
+
+### STAI Reverse Scoring and Reliability Checks
+
+1. Use **Transform > Recode into Different Variables** to invert anxiety-absent items (1 → 4, 2 → 3, 3 → 2, 4 → 1) into newly named columns so raw data stay untouched.
+2. Compute State_Total and Trait_Total separately via **Transform > Compute Variable** (valid range: 20–80 per subscale).
+3. Run **Analyze > Scale > Reliability Analysis** on the scored items to verify Cronbach alpha (typically ≥ .80 in clinical cohorts) and check item-total correlations for coding errors. For comprehensive psychometric reporting standards, review our [validity and reliability analysis guide](/en/blog/validity-and-reliability-analysis).
+
+## 3. Anxiety Scale SPSS Analysis: Pre–Post and Mixed ANOVA
+
+Intervention and longitudinal anxiety studies require matching the statistical model to both study design and distributional assumptions:
+
+| Study Design | Parametric Test | Non-Parametric Alternative | Required Effect Size |
+| :--- | :--- | :--- | :--- |
+| **Single-group pre–post** | Paired-Samples t-Test | Wilcoxon Signed-Rank Test | Cohen d (or r = Z / √N) |
+| **Intervention vs. Control (2 waves)** | 2 × 2 Mixed ANOVA (Group × Time) | Mann–Whitney U on change scores | Partial Eta Squared (η²p) |
+| **Intervention vs. Control (3+ waves)** | Repeated-Measures Mixed ANOVA | Friedman + Bonferroni Wilcoxon | η²p + Greenhouse–Geisser ε |
+| **Adjusting for baseline scores** | ANCOVA (Pre-test as covariate) | Rank / Bootstrap ANCOVA | Adjusted means + η²p |
+
+### Step-by-Step 2 × 2 Mixed ANOVA in IBM SPSS
+
+1. Structure your file in wide format with one participant per row and separate columns for Group (1 = Intervention, 2 = Control), BAI_Pre, and BAI_Post.
+2. Open **Analyze > General Linear Model > Repeated Measures**, type Time as the Within-Subject Factor Name with 2 levels, and click **Add > Define**.
+3. Move BAI_Pre and BAI_Post into Within-Subjects Variables and place Group in Between-Subjects Factor(s).
+4. Under **Options**, check Descriptive statistics, Estimates of effect size, and Homogeneity tests. Under **EM Means**, move Group*Time to request Bonferroni simple-effect comparisons and click **OK**.
+
+## 4. Worked Intervention Example and APA 7 Reporting Template
+
+The illustrative clinical dataset below (N = 120; 60 intervention, 60 control) evaluates an eight-week structured anxiety reduction program using a 2 × 2 Mixed ANOVA.
+
+| Group | Pre-Test M (SD) | Post-Test M (SD) | Within-Group Change | Group × Time Interaction | Partial η²p |
+| :--- | ---: | ---: | ---: | :--- | ---: |
+| **Intervention (n = 60)** | 24.80 (5.42) | 11.40 (4.18) | −13.40 (p < .001) | F(1, 118) = 19.40, p < .001 | .14 |
+| **Control (n = 60)** | 24.20 (5.15) | 23.10 (5.08) | −1.10 (p = .240) | | |
+
+**Sample APA 7 Results Paragraph:** A 2 (Group: Intervention, Control) × 2 (Time: Pre-Test, Post-Test) mixed-design ANOVA tested the efficacy of the anxiety reduction program (Appelbaum et al., 2018). Baseline BAI scores did not differ significantly between the intervention (M = 24.80, SD = 5.42) and control (M = 24.20, SD = 5.15) groups, p = .534. A significant Group × Time interaction emerged with a large effect size, F(1, 118) = 19.40, p < .001, η²p = .14 (Lakens, 2013). Bonferroni-adjusted simple effects confirmed a substantial post-test reduction in the intervention group (M = 11.40, SD = 4.18, p < .001) and no significant change in controls (M = 23.10, SD = 5.08, p = .240).
+
+To combine anxiety endpoints with stress and coping predictors, see our [perceived stress scale SPSS guide](/en/blog/spss-ile-stres-ve-basa-cikma-stratejileri-analizi); for broader medical and behavioral outcomes, explore our [health psychology SPSS analysis guide](/en/blog/spss-ile-saglik-psikolojisi-testleri-analizleri).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### Does the Beck Anxiety Inventory have reverse-scored items?
+
+No. All 21 items on the Beck Anxiety Inventory are scored in the same direction from 0 (Not at all) to 3 (Severely). Reverse coding is required for STAI subscales, not for BAI.
+
+### What if my BAI items were accidentally exported as 1–4 instead of 0–3?
+
+Exporting 0–3 responses as 1–4 inflates every total score by 21 points and invalidates the 0–63 severity thresholds. Subtract 1 from each item (or recode 1→0 through 4→3) in SPSS before running any descriptive or inferential procedures.
+
+### Why is a post-test independent t-test insufficient for pre–post trials?
+
+Comparing post-test scores alone ignores baseline variability and within-person change trajectories. Peer-reviewed clinical journals expect either a 2 × 2 Mixed ANOVA testing the Group × Time interaction or an ANCOVA adjusting post-test outcomes for baseline severity.
+
+### How should I handle right-skewed BAI scores in community samples?
+
+Mild-to-moderate right skewness is expected in non-clinical cohorts. With balanced groups (n ≥ 30 per arm), Mixed ANOVA and ANCOVA remain robust; when severe skewness coincides with small samples, corroborate parametric findings using Wilcoxon, Mann–Whitney U, or 5,000-sample bootstrap confidence intervals.
+
+## 6. Expert SPSS Analysis Support for Clinical and Academic Studies
+
+Executing an **anxiety scale SPSS analysis** to publication standards demands verified scoring scripts, assumption diagnostics, effect sizes, and clean APA 7 reporting. At Kutup Akademi, our doctoral statisticians provide cleaned .sav datasets, complete .spv outputs, reproducible SPSS syntax, and journal-ready APA 7 tables for medical theses, clinical psychology dissertations, and peer-reviewed manuscripts.
+
+To review deliverables and turnaround times, visit our [SPSS analysis service](/en/spss-analizi-yaptirma), submit your study scope via our [price quote form](/en/fiyat-talebi), or contact our methodology team directly on [WhatsApp](https://wa.me/905078334417) for a prompt assessment.
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Beck, A. T., Epstein, N., Brown, G., & Steer, R. A. (1988). An inventory for measuring clinical anxiety: Psychometric properties. *Journal of Consulting and Clinical Psychology*, 56(6), 893–897. https://doi.org/10.1037/0022-006X.56.6.893
+- Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. *Frontiers in Psychology*, 4, 863. https://doi.org/10.3389/fpsyg.2013.00863
+- Ulusoy, M., Şahin, N. H., & Erkmen, H. (1998). Turkish version of the Beck Anxiety Inventory: Psychometric properties. *Journal of Cognitive Psychotherapy*, 12(2), 163–172.`,
     },
   },
   {

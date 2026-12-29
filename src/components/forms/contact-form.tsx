@@ -5,6 +5,7 @@ import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { useTranslations } from 'next-intl';
+import { trackAnalyticsEvent } from '@/components/analytics/deferred-analytics';
 
 const contactFormSchema = z.object({
   name: z.string().min(2, 'Name must be at least 2 characters'),
@@ -43,6 +44,11 @@ export function ContactForm() {
 
       if (response.ok) {
         setSubmitStatus('success');
+        trackAnalyticsEvent('generate_lead', {
+          form_type: 'contact',
+          locale: typeof window !== 'undefined' && window.location.pathname.startsWith('/en') ? 'en' : 'tr',
+          page_path: typeof window !== 'undefined' ? window.location.pathname : '/iletisim',
+        });
         reset();
       } else {
         setSubmitStatus('error');
