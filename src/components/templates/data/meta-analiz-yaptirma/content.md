@@ -61,6 +61,17 @@ Anlamlı sonuç bulan çalışmaların daha kolay yayımlanması genel etkiyi ş
 
 ![PRISMA 2020 akış şeması ile meta-analiz makalesi yazım ve raporlama aşamaları](./image-2.webp)
 
+### PRISMA 2020 4 Aşamalı Raporlama ve Hakem Kontrol Tablosu
+
+Hakemli dergilerde meta-analiz makalelerinin yöntem değerlendirmesi [PRISMA 2020](https://doi.org/10.1136/bmj.n71) akışına dayanır. Aşağıdaki dört aşamalı kontrol tablosu, hakemlerin en sık sorguladığı 6 kritik maddeyi tek bakışta özetler:
+
+| PRISMA Aşaması | Temel İşlem | Hakemlerin Denetlediği Kritik Kanıt |
+| :--- | :--- | :--- |
+| **1. Tanımlama (*Identification*)** | Veri tabanları (WoS, Scopus, PubMed, ERIC) ve gri literatür taraması | PROSPERO/OSF protokol kaydı + kopyalanabilir tam Boolean arama dizisi ve tarih |
+| **2. Tarama (*Screening*)** | Yinelenen kayıtların temizlenmesi, başlık/özet elemesi | En az iki bağımsız kodlayıcı ve kodlayıcılar arası uyum (Cohen's κ) |
+| **3. Uygunluk (*Eligibility*)** | Tam metin incelemesi ve istatistiksel veri çıkarımı | Dışlanan her tam metnin gerekçeli sayısal dökümü + yanlılık riski (RoB 2 / NOS) |
+| **4. Dahil Etme (*Included*)** | Ortak etki büyüklüğü kestirimi, heterojenlik ve yanlılık testleri | Rastgele etkiler modeli, forest/funnel grafikleri, alt grup/meta-regresyon ve duyarlılık (*leave-one-out*) kontrolü |
+
 ### Kullanılan Yaygın Yazılımlar
 
 Meta-analiz hesaplamaları **R (`metafor` / `meta` paketleri)**, **CMA (Comprehensive Meta-Analysis)**, **Jamovi (`MAJOR`)**, **JASP** ve **RevMan** ile yürütülür. Hangi yazılım seçilirse seçilsin veri çıkarım tablosu, PRISMA akış şeması, forest/funnel grafikleri ve kodlar tekrar üretilebilir biçimde belgelenir (genel araştırma planlaması için [akademik danışmanlık](/akademik-danismanlik) ve birincil nicel analizler için [SPSS danışmanlık hizmeti](/spss-danismanlik-hizmeti) sayfalarımızı inceleyebilirsiniz).
@@ -88,6 +99,10 @@ Aynı örneklemden gelen bağımlı etki büyüklüklerini bağımsızmış gibi
 ### Yayın yanlılığı saptanırsa raporda ne yapılmalıdır?
 
 Çalışmayı gizlemek yerine Funnel plot, Egger testi ve *Trim-and-Fill* düzeltilmiş etki tahmini şeffaf biçimde birlikte raporlanır; etkinin yayın yanlılığı nedeniyle olduğundan yüksek tahmin edilmiş olabileceği tartışma bölümünde açık sınırlılık olarak belirtilir.
+
+### Meta-analiz için hangi yazılımlar ücretsizdir ve hakemli dergilerde kabul görür?
+
+**R (`metafor` ve `meta` paketleri)**, **Jamovi (`MAJOR` modülü)**, **JASP** ve **RevMan** tamamen ücretsizdir ve uluslararası SCI/SSCI dergilerinde yaygın biçimde kabul görür. Önemli olan yazılım sürümünün, tahmin edici yönteminin (ör. REML) ve kodların yöntem bölümünde şeffaf biçimde raporlanmasıdır.
 
 ## 5. Meta-Analiz Danışmanlığı ve Destek
 

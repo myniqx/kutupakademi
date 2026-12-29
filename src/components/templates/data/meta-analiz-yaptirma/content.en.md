@@ -61,6 +61,17 @@ Suppose 20 experimental studies on *"digital game-based learning and academic ac
 
 ![PRISMA 2020 flow diagram and structured meta-analysis manuscript reporting stages](./image-2.webp)
 
+### PRISMA 2020 4-Stage Reporting & Peer-Review Checklist
+
+Journal reviewers evaluate quantitative syntheses against the [PRISMA 2020](https://doi.org/10.1136/bmj.n71) flow. The checklist below summarizes the six items most frequently audited during peer review:
+
+| PRISMA Stage | Core Workflow | Key Evidence Audited by Reviewers |
+| :--- | :--- | :--- |
+| **1. Identification** | Database searching (WoS, Scopus, PubMed, ERIC) and gray literature | PROSPERO/OSF registration + exact reproducible Boolean query string and search date |
+| **2. Screening** | Duplicate removal plus title and abstract screening | Two independent screeners with inter-rater reliability (Cohen's κ) |
+| **3. Eligibility** | Full-text review and quantitative effect-size extraction | Exact exclusion counts by reason + risk-of-bias appraisal (RoB 2 / NOS) |
+| **4. Included** | Pooled estimation, heterogeneity, and publication bias checks | Random-effects model, forest/funnel plots, moderator analysis, and *leave-one-out* sensitivity check |
+
 ### Widely Used Software Packages
 
 Calculations are commonly executed in **R (`metafor` / `meta`)**, **CMA (Comprehensive Meta-Analysis)**, **Jamovi (`MAJOR`)**, **JASP**, or **RevMan**. Regardless of software, extraction sheets, PRISMA counts, forest/funnel graphics, and scripts should remain fully reproducible (for broader manuscript planning, see [academic consulting](/en/akademik-danismanlik); for primary quantitative analysis, see [SPSS consulting](/en/spss-danismanlik-hizmeti)).
@@ -88,6 +99,10 @@ Treating dependent outcomes from the same sample as independent artificially shr
 ### What should be done if publication bias is detected?
 
 Report the funnel plot, Egger test, and *Trim-and-Fill* adjusted estimate transparently side by side, and discuss the potential upward inflation openly in the limitations section.
+
+### Which meta-analysis software packages are free and accepted by peer-reviewed journals?
+
+**R (`metafor` and `meta` packages)**, **Jamovi (`MAJOR` module)**, **JASP**, and **RevMan** are completely free and widely accepted across SCI/SSCI journals. Reviewers primarily look for transparent reporting of the software version, estimator (e.g., REML), and reproducible scripts.
 
 ## 5. Expert Meta-Analysis Consulting and Support
 

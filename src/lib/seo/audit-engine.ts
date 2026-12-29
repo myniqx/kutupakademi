@@ -117,7 +117,9 @@ function stripMarkdown(md: string): string {
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/<[^>]+>/g, ' ')
     .replace(/^#{1,6}\s+/gm, '')
+    .replace(/([A-Za-z])\\?\*([A-Za-z])/g, '$1\uE000$2')
     .replace(/[*_~`>|]/g, ' ')
+    .replace(/\uE000/g, '*')
     .replace(/\s+/g, ' ')
     .trim();
 }

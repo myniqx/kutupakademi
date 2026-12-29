@@ -1,6 +1,6 @@
-# Sample Size Calculation and Analysis with G Power
+# G*Power Sample Size Calculation: Step-by-Step Power Analysis Guide
 
-**G Power** (*G\*Power*) is a free statistical power analysis program developed at Heinrich Heine University Düsseldorf for computing minimum sample sizes and statistical power ([Faul, Erdfelder, Lang, & Buchner, 2007](https://doi.org/10.3758/BF03193146)). Before data collection begins, it determines defensible participant counts across t-tests, ANOVA, regression, correlation, and chi-square designs.
+**G\*Power sample size calculation** is the standard method for determining defensible minimum participant counts before data collection using the free statistical power analysis software developed at Heinrich Heine University Düsseldorf ([Faul, Erdfelder, Lang, & Buchner, 2007](https://doi.org/10.3758/BF03193146)). For peer-reviewed journal articles, IRB/ethics submissions, and doctoral or master's proposals, it provides transparent justification across t-tests, ANOVA, regression, correlation, and chi-square designs.
 
 **When is statistical power analysis used?**
 
@@ -26,7 +26,7 @@ Available free from the official [G\*Power documentation and download page](http
 
 ![Why G Power sample size calculation and statistical power analysis matter diagram](./image-1.webp)
 
-## 2. Step-by-Step Sample Size Calculation in G Power
+## 2. Step-by-Step G*Power Sample Size Calculation Workflow
 
 Follow these five steps to produce a complete, reproducible protocol for your thesis proposal or IRB submission ([Faul, Erdfelder, Buchner, & Lang, 2009](https://doi.org/10.3758/BRM.41.4.1149)):
 
@@ -55,16 +55,41 @@ Follow these five steps to produce a complete, reproducible protocol for your th
 | Bivariate correlation | `Exact` | Correlation: Bivariate normal model | Correlation **r** (0.10 / 0.30 / 0.50) |
 | Categorical variables (Chi-square) | `χ² tests` | Goodness-of-fit / Contingency tables | Cohen's **w** (0.10 / 0.30 / 0.50) |
 
-## 4. Best Practices for Ethics Committees and Thesis Proposals
+## 4. Worked Examples for Four Common Research Designs
+
+The table below lists verified minimum sample sizes (`α = 0.05`, `1 − β = 0.80`) from G\*Power 3.1.9.7 alongside target recruitment counts incorporating a 15% attrition buffer:
+
+| Analytical Scenario | Input Parameters | Minimum N (G\*Power) | Target N (+15% Attrition Buffer) |
+| :--- | :--- | :---: | :---: |
+| **Independent-Samples t-Test** *(2 groups)* | Two-tailed, `d = 0.50`, `α = 0.05`, power `0.80`, ratio `1:1` | **128** *(64 + 64)* | **151** *(76 + 75)* |
+| **One-Way ANOVA** *(3 independent groups)* | Fixed effects, `f = 0.25`, `α = 0.05`, power `0.80`, 3 groups | **159** *(53 × 3)* | **188** *(63 × 3)* |
+| **Multiple Linear Regression** *(4 predictors)* | `f² = 0.15`, `α = 0.05`, power `0.80`, 4 predictors | **85** | **100** |
+| **Chi-Square Test of Independence** *(df = 2)* | `w = 0.30`, `α = 0.05`, power `0.80`, `df = 2` | **108** | **128** |
+
+## 5. How to Add a 10–20% Attrition Buffer
+
+Incomplete questionnaires, participant dropouts, and multivariate outliers routinely shrink usable sample sizes during fieldwork. To preserve statistical power, adjust your minimum N with:
+
+> **Target Sample Size = Minimum N / (1 − Expected Attrition Rate)**
+
+For instance, if an independent t-test requires `N = 128` and you expect 15% attrition, compute `128 / (1 − 0.15) = 128 / 0.85 ≈ 151` participants. Cross-sectional surveys typically add 10–15%, whereas longitudinal pre–post or clinical follow-up designs often budget 15–25%.
+
+## 6. Copy-and-Paste APA 7 Reporting Template for IRB & Thesis Proposals
+
+Adapt the template below with your exact test family, effect-size citation, and attrition plan for your ethics board or methods section:
+
+> *"The minimum required sample size was calculated via an a priori statistical power analysis in G\*Power 3.1.9.7 (Faul et al., 2007, 2009). Assuming a medium effect size (Cohen's d = 0.50) for a two-tailed independent-samples t-test with α = 0.05 and statistical power of 0.80 (1 − β), the minimum sample size was determined as 128 participants (64 per group). Accounting for an anticipated 15% attrition and incomplete-response rate, a target sample of at least 151 participants was planned."*
+
+## 7. Best Practices for Ethics Committees and Thesis Proposals
 
 - **Justify your effect size empirically:** Rather than writing *"a medium effect was assumed"* without citation, derive your effect size from prior literature means/SDs, meta-analyses, or pilot findings.
 - **Default to two-tailed tests:** Unless theory strictly rules out an effect in the opposite direction, use two-tailed testing; one-tailed assumptions draw strong reviewer scrutiny.
 - **Account for attrition:** Increase the computed minimum N by 10–20% to safeguard statistical power against incomplete surveys, dropouts, and multivariate outliers.
 - **Know software boundaries:** Standard menus do not directly compute power for latent SEM, CFA, or complex mediation; for measurement models, see the SEM sample size approach in our [confirmatory factor analysis](/en/blog/confirmatory-factor-analysis) guide.
 
-## 5. Frequently Asked Questions (FAQ)
+## 8. Frequently Asked Questions (FAQ)
 
-### How should a G Power sample size calculation be reported?
+### How should a G*Power sample size calculation be reported?
 
 Report the software version (e.g., G\*Power 3.1.9.7), test family, exact statistical test, power analysis type (*a priori*), tail direction, effect size and its literature rationale, alpha (`α = 0.05`), target power (`1 − β = 0.80` or `0.95`), and the computed minimum N together in your methods section.
 
@@ -84,9 +109,9 @@ Yes. Under `t tests`, *Means: Wilcoxon-Mann-Whitney test (two groups)* is built 
 
 Modern statistical guidelines discourage observed post-hoc power because it is merely a monotonic transformation of the obtained p-value. When working with a completed sample, report a **sensitivity analysis** showing the minimum effect size your sample could reliably detect.
 
-## 6. Expert G Power Consulting and Support
+## 9. Expert G*Power Consulting and Support
 
-Choosing the wrong test family, defaulting to one-tailed inputs without justification, or plugging in an unsupported effect size are among the most common reasons ethics boards and thesis committees return proposals for revision. At Kutup Akademi, our all-doctoral team of biostatistics and research methods specialists guides every step—from matching your design to the exact test and deriving literature-backed effect sizes to delivering reproducible protocols, power curves, and APA 7 methods paragraphs smoothly and on schedule.
+Choosing the wrong test family, defaulting to one-tailed inputs without justification, or plugging in an unsupported effect size are among the most common reasons ethics boards and thesis committees return proposals for revision. At Kutup Akademi, our all-doctoral team of biostatistics and research methods specialists guides your **G\*Power sample size calculation**—from matching your design to the exact test and deriving literature-backed effect sizes to delivering reproducible protocols, power curves, and APA 7 methods paragraphs smoothly and on schedule.
 
 If your study design, primary hypotheses, and deadline are ready, share your scope to receive a tailored quote within 24 hours via our [free price quote form](/en/fiyat-talebi). For quick guidance on test selection, IRB requirements, or effect size sources, reach our specialists directly on [WhatsApp](https://wa.me/905078334417).
 

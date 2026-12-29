@@ -32,9 +32,21 @@ Producing peer-review-ready network maps depends on a transparent, documented wo
 
 Define precise Boolean search strings (`AND`, `OR`, exact phrases) aligned with your research question. Export records from Web of Science Core Collection (*Full Record and Cited References*, plain text `.txt`) or Scopus (`.csv` with citation, bibliographical, and keyword fields checked). Record the exact search date, document types, and language filters for transparent reporting.
 
-### 2.2 Data Cleaning and Thesaurus Preparation (`thesaurus_terms.txt`)
+### 2.2 Data Cleaning, Sample Search Strings, and Thesaurus Template (`thesaurus_terms.txt`)
 
-Raw database exports often split identical concepts across singular/plural forms, abbreviations (*"AI"* vs. *"artificial intelligence"*), or inconsistent author initials. Preparing a two-column VOSviewer `thesaurus` text file merges synonymous terms, standardizes author/institution labels, and removes duplicates prior to clustering.
+Peer-reviewed mapping studies require sharing your exact Boolean query in the Methods section. Below is an illustrative query syntax for AI in higher education:
+
+- **Web of Science (Topic):** `TS=(("artificial intelligence" OR "generative AI") AND ("higher education" OR "university students"))`
+- **Scopus (Title-Abs-Key):** `TITLE-ABS-KEY(("artificial intelligence" OR "generative AI") AND ("higher education" OR "university students"))`
+
+Raw database exports often split identical concepts across singular/plural forms, abbreviations (*"AI"* vs. *"artificial intelligence"*), or inconsistent author initials. A tab-delimited two-column `thesaurus_terms.txt` file merges synonyms cleanly before clustering:
+
+| `label` (Raw Term) | `replace by` (Standardized Term) |
+| :--- | :--- |
+| `ai` | `artificial intelligence` |
+| `artificial intelligences` | `artificial intelligence` |
+| `e-learning` | `online learning` |
+| `higher-education` | `higher education` |
 
 ### 2.3 Network Configuration, Counting Method, and Thresholds
 
@@ -111,6 +123,10 @@ While there is no rigid minimum, a corpus of at least **150–200 publications**
 ### How should VOSviewer results be reported in a peer-reviewed paper?
 
 Your methods section should document the database, exact Boolean query, search date, inclusion/exclusion flow, final cleaned record count, VOSviewer version, counting method, and thresholds. Your results section should interpret each cluster's theme, link strength, and scholarly implications rather than inserting figures without synthesis.
+
+### Is VOSviewer free, and which operating systems does it support?
+
+Yes, **VOSviewer** is completely free to download from Leiden University's official CWTS website. Built on Java, it runs smoothly on Windows, macOS, and Linux.
 
 ## 7. Expert VOSviewer Support and Next Steps
 

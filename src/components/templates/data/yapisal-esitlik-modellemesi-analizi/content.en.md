@@ -1,17 +1,17 @@
-# Structural Equation Modeling Analysis
+# Structural Equation Modeling (SEM): AMOS and SmartPLS Guide
 
 **Structural equation modeling (SEM)** is a multivariate statistical method that tests relationships among observed and latent variables within a single model. It combines a measurement model, based on confirmatory factor analysis, with a structural model, based on path analysis. It is widely used in the social sciences, psychometrics, marketing, and health sciences.
 
-**When is structural equation modeling used?**
+**When is SEM used?**
 
 - You want to test relationships among concepts that cannot be measured directly (e.g., attitudes, motivation, satisfaction)
 - You want to evaluate how well a theoretical model fits the data using fit indices
 - You want to examine several relationships at once, including mediators and moderators
 - You want to test the construct validity of a scale with confirmatory factor analysis
 
-In this guide, we examine the core logic of structural equation modeling, how SEM differs from traditional statistical methods, why it is needed across specific research fields, its analytical steps, and the main SEM software packages.
+In this guide, we examine the core logic of SEM, how it differs from traditional statistical methods, why it is needed across specific research fields, its analytical steps, and how AMOS and SmartPLS compare.
 
-## Why Is Structural Equation Modeling Used?
+## Why Is SEM Used Across Research Disciplines?
 
 ### In which fields is SEM used?
 
@@ -52,11 +52,15 @@ Four core methodological differences determine whether your study needs SEM rath
 
 ## SEM Model Fit Indices and Their Interpretation
 
-Fit indices quantify how well the specified model matches the observed data and should always be evaluated together. Commonly cited thresholds in the literature serve as guidelines rather than rigid rules:
+Fit indices quantify how well the specified model reproduces the observed covariance matrix and should always be evaluated together as guidelines rather than rigid cutoffs:
 
-- **CFI (Comparative Fit Index) and TLI (Tucker-Lewis Index):** Values of 0.90 and above indicate acceptable fit, while values near 0.95 suggest good fit.
-- **RMSEA (Root Mean Square Error of Approximation):** Values around 0.06–0.08 or lower indicate acceptable fit and should be reported alongside their 90% confidence interval.
-- **SRMR (Standardized Root Mean Square Residual):** Values of 0.08 or lower are generally interpreted as good fit.
+| Fit Index | Good Fit Guideline | Acceptable Fit Guideline | Reporting & Interpretation Note |
+| :--- | :---: | :---: | :--- |
+| **χ² / df (CMIN/DF)** | ≤ 2.00 – 3.00 | ≤ 5.00 | Sensitive to sample size; report alongside χ², df, and p-value |
+| **CFI** (*Comparative Fit Index*) | ≥ 0.95 | ≥ 0.90 | Evaluates incremental fit relative to the independence model |
+| **TLI** (*Tucker-Lewis Index*) | ≥ 0.95 | ≥ 0.90 | Applies a penalty for model complexity and extra parameters |
+| **RMSEA** | ≤ 0.05 – 0.06 | ≤ 0.08 | Always report together with its 90% confidence interval |
+| **SRMR** | ≤ 0.05 | ≤ 0.08 | Measures average standardized residual between observed and predicted correlations |
 
 ![Structural equation modeling AMOS Model Fit Summary output illustrating CFI, TLI, RMSEA, and SRMR fit indices](./yapisal-esitlik-modellemesi-uyum-indeksleri-yorumlama.webp)
 
@@ -72,39 +76,48 @@ The core techniques applied within structural equation modeling include:
 - **Moderating Variable Analysis:** Examines whether a third variable changes the strength or direction of the relationship between two variables. See our [moderator variable analysis](/en/blog/duzenleyici-degisken-analizi) guide for details.
 - **Multi-Group Analysis:** Compares whether measurement structures and structural paths operate identically across subgroups (e.g., men vs. women).
 
-## Software Used for SEM Analysis
+## Software Used for SEM Analysis: AMOS vs. SmartPLS
 
-- **SPSS AMOS:** One of the most widely adopted SEM packages, offering an intuitive graphical path-diagram interface.
-- **LISREL:** A foundational package especially well known for confirmatory factor analysis and covariance-based SEM.
-- **Mplus:** Offers broad estimation capabilities for advanced SEM, categorical/ordinal indicators, and multilevel structural models.
-- **SmartPLS:** Performs Partial Least Squares SEM (PLS-SEM), particularly suited to prediction-oriented and complex structural models.
-- **R (lavaan package):** A powerful open-source, reproducible SEM environment widely used across academic disciplines (Rosseel, 2012).
+One of the most frequent methodological decisions is choosing between covariance-based **SPSS AMOS (CB-SEM)** and partial least squares **SmartPLS (PLS-SEM)**:
+
+| Criterion | SPSS AMOS / LISREL / R `lavaan` (CB-SEM) | SmartPLS (PLS-SEM) |
+| :--- | :--- | :--- |
+| **Primary goal** | Theory testing, confirmation, and global fit evaluation | Variance explanation (R²) and prediction-oriented modeling |
+| **Normality assumption** | Assumes multivariate normality (or WLSMV / bootstrap) | Distribution-free; handles skewed data flexibly |
+| **Sample size** | Typically moderate to large samples (N ≥ 200 recommended) | Operates effectively with smaller samples and complex paths |
+| **Measurement setup** | Primarily reflective measurement models | Easily accommodates both reflective and formative constructs |
+| **Evaluation metrics** | Global fit indices (CFI, TLI, RMSEA, SRMR) | R², Q², f², HTMT, and SRMR diagnostics |
+
+- **SPSS AMOS:** Widely adopted graphical path-diagram environment for covariance-based SEM.
+- **LISREL and Mplus:** Established engines for CFA, ordinal/categorical indicators, and multilevel structural models.
+- **SmartPLS:** Leading PLS-SEM package in business, marketing, and information systems research.
+- **R (`lavaan` package):** Open-source, reproducible SEM environment widely used across academic disciplines (Rosseel, 2012).
 
 ## Frequently Asked Questions About SEM (FAQ)
 
-**Which studies is structural equation modeling suitable for?**
+### Which studies is structural equation modeling suitable for?
 
 SEM is widely used in social sciences, business, economics, and health sciences—especially when examining complex relationships among abstract constructs that cannot be measured directly.
 
-**Which software is best for structural equation modeling?**
+### Which software is best for SEM analysis?
 
-There is no single best package. SPSS AMOS, LISREL, Mplus, SmartPLS, and R (lavaan) are the most preferred options; the choice depends on model type, data distribution, and institutional or journal expectations.
+There is no single best package. SPSS AMOS, LISREL, Mplus, SmartPLS, and R (`lavaan`) are the most preferred options; the choice depends on whether your goal is theory confirmation or prediction, data distribution, and journal expectations.
 
-**Should the dataset be large in SEM analysis?**
+### Should the dataset be large in SEM analysis?
 
 An adequate sample size is essential, though there is no single fixed cutoff. Required sample size depends on the number of factors and items, factor loading magnitudes, and missing data. [Wolf et al. (2013)](https://doi.org/10.1177/0013164413495237) demonstrated requirements ranging from 30 for simple models up to 460 for more complex specifications.
 
-**What is the difference between structural modeling and regression analysis?**
+### What is the difference between structural modeling and regression analysis?
 
 SEM models **latent variables** in addition to observed variables, accounts for measurement error, and evaluates global model fit. If your study does not require latent variables or fit indices and focuses on regression-based mediation or moderation with observed scale scores, the [SPSS PROCESS macro](/en/blog/spss-process-makro-odev) can be a more practical alternative.
 
-**How are SEM fit indices interpreted?**
+### How are SEM fit indices interpreted?
 
-CFI, TLI, RMSEA, and SRMR are evaluated collectively as practical guidelines rather than isolated cutoffs, as detailed in the fit indices section above.
+CFI, TLI, RMSEA, and SRMR are evaluated collectively as practical guidelines rather than isolated cutoffs, as detailed in the fit indices table above.
 
 ## Conclusion: Reduce the Risk of Error in Your SEM Analysis and Increase Your Chances of Publication
 
-When applied rigorously, structural equation modeling gives your research a strong, defensible methodological foundation; yet even small technical oversights can draw serious criticism. A misspecified measurement model, unjustified modification indices, misinterpreted fit statistics, or overlooked multi-group assumptions can lead to demanding revisions during thesis defense or peer review.
+When applied rigorously, SEM gives your research a strong, defensible methodological foundation; yet even small technical oversights can draw serious criticism. A misspecified measurement model, unjustified modification indices, misinterpreted fit statistics, or overlooked multi-group assumptions can lead to demanding revisions during thesis defense or peer review.
 
 Many promising studies lose momentum not because of weak data, but due to avoidable technical errors during analysis. Working with specialists from the outset saves valuable time, helps you defend every modeling choice on solid scientific grounds, and ensures a smooth, stress-free delivery experience.
 
