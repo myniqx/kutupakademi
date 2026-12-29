@@ -94,11 +94,24 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
     en: { seoTitle: 'SPSS Survey Data Analysis: Entry, Testing and Interpretation' },
   },
   'spss-ile-duygularin-analizi': {
-    tr: { seoTitle: 'SPSS ile Duyguların Analizi: Ölçek ve Test Seçimi' },
+    tr: {
+      seoTitle: 'Duygu Düzenleme Güçlüğü Ölçeği (DERS), PANAS ve SPSS',
+      description: 'Duygu düzenleme güçlüğü ölçeği (DERS) ve PANAS puanlama, ters kodlama, SPSS PROCESS aracılık ve APA 7 raporlama rehberini inceleyin.',
+    },
     en: {
-      seoTitle: 'Emotion Analysis with SPSS: Scales and Test Selection',
-      // Marka adı yanlış çevrilmişti ("Kutup Academy").
+      seoTitle: 'Emotion Regulation Scale SPSS: DERS & PANAS Guide',
+      description: 'Master emotion regulation scale SPSS workflows for DERS and PANAS: reverse coding, subscales, PROCESS Model 4 mediation, and APA 7 tables.',
       summaryReplacements: [['Kutup Academy', 'Kutup Akademi']],
+    },
+  },
+  'spss-ile-psikolojide-benlik-algisi-testi-veri-analizi': {
+    tr: {
+      seoTitle: 'Rosenberg Benlik Saygısı Ölçeği, Öz-Yeterlik ve SPSS',
+      description: 'Rosenberg benlik saygısı ölçeği puanlama, Genel Öz-Yeterlik, SPSS Tek Yönlü/Welch ANOVA, Games-Howell ve APA 7 raporlama rehberini okuyun.',
+    },
+    en: {
+      seoTitle: 'Rosenberg Self-Esteem Scale SPSS: Scoring & ANOVA Guide',
+      description: 'Learn Rosenberg self-esteem scale SPSS scoring, General Self-Efficacy, one-way and Welch ANOVA, Games-Howell post-hoc tests, and APA 7 tables.',
     },
   },
   'spss-ile-stres-ve-basa-cikma-stratejileri-analizi': {

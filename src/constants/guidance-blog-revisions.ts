@@ -902,6 +902,445 @@ To review deliverables and turnaround times, visit our [SPSS analysis service](/
     },
   },
   {
+    slug: 'spss-ile-duygularin-analizi',
+    keywords: 'duygu düzenleme güçlüğü ölçeği, duygu düzenleme ölçeği, duygu düzenleme, PANAS ölçeği, DERS, PROCESS makro, aracılık, SPSS, APA 7, emotion regulation scale SPSS',
+    lastModified: '2026-12-29T17:30:00.000Z',
+    coverImage: 'duygu-duzenleme-guclugu-olcegi-ders-panas-spss-kapak-tr.webp',
+    coverImageEn: 'emotion-regulation-scale-ders-panas-spss-cover-en.webp',
+    tr: {
+      title: 'Duygu Düzenleme Güçlüğü Ölçeği (DERS), PANAS ve Duyguların SPSS Analizi',
+      description: 'Duygu düzenleme güçlüğü ölçeği (DERS) ve PANAS puanlama, ters kodlama, SPSS PROCESS aracılık ve APA 7 raporlama rehberini inceleyin.',
+      summary: '- Hakemli klinik psikoloji makaleleri ve tezlerde DERS (36 madde, 11 ters madde) ile PANAS (Pozitif–Negatif Duygu) ölçeklerinin SPSS puanlama adımlarını açıklar.\n- Altı DERS alt boyutunun ve ayrı PANAS toplamlarının Compute Variable ile doğru hesaplanmasını ve örneklem içi güvenirlik kontrolünü sunar.\n- Duygu düzenlemenin aracı (PROCESS Model 4) ve düzenleyici (Model 1) rolünü 5.000 bootstrap %95 GA ve APA 7 tablosuyla gösterir.',
+      coverAlt: 'Duygu düzenleme güçlüğü ölçeği (DERS), PANAS ölçeği, ters madde kodlama ve SPSS PROCESS Model 4 aracılık analizi kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Duygu Düzenleme Güçlüğü Ölçeği (DERS), PANAS ve Duyguların SPSS Analizi
+
+**Duygu düzenleme güçlüğü ölçeği** (DERS) ve Pozitif–Negatif Duygu Ölçeği (PANAS) verilerinin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile analizi; 11 ters maddenin doğru çevrilmesi, altı alt boyut ile ayrı duygu toplamlarının hesaplanması ve PROCESS makro aracılık–düzenleyicilik modellerinin bootstrap güven aralıklarıyla sınanması sürecidir. Klinik psikoloji makaleleri, doçentlik dosyaları ve tezlerde puanlama doğruluğu hakem değerlendirmesinin ilk adımıdır.
+
+## 1. DERS ve PANAS Ölçeklerinin Psikometrik Karşılaştırması
+
+Duygu araştırmalarında araştırmacılar iki farklı ama birbirini tamamlayan yapıyı ölçer: bireyin yaşadığı pozitif veya negatif duygulanım yoğunluğu (PANAS) ve zorlayıcı duyguları tanıma, kabul etme ile yönetme becerisi (DERS). İki ölçeğin puanlama kuralları ve ters madde yapısı birbirinden tamamen farklıdır.
+
+| Ölçüt | Duygu Düzenleme Güçlüğü Ölçeği (DERS) | Pozitif ve Negatif Duygu Ölçeği (PANAS) |
+| :--- | :--- | :--- |
+| **Özgün Kaynak** | Gratz & Roemer (2004) | Watson, Clark & Tellegen (1988) |
+| **Türkçe Uyarlama** | Rugancı & Gençöz (2010) | Gençöz (2000) |
+| **Madde ve Puanlama** | 36 madde, 1–5 Likert (36–180) | 20 madde, 1–5 Likert (her boyut 10–50) |
+| **Ters Kodlu Maddeler** | 11 madde: 1, 2, 6, 7, 8, 10, 17, 20, 22, 24, 34 | Yok (10 pozitif ve 10 negatif ayrı toplanır) |
+| **Ölçtüğü Alt Boyutlar** | Farkındalık, Açıklık, Kabul Etmeme, Stratejiler, Dürtü, Amaçlar | Pozitif Duygu (PA) + Negatif Duygu (NA) |
+
+Rugancı ve Gençöz (2010) Türkçe DERS uyarlamasında orijinal altı faktörlü yapının korunduğunu, 10. maddenin düşük faktör yükü nedeniyle bazı araştırmalarda ayrıca kontrol edildiğini raporlamıştır. Gençöz (2000) ise PANAS'ın pozitif ve negatif duygulanım boyutlarının ortogonal (birbirinin tam zıddı olmayan) iki ayrı faktör olduğunu ortaya koymuştur.
+
+## 2. SPSS'te Duygu Düzenleme Güçlüğü Ölçeği ve PANAS Puanlama
+
+Ham anket verisinde tek bir ters maddenin atlanması Cronbach alfa değerini düşürür ve kuramsal korelasyonların yönünü bozar. Puanlama sürecini iki ayrı ve tekrar üretilebilir SPSS syntax adımıyla yürütmek en güvenli yöntemdir.
+
+### DERS 11 Ters Madde Dönüştürme ve 6 Alt Boyut Hesabı
+
+1. Ham sütunları korumak için **Transform > Recode into Different Variables** penceresini açın ve 1, 2, 6, 7, 8, 10, 17, 20, 22, 24 ile 34. maddeleri seçin.
+2. Her madde için yeni çıktı adı tanımlayın (ör. ders1_r, ders2_r, ders6_r) ve **Old and New Values** bölümünde 1 → 5, 2 → 4, 3 → 3, 4 → 2, 5 → 1 dönüşümünü uygulayın.
+3. **Transform > Compute Variable** menüsünde altı alt boyutu (Farkındalık, Açıklık, Kabul Etmeme, Stratejiler, Dürtü, Amaçlar) ve ardından DERS_Toplam değişkenini tanımlayın; yüksek puan daha yüksek duygu düzenleme güçlüğünü gösterir.
+4. İç tutarlılığı doğrulamak için **Analyze > Scale > Reliability Analysis** üzerinden hem toplam ölçeğin hem altı alt boyutun Cronbach alfa değerlerini hesaplayın; psikometrik kontrol eşikleri için [geçerlik ve güvenirlik analizi](/blog/gecerlik-ve-guvenirlik-analizi) rehberimize bakabilirsiniz.
+
+### PANAS Pozitif ve Negatif Duygu Toplamlarını Hesaplama
+
+1. Pozitif Duygu (PA) alt boyutu için 1, 3, 5, 9, 10, 12, 14, 16, 17 ve 19. maddeleri **Transform > Compute Variable** ile PANAS_Pozitif = SUM(...) biçiminde toplayın.
+2. Negatif Duygu (NA) alt boyutu için 2, 4, 6, 7, 8, 11, 13, 15, 18 ve 20. maddeleri PANAS_Negatif değişkeninde toplayın.
+3. İki boyutu asla tek bir genel PANAS toplamında birleştirmeyin; çünkü bir katılımcı aynı hafta içinde hem yüksek heyecan (pozitif duygu) hem de yüksek gerginlik (negatif duygu) bildirebilir.
+
+## 3. Duygu Düzenlemenin Aracı (M) ve Düzenleyici (W) Rolü: SPSS PROCESS
+
+Klinik psikoloji, psikiyatri ve sağlık bilimleri makalelerinde **duygu düzenleme ölçeği** puanları çoğunlukla ara mekanizma olarak modellenir: örneğin algılanan stres (X) ile negatif duygulanım (Y) arasındaki ilişkide duygu düzenleme güçlüğünün (M) aracı rolü veya uyumlu duygu düzenlemenin (W) koruyucu düzenleyici etkisi sınanır.
+
+1. Değişken adlarınızı 8 karakteri aşmayacak biçimde sadeleştirin (ör. Stres, DERS_Top, NegDuygu) ve **Analyze > Regression > PROCESS v4.x** penceresini açın.
+2. Basit aracılık için **Model number: 4** (düzenleyicilik için Model 1) seçin; Y kutusuna PANAS_Negatif, X kutusuna Stres, Mediator(s) M kutusuna DERS_Top yerleştirin.
+3. Bootstrap güven aralığını %95, **Number of bootstrap samples** değerini **5000** bırakın; Options penceresinde Show total effect model, Standardized effects ve tekrar üretilebilirlik için sabit bir Seed değeri belirleyin.
+4. Çıktıdaki Indirect effect(s) of X on Y tablosunda **BootLLCI** ve **BootULCI** sınırlarının sıfırı içerip içermediğini kontrol edin (Zhao vd., 2010); ayrıntılı Model 4 ve Model 1 karar kuralları için [SPSS PROCESS makro rehberi](/blog/spss-process-makro-odev) yazımızı inceleyebilirsiniz.
+
+## 4. Örnek Klinik Araştırma Senaryosu ve APA 7 Raporlama Tablosu
+
+Aşağıdaki gösterim amaçlı klinik veri setinde (N = 280 yetişkin katılımcı), algılanan stresin (X) PANAS negatif duygulanım (Y) üzerindeki etkisinde DERS duygu düzenleme güçlüğünün (M) aracılık rolü PROCESS Model 4 ile 5.000 bootstrap örneklemi üzerinden sınanmıştır.
+
+| Etki Türü ve Yol | B | SH | β (Std.) | t / BootSH | %95 Güven Aralığı [Alt, Üst] | Karar |
+| :--- | ---: | ---: | ---: | ---: | :--- | :--- |
+| **a yolu** (Stres → DERS) | 0.62 | 0.08 | .48 | t = 7.75, p < .001 | [0.46, 0.78] | Anlamlı |
+| **b yolu** (DERS → Negatif Duygu) | 0.39 | 0.06 | .37 | t = 6.50, p < .001 | [0.27, 0.51] | Anlamlı |
+| **c' yolu** (Doğrudan Etki: Stres → Y) | 0.21 | 0.07 | .16 | t = 3.00, p = .003 | [0.07, 0.35] | Anlamlı |
+| **c yolu** (Toplam Etki) | 0.45 | 0.07 | .34 | t = 6.43, p < .001 | [0.31, 0.59] | Anlamlı |
+| **Dolaylı Etki (a × b)** | **0.24** | **0.05** | **.18** | BootSH = 0.05 | **[0.15, 0.34]** | **Anlamlı Aracılık** |
+
+**APA 7 Örnek Raporlama Cümlesi:** Algılanan stres ile negatif duygulanım arasındaki ilişkide duygu düzenleme güçlüğünün aracı rolünü sınamak amacıyla 5.000 örneklemli bootstrap PROCESS Model 4 analizi uygulanmıştır (Appelbaum vd., 2018; Zhao vd., 2010). Sonuçlara göre algılanan stres duygu düzenleme güçlüğünü pozitif yordamış (a = 0.62, SH = 0.08, p < .001), duygu düzenleme güçlüğü de negatif duygulanımı anlamlı biçimde artırmıştır (b = 0.39, SH = 0.06, p < .001). Dolaylı etki istatistiksel olarak anlamlı bulunmuştur (a × b = 0.24, BootSH = 0.05, %95 Boot GA [0.15, 0.34], tam standartlaştırılmış dolaylı etki β = .18). Doğrudan etkinin de anlamlı kalması (c' = 0.21, p = .003), tamamlayıcı (kısmi) aracılık yapısına işaret etmektedir.
+
+Stres ölçeklerinin ters kodlama ve hiyerarşik regresyon aşamalarını [algılanan stres ölçeği SPSS analizi](/blog/spss-ile-stres-ve-basa-cikma-stratejileri-analizi) rehberimizde, benlik saygısı ve grup karşılaştırmalarını ise [benlik algısı ve benlik saygısı SPSS analizi](/blog/spss-ile-psikolojide-benlik-algisi-testi-veri-analizi) yazımızda inceleyebilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### PANAS ölçeğinde pozitif ve negatif duygular toplanıp tek puan alınır mı?
+
+Hayır. Watson, Clark ve Tellegen (1988) ile Gençöz (2000) pozitif ve negatif duygulanımın bağımsız iki boyut olduğunu göstermiştir; her iki boyutun puanı ayrı hesaplanıp ayrı değişkenler olarak analiz edilmelidir.
+
+### DERS-36 yerine kısa form olan DERS-16 kullanılabilir mi?
+
+Evet. Katılımcı yorgunluğunu azaltmak isteyen hakemli makalelerde ve klinik anket bataryalarında 16 maddelik kısa form sıkça tercih edilir; ancak seçilen formun kendi geçerlik çalışmasına atıf verilmeli ve 36 maddelik formun ters madde numaraları kısa forma uygulanmamalıdır.
+
+### DERS ters maddeleri çevrilmeden güvenirlik analizi yapılırsa ne olur?
+
+Ters maddeler dönüştürülmediğinde madde-toplam korelasyonları negatif çıkar ve Cronbach alfa katsayısı yapay biçimde .50'nin altına düşer. Bu durum yalnızca ölçeğin değil, sonraki regresyon ve aracılık analizlerinin de hatalı sonuç vermesine yol açar.
+
+### Kesitsel veride aracılık analizi nedensellik kanıtı sayılır mı?
+
+Hayır. Aynı zaman diliminde toplanan anket verileriyle kurulan PROCESS Model 4 çıktıları kuramsal mekanizmayla tutarlı dolaylı ilişkiyi gösterir; kesin nedensel sıralama için boylamsal veya deneysel tasarım gerektiği tartışma bölümünde belirtilmelidir.
+
+## 6. Duygu ve Psikometri Araştırmalarınız İçin Uzman SPSS Desteği
+
+Klinik psikoloji, psikiyatri ve sosyal bilimler makalelerinde **duygu düzenleme güçlüğü ölçeği** ters madde denetimi, PANAS alt boyut doğrulaması, PROCESS bootstrap aracılık–moderasyon modelleri ve APA 7 raporlaması titiz metodolojik kontrol ister. Kutup Akademi doktora düzeyindeki araştırma ekibi; temizlenmiş .sav dosyası, eksiksiz .spv çıktısı, tekrar üretilebilir syntax ve hakem standartlarına uygun APA 7 bulgular tablolarını şeffaf takvimle sunar.
+
+Analiz sürecinizde yöntem ve yorumlama desteği almak için [SPSS danışmanlık hizmeti](/spss-danismanlik-hizmeti) sayfamızı ziyaret edebilir, projenize özel net teklif için [fiyat talebi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Gençöz, T. (2000). Pozitif ve Negatif Duygu Ölçeği: Geçerlik ve güvenirlik çalışması. *Türk Psikoloji Dergisi*, 15(46), 19–26.
+- Gratz, K. L., & Roemer, L. (2004). Multidimensional assessment of emotion regulation and dysregulation: Development, factor structure, and initial validation of the Difficulties in Emotion Regulation Scale. *Journal of Psychopathology and Behavioral Assessment*, 26(1), 41–54. https://doi.org/10.1023/B:JOBA.0000007455.08539.94
+- Rugancı, R. N., & Gençöz, T. (2010). Psychometric properties of a Turkish version of the Difficulties in Emotion Regulation Scale. *Journal of Clinical Psychology*, 66(4), 442–455. https://doi.org/10.1002/jclp.20665
+- Watson, D., Clark, L. A., & Tellegen, A. (1988). Development and validation of brief measures of positive and negative affect: The PANAS scales. *Journal of Personality and Social Psychology*, 54(6), 1063–1070. https://doi.org/10.1037/0022-3514.54.6.1063
+- Zhao, X., Lynch, J. G., & Chen, Q. (2010). Reconsidering Baron and Kenny: Myths and truths about mediation analysis. *Journal of Consumer Research*, 37(2), 197–206. https://doi.org/10.1086/651257`,
+    },
+    en: {
+      title: 'Emotion Regulation Scale SPSS: DERS, PANAS & Mediation Guide',
+      description: 'Master emotion regulation scale SPSS workflows for DERS and PANAS: reverse coding, subscales, PROCESS Model 4 mediation, and APA 7 tables.',
+      summary: '- Walks through Difficulties in Emotion Regulation Scale (DERS, 11 reverse items) and PANAS scoring in IBM SPSS for journal manuscripts and theses.\n- Explains Recode into Different Variables, six DERS subscale formulas, separate PA/NA computation, and sample-level reliability.\n- Demonstrates PROCESS Model 4 mediation with 5,000 bootstrap samples and an APA 7 indirect-effect reporting table.',
+      coverAlt: 'Emotion regulation scale SPSS guide cover featuring DERS reverse coding, PANAS subscales, and PROCESS Model 4 mediation output',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Emotion Regulation Scale SPSS: DERS, PANAS & Mediation Guide
+
+Conducting an **emotion regulation scale SPSS** workflow for clinical psychology manuscripts, psychiatry papers, and graduate theses requires accurate reverse coding of 11 DERS items, separate computation of Positive and Negative Affect (PANAS) dimensions, sample-specific reliability checks, and bootstrap mediation modeling in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics). Transparent syntax ensures every estimate holds up under peer review.
+
+## 1. Psychometric Comparison of DERS and PANAS
+
+Affective science studies often administer the Difficulties in Emotion Regulation Scale (DERS) alongside the Positive and Negative Affect Schedule (PANAS) because the two instruments measure complementary mechanisms: emotional intensity versus regulatory competence.
+
+| Feature | Difficulties in Emotion Regulation Scale (DERS) | Positive and Negative Affect Schedule (PANAS) |
+| :--- | :--- | :--- |
+| **Original Source** | Gratz & Roemer (2004) | Watson, Clark, & Tellegen (1988) |
+| **Items & Metric** | 36 items, 1–5 Likert (range 36–180) | 20 items, 1–5 Likert (10–50 per scale) |
+| **Reverse-Scored Items** | 11 items: 1, 2, 6, 7, 8, 10, 17, 20, 22, 24, 34 | None (10 PA and 10 NA scored separately) |
+| **Core Subscales** | Awareness, Clarity, Nonacceptance, Strategies, Impulse, Goals | Positive Affect (PA) and Negative Affect (NA) |
+
+Because Gratz and Roemer (2004) framed higher DERS scores as greater emotion dysregulation, inverting the 11 positively worded items is mandatory before calculating subscale or total scores. Meanwhile, Watson et al. (1988) established PA and NA as largely orthogonal dimensions rather than opposite ends of a single continuum.
+
+## 2. Emotion Regulation Scale SPSS Scoring and Reverse Coding
+
+Missing even one reverse-coded item silently corrupts Cronbach alpha and attenuates indirect effects. Always run scoring through documented syntax and create newly named output variables so raw data remain intact.
+
+### Step 1: Reverse Code 11 DERS Items and Compute Six Subscales
+
+1. Navigate to **Transform > Recode into Different Variables** and select items 1, 2, 6, 7, 8, 10, 17, 20, 22, 24, and 34.
+2. Assign transparent target names (such as ders1_r, ders2_r, ders6_r) and map 1 → 5, 2 → 4, 3 → 3, 4 → 2, and 5 → 1 under **Old and New Values**.
+3. Open **Transform > Compute Variable** to construct each of the six subscales (Awareness, Clarity, Nonacceptance, Strategies, Impulse, Goals) plus DERS_Total.
+4. Run **Analyze > Scale > Reliability Analysis** on both DERS_Total and each subscale to confirm acceptable sample reliability and verify zero negative item-total correlations; see our [validity and reliability analysis guide](/en/blog/validity-and-reliability-analysis) for full psychometric benchmarks.
+
+### Step 2: Score PANAS Positive and Negative Affect Separately
+
+1. Use **Transform > Compute Variable** to sum items 1, 3, 5, 9, 10, 12, 14, 16, 17, and 19 into PANAS_PA.
+2. Sum items 2, 4, 6, 7, 8, 11, 13, 15, 18, and 20 into PANAS_NA.
+3. Never collapse PA and NA into a single total score; participants routinely experience elevated positive engagement and elevated negative tension simultaneously during demanding periods.
+
+## 3. Testing Emotion Regulation Mediation and Moderation in PROCESS
+
+Clinical and behavioral researchers frequently test whether emotion dysregulation mediates (M) the pathway from perceived stress (X) to negative affect (Y), or whether adaptive regulation moderates (W) emotional reactivity.
+
+1. Keep SPSS variable names concise (up to 8 characters such as Stress, DERS_Tot, NegAff) and open **Analyze > Regression > PROCESS v4.x**.
+2. Select **Model number: 4** for mediation (or Model 1 for moderation), assign PANAS_NA to Y, Stress to X, and DERS_Tot to Mediator(s) M.
+3. Retain 95% confidence intervals with **5,000 bootstrap samples**, enable Show total effect model and Standardized effects under **Options**, and record a fixed Seed value for reproducibility.
+4. Evaluate significance by confirming whether the bootstrap interval (BootLLCI to BootULCI) excludes zero (Zhao et al., 2010). For complete setup walkthroughs, visit our [SPSS PROCESS macro guide](/en/blog/spss-process-makro-odev).
+
+## 4. Worked Clinical Example and APA 7 Reporting Table
+
+The illustrative clinical dataset below (N = 280 adults) examines whether DERS emotion dysregulation mediates the association between perceived stress and PANAS Negative Affect via PROCESS Model 4 (5,000 bootstrap resamples).
+
+| Path / Effect | B | SE | β (Std.) | t / BootSE | 95% CI [LL, UL] | Interpretation |
+| :--- | ---: | ---: | ---: | ---: | :--- | :--- |
+| **Path a** (Stress → DERS) | 0.62 | 0.08 | .48 | t = 7.75, p < .001 | [0.46, 0.78] | Significant |
+| **Path b** (DERS → Negative Affect) | 0.39 | 0.06 | .37 | t = 6.50, p < .001 | [0.27, 0.51] | Significant |
+| **Path c'** (Direct Effect: Stress → Y) | 0.21 | 0.07 | .16 | t = 3.00, p = .003 | [0.07, 0.35] | Significant |
+| **Path c** (Total Effect) | 0.45 | 0.07 | .34 | t = 6.43, p < .001 | [0.31, 0.59] | Significant |
+| **Indirect Effect (a × b)** | **0.24** | **0.05** | **.18** | BootSE = 0.05 | **[0.15, 0.34]** | **Significant Mediation** |
+
+**Sample APA 7 Results Paragraph:** A bootstrap mediation analysis using PROCESS Model 4 (5,000 resamples) tested whether emotion dysregulation mediated the relationship between perceived stress and negative affect (Appelbaum et al., 2018; Zhao et al., 2010). Perceived stress significantly predicted greater DERS scores (a = 0.62, SE = 0.08, p < .001), which in turn predicted elevated negative affect (b = 0.39, SE = 0.06, p < .001). Bootstrap testing confirmed a significant indirect effect, a × b = 0.24, BootSE = 0.05, 95% Boot CI [0.15, 0.34], completely standardized indirect effect β = .18. Because the direct path remained significant (c' = 0.21, p = .003), results support complementary (partial) mediation.
+
+For full perceived stress scoring and hierarchical regression instructions, see our [perceived stress scale SPSS guide](/en/blog/spss-ile-stres-ve-basa-cikma-stratejileri-analizi); for self-esteem group comparisons, review our [Rosenberg self-esteem scale SPSS guide](/en/blog/spss-ile-psikolojide-benlik-algisi-testi-veri-analizi).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### Should Positive and Negative Affect scores from PANAS be combined?
+
+No. Empirical factor analyses confirm that PA and NA represent distinct affective dimensions (Watson et al., 1988). Always compute and report them as two separate variables.
+
+### Can researchers use the brief DERS-16 instead of the 36-item DERS?
+
+Yes. The 16-item brief form is widely accepted in clinical surveys to minimize participant fatigue, provided you cite the brief-form validation study and note that DERS-16 does not require the same 11 reverse-coded item keys as DERS-36.
+
+### What happens if DERS reverse items are left unrecoded in SPSS?
+
+Leaving reverse items unrecoded produces negative item-total correlations, collapses Cronbach alpha, and distorts subscale means and regression slopes. Checking the Item-Total Statistics table catches coding mistakes before inferential modeling.
+
+### Does a significant bootstrap indirect effect prove causality?
+
+No. In cross-sectional designs, mediation estimates reflect statistical consistency with a hypothesized pathway rather than temporal causation. Acknowledge this boundary explicitly and recommend longitudinal or experimental replication.
+
+## 6. Expert Support for Emotion and Psychometric Research
+
+Executing an **emotion regulation scale SPSS** analysis to peer-review standards demands verified reverse-coding syntax, subscale diagnostics, bootstrap mediation testing, and clean APA 7 tables. At Kutup Akademi, our doctoral methodologists guide researchers and deliver reproducible .sav, .spv, syntax, and publication-ready Word tables for manuscripts, dissertations, and graduate projects.
+
+To explore tailored methodological support, visit our [SPSS consulting service](/en/spss-danismanlik-hizmeti), submit your study scope through our [price quote form](/en/fiyat-talebi), or message our specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Gratz, K. L., & Roemer, L. (2004). Multidimensional assessment of emotion regulation and dysregulation: Development, factor structure, and initial validation of the Difficulties in Emotion Regulation Scale. *Journal of Psychopathology and Behavioral Assessment*, 26(1), 41–54. https://doi.org/10.1023/B:JOBA.0000007455.08539.94
+- Rugancı, R. N., & Gençöz, T. (2010). Psychometric properties of a Turkish version of the Difficulties in Emotion Regulation Scale. *Journal of Clinical Psychology*, 66(4), 442–455. https://doi.org/10.1002/jclp.20665
+- Watson, D., Clark, L. A., & Tellegen, A. (1988). Development and validation of brief measures of positive and negative affect: The PANAS scales. *Journal of Personality and Social Psychology*, 54(6), 1063–1070. https://doi.org/10.1037/0022-3514.54.6.1063
+- Zhao, X., Lynch, J. G., & Chen, Q. (2010). Reconsidering Baron and Kenny: Myths and truths about mediation analysis. *Journal of Consumer Research*, 37(2), 197–206. https://doi.org/10.1086/651257`,
+    },
+  },
+  {
+    slug: 'spss-ile-psikolojide-benlik-algisi-testi-veri-analizi',
+    keywords: 'rosenberg benlik saygısı ölçeği, benlik saygısı ölçeği, benlik algısı ölçeği, genel öz yeterlik ölçeği, Welch ANOVA, Games-Howell, SPSS, APA 7, Rosenberg self-esteem scale SPSS',
+    lastModified: '2026-12-29T17:30:00.000Z',
+    coverImage: 'rosenberg-benlik-saygisi-olcegi-anova-spss-kapak-tr.webp',
+    coverImageEn: 'rosenberg-self-esteem-scale-anova-spss-cover-en.webp',
+    tr: {
+      title: 'Rosenberg Benlik Saygısı Ölçeği, Genel Öz-Yeterlik ve SPSS ANOVA Analizi',
+      description: 'Rosenberg benlik saygısı ölçeği puanlama, Genel Öz-Yeterlik, SPSS Tek Yönlü/Welch ANOVA, Games-Howell ve APA 7 raporlama rehberini okuyun.',
+      summary: '- Sosyal psikoloji, eğitim ve klinik tezlerde Rosenberg Benlik Saygısı Ölçeği (RSES) ve Genel Öz-Yeterlik Ölçeği (GSES) puanlama kurallarını açıklar.\n- Uluslararası 10–40 / 0–30 Likert puanlaması ile Çuhadaroğlu (1986) Guttman 0–6 puanlaması arasındaki yön farkını netleştirir.\n- Üç ve daha fazla grup karşılaştırmasında Levene testi, Welch ANOVA, Games–Howell post-hoc ve ω²/η² APA 7 raporlamasını sunar.',
+      coverAlt: 'Rosenberg benlik saygısı ölçeği, Genel Öz-Yeterlik, ters madde kodlama ve SPSS Welch ANOVA Games-Howell analizi kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Rosenberg Benlik Saygısı Ölçeği, Genel Öz-Yeterlik ve SPSS ANOVA Analizi
+
+**Rosenberg benlik saygısı ölçeği** (RSES) ve Genel Öz-Yeterlik Ölçeği (GSES) verilerinin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile analizi; beş olumsuz maddenin doğru ters kodlanması, Likert ve Guttman puanlama yönlerinin ayırt edilmesi, örneklem güvenirliğinin denetlenmesi ve çoklu grup karşılaştırmalarında Tek Yönlü veya Welch ANOVA ile Games–Howell post-hoc testlerinin raporlanması sürecidir. Hakemli makale ve tezlerde puan yönü hatası tüm yorumu tersine çevirir.
+
+## 1. Rosenberg Benlik Saygısı ve Genel Öz-Yeterlik Karşılaştırması
+
+Psikoloji ve eğitim araştırmalarında benlik algısı tek bir yapı değildir: benlik saygısı bireyin kendine yönelik genel değerlilik yargısını, öz-yeterlik ise zorlukların üstesinden gelme kapasitesine dair inancını ölçer. Araştırma modelinde iki ölçeğin puanlama yapıları net biçimde ayrılmalıdır.
+
+| Ölçüt | Rosenberg Benlik Saygısı Ölçeği (RSES — Alt Ölçek 1) | Genel Öz-Yeterlik Ölçeği (GSES) |
+| :--- | :--- | :--- |
+| **Özgün Kaynak** | Rosenberg (1965) | Schwarzer & Jerusalem (1995) |
+| **Türkçe Uyarlama** | Çuhadaroğlu (1986) | Aypay (2010) |
+| **Madde ve Puanlama** | 10 madde, 4'lü Likert (0–30 / 10–40 veya 0–6 Guttman) | 10 madde, 4'lü Likert (10–40) |
+| **Ters Kodlu Maddeler** | 5 olumsuz madde (2, 5, 6, 8, 9 — form sırasını doğrulayın!) | Yok (tüm maddeler olumlu yönde) |
+| **Ölçtüğü Yapı** | Genel benlik saygısı ve öz-değer algısı | Zorluklarla başa çıkma ve yetkinlik inancı |
+
+Benlik saygısı ölçeği uygulamalarında araştırmacıların en sık düştüğü tuzak, uluslararası 4'lü Likert toplam puanı ile Çuhadaroğlu (1986) uyarlamasındaki Guttman puanlama yönünü birbirine karıştırmaktır. Yöntem bölümünde hangi puanlama kuralının benimsendiği açıkça yazılmalıdır.
+
+## 2. SPSS'te Rosenberg Benlik Saygısı Ölçeği Puanlama ve Ters Kodlama
+
+Güncel uluslararası dergilerin büyük çoğunluğu istatistiksel varyansı koruduğu için 10 maddelik sürekli Likert toplam puanını (0–30 veya 10–40) tercih eder. Buna karşılık Türkiye'deki bazı klasik tezlerde Çuhadaroğlu'nun (1986) 0–6 Guttman puanlaması kullanılır ve bu sistemde **düşük puan yüksek benlik saygısını** (0–1 yüksek, 2–4 orta, 5–6 düşük) gösterir.
+
+### Adım 1: Olumsuz Maddeleri Ters Çevirme (Likert Puanlama)
+
+1. Formunuzdaki madde sırasını mutlaka doğrulayın (standart İngilizce/Türkçe 10 maddelik formda olumsuz maddeler genellikle **2, 5, 6, 8 ve 9** numaralı maddelerdir; bazı çevirilerde sıralama değişebilir).
+2. **Transform > Recode into Different Variables** yolunu açarak beş olumsuz maddeyi yeni değişkenlere aktarın (rses2_r, rses5_r, rses6_r, rses8_r, rses9_r).
+3. 1–4 kodlamasında 1 → 4, 2 → 3, 3 → 2, 4 → 1 (veya 0–3 kodlamasında 0 → 3, 1 → 2, 2 → 1, 3 → 0) eşleşmesini tanımlayıp **Continue > OK** ile uygulayın.
+4. **Transform > Compute Variable** ile RSES_Toplam = SUM(...) puanını hesaplayın; bu puanlamada yüksek skor yüksek benlik saygısını temsil eder. Ardından **Analyze > Scale > Reliability Analysis** ile Cronbach alfa ve madde-toplam korelasyonlarını kontrol edin; ayrıntılı eşikler için [geçerlik ve güvenirlik analizi](/blog/gecerlik-ve-guvenirlik-analizi) sayfamıza bakabilirsiniz.
+
+### Adım 2: Genel Öz-Yeterlik Ölçeği (GSES) Hesabı
+
+Aypay (2010) tarafından Türkçeye uyarlanan **genel öz yeterlik ölçeği** 10 olumlu maddeden oluşur ve ters madde içermez. 1 (Tamamen yanlış) ile 4 (Tamamen doğru) arasındaki yanıtlar doğrudan toplanarak 10–40 aralığında sürekli toplam puan elde edilir; yüksek puan güçlü öz-yeterlik algısını gösterir.
+
+## 3. Üç ve Daha Fazla Grupta Tek Yönlü ANOVA, Welch F ve Post-Hoc Seçimi
+
+Eğitim düzeyi, çalışma statüsü, sınıf düzeyi veya yaş dilimi gibi 3 ve daha fazla grupta benlik saygısı ortalamaları karşılaştırılırken, tek başına klasik F testine güvenmek varyans homojenliği bozulduğunda Tip I hata oranını şişirir (Delacre vd., 2019). Doğru test aşağıdaki karar matrisine göre seçilmelidir:
+
+| Varsayım Durumu (Levene & Dağılım) | Önerilen Omnibus Test | Uygun Post-Hoc Testi | Etki Büyüklüğü |
+| :--- | :--- | :--- | :--- |
+| **Normal dağılım + Eşit varyans (Levene p > .05)** | Klasik Tek Yönlü ANOVA (F) | Tukey HSD (eşit/yakın n) veya Gabriel | Eta-Kare (η²) / Omega-Kare (ω²) |
+| **Normal dağılım + Eşit olmayan varyans (Levene p < .05)** | **Welch ANOVA (Welch F)** | **Games–Howell** (Games & Howell, 1976) | Omega-Kare (ω²) |
+| **Şiddetli çarpıklık / Sıralı veri / Çok küçük n** | Kruskal–Wallis H Testi | Dunn–Bonferroni ikili karşılaştırma | Epsilon-Kare (ε²) |
+
+### SPSS'te Welch ANOVA ve Games–Howell Uygulama Adımları
+
+1. **Analyze > Compare Means > One-Way ANOVA** penceresini açın; RSES_Toplam değişkenini Dependent List kutusuna, grup değişkenini (ör. Calisma_Grubu) Factor alanına yerleştirin.
+2. **Options** düğmesinden Descriptive, Homogeneity of variance test (Levene) ve **Welch** kutularını işaretleyin.
+3. **Post Hoc** penceresinde Equal Variances Assumed altından Tukey'i, Equal Variances Not Assumed altından **Games–Howell** seçeneğini işaretleyin.
+4. SPSS 27 ve üzeri sürümlerde ana pencerede **Estimate effect sizes for overall tests** kutusunu işaretleyerek Eta-squared ve Omega-squared güven aralıklarını doğrudan çıktıda alın.
+
+## 4. Örnek Senaryo ve Kopyala-Yapıştır APA 7 Raporlama Tablosu
+
+Aşağıdaki gösterim amaçlı çalışmada (N = 260 yetişkin), dört farklı mesleki deneyim grubunun Rosenberg benlik saygısı puanları (10–40 aralığı) karşılaştırılmıştır. Levene testi varyans homojenliğinin sağlanmadığını gösterdiğinden (F(3, 256) = 4.18, p = .007), Welch ANOVA ve Games–Howell post-hoc testi raporlanmıştır.
+
+| Mesleki Deneyim Grubu | n | Ort. | SS | Welch F | p | ω² | Anlamlı İkili Fark (Games–Howell) |
+| :--- | ---: | ---: | ---: | :--- | :--- | ---: | :--- |
+| **1. 0–2 Yıl** | 62 | 26.40 | 5.12 | F(3, 138.4) = 8.72 | < .001 | .09 | 1 < 3 (p = .002), 1 < 4 (p < .001) |
+| **2. 3–5 Yıl** | 68 | 28.15 | 4.65 | | | | 2 < 4 (p = .014) |
+| **3. 6–10 Yıl** | 66 | 29.80 | 3.94 | | | | |
+| **4. 11+ Yıl** | 64 | 31.05 | 3.48 | | | | |
+
+**APA 7 Örnek Raporlama Cümlesi:** Mesleki deneyim gruplarına göre benlik saygısı puanlarının farklılaşıp farklılaşmadığını incelemek amacıyla Tek Yönlü ANOVA planlanmıştır (Appelbaum vd., 2018). Levene testi varyans homojenliği varsayımının ihlal edildiğini gösterdiğinden (p = .007), gruplar Welch ANOVA ile karşılaştırılmıştır (Delacre vd., 2019). Sonuçlar mesleki deneyime göre anlamlı ve orta-büyük düzeyde bir fark ortaya koymuştur, Welch F(3, 138.4) = 8.72, p < .001, ω² = .09 (Lakens, 2013). Games–Howell post-hoc karşılaştırmaları (Games & Howell, 1976), 11 yıl ve üzeri deneyime sahip katılımcıların benlik saygısı puanlarının (Ort. = 31.05, SS = 3.48) hem 0–2 yıl (Ort. = 26.40, p < .001) hem de 3–5 yıl (Ort. = 28.15, p = .014) gruplarından anlamlı biçimde yüksek olduğunu göstermiştir.
+
+Benlik saygısını duygu düzenleme mekanizmalarıyla ilişkilendirmek için [duygu düzenleme güçlüğü ölçeği ve PANAS SPSS analizi](/blog/spss-ile-duygularin-analizi) rehberimize, akademik ve içsel motivasyon modelleri için ise [motivasyon testi SPSS analizi](/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir) yazımıza göz atabilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### RSES puanlamasında yüksek puan yüksek benlik saygısı mı demektir?
+
+Puanlama yöntemine bağlıdır. Uluslararası 0–30 veya 10–40 Likert puanlamasında (olumsuz maddeler ters çevrildikten sonra) yüksek puan yüksek benlik saygısını gösterir; Çuhadaroğlu'nun (1986) 0–6 Guttman puanlamasında ise düşük puan (0–1) yüksek benlik saygısına karşılık gelir.
+
+### Varyanslar eşit değilse neden Tukey yerine Games–Howell kullanılır?
+
+Tukey HSD tüm grupların eşit varyansa sahip olduğu varsayımıyla ortak hata terimi kullanır ve eşitsiz varyans/örneklem büyüklüğünde yanlış pozitif sonuç üretebilir. Games–Howell her ikili karşılaştırmada ayrı varyans ve Welch–Satterthwaite serbestlik derecesi kullandığı için çok daha güvenilirdir.
+
+### Etki büyüklüğü olarak η² yerine neden ω² önerilir?
+
+Eta-kare (η²) özellikle küçük ve orta örneklemlerde evren etki büyüklüğünü hafifçe yukarı yanlı tahmin eder. Omega-kare (ω²) bu yanlılığı düzelttiği için hakemli psikoloji dergilerinde raporlanması önerilir (Lakens, 2013).
+
+### Benlik saygısı ile öz-yeterlik aynı regresyon modeline girebilir mi?
+
+Evet; iki yapı kuramsal olarak ilişkili (genellikle r = .35–.55) ancak farklı psikolojik boyutlardır. Çoklu regresyon veya ANOVA öncesi VIF (< 5) değerini kontrol ederek ikisini aynı modelde güvenle analiz edebilirsiniz.
+
+## 6. Psikoloji ve Sosyal Bilimler Tezleriniz İçin Uzman SPSS Desteği
+
+Hakemli makaleler, doçentlik dosyaları ve tezlerde **rosenberg benlik saygısı ölçeği** ters madde doğrulaması, Genel Öz-Yeterlik puanlaması, Welch ANOVA / Games–Howell varsayım denetimi ve ω² etki büyüklüğü raporlaması metodolojik özen gerektirir. Kutup Akademi doktora düzeyindeki istatistik ekibi; temizlenmiş .sav dosyası, tam .spv çıktısı, tekrar üretilebilir syntax ve yayıma hazır APA 7 bulgular tablolarını eksiksiz teslim eder.
+
+Hizmet kapsamımızı incelemek için [SPSS analizi yaptırma](/spss-analizi-yaptirma) sayfamızı ziyaret edebilir, projenize özel süre ve ücret bilgisi için [fiyat teklifi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize yazabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Aypay, A. (2010). Genel Öz Yeterlik Ölçeği'nin (GÖYÖ) Türkçe'ye uyarlama çalışması. *İnönü Üniversitesi Eğitim Fakültesi Dergisi*, 11(2), 113–131.
+- Çuhadaroğlu, F. (1986). *Adölesanlarda benlik saygısı* [Uzmanlık tezi, Hacettepe Üniversitesi].
+- Delacre, M., Leys, C., Mora, Y. L., & Lakens, D. (2019). Taking parametric assumptions seriously: Arguments for the use of Welch's F-test instead of the classical F-test in one-way ANOVA. *International Review of Social Psychology*, 32(1), 13. https://doi.org/10.5334/irsp.198
+- Games, P. A., & Howell, J. F. (1976). Pairwise multiple comparison procedures with unequal N's and/or variances: A Monte Carlo study. *Journal of Educational Statistics*, 1(2), 113–125. https://doi.org/10.3102/10769986001002113
+- Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. *Frontiers in Psychology*, 4, 863. https://doi.org/10.3389/fpsyg.2013.00863
+- Rosenberg, M. (1965). *Society and the adolescent self-image*. Princeton University Press.
+- Schwarzer, R., & Jerusalem, M. (1995). Generalized Self-Efficacy scale. In J. Weinman, S. Wright, & M. Johnston (Eds.), *Measures in health psychology: A user's portfolio* (pp. 35–37). NFER-NELSON.`,
+    },
+    en: {
+      title: 'Rosenberg Self-Esteem Scale SPSS: Scoring & Welch ANOVA Guide',
+      description: 'Learn Rosenberg self-esteem scale SPSS scoring, General Self-Efficacy, one-way and Welch ANOVA, Games-Howell post-hoc tests, and APA 7 tables.',
+      summary: '- Covers Rosenberg Self-Esteem Scale (RSES, 5 reverse items) and General Self-Efficacy Scale (GSES) scoring rules in IBM SPSS.\n- Explains Recode into Different Variables, Compute Variable, Cronbach alpha reliability checks, and Likert scoring ranges.\n- Walks through Levene variance checks, Welch ANOVA, Games–Howell post-hoc comparisons, omega squared (ω²), and APA 7 reporting.',
+      coverAlt: 'Rosenberg self-esteem scale SPSS guide cover showing reverse coding, General Self-Efficacy, and Welch ANOVA Games-Howell results',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Rosenberg Self-Esteem Scale SPSS: Scoring & Welch ANOVA Guide
+
+Executing a **Rosenberg self-esteem scale SPSS** workflow for social psychology papers, educational studies, and clinical theses requires accurate reverse coding of five negatively worded items, transparent Likert total scoring alongside the General Self-Efficacy Scale (GSES), sample-level reliability checks, and assumption-verified One-Way or Welch ANOVA in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics). Clear syntax safeguards every group comparison.
+
+## 1. Comparing the Rosenberg Self-Esteem and General Self-Efficacy Scales
+
+Although self-esteem and self-efficacy correlate moderately in empirical cohorts, they represent distinct constructs: global self-worth versus perceived competence in managing demanding tasks.
+
+| Feature | Rosenberg Self-Esteem Scale (RSES) | General Self-Efficacy Scale (GSES) |
+| :--- | :--- | :--- |
+| **Original Source** | Rosenberg (1965) | Schwarzer & Jerusalem (1995) |
+| **Items & Scale** | 10 items, 4-point Likert (0–30 or 10–40) | 10 items, 4-point Likert (10–40) |
+| **Reverse-Scored Items** | 5 negative items (typically items 2, 5, 6, 8, 9) | None (all positively keyed) |
+| **Measured Construct** | Global self-worth and self-acceptance | Perceived agency under challenge |
+
+International journals almost universally expect continuous Likert scoring (0–30 or 10–40) rather than collapsed categorical cutoffs because continuous totals preserve statistical power in ANOVA and regression models.
+
+## 2. Rosenberg Self-Esteem Scale SPSS Scoring and Reverse Coding
+
+Before computing composite totals, confirm exact item order on your administered survey form because some translated versions renumber negative statements.
+
+### Step 1: Reverse Code Negative RSES Items and Verify Reliability
+
+1. Open **Transform > Recode into Different Variables** and move the five negatively worded items (typically rses2, rses5, rses6, rses8, rses9) into the input box.
+2. Assign clear output names (rses2_r through rses9_r) and define 1 → 4, 2 → 3, 3 → 2, 4 → 1 (or 0–3 to 3–0) under **Old and New Values**.
+3. Use **Transform > Compute Variable** to compute RSES_Total = SUM(...) so higher scores reflect stronger global self-esteem.
+4. Run **Analyze > Scale > Reliability Analysis** on the five positive plus five reverse-coded items to verify Cronbach alpha (typically ≥ .80) and confirm positive item-total correlations; see our [validity and reliability analysis guide](/en/blog/validity-and-reliability-analysis) for reporting details.
+
+### Step 2: Score the General Self-Efficacy Scale (GSES)
+
+The 10-item GSES (Schwarzer & Jerusalem, 1995) contains no reverse-coded statements. Sum all ten items (scored 1 = Not at all true to 4 = Exactly true) via **Transform > Compute Variable** to yield a 10–40 composite where higher values indicate greater general self-efficacy.
+
+## 3. One-Way ANOVA, Welch F, and Post-Hoc Selection in SPSS
+
+When comparing self-esteem across three or more independent groups, relying blindly on classical Fisher F-tests under unequal variances inflates Type I error rates (Delacre et al., 2019). Select your omnibus and pairwise tests using the matrix below:
+
+| Assumption Diagnostic | Omnibus Test | Post-Hoc Test | Effect Size |
+| :--- | :--- | :--- | :--- |
+| **Normal + Equal variances (Levene p > .05)** | Classical One-Way ANOVA (F) | Tukey HSD | Eta Squared (η²) / Omega Squared (ω²) |
+| **Normal + Unequal variances (Levene p < .05)** | **Welch ANOVA (Welch F)** | **Games–Howell** (Games & Howell, 1976) | Omega Squared (ω²) |
+| **Severe skewness / Small unequal n** | Kruskal–Wallis H Test | Dunn–Bonferroni pairwise | Epsilon Squared (ε²) |
+
+### Step-by-Step Welch ANOVA and Games–Howell in IBM SPSS
+
+1. Navigate to **Analyze > Compare Means > One-Way ANOVA**, place RSES_Total in Dependent List, and move your grouping variable into Factor.
+2. Click **Options** and enable Descriptive, Homogeneity of variance test (Levene), and **Welch**.
+3. Open **Post Hoc**, select Tukey under Equal Variances Assumed and **Games–Howell** under Equal Variances Not Assumed.
+4. In SPSS 27+, check **Estimate effect sizes for overall tests** so Eta-squared and Omega-squared (ω²) with confidence intervals print automatically.
+
+## 4. Worked Group-Comparison Example and APA 7 Table
+
+The illustrative dataset below (N = 260 adults) compares Rosenberg self-esteem scores (10–40 metric) across four professional experience tiers. Because Levene's test indicated heterogeneous variances, F(3, 256) = 4.18, p = .007, Welch ANOVA and Games–Howell pairwise tests were interpreted.
+
+| Experience Group | n | M | SD | Welch F | p | ω² | Significant Pairs (Games–Howell) |
+| :--- | ---: | ---: | ---: | :--- | :--- | ---: | :--- |
+| **1. 0–2 Years** | 62 | 26.40 | 5.12 | F(3, 138.4) = 8.72 | < .001 | .09 | 1 < 3 (p = .002), 1 < 4 (p < .001) |
+| **2. 3–5 Years** | 68 | 28.15 | 4.65 | | | | 2 < 4 (p = .014) |
+| **3. 6–10 Years** | 66 | 29.80 | 3.94 | | | | |
+| **4. 11+ Years** | 64 | 31.05 | 3.48 | | | | |
+
+**Sample APA 7 Results Paragraph:** A one-way ANOVA was planned to compare global self-esteem across four experience groups (Appelbaum et al., 2018). Because Levene's test indicated unequal variances (p = .007), Welch's F-test was applied (Delacre et al., 2019). Results revealed a statistically significant moderate-to-large group difference, Welch F(3, 138.4) = 8.72, p < .001, ω² = .09 (Lakens, 2013). Games–Howell post-hoc comparisons (Games & Howell, 1976) showed that professionals with 11+ years of experience (M = 31.05, SD = 3.48) scored significantly higher than both the 0–2 years (M = 26.40, p < .001) and 3–5 years (M = 28.15, p = .014) cohorts.
+
+To connect self-esteem findings with affective regulation mechanisms, review our [emotion regulation scale SPSS guide](/en/blog/spss-ile-duygularin-analizi); for academic motivation factor models, explore our [psychological motivation SPSS guide](/en/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### Does a higher Rosenberg score always indicate higher self-esteem?
+
+Under standard 0–30 or 10–40 Likert scoring with the five negative items reverse coded, higher scores indicate higher self-esteem. Always check legacy regional Guttman scoring protocols (0–6), where lower scores represent higher self-esteem.
+
+### Why choose Games–Howell over Tukey HSD when Levene's test is significant?
+
+Tukey HSD pools variance across all groups and loses error-rate control when group variances and sample sizes diverge. Games–Howell computes separate pairwise variances with Welch–Satterthwaite degrees of freedom, maintaining accurate alpha levels.
+
+### Why report omega squared (ω²) alongside or instead of eta squared (η²)?
+
+Eta squared tends to overestimate population effect size in smaller samples. Omega squared provides a less biased estimate recommended by modern psychological reporting guidelines (Lakens, 2013).
+
+### Can self-esteem and self-efficacy be entered into the same regression model?
+
+Yes. Although moderately correlated, global self-worth and task competence capture distinct variance; verify Variance Inflation Factors (VIF < 5) to confirm acceptable collinearity.
+
+## 6. Expert SPSS Analysis Support for Psychology and Social Sciences
+
+Preparing a **Rosenberg self-esteem scale SPSS** dataset for journal submission or thesis defense requires verified reverse-coding syntax, assumption diagnostics, robust Welch ANOVA / Games–Howell testing, and clean APA 7 reporting. Kutup Akademi's doctoral team delivers cleaned .sav files, complete .spv outputs, reproducible syntax, and publication-ready Word tables on a transparent schedule.
+
+Review deliverables on our [SPSS analysis service](/en/spss-analizi-yaptirma) page, request a custom scope via our [price quote form](/en/fiyat-talebi), or message our methodology specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Delacre, M., Leys, C., Mora, Y. L., & Lakens, D. (2019). Taking parametric assumptions seriously: Arguments for the use of Welch's F-test instead of the classical F-test in one-way ANOVA. *International Review of Social Psychology*, 32(1), 13. https://doi.org/10.5334/irsp.198
+- Games, P. A., & Howell, J. F. (1976). Pairwise multiple comparison procedures with unequal N's and/or variances: A Monte Carlo study. *Journal of Educational Statistics*, 1(2), 113–125. https://doi.org/10.3102/10769986001002113
+- Lakens, D. (2013). Calculating and reporting effect sizes to facilitate cumulative science: A practical primer for t-tests and ANOVAs. *Frontiers in Psychology*, 4, 863. https://doi.org/10.3389/fpsyg.2013.00863
+- Rosenberg, M. (1965). *Society and the adolescent self-image*. Princeton University Press.
+- Schwarzer, R., & Jerusalem, M. (1995). Generalized Self-Efficacy scale. In J. Weinman, S. Wright, & M. Johnston (Eds.), *Measures in health psychology: A user's portfolio* (pp. 35–37). NFER-NELSON.`,
+    },
+  },
+  {
     slug: 'ingilizce-tez-yazma',
     keywords: 'İngilizce tez yazımı, akademik İngilizce, tez danışmanlığı, akademik dil, English thesis writing',
     lastModified: '2026-12-04T00:00:00.000Z',
