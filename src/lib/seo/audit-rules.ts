@@ -397,22 +397,22 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
   },
   'spss-ile-duygularin-analizi': {
     tr: {
-      focus: 'duygu ölçeği SPSS analizi',
-      secondary: ['PANAS', 'duygu düzenleme', 'DERS', 'PROCESS makro', 'aracılık', 'SPSS', 'APA 7'],
+      focus: 'duygu düzenleme güçlüğü ölçeği',
+      secondary: ['duygu düzenleme ölçeği', 'duygu düzenleme', 'PANAS ölçeği', 'DERS', 'PROCESS makro', 'aracılık', 'SPSS', 'APA 7'],
     },
     en: {
-      focus: 'emotion scale SPSS analysis',
-      secondary: ['PANAS', 'emotion regulation', 'DERS', 'PROCESS macro', 'mediation', 'SPSS', 'APA 7'],
+      focus: 'emotion regulation scale SPSS',
+      secondary: ['DERS', 'PANAS', 'positive negative affect', 'PROCESS macro', 'mediation', 'bootstrap', 'APA 7'],
     },
   },
   'spss-ile-psikolojide-benlik-algisi-testi-veri-analizi': {
     tr: {
-      focus: 'benlik saygısı ölçeği SPSS',
-      secondary: ['Rosenberg', 'benlik algısı', 'öz-yeterlik', 'ANOVA', 'Welch', 'post-hoc', 'APA 7'],
+      focus: 'rosenberg benlik saygısı ölçeği',
+      secondary: ['benlik saygısı ölçeği', 'benlik algısı ölçeği', 'genel öz yeterlik ölçeği', 'Welch ANOVA', 'Games-Howell', 'SPSS', 'APA 7'],
     },
     en: {
-      focus: 'self-esteem scale SPSS',
-      secondary: ['Rosenberg', 'self-perception', 'self-efficacy', 'ANOVA', 'Welch', 'post-hoc', 'APA 7'],
+      focus: 'Rosenberg self-esteem scale SPSS',
+      secondary: ['RSES', 'general self-efficacy', 'reverse coding', 'Welch ANOVA', 'Games-Howell', 'effect size', 'APA 7'],
     },
   },
   'spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir': {
