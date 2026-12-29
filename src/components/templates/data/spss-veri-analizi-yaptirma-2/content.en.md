@@ -1,4 +1,4 @@
-# SPSS Data Analysis Service
+# How to Perform SPSS Data Analysis: 7-Step Academic Guide
 
 **SPSS data analysis** is the structured process of cleaning research datasets in [IBM SPSS Statistics](https://www.ibm.com/docs/en/spss-statistics/32.0.0?topic=values-introduction-missing), testing statistical assumptions, running hypothesis-appropriate analyses, and reporting results in APA 7 format for theses or journal articles. Trustworthy findings depend on rigorous data preparation and assumption verification long before clicking a test menu.
 
@@ -52,7 +52,7 @@ Sharing these items upfront speeds up scoping and removes ambiguity during analy
 - Research questions, hypotheses, and any advisor or reviewer notes
 - Institutional thesis guidelines or target journal formatting rules and deadline
 
-For a broader buyer's checklist on choosing analytical support, see our [getting SPSS analysis done](/en/spss-analizi-yaptirma) guide and [SPSS analysis pricing](/en/blog/spss-analiz-ucretleri) breakdown.
+For full-service execution scope and deliverables, visit our [SPSS analysis service](/en/spss-analizi-yaptirma) page, and review cost drivers in our [SPSS analysis pricing](/en/blog/spss-analiz-ucretleri) guide.
 
 ## 3. Frequently Asked Questions (FAQ)
 
@@ -74,7 +74,7 @@ Yes. If committee members or peer reviewers request additional effect sizes, pos
 
 ### Can mediation, moderation, or structural equation modeling also be handled?
 
-Yes. Observed-variable mediation and moderation are estimated via the SPSS PROCESS macro, while latent-variable measurement and structural models are analyzed in AMOS, Mplus, SmartPLS, or R (`lavaan`).
+Yes. Observed-variable mediation and moderation follow the models detailed in our [SPSS PROCESS macro guide](/en/blog/spss-process-makro-odev), while latent-variable measurement and structural models are analyzed in AMOS, Mplus, SmartPLS, or R (`lavaan`).
 
 ## 4. Expert SPSS Data Analysis Support
 

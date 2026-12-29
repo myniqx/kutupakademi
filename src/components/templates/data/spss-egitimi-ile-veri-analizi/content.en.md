@@ -52,8 +52,9 @@ After practice sessions, we review the APA 7 tables and interpretations you draf
 
 Depending on your current stage, these dedicated pages may also be helpful:
 
+- [SPSS Analysis Service](/en/spss-analizi-yaptirma) for end-to-end doctoral-level thesis and article execution
 - [SPSS Consulting Service](/en/spss-danismanlik-hizmeti) for test selection and assumption feedback
-- [SPSS Data Analysis Support](/en/spss-veri-analizi-yaptirma-2) for structured end-to-end analysis guidance
+- [SPSS Data Analysis Guide](/en/spss-veri-analizi-yaptirma-2) for our 7-step analytical workflow
 - [SPSS Assignment Guidance](/en/spss-odevi-yaptirma) for methodological coaching on coursework
 - [Sample Size Calculation with G Power](/en/g-power-ile-orneklem-buyuklugu-hesaplama-analizi) for a priori power analysis
 - [Structural Equation Modeling Analysis](/en/yapisal-esitlik-modellemesi-analizi) for latent-variable models

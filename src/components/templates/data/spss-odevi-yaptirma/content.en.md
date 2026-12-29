@@ -94,7 +94,7 @@ Our team, experienced in psychometrics and biostatistics, assesses the structure
 
 Share your research topic, data structure, and the stage where you need support. To discuss data analysis consulting for your **SPSS assignment**, [contact us via WhatsApp](https://wa.me/905078334417) or [request a free quote](/en/fiyat-talebi).
 
-For broader thesis workflows see our [SPSS Data Analysis guide](/en/spss-veri-analizi-yaptirma-2), for one-on-one methodological guidance explore [SPSS Consulting](/en/spss-danismanlik-hizmeti), and for cost factors review [SPSS Analysis Pricing](/en/blog/spss-analiz-ucretleri).
+For full-service thesis and journal projects visit our [SPSS Analysis Service](/en/spss-analizi-yaptirma), for the 7-step workflow see our [SPSS Data Analysis guide](/en/spss-veri-analizi-yaptirma-2), for one-on-one methodological guidance explore [SPSS Consulting](/en/spss-danismanlik-hizmeti), and for cost factors review [SPSS Analysis Pricing](/en/blog/spss-analiz-ucretleri).
 
 ## References
 

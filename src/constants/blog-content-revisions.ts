@@ -147,7 +147,7 @@ Analizler, psikometri ve biyoistatistik alanlarında doktora derecesine sahip uz
 
 Hazırlamanız önerilenler: veri dosyası (.sav, Excel veya CSV), kullanılan ölçekler ve puanlama bilgisi, model şeması veya hipotez listesi, kontrol değişkenleri, kurumun ya da derginin raporlama kuralları ve varsa danışman notları.
 
-Analiz desteği alırken nelere bakmanız gerektiğini [SPSS analizi yaptırma rehberimizde](/spss-analizi-yaptirma), veri hazırlığından raporlamaya kadar süreci [SPSS veri analizi yaptırma](/spss-veri-analizi-yaptirma-2) sayfamızda, ücreti belirleyen etkenleri [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazımızda bulabilirsiniz. Veri dosyanız ve modeliniz hazırsa kapsamı [fiyat talebi formu](/fiyat-talebi) üzerinden paylaşabilir veya hızlı iletişim için [WhatsApp hattımızdan](https://wa.me/905078334417) bize yazabilirsiniz.
+Analiz desteği alırken nelere bakmanız gerektiğini [SPSS analizi yaptırma](/spss-analizi-yaptirma) sayfamızda, veri hazırlığından raporlamaya kadar süreci [SPSS veri analizi rehberinde](/spss-veri-analizi-yaptirma-2), ücreti belirleyen etkenleri [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazımızda bulabilirsiniz. Veri dosyanız ve modeliniz hazırsa kapsamı [fiyat talebi formu](/fiyat-talebi) üzerinden paylaşabilir veya hızlı iletişim için [WhatsApp hattımızdan](https://wa.me/905078334417) bize yazabilirsiniz.
 
 ## Sık Sorulan Sorular
 
@@ -298,7 +298,7 @@ Analyses are carried out by our experts who hold doctoral degrees in psychometri
 
 We recommend preparing: the data file (.sav, Excel or CSV), the scales used and their scoring information, a model diagram or list of hypotheses, the control variables, the reporting rules of your institution or journal, and any supervisor notes.
 
-You can find what to look for when seeking analysis support in our [guide to getting SPSS analysis done](/en/spss-analizi-yaptirma), the process from data preparation to reporting on our [SPSS data analysis](/en/spss-veri-analizi-yaptirma-2) page, and the factors that determine the fee in our article on [SPSS analysis pricing](/en/blog/spss-analiz-ucretleri). If your data file and model are ready, you can share the scope through the [price request form](/en/fiyat-talebi) or reach us directly on [WhatsApp](https://wa.me/905078334417) for faster communication.
+You can review full-service support on our [SPSS analysis service](/en/spss-analizi-yaptirma) page, follow the workflow from data preparation to reporting in our [SPSS data analysis guide](/en/spss-veri-analizi-yaptirma-2), and check cost drivers in our [SPSS analysis pricing](/en/blog/spss-analiz-ucretleri) guide. If your data file and model are ready, you can share the scope through the [price request form](/en/fiyat-talebi) or reach us directly on [WhatsApp](https://wa.me/905078334417) for faster communication.
 
 ## Frequently Asked Questions
 
@@ -440,7 +440,7 @@ Analizler, psikometri ve biyoistatistik alanlarında doktora derecesine sahip uz
 
 Moderasyon ile aracılığı birlikte içeren modeller (örneğin düzenleyicili aracılık) için PROCESS'in birleşik modelleri veya [yapısal eşitlik modellemesi](/yapisal-esitlik-modellemesi-analizi) değerlendirilir.
 
-Analiz desteği alırken nelere bakmanız gerektiğini [SPSS analizi yaptırma rehberimizde](/spss-analizi-yaptirma), süreci [SPSS veri analizi yaptırma](/spss-veri-analizi-yaptirma-2) sayfamızda, ücreti belirleyen etkenleri [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazımızda bulabilirsiniz. Veri dosyanız ve hipotezleriniz hazırsa kapsamı [fiyat talebi formu](/fiyat-talebi) üzerinden paylaşabilir veya hızlı iletişim için [WhatsApp hattımızdan](https://wa.me/905078334417) bize yazabilirsiniz.
+Analiz desteği alırken nelere bakmanız gerektiğini [SPSS analizi yaptırma](/spss-analizi-yaptirma) sayfamızda, 7 adımlı iş akışını [SPSS veri analizi rehberinde](/spss-veri-analizi-yaptirma-2), ücreti belirleyen etkenleri [SPSS analiz ücretleri](/blog/spss-analiz-ucretleri) yazımızda bulabilirsiniz. Veri dosyanız ve hipotezleriniz hazırsa kapsamı [fiyat talebi formu](/fiyat-talebi) üzerinden paylaşabilir veya hızlı iletişim için [WhatsApp hattımızdan](https://wa.me/905078334417) bize yazabilirsiniz.
 
 ## Sık Sorulan Sorular
 
@@ -574,7 +574,7 @@ Analyses are carried out by our experts who hold doctoral degrees in psychometri
 
 For models that combine moderation and mediation (for example, moderated mediation), the combined models in PROCESS or [structural equation modeling](/en/yapisal-esitlik-modellemesi-analizi) are considered.
 
-You can find what to look for when seeking analysis support in our [guide to getting SPSS analysis done](/en/spss-analizi-yaptirma), the process on our [SPSS data analysis](/en/spss-veri-analizi-yaptirma-2) page, and the factors that determine the fee in our article on [SPSS analysis pricing](/en/blog/spss-analiz-ucretleri). If your data file and hypotheses are ready, you can share the scope through the [price request form](/en/fiyat-talebi) or reach us directly on [WhatsApp](https://wa.me/905078334417) for faster communication.
+You can review full-service support on our [SPSS analysis service](/en/spss-analizi-yaptirma) page, follow the 7-step workflow in our [SPSS data analysis guide](/en/spss-veri-analizi-yaptirma-2), and check cost drivers in our [SPSS analysis pricing](/en/blog/spss-analiz-ucretleri) guide. If your data file and hypotheses are ready, you can share the scope through the [price request form](/en/fiyat-talebi) or reach us directly on [WhatsApp](https://wa.me/905078334417) for faster communication.
 
 ## Frequently Asked Questions
 

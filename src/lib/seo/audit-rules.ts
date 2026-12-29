@@ -265,6 +265,16 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
       secondary: ['data cleaning', 'assumption checks', 'parametric', 'hypothesis testing', 'APA 7', 'thesis'],
     },
   },
+  'spss-analiz-ucretleri': {
+    tr: {
+      focus: 'SPSS analiz ücretleri',
+      secondary: ['SPSS fiyat', 'SPSS danışmanlık fiyatları', 'teslim süresi', 'APA 7', 'tez analizi', 'makale analizi'],
+    },
+    en: {
+      focus: 'SPSS analysis pricing',
+      secondary: ['SPSS consulting fees', 'turnaround time', 'APA 7', 'thesis analysis', 'multivariate', 'quote'],
+    },
+  },
   'spss-analizi-yaptirma': {
     tr: {
       focus: 'SPSS analizi yaptırma',

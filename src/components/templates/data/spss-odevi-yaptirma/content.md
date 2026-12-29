@@ -4,7 +4,7 @@ Her araştırmanın veri yapısı, hipotezleri ve yöntem gereksinimleri farklı
 
 > Veri analizi sürecinizde hangi aşamada desteğe ihtiyacınız olduğunu paylaşın; çalışmanız için uygun danışmanlık kapsamını birlikte netleştirelim.
 
-## Veri Analizi Danışmanlığı Nedir?
+## SPSS Ödevi Veri Analizi Danışmanlığı Nedir?
 
 SPSS veri analizi danışmanlığı; araştırma verilerinin analiz öncesinde düzenlenmesi, uygun yöntemin seçilmesi, SPSS uygulama adımlarının anlaşılması, çıktıların yorumlanması ve bulguların raporlanmasına yönelik profesyonel danışmanlık sürecidir.
 
@@ -12,7 +12,7 @@ Amaç yalnızca bir çıktı elde etmek değildir. Sağlıklı bir analiz sürec
 
 Kutup Akademi’de danışmanlık süreci, çalışmanızın ihtiyacına göre planlanır. Araştırma tasarımınız, veri setiniz, kullanmak istediğiniz yöntemler ve raporlama gereksinimleriniz değerlendirilerek size uygun bir yol haritası oluşturulur.
 
-## Hangi Konularda SPSS Ödev Desteği Alabilirsiniz?
+## Hangi Konularda SPSS Ödevi Desteği Alabilirsiniz?
 
 SPSS çalışmalarında ihtiyaç duyulan destek, yalnızca analiz komutlarından ibaret değildir. Veri hazırlama, yöntem seçimi, uygulama adımları, çıktıları yorumlama ve raporlama birbirini tamamlayan bir bütündür.
 
@@ -94,7 +94,7 @@ Psikometri ve biyoistatistik alanlarında deneyimli uzmanlardan oluşan ekibimiz
 
 Araştırma konunuzu, veri yapınızı ve ihtiyaç duyduğunuz destek aşamasını paylaşın. **SPSS ödevi** danışmanlığı kapsamını görüşmek üzere [WhatsApp hattımızdan bize ulaşın](https://wa.me/905078334417) veya [ücretsiz fiyat talebinde bulunun](/fiyat-talebi).
 
-Tez ve makale düzeyindeki geniş kapsamlı çalışmalar için [SPSS Veri Analizi rehberimizi](/spss-veri-analizi-yaptirma-2), yöntem kararlarında birebir rehberlik için [SPSS Danışmanlık Hizmeti](/spss-danismanlik-hizmeti) sayfamızı ve maliyet ölçütleri için [SPSS Analiz Ücretleri](/blog/spss-analiz-ucretleri) yazımızı inceleyebilirsiniz.
+Tez ve makale düzeyindeki tam kapsamlı hizmetler için [SPSS analizi yaptırma](/spss-analizi-yaptirma) sayfamızı, 7 adımlı uygulama akışı için [SPSS veri analizi rehberimizi](/spss-veri-analizi-yaptirma-2), yöntem kararlarında birebir rehberlik için [SPSS Danışmanlık Hizmeti](/spss-danismanlik-hizmeti) sayfamızı ve maliyet ölçütleri için [SPSS Analiz Ücretleri](/blog/spss-analiz-ucretleri) yazımızı inceleyebilirsiniz.
 
 ## Kaynakça
 

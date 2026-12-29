@@ -17,14 +17,14 @@ Bu hizmetin merkezinde yalnızca “analizin yapılması” değil, şu sorulara
 
 Bu yönüyle istatistiksel danışmanlık, araştırmacının analiz sürecini bilinçli yürütmesine yardımcı olan yöntemsel bir yol arkadaşlığıdır.
 
-## SPSS Danışmanlık ile SPSS Veri Analizi Yaptırma Arasındaki Fark Nedir?
+## SPSS Danışmanlık ile SPSS Analizi Yaptırma Arasındaki Fark Nedir?
 
-Kutup Akademi’nin [SPSS Veri Analizi Yaptırma](/spss-veri-analizi-yaptirma-2) hizmeti; tez ve akademik makaleler için analizlerin uygulanması ve tabloların hazırlanmasına odaklanır. **SPSS danışmanlık** ise karar verme, çıktı yorumlama ve jüri/hakem savunmasına hazırlık odaklı metodolojik bir eşlik sürecidir.
+Kutup Akademi’nin [SPSS Analizi Yaptırma](/spss-analizi-yaptirma) hizmeti; akademik makaleler, doçentlik çalışmaları ve yüksek lisans/doktora tezleri için analizlerin baştan sona uygulanması ile APA 7 tablolarının hazırlanmasına odaklanır. **SPSS danışmanlık** (tez istatistik danışmanlığı) ise karar verme, çıktı yorumlama ve jüri/hakem savunmasına hazırlık odaklı metodolojik bir eşlik sürecidir.
 
 | Destek Modeli | Temel Odak | Araştırmacının Rolü | En Uygun Kullanıcı |
 | --- | --- | --- | --- |
-| **SPSS Danışmanlık** | Test seçimi, varsayım kontrolü, çıktı yorumlama, savunma | Analizi kendisi yürütür; uzmanla kararları doğrular | Süreci öğrenmek ve jüri önünde savunmak isteyenler |
-| **SPSS Veri Analizi** | Veri temizliği, kapsamlı istatistik uygulaması ve raporlama | Kapsamı ve hipotezleri belirler; çıktıları inceler | Zamanı kısıtlı, kapsamlı çok değişkenli tez/makale ekipleri |
+| **SPSS Danışmanlık** | Test seçimi, varsayım kontrolü, çıktı yorumlama, savunma | Analizi kendisi yürütür; uzmanla kararları doğrular | Süreci öğrenmek ve jüri/hakem önünde savunmak isteyenler |
+| **SPSS Analizi Yaptırma** | Veri temizliği, kapsamlı istatistik uygulaması ve APA 7 teslimatı | Kapsamı ve hipotezleri belirler; çıktıları inceler | Zamanı kısıtlı, kapsamlı çok değişkenli makale ve tez ekipleri |
 | **SPSS Eğitimi** | Menü kullanımı ve temel/ileri istatistik becerisi kazanma | Uygulamalı derslerle yazılımı sıfırdan öğrenir | Kendi araştırmalarını bağımsız yürütmek isteyenler |
 
 Bu ayrım sayesinde ihtiyacınıza en uygun çalışma modelini baştan netleştirebilir, gereksiz zaman kaybını önleyebilirsiniz.
