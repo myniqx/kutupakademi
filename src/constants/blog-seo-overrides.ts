@@ -321,6 +321,76 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
       description: 'Run cluster analysis SPSS workflows for market segmentation: Z-score standardization, Ward dendrogram, K-Means centroids, discriminant check.',
     },
   },
+  'ingilizce-tez-yazma': {
+    tr: {
+      seoTitle: 'Akademik İngilizce Tez ve Makale Yazım Rehberi (APA 7)',
+      description: 'Akademik İngilizce tez ve SCI makale yazımı: IMRaD yapısı, temkinli dil (hedging), zaman uyumu, redaksiyon ve APA 7 kaynaklandırma rehberi.',
+    },
+    en: {
+      seoTitle: 'English Thesis Writing Guide: Academic Style & APA 7',
+      description: 'Master English thesis writing for peer-reviewed articles and dissertations: IMRaD alignment, hedging verbs, verb tenses, and APA 7 editing.',
+    },
+  },
+  'ingilizce-odev-yaptirma': {
+    tr: {
+      seoTitle: 'Essay Nasıl Yazılır? İngilizce Ödev ve Akademik Yazım',
+      description: 'Essay nasıl yazılır? İngilizce ödev türleri, tez cümlesi, görev fiilleri, PEEL paragraf yapısı, etik parafraz ve APA 7 yazım rehberi.',
+    },
+    en: {
+      seoTitle: 'English Academic Assignment & Essay Writing Guide (APA 7)',
+      description: 'Learn how to structure an English academic assignment: task verbs, thesis statements, PEEL paragraphs, ethical paraphrasing, and APA 7.',
+    },
+  },
+  'seminer-odevi-yaptirma': {
+    tr: {
+      seoTitle: 'Literatür Taraması Nasıl Yapılır? Seminer Ödevi Rehberi',
+      description: 'Literatür taraması nasıl yapılır? Yüksek lisans seminer ödevi planlama, Web of Science/Scopus tarama, sentez matrisi ve APA 7 rehberi.',
+    },
+    en: {
+      seoTitle: 'Graduate Seminar Paper & Literature Review Guide (APA 7)',
+      description: 'Plan and write a rigorous graduate seminar paper: Scopus/WoS search strings, integrative literature review matrix, synthesis, and APA 7.',
+    },
+  },
+  'tez-sunumu-hazirlama': {
+    tr: {
+      seoTitle: 'Tez Savunması Nasıl Yapılır? Slayt & Jüri Provası',
+      description: 'Tez savunması nasıl yapılır? 15–20 dakikalık tez sunumu slayt akışı, bulgular görselleştirme, zorlu jüri soruları ve savunma provası.',
+    },
+    en: {
+      seoTitle: 'Thesis Defense Presentation Guide: Slides & Viva Voce',
+      description: 'Prepare a confident thesis defense presentation: 15-minute slide structure, visual results storytelling, committee questions, and viva practice.',
+    },
+  },
+  'yuksek-lisans-odev-yaptirma': {
+    tr: {
+      seoTitle: 'Akademik Makale ve Yüksek Lisans Ödev Yazım Rehberi',
+      description: 'Akademik makale ve yüksek lisans ödev nasıl yazılır? IMRaD bölümü, eleştirel argüman, veri tabanı tarama, hakem rubriği ve APA 7 rehberi.',
+    },
+    en: {
+      seoTitle: 'Graduate Research Assignment & Academic Paper Guide',
+      description: 'Master every graduate research assignment: narrowing research questions, IMRaD structure, critical synthesis, grading rubrics, and APA 7.',
+    },
+  },
+  'yapay-zeka-ile-odev-yaptirma': {
+    tr: {
+      seoTitle: 'Yapay Zeka Etik Kullanımı ve YÖK Rehberi (Ödev & Tez)',
+      description: 'Akademide yapay zeka etik kullanımı: 2024 YÖK üretken yapay zekâ rehberi, izinli kullanım sınırları, kaynak doğrulama ve APA 7 atıf şablonu.',
+    },
+    en: {
+      seoTitle: 'AI Academic Integrity Guide: Ethical Use & APA 7 Citation',
+      description: 'Apply AI academic integrity in coursework and theses: institutional boundaries, source verification, privacy rules, and APA 7 AI disclosures.',
+    },
+  },
+  'yapay-zeka-bypass': {
+    tr: {
+      seoTitle: 'Yapay Zeka Tespit (Turnitin AI) ve Şeffaf Beyan Rehberi',
+      description: 'Yapay zeka tespit sistemleri (Turnitin AI) nasıl çalışır? Yanlış pozitif riski, bypass neden zararlıdır ve etik şeffaf beyan nasıl yazılır?',
+    },
+    en: {
+      seoTitle: 'AI Detection Report (Turnitin AI) & Transparent Disclosure',
+      description: 'Understand your AI detection report: how Turnitin AI flags text, false-positive limits, why bypass tricks backfire, and transparent disclosure.',
+    },
+  },
 }
 
 function getLocalizedOverride(slug: string, locale: string): LocalizedBlogSeoOverride | undefined {
