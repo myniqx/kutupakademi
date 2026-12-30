@@ -3201,6 +3201,8 @@ Peki **k means nedir** ve **k means algoritması** nasıl çalışır? K-Means, 
 2. **Options** altından **ANOVA table** (hangi değişkenin kümeleri en güçlü ayırdığını görmek için) ve **Save** altından **Cluster membership** (QCL_1) seçeneğini işaretleyin.
 3. **Diskriminant Analizi ile Geçerlik Testi:** Oluşan QCL_1 küme değişkenini **Analyze > Classify > Discriminant** penceresinde Grouping Variable (1–3), segmentasyon değişkenlerini Independents yapın; **Classify > Leave-one-out classification** seçeneğiyle çapraz doğrulamalı isabet oranını denetleyin. %85–%90 üzeri doğru sınıflandırma, segment yapısının yüksek kararlılığını kanıtlar.
 
+Veri setinizde gelir veya harcama tutarı gibi sürekli değişkenlerin yanında şehir, cinsiyet ya da üyelik türü gibi kategorik değişkenler de bulunuyorsa, standart K-Means yerine **Analyze > Classify > TwoStep Cluster** menüsünü kullanın. TwoStep yaklaşımı, Schwarz Bayesyen Kriteri (BIC) ile optimal segment sayısını otomatik önerir ve **Silhouette** uyum ölçütünü (> 0.50 iyi ayrışma) grafiksel olarak raporlayarak karma pazarlama verilerinde hakem beklentilerini doğrudan karşılar.
+
 ## 4. Örnek Piyasa Segmentasyonu Senaryosu (N = 280) ve APA 7 Profil Tablosu
 
 Aşağıdaki gösterim amaçlı e-ticaret araştırması (N = 280 tüketici), dört 5'li Likert satın alma ölçütü üzerinden iki aşamalı **kümeleme analizi** ile elde edilen üç pazar segmentini ve tek yönlü ANOVA ayrışma bulgularını özetlemektedir.
@@ -3294,6 +3296,8 @@ Once Stage 1 identifies k = 3, execute iterative K-Means and cross-validate segm
 1. Open **Analyze > Classify > K-Means Cluster**, enter the Z-scored variables, set **Number of Clusters** to 3, and raise maximum iterations to 50 under **Iterate**.
 2. Under **Options**, check **ANOVA table** (to inspect separating power per criterion); under **Save**, save **Cluster membership** (QCL_1).
 3. **Cross-Validated Discriminant Check:** Navigate to **Analyze > Classify > Discriminant**, assign QCL_1 as Grouping Variable (range 1–3) and the segmentation criteria as Independents, and enable **Classify > Leave-one-out classification**. Achieving 85%–90%+ cross-validated accuracy confirms robust segment separation.
+
+When your market survey mixes continuous spending or attitude scales with categorical demographics such as region, gender, or subscription tier, switch from standard K-Means to **Analyze > Classify > TwoStep Cluster** using log-likelihood distance. TwoStep automatically recommends the parsimonious number of segments via Schwarz's Bayesian Criterion (BIC) and reports the **Silhouette measure of cohesion and separation**, where values above 0.50 confirm strong, distinct segment boundaries. Finally, save your full SPSS syntax and verify stability across split-half subsamples so reviewers can confirm that identified buyer profiles replicate reliably beyond a single sample draw rather than reflecting random noise.
 
 ## 4. Worked Market Segmentation Cohort (N = 280) and APA 7 Profile Table
 
