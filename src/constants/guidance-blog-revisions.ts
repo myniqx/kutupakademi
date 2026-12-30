@@ -2169,6 +2169,382 @@ Request a tailored scope via our [price quote form](/en/fiyat-talebi) or message
     },
   },
   {
+    slug: 'norolojik-rehabilitasyon-arastirmalarinda-spss-analizi-yaptirmak',
+    keywords: 'barthel indeksi, berg denge ölçeği, modifiye ashworth skalası, friedman testi, wilcoxon testi, ICC, nörolojik rehabilitasyon, SPSS, APA 7, neurological rehabilitation SPSS analysis',
+    lastModified: '2026-12-30T07:20:00.000Z',
+    coverImage: 'barthel-indeksi-berg-denge-spss-ftr-kapak-tr.webp',
+    coverImageEn: 'neurological-rehabilitation-bbs-barthel-spss-cover-en.webp',
+    tr: {
+      title: 'Barthel İndeksi, Berg Denge Ölçeği ve Nörolojik Rehabilitasyon SPSS Analizi',
+      description: 'Barthel indeksi, Berg Denge Ölçeği (BBS), Modifiye Ashworth (1+ kodlama), SPSS Friedman/Wilcoxon, ICC güvenirlik ve APA 7 raporlama rehberi.',
+      summary: '- İnme, MS, Parkinson ve spinal kord çalışmalarında Barthel İndeksi, Berg Denge Ölçeği (BBS) ve Modifiye Ashworth Skalası SPSS kodlamasını açıklar.\n- Sıralı ve küçük örneklemli tekrarlı ölçümlerde Friedman testi + Bonferroni düzeltmeli Wilcoxon ve Kendall W etki büyüklüğünü sunar.\n- Fizyoterapistler arası uyum için SPSS ICC (Two-Way Random, Absolute Agreement) eşiklerini ve APA 7 raporlama tablosunu içerir.',
+      coverAlt: 'Barthel indeksi, Berg Denge Ölçeği, Modifiye Ashworth ve SPSS Friedman/ICC nörolojik rehabilitasyon analizi kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Barthel İndeksi, Berg Denge Ölçeği ve Nörolojik Rehabilitasyon SPSS Analizi
+
+**Barthel indeksi**, Berg Denge Ölçeği (BBS) ve Modifiye Ashworth Skalası (MAS) gibi nörolojik rehabilitasyon verilerinin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile analizi; sıralı klinik puanların doğru kodlanması, üç ve üzeri zaman noktalı izlemlerde **Friedman testi** ile Bonferroni düzeltmeli **Wilcoxon testi** uygulanması ve fizyoterapistler arası uyumun **ICC** ile doğrulanması sürecidir. FTR, nöroloji uzmanlık tezleri ve hakemli dergi makalelerinde non-parametrik ve güvenilirlik disiplini klinik geçerliğin temelidir.
+
+## 1. Barthel İndeksi, Berg Denge ve Modifiye Ashworth SPSS Kodlaması
+
+İnme, multipl skleroz (MS), Parkinson ve travmatik beyin hasarı araştırmalarında fonksiyonel bağımsızlık, denge ve spastisite üç temel klinik araçla değerlendirilir. Bu ölçeklerin çoğu sıralı (ordinal) yapıda olduğundan veri girişinde yapılan küçük kodlama hataları tüm istatistiği bozar.
+
+| Klinik Ölçek | Özgün / Türkçe Doğrulama | Puan Aralığı | Kritik SPSS Veri Girişi Kuralı |
+| :--- | :--- | :---: | :--- |
+| **Barthel Günlük Yaşam İndeksi** | Mahoney & Barthel (1965); Küçükdeveci vd. (2000) | 0 – 100 | 10 aktivite (0–5–10–15 basamaklı); toplam skor bağımsızlık düzeyi |
+| **Berg Denge Ölçeği (BBS)** | Berg vd. (1992); Şahin vd. (2008) | 0 – 56 | 14 görev (0–4 Likert); < 45 yüksek düşme riski eşiği |
+| **Modifiye Ashworth Skalası (MAS)** | Bohannon & Smith (1987) | 0, 1, 1+, 2, 3, 4 | **1+** değeri metin bırakılmaz; sıralı **0–5** (0=0, 1=1, 1+=2, 2=3, 3=4, 4=5) kodlanır |
+
+Özellikle **modifiye ashworth skalası** sütununa "1+" metni girildiğinde SPSS o değişkeni String (metin) olarak algılar ve hiçbir non-parametrik testi çalıştırmaz. Analiz öncesinde mutlaka 0–5 sıralı sayısal kodlama tanımlayıp Value Labels bölümüne orijinal klinik etiketleri (0, 1, 1+, 2, 3, 4) işlemeniz gerekir.
+
+## 2. SPSS'te Tekrarlı Klinik Ölçümler: Friedman Testi ve Post-Hoc Wilcoxon
+
+Nörolojik rehabilitasyon tezlerinde hasta sayısı sıklıkla n = 25–50 bandındadır ve **berg denge ölçeği** veya spastisite puanları taban/tavan etkisi nedeniyle normal dağılmaz. Başlangıç, taburculuk ve izlem gibi üç veya daha fazla zaman noktasında tekrarlı ANOVA yerine **friedman testi** seçilmelidir:
+
+1. Veriyi geniş (wide) formatta düzenleyin: Her hasta tek satırda, BBS_Baslangic, BBS_4Hafta ve BBS_12Hafta ayrı sütunlarda bulunsun.
+2. **Analyze > Nonparametric Tests > Legacy Dialogs > K Related Samples** menüsünü açın, üç zaman noktasını Test Variables kutusuna aktarın, **Friedman** ve etki büyüklüğü için **Kendall's W** kutularını işaretleyin (Statistics altından Quartiles seçerek Medyan ve IQR alın).
+3. Genel Friedman testi anlamlı (p < .05) çıkarsa farkın hangi zaman çiftlerinden kaynaklandığını görmek için **Analyze > Nonparametric Tests > Legacy Dialogs > 2 Related Samples > Wilcoxon** ile üç ikili karşılaştırma yapın (0–4. hafta, 0–12. hafta, 4–12. hafta).
+4. **Bonferroni Düzeltmesi ve Etki Büyüklüğü:** Üç ikili **wilcoxon testi** için anlamlılık eşiğini α = .05 / 3 = **.017** olarak güncelleyin ve her çift için **r = |Z| / √(2N)** (veya √N çift sayısı) etki büyüklüğünü raporlayın.
+
+## 3. Fizyoterapistler Arası Uyum: SPSS'te ICC (Sınıf İçi Korelasyon)
+
+Aynı inme hastasının **barthel indeksi** veya BBS puanını iki farklı fizyoterapist değerlendirdiğinde ya da aynı terapist 7 gün arayla test–tekrar test uyguladığında Pearson korelasyonu yeterli değildir; çünkü Pearson sistematik puan kaymasını (ör. bir değerlendiricinin sürekli +5 puan yüksek vermesini) yakalayamaz. Koo ve Li (2016) kılavuzuna göre SPSS'te **ICC** şu adımlarla hesaplanır:
+
+1. **Analyze > Scale > Reliability Analysis** penceresine Değerlendirici_1 ve Değerlendirici_2 sütunlarını aktarın.
+2. **Statistics** düğmesinden **Intraclass correlation coefficient** kutusunu işaretleyin; Model olarak **Two-Way Random** (genellenebilirlik için), Type olarak **Absolute Agreement** (birebir puan uyumu) ve %95 Güven Aralığını seçin.
+3. Yorumlama eşikleri (Koo & Li, 2016): ICC %95 GA alt sınırına göre **< .50** zayıf, **.50 – .75** orta, **.75 – .90** iyi, **> .90** mükemmel güvenirliktir. Kapsamlı psikometrik güvenirlik karşılaştırmaları için [geçerlik ve güvenirlik analizi](/blog/gecerlik-ve-guvenirlik-analizi) rehberimize bakabilirsiniz.
+
+## 4. Örnek İnme Rehabilitasyon Senaryosu (N = 42) ve APA 7 Tablosu
+
+Aşağıdaki gösterim amaçlı klinik çalışma (N = 42 subakut inme hastası), 12 haftalık nörogelişimsel rehabilitasyon programında Berg Denge Ölçeği (0–56) ve **barthel indeksi** değişimini üç zaman noktasında Friedman ve Wilcoxon testleriyle özetler.
+
+| Klinik Ölçüm (N = 42) | Başlangıç Medyan [IQR] | 4. Hafta Medyan [IQR] | 12. Hafta Medyan [IQR] | Friedman χ²(2) | p | Kendall's W |
+| :--- | :---: | :---: | :---: | :---: | :---: | ---: |
+| **Berg Denge Ölçeği (0–56)** | 32.0 [26.0–38.0] | 41.5 [35.0–46.0] | 46.0 [40.0–50.0] | 54.80 | < .001 | .65 |
+| **Barthel Günlük Yaşam (0–100)** | 55.0 [45.0–65.0] | 75.0 [65.0–80.0] | 85.0 [75.0–90.0] | 61.20 | < .001 | .73 |
+
+*Not.* Post-hoc Wilcoxon karşılaştırmaları Bonferroni düzeltmeli α = .017 eşiğinde tüm zaman çiftlerinde anlamlıdır (p < .001; etki büyüklükleri r = .58–.82). İki fizyoterapist arası değerlendiriciler arası uyum: ICC(2,1) = .93, %95 GA [.88, .96].
+
+**APA 7 Örnek Raporlama Cümlesi:** On iki haftalık nörolojik rehabilitasyon sürecindeki denge ve günlük yaşam bağımsızlığı değişimi üç zaman noktasında Friedman testi ile değerlendirilmiştir (Appelbaum vd., 2018). **Berg denge ölçeği** puanlarında zaman içinde istatistiksel olarak anlamlı ve büyük etki düzeyinde artış saptanmıştır, χ²(2) = 54.80, p < .001, Kendall's W = .65. Bonferroni düzeltmeli (α = .017) Wilcoxon analizleri, 4. hafta (Medyan = 41.5) ve 12. hafta (Medyan = 46.0) puanlarının başlangıca (Medyan = 32.0) göre anlamlı biçimde yükseldiğini göstermiştir (p < .001). Değerlendiriciler arası güvenirlik mükemmel düzeydedir, ICC = .93, %95 GA [.88, .96] (Koo & Li, 2016).
+
+Ortopedik ağrı (VAS), Oswestry ve ROC/MCID analizi için [ortopedi araştırmalarında SPSS analizi](/blog/ortopedi-arastirmalarinda-spss-analizi-yaptirmak), genel klinik sağkalım ve lojistik modeller için [biyoistatistik veri analizi rehberi](/blog/biyoistatistik-odevi-yapma) yazılarımıza göz atabilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### Modifiye Ashworth Skalası'ndaki 1+ puanı SPSS'e nasıl girilir?
+
+SPSS metin içeren sütunları analiz edemediğinden 0 → 0, 1 → 1, 1+ → 2, 2 → 3, 3 → 4 ve 4 → 5 şeklinde sıralı (Ordinal) sayısal kodlama yapılmalı, orijinal etiketler Value Labels sütununa yazılmalıdır.
+
+### Nörolojik rehabilitasyonda ortalama ± SS mi yoksa Medyan (IQR) mı raporlanmalıdır?
+
+Sıralı (Ashworth) ya da normallikten sapan küçük örneklemli BBS ve **barthel indeksi** verilerinde Medyan ve Çeyrekler Arası Aralık (IQR — 25. ve 75. yüzdelikler) raporlamak hakemli FTR dergilerinin temel standardıdır.
+
+### ICC hesaplanırken Consistency mi yoksa Absolute Agreement mı seçilmelidir?
+
+İki fizyoterapistin aynı hastaya birebir yakın puanlar verip vermediğini sınamak için daima **Absolute Agreement** (Mutlak Uyum) seçilmelidir; Consistency yalnızca sıralama paralelliğini ölçer (Koo & Li, 2016).
+
+### Tekrarlı ölçümde sadece iki zaman noktası (ön-test / son-test) varsa hangi test kullanılır?
+
+Üç ve üzeri zaman noktasında Friedman, yalnızca iki zaman noktasında ise dağılım normalse Eşleştirilmiş Örneklem t-Testi, normal değilse veya veri sıralıysa doğrudan Wilcoxon İşaretli Sıralar Testi uygulanır.
+
+## 6. FTR ve Nöroloji Araştırmalarınız İçin Uzman SPSS Desteği
+
+Tıp uzmanlık tezleri, fizyoterapi yüksek lisans–doktora çalışmaları ve hakemli rehabilitasyon makalelerinde **barthel indeksi**, Berg Denge, Modifiye Ashworth sıralı kodlaması, Friedman/Wilcoxon etki büyüklükleri ve ICC güvenirlik raporlaması titiz biyoistatistik kontrolü gerektirir. Kutup Akademi doktora düzeyindeki ekibi; temizlenmiş .sav veri dosyası, tam .spv çıktısı, syntax ve yayıma hazır APA 7 tablolarını zamanında teslim eder.
+
+Hizmet kapsamımızı incelemek için [SPSS analizi yaptırma](/spss-analizi-yaptirma) sayfamızı ziyaret edebilir, projenize özel net teklif için [fiyat talebi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Berg, K. O., Wood-Dauphinee, S. L., Williams, J. I., & Maki, B. (1992). Measuring balance in the elderly: Validation of an instrument. *Canadian Journal of Public Health*, 83(Suppl. 2), S7–S11.
+- Koo, T. K., & Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. *Journal of Chiropractic Medicine*, 15(2), 155–163. https://doi.org/10.1016/j.jcm.2016.02.012
+- Küçükdeveci, A. A., Yavuzer, G., Tennant, A., Süldür, N., Sonel, B., & Arasil, T. (2000). Adaptation of the modified Barthel Index for use in physical medicine and rehabilitation in Turkey. *Scandinavian Journal of Rehabilitation Medicine*, 32(2), 87–92. https://doi.org/10.1080/003655000750045604
+- Şahin, F., Yılmaz, F., Ozmaden, A., Kotevoglu, N., Sahin, T., & Kuran, B. (2008). Reliability and validity of the Turkish version of the Berg Balance Scale. *Journal of Geriatric Physical Therapy*, 31(1), 32–37. https://doi.org/10.1519/00139143-200831010-00006`,
+    },
+    en: {
+      title: 'Neurological Rehabilitation SPSS Analysis: Barthel, BBS, Friedman & ICC Guide',
+      description: 'Master neurological rehabilitation SPSS analysis for Barthel Index, Berg Balance Scale, Modified Ashworth, Friedman/Wilcoxon, and ICC reliability.',
+      summary: '- Covers Barthel Index (0–100), Berg Balance Scale (0–56), and Modified Ashworth Scale (1+ ordinal coding) preparation in IBM SPSS.\n- Walks through three-wave non-parametric Friedman testing with Bonferroni Wilcoxon post-hoc comparisons and Kendall W effect sizes.\n- Details Two-Way Random Absolute Agreement ICC inter-rater reliability (Koo & Li, 2016) and APA 7 clinical tables.',
+      coverAlt: 'Neurological rehabilitation SPSS analysis guide cover showing Berg Balance Scale, Barthel Index, Friedman test, and ICC reliability',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Neurological Rehabilitation SPSS Analysis: Barthel, BBS, Friedman & ICC Guide
+
+Analyzing stroke, multiple sclerosis, and Parkinson's clinical datasets in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) involves ordinal coding of Modified Ashworth scores, analyzing non-normal multi-wave outcomes via the **Friedman test** with Bonferroni **Wilcoxon** follow-ups, and verifying inter-rater agreement with **Intraclass Correlation Coefficients (ICC)**. Rigorous non-parametric reporting protects clinical validity in peer review.
+
+## 1. Core Neurological Rehabilitation Scales and SPSS Coding Rules
+
+Clinical rehabilitation cohorts typically evaluate functional independence, postural balance, and spasticity using ordinal instruments susceptible to floor and ceiling clustering.
+
+| Clinical Instrument | Foundational / Validation Source | Score Range | Critical SPSS Coding Rule |
+| :--- | :--- | :---: | :--- |
+| **Barthel Index (MBI)** | Küçükdeveci et al. (2000) | 0 – 100 | 10 ADL items; higher composite reflects greater independence |
+| **Berg Balance Scale (BBS)** | Berg et al. (1992); Şahin et al. (2008) | 0 – 56 | 14 balance tasks (0–4); scores < 45 flag elevated fall risk |
+| **Modified Ashworth Scale (MAS)** | Bohannon & Smith (1987) | 0, 1, 1+, 2, 3, 4 | Recode **1+** numerically into ordinal **0–5** (0=0, 1=1, 1+=2, 2=3, 3=4, 4=5) |
+
+Entering literal text ("1+") into an SPSS numeric column converts the variable to String format and blocks every statistical test. Always store MAS numerically as 0–5 with clear Value Labels displaying the original clinical grades.
+
+## 2. Neurological Rehabilitation SPSS Analysis: Friedman & Wilcoxon
+
+Because neurological trial samples frequently range between n = 25 and 50 with skewed ordinal distributions, non-parametric Friedman testing outperforms repeated-measures ANOVA across three or more waves (baseline, discharge, follow-up):
+
+1. Arrange data in wide format with one patient per row (BBS_Baseline, BBS_Week4, BBS_Week12).
+2. Navigate to **Analyze > Nonparametric Tests > Legacy Dialogs > K Related Samples**, enter all three waves, check **Friedman** and **Kendall's W**, and request **Quartiles** under Statistics to obtain Medians and IQRs.
+3. Following a significant omnibus Friedman test (p < .05), run pairwise **2 Related Samples > Wilcoxon** tests (baseline vs. Week 4, baseline vs. Week 12, Week 4 vs. Week 12).
+4. Apply a **Bonferroni-adjusted threshold** (α = .05 / 3 = **.017**) and report pairwise effect sizes **r = |Z| / √(2N)** alongside exact p-values.
+
+## 3. Inter-Rater Reliability in SPSS: ICC Guidelines (Koo & Li, 2016)
+
+When two physiotherapists score the same patient's balance or ADL function, Pearson correlation misses systematic rater bias. Follow Koo and Li's (2016) protocol in IBM SPSS:
+
+1. Open **Analyze > Scale > Reliability Analysis** and move Rater_1 and Rater_2 into Items.
+2. Under **Statistics**, enable **Intraclass correlation coefficient**, select Model = **Two-Way Random**, Type = **Absolute Agreement**, and 95% Confidence Intervals.
+3. Interpret ICC using the **95% CI bounds**: < .50 poor, .50–.75 moderate, .75–.90 good, and > .90 excellent reliability. Review additional psychometric benchmarks in our [validity and reliability analysis guide](/en/blog/validity-and-reliability-analysis).
+
+## 4. Worked Stroke Rehabilitation Example (N = 42) and APA 7 Table
+
+The illustrative clinical cohort below (N = 42 subacute stroke patients) evaluates 12-week neurorehabilitation gains across three assessment waves using Friedman and Wilcoxon procedures.
+
+| Clinical Measure (N = 42) | Baseline Median [IQR] | Week 4 Median [IQR] | Week 12 Median [IQR] | Friedman χ²(2) | p | Kendall's W |
+| :--- | :---: | :---: | :---: | :---: | :---: | ---: |
+| **Berg Balance Scale (0–56)** | 32.0 [26.0–38.0] | 41.5 [35.0–46.0] | 46.0 [40.0–50.0] | 54.80 | < .001 | .65 |
+| **Barthel Index (0–100)** | 55.0 [45.0–65.0] | 75.0 [65.0–80.0] | 85.0 [75.0–90.0] | 61.20 | < .001 | .73 |
+
+*Note.* Bonferroni-adjusted Wilcoxon comparisons (α = .017) were significant across all wave pairs (p < .001, r = .58–.82). Inter-rater reliability between two therapists: ICC(2,1) = .93, 95% CI [.88, .96].
+
+**Sample APA 7 Results Paragraph:** Functional recovery across the 12-week neurological rehabilitation program was analyzed via Friedman tests (Appelbaum et al., 2018). Berg Balance Scale scores improved significantly with a large effect size, χ²(2) = 54.80, p < .001, Kendall's W = .65. Post-hoc Wilcoxon tests with Bonferroni adjustment (α = .017) confirmed significant gains from baseline (Median = 32.0) to Week 4 (Median = 41.5) and Week 12 (Median = 46.0), all p < .001. Inter-rater agreement was excellent, ICC = .93, 95% CI [.88, .96] (Koo & Li, 2016).
+
+For musculoskeletal pain, Oswestry, and ROC/MCID workflows, see our [orthopedic research SPSS analysis guide](/en/blog/ortopedi-arastirmalarinda-spss-analizi-yaptirmak); for broader clinical regression models, explore our [biostatistics data analysis guide](/en/blog/biyoistatistik-odevi-yapma).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### How should the 1+ grade on the Modified Ashworth Scale be coded in SPSS?
+
+Recode the six grades into consecutive ordinal integers (0=0, 1=1, 1+=2, 2=3, 3=4, 4=5) and attach the clinical grades as Value Labels so non-parametric SPSS procedures execute cleanly.
+
+### Should rehabilitation trials report Means (SD) or Medians (IQR)?
+
+For ordinal scales or skewed small-sample clinical cohorts, reporting Medians with Interquartile Ranges (25th–75th percentiles) alongside non-parametric tests is the gold standard in rehabilitation journals.
+
+### Should I choose Consistency or Absolute Agreement for inter-rater ICC?
+
+Select **Absolute Agreement** whenever exact score concordance across raters matters clinically; Consistency ignores systematic mean shifts between raters (Koo & Li, 2016).
+
+### What if my clinical study only includes pre-test and post-test waves?
+
+For two waves, use the Wilcoxon Signed-Rank Test on ordinal or skewed data, or a Paired-Samples t-Test when difference scores meet normality assumptions.
+
+## 6. Expert Support for Physiotherapy and Neurology Studies
+
+Delivering a publication-ready **neurological rehabilitation SPSS analysis**—from ordinal MAS coding and Friedman/Wilcoxon diagnostics to Two-Way Random ICC and APA 7 tables—requires specialized biostatistical oversight. Kutup Akademi's doctoral team provides cleaned .sav files, complete .spv outputs, reproducible syntax, and journal-ready Word tables.
+
+Explore deliverables on our [SPSS analysis service](/en/spss-analizi-yaptirma) page, submit your scope via our [price quote form](/en/fiyat-talebi), or message our specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Berg, K. O., Wood-Dauphinee, S. L., Williams, J. I., & Maki, B. (1992). Measuring balance in the elderly: Validation of an instrument. *Canadian Journal of Public Health*, 83(Suppl. 2), S7–S11.
+- Koo, T. K., & Li, M. Y. (2016). A guideline of selecting and reporting intraclass correlation coefficients for reliability research. *Journal of Chiropractic Medicine*, 15(2), 155–163. https://doi.org/10.1016/j.jcm.2016.02.012
+- Küçükdeveci, A. A., Yavuzer, G., Tennant, A., Süldür, N., Sonel, B., & Arasil, T. (2000). Adaptation of the modified Barthel Index for use in physical medicine and rehabilitation in Turkey. *Scandinavian Journal of Rehabilitation Medicine*, 32(2), 87–92. https://doi.org/10.1080/003655000750045604
+- Şahin, F., Yılmaz, F., Ozmaden, A., Kotevoglu, N., Sahin, T., & Kuran, B. (2008). Reliability and validity of the Turkish version of the Berg Balance Scale. *Journal of Geriatric Physical Therapy*, 31(1), 32–37. https://doi.org/10.1519/00139143-200831010-00006`,
+    },
+  },
+  {
+    slug: 'ortopedi-arastirmalarinda-spss-analizi-yaptirmak',
+    keywords: 'vas ağrı skalası, vas skalası, görsel analog skala, Oswestry, ODI, WOMAC, roc analizi, auc nedir, MCID, SPSS, APA 7, orthopedic research SPSS analysis',
+    lastModified: '2026-12-30T07:20:00.000Z',
+    coverImage: 'vas-agri-skalasi-odi-roc-ortopedi-spss-kapak-tr.webp',
+    coverImageEn: 'orthopedic-research-vas-odi-roc-spss-cover-en.webp',
+    tr: {
+      title: 'Ortopedi Araştırmalarında VAS Ağrı Skalası, ODI, WOMAC ve ROC SPSS Analizi',
+      description: 'VAS ağrı skalası, Oswestry (ODI), WOMAC, SPSS ROC analizi (AUC ve Youden J kesme), MCID klinik anlamlı fark ve APA 7 raporlama rehberi.',
+      summary: '- Ortopedi, travmatoloji ve kas-iskelet fizyoterapisinde VAS Ağrı Skalası, Oswestry (ODI) ve WOMAC ölçeklerinin SPSS puanlamasını açıklar.\n- İstatistiksel anlamlılık (p < .05) ile Minimal Klinik Anlamlı Fark (MCID) ayrımını cerrahi öncesi–sonrası örneklerle netleştirir.\n- SPSS ROC analizi, AUC yorumu, Youden J optimal kesme noktası ve APA 7 ortopedi raporlama tablosunu sunar.',
+      coverAlt: 'VAS ağrı skalası, Oswestry (ODI), WOMAC, SPSS ROC analizi ve AUC/MCID ortopedi istatistiği kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Ortopedi Araştırmalarında VAS Ağrı Skalası, ODI, WOMAC ve ROC SPSS Analizi
+
+**VAS ağrı skalası** (Görsel Analog Skala), Oswestry Bel Özürlülük İndeksi (ODI) ve WOMAC verilerinin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile analizi; ameliyat öncesi–sonrası ağrı ve fonksiyon değişiminin ölçülmesi, **ROC analizi / AUC** ile optimal klinik kesme değerinin bulunması ve Minimal Klinik Anlamlı Fark (**MCID**) yorumunun raporlanması sürecidir. Ortopedi uzmanlık tezleri ve hakemli dergi makalelerinde yalnızca p değeri değil, klinik iyileşme eşiği de sorgulanır.
+
+## 1. VAS Ağrı Skalası, Oswestry (ODI) ve WOMAC Ölçekleri
+
+Omurga cerrahisi, diz–kalça artroplastisi ve spor yaralanmaları araştırmalarında ağrı yoğunluğu ve eklem fonksiyonu üç uluslararası standart ölçekle ölçülür. Her ölçeğin eksik madde kuralı ve yüzde dönüşümü farklıdır.
+
+| Klinik Ölçek | Özgün / Türkçe Doğrulama | Puan Aralığı | SPSS Puanlama ve Klinik Kural |
+| :--- | :--- | :---: | :--- |
+| **VAS (Görsel Analog Skala)** | Huskisson (1974) | 0 – 10 cm (veya 0–100 mm) | 0 = ağrı yok, 10 = dayanılmaz ağrı; sürekli veya sıralı analiz |
+| **Oswestry Bel Özürlülük İndeksi (ODI)** | Fairbank & Pynsent (2000); Yakut vd. (2004) | %0 – %100 | 10 bölüm (0–5); eksik bölüm varsa: **(Toplam / (5 × yanıtlanan bölüm)) × 100** |
+| **WOMAC Osteoartrit İndeksi** | Bellamy vd. (1988); Tüzün vd. (2005) | 0–96 (veya 0–100) | 24 madde: Ağrı (5), Sertlik (2), Fiziksel Fonksiyon (17) ayrı raporlanır |
+
+Oswestry formunda hastalar sıklıkla cinsel yaşam maddesini boş bırakır. 9 bölüm yanıtlandığında toplam puanı 50 yerine **45'e bölüp 100 ile çarpmamak** sistematik %10'luk ölçüm hatası yaratır; bu düzeltme SPSS **Transform > Compute Variable** ile tek satırda formüle edilmelidir.
+
+## 2. İstatistiksel Anlamlılık (p < .05) vs. Minimal Klinik Anlamlı Fark (MCID)
+
+Ortopedi dergilerinde hakemlerin en sık yönelttiği eleştiri, istatistiksel anlamlılık ile hastanın gerçekten hissettiği klinik iyileşmenin karıştırılmasıdır. Örneğin N = 300 hastalık büyük bir kohortta **vas skalası** ortalamasının 6.2'den 5.6'ya düşmesi p = .004 ile istatistiksel olarak anlamlı çıkabilir; ancak 0.6 cm'lik azalma hastanın günlük yaşamında fark edilir bir rahatlama sağlamaz.
+
+- **MCID (Minimal Clinically Important Difference):** Hastanın klinik olarak anlamlı algıladığı en küçük değişim eşiğidir. Omurga ve eklem ortopedisi literatüründe yaygın referans eşikleri **görsel analog skala** için yaklaşık **1.5 – 2.0 cm**, Oswestry (ODI) için **10 – 14 yüzde puanı** bandındadır.
+- **Test Seçimi:** Cerrahi öncesi (pre-op) ve sonrası (post-op) iki ölçümde fark puanları normal dağılıyorsa Eşleştirilmiş t-Testi (Cohen d ile), çarpık veya küçük örneklemdeyse Wilcoxon İşaretli Sıralar Testi (r = |Z| / √(2N) ile) uygulanır.
+
+## 3. SPSS'te ROC Analizi, AUC Yorumu ve Optimal Kesme Değeri (Youden J)
+
+Bir ameliyat sonrası ağrı veya fonksiyon değişiminin hasta memnuniyetini ya da klinik başarıyı ne kadar iyi ayırt ettiğini sınamak ve en uygun kesme değerini (cut-off) bulmak için **roc analizi** uygulanır. Peki **auc nedir**? ROC eğrisinin altında kalan alan (Area Under the Curve — AUC), testin iyileşen ile iyileşmeyen hastayı rastgele iki kişi arasından doğru ayırt etme olasılığını gösterir (Hanley & McNeil, 1982).
+
+1. **Analyze > Classify > ROC Curve** menüsünü açın; Test Variable(s) kutusuna sürekli değişim puanını (ör. ODI_Azalma veya VAS_Azalma), State Variable kutusuna iki kategorili klinik başarı değişkenini (Value of State Variable = 1) yerleştirin.
+2. **ROC Curve**, **With diagonal reference line**, **Standard error and confidence interval** ve **Coordinate points of the ROC Curve** kutularının tamamını işaretleyip OK'a basın.
+3. **AUC Eşik Yorumu (Hanley & McNeil, 1982):** .50 rastgele tahmin, **.70 – .79** kabul edilebilir, **.80 – .89** mükemmel, **≥ .90** olağanüstü ayırt ediciliktir.
+4. **Youden J Optimal Kesme Noktası:** Çıktıdaki Coordinates of the Curve tablosunda her aday kesme değeri için **J = Duyarlılık + Özgüllük − 1** (yani Sensitivity − (1 − Specificity)) değerini hesaplayın; J'yi maksimize eden puan optimal klinik kesme değeridir. İleri klinik lojistik ve sağkalım modelleri için [biyoistatistik veri analizi rehberimizi](/blog/biyoistatistik-odevi-yapma) inceleyebilirsiniz.
+
+## 4. Örnek Ortopedi Cerrahi Senaryosu (N = 114) ve APA 7 Tablosu
+
+Aşağıdaki gösterim amaçlı lomber disk hernisi cerrahi kohortu (N = 114), pre-op ve 6. ay post-op ağrı (VAS) ile ODI değişimini ve klinik başarıyı ayırt eden ROC/AUC bulgularını özetler.
+
+| Klinik Ölçüm (N = 114) | Pre-Op Ort. (SS) | 6. Ay Post-Op Ort. (SS) | Ortalama Değişim | p | Etki Büyüklüğü (d) | ROC AUC [%95 GA] |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **VAS Ağrı (0–10 cm)** | 7.40 (1.35) | 2.60 (1.42) | −4.80 | < .001 | 2.15 | .83 [.75, .91] |
+| **Oswestry – ODI (%0–100)** | 52.40 (12.80) | 21.80 (11.10) | −30.60 | < .001 | 1.94 | **.86 [.79, .93]** |
+
+*Not.* ROC analizi bağımlı klinik ölçütü: 6. ayda hasta bildirimli global iyileşme (1 = Belirgin iyileşme, 0 = Yetersiz iyileşme). Youden J ile belirlenen optimal ODI azalma kesme eşiği (MCID): **≥ 14 puan** (Duyarlılık = %84, Özgüllük = %79, p < .001).
+
+**APA 7 Örnek Raporlama Cümlesi:** Lomber cerrahi sonrası 6. ayda ağrı ve fonksiyonel özürlülük değişimi eşleştirilmiş testlerle, klinik başarıyı ayırt etme gücü ise ROC analiziyle incelenmiştir (Appelbaum vd., 2018; Hanley & McNeil, 1982). Pre-op döneme kıyasla **VAS ağrı skalası** (7.40'tan 2.60'a, p < .001, d = 2.15) ve ODI puanlarında (%52.40'tan %21.80'e, p < .001, d = 1.94) hem istatistiksel hem klinik olarak anlamlı düşüş saptanmıştır. ROC analizi, ODI değişim puanının klinik başarıyı mükemmel düzeyde ayırt ettiğini göstermiştir (AUC = .86, %95 GA [.79, .93], p < .001); Youden J indeksine göre ≥ 14 puanlık azalma %84 duyarlılık ve %79 özgüllük sağlamıştır.
+
+Nörolojik rehabilitasyonda Friedman, Wilcoxon ve ICC adımları için [Barthel İndeksi ve Berg Denge SPSS analizi](/blog/norolojik-rehabilitasyon-arastirmalarinda-spss-analizi-yaptirmak), yaşam kalitesi (SF-36) ve HADS lojistik modelleri için [sağlık psikolojisi SPSS analizi](/blog/spss-ile-saglik-psikolojisi-testleri-analizleri) rehberlerimizi okuyabilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### Oswestry (ODI) anketinde bir bölüm boş bırakılırsa puan nasıl hesaplanır?
+
+Fairbank ve Pynsent (2000) kılavuzuna göre 9 bölüm yanıtlandığında toplam ham puan 50'ye değil 45'e bölünerek 100 ile çarpılır. Bu düzeltme yapılmazsa hastanın özürlülük yüzdesi olduğundan düşük çıkar.
+
+### ROC eğrisi çizdirirken AUC = .50 çıkması ne anlama gelir?
+
+AUC = .50 ve %95 güven aralığının .50 değerini içermesi, testin klinik başarıyı yazı-tura atmaktan daha iyi ayırt edemediğini (ayırt ediciliğin anlamsız olduğunu) gösterir.
+
+### Görsel Analog Skala (VAS) parametrik mi yoksa non-parametrik mi analiz edilmelidir?
+
+Büyük cerrahi örneklemlerde (n ≥ 30) pre-op/post-op fark dağılımı yaklaşık normalse parametrik testler (eşleştirilmiş t, ANOVA) güvenle kullanılır; ancak küçük örneklemde veya belirgin çarpıklıkta Wilcoxon / Mann–Whitney U ile Medyan (IQR) raporlanmalıdır.
+
+### WOMAC ölçeğinde alt boyutlar tek toplamda mı yoksa ayrı mı analiz edilir?
+
+Hakemli ortopedi ve romatoloji dergileri WOMAC'ın Ağrı, Eklem Sertliği ve Fiziksel Fonksiyon alt boyutlarını ayrı ayrı raporlamanızı bekler; toplam puan yalnızca ek özet bilgi olarak verilir (Tüzün vd., 2005).
+
+## 6. Ortopedi ve FTR Uzmanlık Tezleriniz İçin Uzman SPSS Desteği
+
+Ortopedi, travmatoloji ve kas-iskelet fizyoterapisi makalelerinde **VAS ağrı skalası** pre-op/post-op karşılaştırmaları, eksik maddeli ODI/WOMAC puanlaması, SPSS ROC/AUC kesme değeri ve MCID analizleri uzman biyoistatistik özeni ister. Kutup Akademi doktora düzeyindeki ekibi; temizlenmiş .sav veri dosyası, tam .spv çıktısı, syntax ve hakem standartlarında APA 7 tablolarını zamanında teslim eder.
+
+Teknik analiz aşamalarımızı görmek için [SPSS veri analizi](/spss-veri-analizi-yaptirma-2) sayfamızı inceleyebilir, projenize özel net teklif için [fiyat talebi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Fairbank, J. C., & Pynsent, P. B. (2000). The Oswestry Disability Index. *Spine*, 25(22), 2940–2952. https://doi.org/10.1097/00007632-200011150-00017
+- Hanley, J. A., & McNeil, B. J. (1982). The meaning and use of the area under a receiver operating characteristic (ROC) curve. *Radiology*, 143(1), 29–36. https://doi.org/10.1148/radiology.143.1.7063747
+- Tüzün, E. H., Eker, L., Aytar, A., Daşkapan, A., & Bayramoğlu, M. (2005). Acceptability, reliability, validity and responsiveness of the Turkish version of WOMAC osteoarthritis index. *Osteoarthritis and Cartilage*, 13(1), 28–33. https://doi.org/10.1016/j.joca.2004.10.010
+- Yakut, E., Düger, T., Öksüz, Ç., Yörükan, S., Üreten, K., Turan, D., Fırat, T., Kiraz, S., Kırdı, N., Kayhan, H., Yakut, Y., & Güler, Ç. (2004). Validation of the Turkish version of the Oswestry Disability Index for patients with low back pain. *Spine*, 29(5), 581–585. https://doi.org/10.1097/01.brs.0000113869.13209.03`,
+    },
+    en: {
+      title: 'Orthopedic Research SPSS Analysis: VAS, ODI, WOMAC & ROC/MCID Guide',
+      description: 'Learn orthopedic research SPSS analysis for VAS pain scores, Oswestry (ODI), WOMAC, ROC curve AUC cutoffs, MCID interpretation, and APA 7 tables.',
+      summary: '- Covers Visual Analog Scale (VAS), Oswestry Disability Index (ODI missing-item formula), and WOMAC osteoarthritis scoring in IBM SPSS.\n- Distinguishes statistical significance (p < .05) from Minimal Clinically Important Difference (MCID) in surgical cohorts.\n- Walks through SPSS ROC Curve analysis, AUC benchmarks, Youden J optimal cutoffs, and APA 7 orthopedic reporting.',
+      coverAlt: 'Orthopedic research SPSS analysis guide cover showing VAS pain scale, Oswestry ODI, ROC curve AUC, and MCID threshold',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Orthopedic Research SPSS Analysis: VAS, ODI, WOMAC & ROC/MCID Guide
+
+Evaluating spine surgery, arthroplasty, and musculoskeletal rehabilitation cohorts in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) involves scoring Visual Analog Scale (VAS), Oswestry Disability Index (ODI), and WOMAC outcomes, comparing pre-operative versus post-operative recovery, and establishing **ROC curve (AUC)** and Minimal Clinically Important Difference (**MCID**) thresholds. Surgical journals increasingly scrutinize clinical relevance alongside p-values.
+
+## 1. Core Orthopedic Instruments: VAS, Oswestry (ODI), and WOMAC
+
+Musculoskeletal trials routinely combine pain intensity ratings with condition-specific disability indices whose scoring rules require careful verification before inferential modeling.
+
+| Clinical Instrument | Validation Reference | Score Range | Key SPSS Scoring Rule |
+| :--- | :--- | :---: | :--- |
+| **Visual Analog Scale (VAS)** | Huskisson (1974) | 0 – 10 cm (or 0–100 mm) | 0 = no pain, 10 = worst pain; check normality before test choice |
+| **Oswestry Disability Index (ODI)** | Fairbank & Pynsent (2000); Yakut et al. (2004) | 0% – 100% | 10 sections (0–5); adjust denominator if skipped: **(Sum / (5 × answered)) × 100** |
+| **WOMAC Osteoarthritis Index** | Tüzün et al. (2005) | 0–96 (or 0–100) | Report Pain (5), Stiffness (2), and Physical Function (17) separately |
+
+Patients frequently skip the sex-life section on the ODI. Dividing a 9-section raw sum by 50 instead of **45** introduces a systematic 10% downward bias; always encode the dynamic denominator inside **Transform > Compute Variable**.
+
+## 2. Statistical Significance (p < .05) vs. Minimal Clinically Important Difference (MCID)
+
+In large orthopedic registries (e.g., N = 300), a 0.6-cm VAS drop can yield p = .004 while remaining clinically imperceptible to patients.
+
+- **MCID Thresholds:** MCID defines the smallest score improvement patients perceive as meaningful—typically **1.5–2.0 cm on VAS** and **10–14 percentage points on ODI** in lumbar and joint surgery cohorts.
+- **Pre-Op / Post-Op Test Selection:** When paired difference scores approximate normality, apply a Paired-Samples t-Test with Cohen's d; for skewed or small surgical samples, report Medians (IQR) with Wilcoxon Signed-Rank Test and effect size r.
+
+## 3. Orthopedic Research SPSS Analysis: ROC Curves, AUC, and Youden's J
+
+Use **ROC curve analysis** to quantify how accurately a pain or disability change score discriminates clinically successful recoveries and to derive an evidence-based cut-off (Hanley & McNeil, 1982):
+
+1. Open **Analyze > Classify > ROC Curve**, place the continuous change variable (such as ODI_Reduction) in Test Variable(s), and assign the binary clinical success anchor (Value = 1) to State Variable.
+2. Enable **ROC Curve**, **With diagonal reference line**, **Standard error and confidence interval**, and **Coordinate points of the ROC Curve**.
+3. **Interpreting AUC:** .50 indicates chance performance, **.70–.79** acceptable, **.80–.89** excellent, and **≥ .90** outstanding discrimination.
+4. **Youden's J Cutoff:** From the Coordinate Points table, identify the threshold maximizing **J = Sensitivity + Specificity − 1** as the optimal clinical cut-off. For multivariable clinical risk models, see our [biostatistics data analysis guide](/en/blog/biyoistatistik-odevi-yapma).
+
+## 4. Worked Lumbar Surgery Cohort (N = 114) and APA 7 Table
+
+The illustrative surgical cohort below (N = 114 lumbar disc patients) reports baseline versus 6-month VAS and ODI outcomes alongside ROC discrimination accuracy.
+
+| Clinical Outcome (N = 114) | Pre-Op M (SD) | 6-Month Post-Op M (SD) | Mean Change | p | Cohen's d | ROC AUC [95% CI] |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **VAS Pain (0–10 cm)** | 7.40 (1.35) | 2.60 (1.42) | −4.80 | < .001 | 2.15 | .83 [.75, .91] |
+| **Oswestry – ODI (0%–100%)** | 52.40 (12.80) | 21.80 (11.10) | −30.60 | < .001 | 1.94 | **.86 [.79, .93]** |
+
+*Note.* Anchor for ROC analysis: patient-reported global improvement at 6 months (1 = substantial improvement, 0 = insufficient improvement). Optimal ODI reduction cut-off (MCID) via Youden's J: **≥ 14 points** (Sensitivity = 84%, Specificity = 79%, p < .001).
+
+**Sample APA 7 Results Paragraph:** Six-month post-operative recovery was evaluated with paired tests and ROC curve analysis (Appelbaum et al., 2018; Hanley & McNeil, 1982). Both VAS pain (7.40 to 2.60, p < .001, d = 2.15) and ODI disability (52.40% to 21.80%, p < .001, d = 1.94) improved beyond established MCID benchmarks. ROC diagnostics demonstrated excellent discriminative accuracy for ODI change (AUC = .86, 95% CI [.79, .93], p < .001), with a ≥ 14-point reduction yielding 84% sensitivity and 79% specificity.
+
+For multi-wave neurological rehabilitation Friedman and ICC protocols, review our [neurological rehabilitation SPSS analysis guide](/en/blog/norolojik-rehabilitasyon-arastirmalarinda-spss-analizi-yaptirmak); for SF-36 quality-of-life logistic models, explore our [health psychology SPSS analysis guide](/en/blog/spss-ile-saglik-psikolojisi-testleri-analizleri).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### How do I calculate ODI when a patient leaves one section blank?
+
+Per Fairbank and Pynsent (2000), divide the raw sum by 45 (5 × 9 answered sections) rather than 50 before multiplying by 100 so missing items do not artificially deflate disability scores.
+
+### What does an ROC AUC of .50 mean?
+
+An AUC of .50 (or a 95% CI crossing .50) indicates the measure discriminates clinical success no better than random chance.
+
+### Should VAS pain scores be analyzed with parametric or non-parametric tests?
+
+In larger surgical cohorts (n ≥ 30) with approximately normal change scores, paired t-tests and ANOVA are robust; for skewed or smaller cohorts, report Medians (IQR) with Wilcoxon or Mann–Whitney U tests.
+
+### Should WOMAC subscales be reported separately?
+
+Yes. Orthopedic and rheumatology journals expect separate Pain, Stiffness, and Physical Function subscale scores alongside optional total summaries (Tüzün et al., 2005).
+
+## 6. Expert Support for Orthopedic and Physiotherapy Research
+
+Delivering a rigorous **orthopedic research SPSS analysis**—from adjusted ODI/WOMAC scoring and pre–post diagnostics to ROC/AUC curves, Youden's J cutoffs, and MCID reporting—requires specialized clinical biostatistics. Kutup Akademi's doctoral team delivers cleaned .sav datasets, complete .spv outputs, reproducible syntax, and publication-ready APA 7 tables.
+
+Explore our workflow on the [SPSS data analysis](/en/spss-veri-analizi-yaptirma-2) page, request a clear scope via our [price quote form](/en/fiyat-talebi), or message our specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Fairbank, J. C., & Pynsent, P. B. (2000). The Oswestry Disability Index. *Spine*, 25(22), 2940–2952. https://doi.org/10.1097/00007632-200011150-00017
+- Hanley, J. A., & McNeil, B. J. (1982). The meaning and use of the area under a receiver operating characteristic (ROC) curve. *Radiology*, 143(1), 29–36. https://doi.org/10.1148/radiology.143.1.7063747
+- Tüzün, E. H., Eker, L., Aytar, A., Daşkapan, A., & Bayramoğlu, M. (2005). Acceptability, reliability, validity and responsiveness of the Turkish version of WOMAC osteoarthritis index. *Osteoarthritis and Cartilage*, 13(1), 28–33. https://doi.org/10.1016/j.joca.2004.10.010
+- Yakut, E., Düger, T., Öksüz, Ç., Yörükan, S., Üreten, K., Turan, D., Fırat, T., Kiraz, S., Kırdı, N., Kayhan, H., Yakut, Y., & Güler, Ç. (2004). Validation of the Turkish version of the Oswestry Disability Index for patients with low back pain. *Spine*, 29(5), 581–585. https://doi.org/10.1097/01.brs.0000113869.13209.03`,
+    },
+  },
+  {
     slug: 'ingilizce-tez-yazma',
     keywords: 'İngilizce tez yazımı, akademik İngilizce, tez danışmanlığı, akademik dil, English thesis writing',
     lastModified: '2026-12-04T00:00:00.000Z',

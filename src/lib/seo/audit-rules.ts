@@ -457,22 +457,22 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
   },
   'norolojik-rehabilitasyon-arastirmalarinda-spss-analizi-yaptirmak': {
     tr: {
-      focus: 'nörolojik rehabilitasyon SPSS analizi',
-      secondary: ['klinik ölçek', 'ön-test son-test', 'Wilcoxon', 'tekrarlı ölçümler', 'biyoistatistik', 'SPSS', 'APA 7'],
+      focus: 'barthel indeksi',
+      secondary: ['berg denge ölçeği', 'modifiye ashworth skalası', 'friedman testi', 'wilcoxon testi', 'ICC', 'nörolojik rehabilitasyon', 'SPSS', 'APA 7'],
     },
     en: {
       focus: 'neurological rehabilitation SPSS analysis',
-      secondary: ['clinical outcome', 'pre-post test', 'Wilcoxon', 'repeated measures', 'biostatistics', 'SPSS', 'APA 7'],
+      secondary: ['Barthel Index', 'Berg Balance Scale', 'Modified Ashworth', 'Friedman test', 'Wilcoxon', 'ICC reliability', 'APA 7'],
     },
   },
   'ortopedi-arastirmalarinda-spss-analizi-yaptirmak': {
     tr: {
-      focus: 'ortopedi SPSS analizi',
-      secondary: ['klinik araştırma', 'ODI', 'VAS', 'Wilcoxon', 'regresyon', 'biyoistatistik', 'SPSS'],
+      focus: 'vas ağrı skalası',
+      secondary: ['vas skalası', 'görsel analog skala', 'Oswestry', 'ODI', 'WOMAC', 'roc analizi', 'auc nedir', 'MCID', 'SPSS', 'APA 7'],
     },
     en: {
       focus: 'orthopedic research SPSS analysis',
-      secondary: ['clinical study', 'ODI', 'VAS', 'Wilcoxon', 'regression', 'biostatistics', 'SPSS'],
+      secondary: ['VAS pain scale', 'Oswestry Disability Index', 'WOMAC', 'ROC curve', 'AUC', 'MCID', 'pre-post test', 'APA 7'],
     },
   },
   'spss-anket-verisi-analizi': {
