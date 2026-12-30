@@ -477,22 +477,22 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
   },
   'spss-anket-verisi-analizi': {
     tr: {
-      focus: 'SPSS anket verisi analizi',
-      secondary: ['Likert ölçeği', 'veri girişi', 'ters kodlama', 'normallik', 'hipotez testi', 'APA 7'],
+      focus: 'likert ölçeği',
+      secondary: ['likert ölçeği nedir', 'spss veri girişi', 'ki kare testi', 'ki kare testi nedir', 'çapraz tablo nedir', 'excelden spss veri aktarma', 'kayıp veri analizi spss', 'spss anket analizi', 'APA 7'],
     },
     en: {
       focus: 'SPSS survey data analysis',
-      secondary: ['Likert scale', 'data entry', 'reverse coding', 'normality', 'hypothesis testing', 'APA 7'],
+      secondary: ['Likert scale', 'SPSS data entry', 'Little MCAR', 'missing data', 'Multiple Response', 'Chi-Square test', 'Cramer V', 'APA 7'],
     },
   },
   'spss-ile-egitimde-ogrenme-duzeylerini-analiz-etme': {
     tr: {
-      focus: 'eğitimde öğrenme düzeyi SPSS',
-      secondary: ['başarı testi', 'ön-test son-test', 'ANCOVA', 'etki büyüklüğü', 'eğitim araştırmaları', 'SPSS'],
+      focus: 'ön test son test',
+      secondary: ['kovaryans nedir', 'kovaryans analizi', 'ancova', 'ancova nedir', 'bağımlı örneklem t testi', 'yarı deneysel desen', 'eta kare', 'etki büyüklüğü', 'APA 7'],
     },
     en: {
-      focus: 'learning outcomes SPSS analysis',
-      secondary: ['achievement test', 'pre-post test', 'ANCOVA', 'effect size', 'educational research', 'SPSS'],
+      focus: 'ANCOVA SPSS analysis',
+      secondary: ['pretest posttest', 'quasi-experimental design', 'homogeneity of regression slopes', 'adjusted means', 'partial eta squared', 'covariate', 'APA 7'],
     },
   },
   'spss-ile-isletmeniz-uzerine-analizler': {
