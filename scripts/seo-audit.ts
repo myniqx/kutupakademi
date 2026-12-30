@@ -26,6 +26,7 @@ import {
 } from '../src/constants/blog-paths';
 import { INTERNAL_REDIRECTS } from '../src/constants/redirect-map';
 import { ROUTES, type RouteItem } from '../src/constants/routes';
+import { extractFaqItems } from '../src/lib/markdown/extract-faq';
 
 const ROOT_DIR = process.cwd();
 const SERVICE_DATA_DIR = path.join(ROOT_DIR, 'src', 'components', 'templates', 'data');
@@ -355,7 +356,9 @@ function loadAllAuditInputs(): AuditPageInput[] {
         author: 'Kutup Akademi Araştırma Ekibi',
         validRoutes,
         imageAssets,
-        schemaTypes: ['Service', 'BreadcrumbList'],
+        schemaTypes: extractFaqItems(content).length > 0
+          ? ['Service', 'BreadcrumbList', 'FAQPage']
+          : ['Service', 'BreadcrumbList'],
       });
     }
   }
@@ -392,7 +395,9 @@ function loadAllAuditInputs(): AuditPageInput[] {
         author: 'Kutup Akademi Araştırma Ekibi',
         validRoutes,
         imageAssets,
-        schemaTypes: ['BlogPosting', 'BreadcrumbList'],
+        schemaTypes: extractFaqItems(content).length > 0
+          ? ['BlogPosting', 'BreadcrumbList', 'FAQPage']
+          : ['BlogPosting', 'BreadcrumbList'],
       });
     }
   }
@@ -441,7 +446,9 @@ function loadAllAuditInputs(): AuditPageInput[] {
         author: 'Kutup Akademi Araştırma Ekibi',
         validRoutes,
         imageAssets,
-        schemaTypes: ['BlogPosting', 'BreadcrumbList'],
+        schemaTypes: extractFaqItems(content).length > 0
+          ? ['BlogPosting', 'BreadcrumbList', 'FAQPage']
+          : ['BlogPosting', 'BreadcrumbList'],
       });
     }
   }

@@ -7,36 +7,67 @@
 - We provide transparent consulting, assumption checks, and reporting guidance — never academic dishonesty or outcome guarantees.
 - Canonical site: https://www.kutupakademi.com
 - Sitemap: https://www.kutupakademi.com/sitemap.xml
+- Official Instagram: https://www.instagram.com/kutupakademi/
+- Official YouTube: https://www.youtube.com/@KutupAkademi
 
 ## Turkish Core Service Hubs
+- [SPSS Analizi Yaptırma](https://www.kutupakademi.com/spss-analizi-yaptirma): Akademik makale, doçentlik, yüksek lisans ve doktora tezleri için .sav, .spv, syntax ve APA 7 teslimatlı uçtan uca SPSS istatistik hizmeti.
+- [SPSS Veri Analizi Danışmanlığı (7 Adımda Teknik Rehber)](https://www.kutupakademi.com/spss-veri-analizi-yaptirma-2): Veri temizleme, varsayım kontrolü, parametrik/non-parametrik test seçimi ve APA 7 raporlama.
+- [SPSS Danışmanlık Hizmeti](https://www.kutupakademi.com/spss-danismanlik-hizmeti): Analizini kendi yürüten araştırmacılar için hipotez, test seçimi ve hakem yanıtı danışmanlığı.
+- [SPSS Eğitimi ile Veri Analizi](https://www.kutupakademi.com/spss-egitimi-ile-veri-analizi): Uygulamalı ve birebir SPSS veri analizi eğitimi.
+- [SPSS Analiz Ücretleri 2026](https://www.kutupakademi.com/blog/spss-analiz-ucretleri): Lisans, yüksek lisans, doktora ve ileri model (YEM/PROCESS) şeffaf 2026 fiyat aralıkları ve kapsam rehberi.
 - [Yapısal Eşitlik Modellemesi (YEM / SEM) Analizi](https://www.kutupakademi.com/yapisal-esitlik-modellemesi-analizi): Ölçüm modeli (DFA), yapısal model, uyum indeksleri ve AMOS/SmartPLS/lavaan süreçleri.
 - [SPSS ile Ölçek Geliştirme ve Uyarlama Hizmeti](https://www.kutupakademi.com/spss-ile-olcek-gelistirme-ve-uyarlama-hizmeti): Kapsam, yapı ve ölçüt geçerliği, AFA/DFA ve güvenirlik.
-- [SPSS Veri Analizi Danışmanlığı](https://www.kutupakademi.com/spss-veri-analizi-yaptirma-2): Tez ve makale verileri için varsayım kontrolü, test seçimi ve APA 7 raporlama.
+- [G*Power ile Örneklem Büyüklüğü Hesaplama](https://www.kutupakademi.com/g-power-ile-orneklem-buyuklugu-hesaplama-analizi): A priori güç analizi, etki büyüklüğü, kayıp payı ve etik kurul (IRB) APA 7 şablonu.
+- [Meta-Analiz Yöntem Danışmanlığı](https://www.kutupakademi.com/meta-analiz-yaptirma): PRISMA 2020, etki büyüklüğü birleştirme, heterojenlik (I²), forest/funnel plot ve rastgele etkiler modeli.
 - [Nitel Veri Analizi Danışmanlığı](https://www.kutupakademi.com/nitel-veri-analizi-yaptirma): Tematik analiz, içerik analizi, kodlama stratejisi ve COREQ/SRQR raporlama.
-- [MAXQDA ile Tematik Analiz Hizmeti](https://www.kutupakademi.com/maxqda-ile-tematik-analiz-hizmeti): Kod sistemi, tema haritaları ve nitel veri analizi iş akışı.
-- [VOSviewer Bibliyometrik Analiz Danışmanlığı](https://www.kutupakademi.com/vosviewer-ile-bibliyometrik-analiz-yaptirma): Web of Science ve Scopus verileriyle atıf, ortak atıf ve anahtar kelime haritalama.
-- [G*Power ile Örneklem Büyüklüğü Hesaplama](https://www.kutupakademi.com/g-power-ile-orneklem-buyuklugu-hesaplama-analizi): Güç analizi, etki büyüklüğü ve örneklem planlaması.
-- [Meta-Analiz Yöntem Danışmanlığı](https://www.kutupakademi.com/meta-analiz-yaptirma): Etki büyüklüğü birleştirme, heterojenlik, yayın yanlılığı ve PRISMA raporlama.
+- [MAXQDA ile Tematik Analiz Hizmeti](https://www.kutupakademi.com/maxqda-ile-tematik-analiz-hizmeti): Braun & Clarke ve Attride-Stirling adımları, kod sistemi ve tema haritaları.
+- [VOSviewer Bibliyometrik Analiz Danışmanlığı](https://www.kutupakademi.com/vosviewer-ile-bibliyometrik-analiz-yaptirma): Web of Science ve Scopus sorguları, thesaurus temizliği, atıf ve eş-oluşum haritalama.
+- [Tez Danışmanlığı](https://www.kutupakademi.com/tez-danismanligi) & [Tez Düzenleme Hizmetleri](https://www.kutupakademi.com/tez-duzenleme-hizmetleri): Yöntem, redaksiyon, biçimlendirme ve APA 7 kaynakça kontrolü.
 
-## Turkish Methodological Guides (Blog)
+## Turkish Methodological & Psychometrics Guides (Blog)
 - [Doğrulayıcı Faktör Analizi (DFA) Rehberi](https://www.kutupakademi.com/blog/dogrulayici-faktor-analizi): SPSS AMOS adımları, uyum indeksleri (CFI, TLI, RMSEA, SRMR), modifikasyon indeksleri, CR/AVE/MSV/ASV/HTMT ve APA 7 raporlama.
 - [SPSS PROCESS Makro Rehberi](https://www.kutupakademi.com/blog/spss-process-makro-odev): Kurulum, Model 1/4/6/7/14 seçimi, bootstrap çıktı yorumlama ve PROCESS vs. YEM karşılaştırması.
 - [Geçerlik ve Güvenirlik Analizi](https://www.kutupakademi.com/blog/gecerlik-ve-guvenirlik-analizi): Cronbach alfa, McDonald omega, KR-20, ICC, Lawshe, Davis, AFA ve DFA.
 - [Cronbach Alfa Rehberi](https://www.kutupakademi.com/blog/cronbach-alfa): SPSS adımları, madde-toplam korelasyonu ve raporlama.
 - [Açımlayıcı Faktör Analizi (AFA) Rehberi](https://www.kutupakademi.com/blog/acimlayici-faktor-analizi): KMO, Bartlett, döndürme yöntemleri ve SPSS adımları.
-- [Aracılık Etkisi Analizi](https://www.kutupakademi.com/blog/aracilik-etkisi-analizi-yaptirma): Dolaylı etki, Zhao et al. sınıflandırması ve bootstrap testi.
-- [Düzenleyici Değişken Analizi](https://www.kutupakademi.com/blog/duzenleyici-degisken-analizi): Etkileşim terimi, merkezleme, basit eğimler ve Johnson-Neyman.
+- [Aracılık Etkisi Analizi](https://www.kutupakademi.com/blog/aracilik-etkisi-analizi-yaptirma): Dolaylı etki, Zhao et al. sınıflandırması ve 5.000 bootstrap testi.
+- [Düzenleyici Değişken Analizi](https://www.kutupakademi.com/blog/duzenleyici-degisken-analizi): Etkileşim terimi (Int_1), merkezleme, basit eğimler ve Johnson–Neyman.
+- [Biyoistatistik Veri Analizi Rehberi](https://www.kutupakademi.com/blog/biyoistatistik-odevi-yapma): Tıp ve sağlık bilimlerinde lojistik regresyon, sağkalım analizi, SAMPL ve APA 7 raporlama.
+- [Benzerlik Raporu Yorumlama (iThenticate & Turnitin)](https://www.kutupakademi.com/blog/intihal-dusurme): Makale ve tezlerde benzerlik raporu ayrımı, COPE yayın etiği ve özgün sentez.
+
+## Turkish Psychology & Scale-Specific SPSS Guides (8-Article Hub & Spoke Series)
+- [Algılanan Stres Ölçeği (PSS-10) ve Başa Çıkma SPSS Analizi](https://www.kutupakademi.com/blog/spss-ile-stres-ve-basa-cikma-stratejileri-analizi): PSS-10/14 ters kodlama (4, 5, 7, 8), SBTÖ/Brief COPE ve hiyerarşik çoklu regresyon.
+- [Beck Anksiyete Ölçeği Puanlama, STAI ve SPSS Analizi](https://www.kutupakademi.com/blog/spss-ile-kaygi-duzeyi-analizi): BAI 0–63 kesme puanları, STAI +50/+35 sabit değerleri ve 2×2 Karma ANOVA.
+- [Duygu Düzenleme Güçlüğü Ölçeği (DERS), PANAS ve SPSS Analizi](https://www.kutupakademi.com/blog/spss-ile-duygularin-analizi): DERS 11 ters madde, PANAS ayrı PA/NA ve PROCESS Model 4 bootstrap aracılık.
+- [Rosenberg Benlik Saygısı Ölçeği, Öz-Yeterlik ve SPSS ANOVA](https://www.kutupakademi.com/blog/spss-ile-psikolojide-benlik-algisi-testi-veri-analizi): RSES Likert vs. Guttman yönü, GSES, Welch ANOVA ve Games–Howell.
+- [Akademik Motivasyon Ölçeği (AMS), AFA/DFA ve SPSS](https://www.kutupakademi.com/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir): Öz-Belirleme Kuramı, SDI ağırlıklı formül, Promax AFA ve AMOS 7 faktörlü DFA.
+- [SF-36 Yaşam Kalitesi Ölçeği, HADS ve Sağlık Psikolojisi SPSS](https://www.kutupakademi.com/blog/spss-ile-saglik-psikolojisi-testleri-analizleri): SF-36 0–100 dönüştürmesi, WHOQOL-BREF, HADS kesme puanları (>10 / >7) ve İkili Lojistik Regresyon (Odds Ratio).
+- [Sosyal Beceri Ölçeği, Empati ve SPSS MANOVA Analizi](https://www.kutupakademi.com/blog/spss-ile-sosyal-beceriler-ve-etkilesim-analizi): SSI, İBDÖ, EQ 0–1–2 puanlama, Box's M, Pillai's Trace ve Bonferroni takip ANOVA.
+- [Madde Güçlük İndeksi, KR-20, Z/T Puanı ve SPSS Analizi](https://www.kutupakademi.com/blog/spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir): 0–1 bilişsel testlerde güçlük (p), ayırt edicilik (r), KR-20 ve Z/T norm dönüşümü.
 
 ## English Guides & Service Hubs
+- [SPSS Analysis Service](https://www.kutupakademi.com/en/spss-analizi-yaptirma)
+- [SPSS Analysis Pricing 2026](https://www.kutupakademi.com/en/blog/spss-analiz-ucretleri)
 - [Structural Equation Modeling (SEM) Analysis](https://www.kutupakademi.com/en/yapisal-esitlik-modellemesi-analizi)
 - [Confirmatory Factor Analysis (CFA) in AMOS](https://www.kutupakademi.com/en/blog/confirmatory-factor-analysis)
 - [SPSS PROCESS Macro Guide](https://www.kutupakademi.com/en/blog/spss-process-makro-odev)
 - [Validity and Reliability Analysis in SPSS](https://www.kutupakademi.com/en/blog/validity-and-reliability-analysis)
 - [Cronbach's Alpha Guide](https://www.kutupakademi.com/en/blog/cronbachs-alpha)
 - [Exploratory Factor Analysis (EFA) in SPSS](https://www.kutupakademi.com/en/blog/exploratory-factor-analysis)
+- [G*Power Sample Size Calculation](https://www.kutupakademi.com/en/g-power-ile-orneklem-buyuklugu-hesaplama-analizi)
+- [Meta-Analysis Consulting](https://www.kutupakademi.com/en/meta-analiz-yaptirma)
 - [VOSviewer Bibliometric Analysis](https://www.kutupakademi.com/en/vosviewer-ile-bibliyometrik-analiz-yaptirma)
 - [MAXQDA Thematic Analysis](https://www.kutupakademi.com/en/maxqda-ile-tematik-analiz-hizmeti)
 - [Qualitative Data Analysis Consulting](https://www.kutupakademi.com/en/nitel-veri-analizi-yaptirma)
+- [Perceived Stress Scale SPSS Guide](https://www.kutupakademi.com/en/blog/spss-ile-stres-ve-basa-cikma-stratejileri-analizi)
+- [Anxiety Scale SPSS Analysis (BAI & STAI)](https://www.kutupakademi.com/en/blog/spss-ile-kaygi-duzeyi-analizi)
+- [Emotion Regulation Scale SPSS (DERS & PANAS)](https://www.kutupakademi.com/en/blog/spss-ile-duygularin-analizi)
+- [Rosenberg Self-Esteem Scale SPSS & Welch ANOVA](https://www.kutupakademi.com/en/blog/spss-ile-psikolojide-benlik-algisi-testi-veri-analizi)
+- [Academic Motivation Scale SPSS & Factor Analysis](https://www.kutupakademi.com/en/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir)
+- [Health Psychology SPSS Analysis (SF-36 & HADS)](https://www.kutupakademi.com/en/blog/spss-ile-saglik-psikolojisi-testleri-analizleri)
+- [Social Skills Scale SPSS & MANOVA](https://www.kutupakademi.com/en/blog/spss-ile-sosyal-beceriler-ve-etkilesim-analizi)
+- [Item Analysis SPSS (Difficulty, KR-20 & Z/T Norms)](https://www.kutupakademi.com/en/blog/spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir)
 
 ## Free Downloadable Academic Resources
 - [AMOS DFA Uyum İndeksleri & APA 7 Özet Kartı (PDF)](https://www.kutupakademi.com/resources/amos-dfa-apa7-ozet-karti.pdf): Single-page printable Turkish reference card covering CFA fit indices, CR/AVE/MSV/ASV thresholds, modification index rules, and an APA 7 reporting template.

@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation'
 import { BlogContentTemplate } from '@/components/templates/blog-content-template'
 import type { Metadata } from 'next'
 import { extractHeadings } from '@/lib/markdown/extract-headings'
+import { extractFaqItems, buildFaqPageJsonLd } from '@/lib/markdown/extract-faq'
 import { getBlogCards } from '@/lib/query/blog'
 import { generateMeta, DEFAULT_SEO } from '@/constants/seo'
 import {
@@ -224,36 +225,45 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     : `${SITE_CONFIG.url}/blogs/blog-cover.webp`
   const blogLabel = locale === 'tr' ? 'Blog' : 'Blog'
   const homeLabel = locale === 'tr' ? 'Ana Sayfa' : 'Home'
+  const faqJsonLd = buildFaqPageJsonLd(extractFaqItems(content))
+  const reviewBoardName =
+    locale === 'tr'
+      ? 'Kutup Akademi Araştırma ve Yöntem Kurulu'
+      : 'Kutup Akademi Research and Methodology Board'
+
+  const jsonLdData: Array<Record<string, unknown>> = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BlogPosting',
+      '@id': `${articleUrl}#article`,
+      headline: pageTitle,
+      description: metadata[locale].description || undefined,
+      image: imageUrl,
+      datePublished: blog.createdAt.toISOString(),
+      dateModified: metadata.lastModified,
+      inLanguage: locale,
+      mainEntityOfPage: articleUrl,
+      author: { '@type': 'Organization', name: getBlogAuthorName(blog.author, locale), url: SITE_CONFIG.url },
+      reviewedBy: { '@type': 'Organization', name: reviewBoardName, url: SITE_CONFIG.url },
+      publisher: { '@id': `${SITE_CONFIG.url}/#organization` },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: homeLabel, item: locale === 'en' ? `${SITE_CONFIG.url}/en` : SITE_CONFIG.url },
+        { '@type': 'ListItem', position: 2, name: blogLabel, item: `${SITE_CONFIG.url}${locale === 'en' ? '/en/blog' : '/blog'}` },
+        { '@type': 'ListItem', position: 3, name: pageTitle, item: articleUrl },
+      ],
+    },
+  ]
+  if (faqJsonLd) {
+    jsonLdData.push(faqJsonLd)
+  }
 
   return (
     <>
-      <JsonLd
-        data={[
-          {
-            '@context': 'https://schema.org',
-            '@type': 'BlogPosting',
-            '@id': `${articleUrl}#article`,
-            headline: pageTitle,
-            description: metadata[locale].description || undefined,
-            image: imageUrl,
-            datePublished: blog.createdAt.toISOString(),
-            dateModified: metadata.lastModified,
-            inLanguage: locale,
-            mainEntityOfPage: articleUrl,
-            author: { '@type': 'Organization', name: getBlogAuthorName(blog.author, locale), url: SITE_CONFIG.url },
-            publisher: { '@id': `${SITE_CONFIG.url}/#organization` },
-          },
-          {
-            '@context': 'https://schema.org',
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: homeLabel, item: locale === 'en' ? `${SITE_CONFIG.url}/en` : SITE_CONFIG.url },
-              { '@type': 'ListItem', position: 2, name: blogLabel, item: `${SITE_CONFIG.url}${locale === 'en' ? '/en/blog' : '/blog'}` },
-              { '@type': 'ListItem', position: 3, name: pageTitle, item: articleUrl },
-            ],
-          },
-        ]}
-      />
+      <JsonLd data={jsonLdData} />
       <BlogContentTemplate
         metadata={metadata}
         content={content}
