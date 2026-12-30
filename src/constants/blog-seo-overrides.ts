@@ -172,11 +172,33 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
     },
   },
   'spss-ile-rakip-firma-analizleri': {
+    tr: {
+      seoTitle: 'Marka Konumlandırma, Benchmarking ve Rakip SPSS Analizi',
+      description: 'Rakip firma analizi ve marka konumlandırma için SPSS Çok Boyutlu Ölçekleme (PROXSCAL), Uygunluk Analizi, algı haritası, benchmarking ve APA 7.',
+    },
     en: {
-      seoTitle: 'Competitor Analysis with SPSS: A Data-Driven Guide',
-      // Çeviri hatası: "rakip firma analizi" = competitor analysis.
-      title: 'Competitor Analysis with SPSS',
-      description: "Competitor analysis with SPSS helps businesses examine their competitors' strengths and weaknesses with data and make informed decisions.",
+      seoTitle: 'Competitor Analysis SPSS: MDS, Correspondence & Mapping',
+      description: 'Master competitor analysis SPSS workflows: benchmarking, Multidimensional Scaling (PROXSCAL), Correspondence Analysis perceptual maps & APA 7.',
+    },
+  },
+  'spss-ile-firmanizin-verimlilik-analizleri': {
+    tr: {
+      seoTitle: 'Zaman Serisi Analizi (ARIMA), KPI ve Verimlilik SPSS',
+      description: 'İşletme verimlilik ve zaman serisi analizi için SPSS Expert Modeler, ARIMA, üstel düzeltme, KPI trend analizi, Ljung-Box Q, MAPE ve APA 7.',
+    },
+    en: {
+      seoTitle: 'Time Series Analysis SPSS: ARIMA, KPI & Forecasting',
+      description: 'Run time series analysis SPSS workflows for productivity and KPIs: Expert Modeler, ARIMA(p,d,q), Exponential Smoothing, Ljung-Box Q, and MAPE.',
+    },
+  },
+  'spss-ile-isletmeniz-uzerine-analizler': {
+    tr: {
+      seoTitle: 'Korelasyon Analizi (Pearson, Spearman) & İki Yönlü ANOVA',
+      description: 'İşletme araştırmalarında korelasyon analizi (Pearson r, Spearman rho), katsayı yorumu, SPSS İki Yönlü Faktöriyel ANOVA etkileşimi ve APA 7.',
+    },
+    en: {
+      seoTitle: 'Correlation Analysis SPSS: Pearson, Spearman & 2-Way ANOVA',
+      description: 'Master correlation analysis SPSS workflows for business studies: Pearson r vs. Spearman rho cutoffs, Two-Way Factorial ANOVA interactions, APA 7.',
     },
   },
   'spss-ile-sosyal-beceriler-ve-etkilesim-analizi': {

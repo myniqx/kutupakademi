@@ -497,32 +497,32 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
   },
   'spss-ile-isletmeniz-uzerine-analizler': {
     tr: {
-      focus: 'işletme veri analizi SPSS',
-      secondary: ['performans analizi', 'regresyon', 'korelasyon', 'örgütsel davranış', 'anket', 'SPSS'],
+      focus: 'korelasyon analizi',
+      secondary: ['korelasyon nedir', 'korelasyon analizi nedir', 'pearson korelasyon', 'spearman korelasyon', 'iki yönlü anova', 'faktöriyel anova', 'örgütsel performans', 'APA 7'],
     },
     en: {
-      focus: 'business data analysis SPSS',
-      secondary: ['performance analysis', 'regression', 'correlation', 'organizational research', 'survey', 'SPSS'],
+      focus: 'correlation analysis SPSS',
+      secondary: ['Pearson correlation', 'Spearman rho', 'Two-Way Factorial ANOVA', 'interaction effect', 'partial eta squared', 'organizational performance', 'APA 7'],
     },
   },
   'spss-ile-firmanizin-verimlilik-analizleri': {
     tr: {
-      focus: 'verimlilik analizi SPSS',
-      secondary: ['işletme performansı', 'KPI', 'regresyon', 'ANOVA', 'karşılaştırma', 'SPSS'],
+      focus: 'zaman serisi analizi',
+      secondary: ['kpi nedir', 'trend analizi nedir', 'zaman serisi nedir', 'arima nedir', 'arima modeli', 'verimlilik analizi', 'Ljung-Box Q', 'MAPE', 'APA 7'],
     },
     en: {
-      focus: 'productivity analysis SPSS',
-      secondary: ['operational efficiency', 'KPI', 'regression', 'ANOVA', 'benchmarking', 'SPSS'],
+      focus: 'time series analysis SPSS',
+      secondary: ['ARIMA model', 'Expert Modeler', 'KPI productivity', 'exponential smoothing', 'Ljung-Box Q', 'MAPE forecast accuracy', 'stationarity', 'APA 7'],
     },
   },
   'spss-ile-rakip-firma-analizleri': {
     tr: {
-      focus: 'rakip firma analizi SPSS',
-      secondary: ['pazar konumlandırma', 'kümeleme analizi', 'faktör analizi', 'rekabet', 'SPSS'],
+      focus: 'marka konumlandırma',
+      secondary: ['benchmarking nedir', 'rakip analizi nedir', 'çok boyutlu ölçekleme', 'uygunluk analizi', 'algı haritası nedir', 'PROXSCAL', 'Kruskal Stress', 'APA 7'],
     },
     en: {
       focus: 'competitor analysis SPSS',
-      secondary: ['market positioning', 'cluster analysis', 'factor analysis', 'benchmarking', 'SPSS'],
+      secondary: ['benchmarking', 'brand positioning', 'Multidimensional Scaling', 'PROXSCAL', 'Correspondence Analysis', 'perceptual map', 'Kruskal Stress', 'APA 7'],
     },
   },
   'piyasa-arastirmasi-icin-spss-analizi': {

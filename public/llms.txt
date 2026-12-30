@@ -57,6 +57,9 @@
 ## Turkish Marketing, Consumer & Business SPSS Guides
 - [Tüketici Araştırmalarında Çoklu Regresyon Analizi, SERVQUAL ve IPA](https://www.kutupakademi.com/blog/tuketici-arastirmalari-icin-spss-analizi): SERVQUAL 5 boyut vs. SERVPERF, VIF (<5), Durbin-Watson, Önem-Performans Analizi (IPA) ve APA 7 regresyon.
 - [Piyasa Araştırması ve Müşteri Segmentasyonunda SPSS Kümeleme Analizi](https://www.kutupakademi.com/blog/piyasa-arastirmasi-icin-spss-analizi): Z-skoru standartlaştırma, Ward hiyerarşik dendrogram, K-Means kümeleme ve diskriminant doğrulama.
+- [Marka Konumlandırma ve Rakip Firma Analizinde SPSS Çok Boyutlu Ölçekleme](https://www.kutupakademi.com/blog/spss-ile-rakip-firma-analizleri): Benchmarking, PROXSCAL (MDS), Kruskal Stress-I, Uygunluk Analizi ve 2 boyutlu algı haritası.
+- [Firma Verimlilik Ölçümünde Zaman Serisi Analizi (ARIMA & KPI)](https://www.kutupakademi.com/blog/spss-ile-firmanizin-verimlilik-analizleri): KPI trend ayrıştırma, SPSS Expert Modeler, ARIMA(p,d,q), Üstel Düzeltme, Ljung-Box Q ve MAPE.
+- [İşletme Araştırmalarında Korelasyon Analizi ve İki Yönlü Faktöriyel ANOVA](https://www.kutupakademi.com/blog/spss-ile-isletmeniz-uzerine-analizler): Pearson r, Spearman rho, Kendall tau-b seçimi, 3×2 İki Yönlü ANOVA etkileşimi ve kısmi eta kare.
 
 ## English Guides & Service Hubs
 - [SPSS Analysis Service](https://www.kutupakademi.com/en/spss-analizi-yaptirma)
@@ -86,6 +89,9 @@
 - [ANCOVA SPSS Analysis for Pretest-Posttest & Education Studies](https://www.kutupakademi.com/en/blog/spss-ile-egitimde-ogrenme-duzeylerini-analiz-etme)
 - [Multiple Regression SPSS Analysis (SERVQUAL, SERVPERF, VIF & IPA)](https://www.kutupakademi.com/en/blog/tuketici-arastirmalari-icin-spss-analizi)
 - [Cluster Analysis SPSS (Ward Hierarchical, K-Means & Discriminant Validation)](https://www.kutupakademi.com/en/blog/piyasa-arastirmasi-icin-spss-analizi)
+- [Competitor Analysis SPSS (Benchmarking, PROXSCAL MDS & Correspondence Mapping)](https://www.kutupakademi.com/en/blog/spss-ile-rakip-firma-analizleri)
+- [Time Series Analysis SPSS (ARIMA, Expert Modeler, KPI, Ljung-Box Q & MAPE)](https://www.kutupakademi.com/en/blog/spss-ile-firmanizin-verimlilik-analizleri)
+- [Correlation Analysis SPSS (Pearson r, Spearman rho & Two-Way Factorial ANOVA)](https://www.kutupakademi.com/en/blog/spss-ile-isletmeniz-uzerine-analizler)
 
 ## Free Downloadable Academic Resources
 - [AMOS DFA Uyum İndeksleri & APA 7 Özet Kartı (PDF)](https://www.kutupakademi.com/resources/amos-dfa-apa7-ozet-karti.pdf): Single-page printable Turkish reference card covering CFA fit indices, CR/AVE/MSV/ASV thresholds, modification index rules, and an APA 7 reporting template.
