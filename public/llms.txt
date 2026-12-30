@@ -46,6 +46,10 @@
 - [Sosyal Beceri Ölçeği, Empati ve SPSS MANOVA Analizi](https://www.kutupakademi.com/blog/spss-ile-sosyal-beceriler-ve-etkilesim-analizi): SSI, İBDÖ, EQ 0–1–2 puanlama, Box's M, Pillai's Trace ve Bonferroni takip ANOVA.
 - [Madde Güçlük İndeksi, KR-20, Z/T Puanı ve SPSS Analizi](https://www.kutupakademi.com/blog/spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir): 0–1 bilişsel testlerde güçlük (p), ayırt edicilik (r), KR-20 ve Z/T norm dönüşümü.
 
+## Turkish Clinical, Physiotherapy & Orthopedic SPSS Guides
+- [Barthel İndeksi, Berg Denge Ölçeği ve Nörolojik Rehabilitasyon SPSS Analizi](https://www.kutupakademi.com/blog/norolojik-rehabilitasyon-arastirmalarinda-spss-analizi-yaptirmak): Barthel (0–100), BBS (0–56), Modifiye Ashworth 1+ sıralı kodlama, Friedman + Bonferroni Wilcoxon ve Two-Way Random Absolute Agreement ICC.
+- [Ortopedi Araştırmalarında VAS Ağrı Skalası, ODI, WOMAC ve ROC SPSS Analizi](https://www.kutupakademi.com/blog/ortopedi-arastirmalarinda-spss-analizi-yaptirmak): VAS (0–10), eksik maddeli Oswestry (ODI), WOMAC alt boyutları, SPSS ROC/AUC, Youden J kesme ve MCID klinik anlamlı fark.
+
 ## English Guides & Service Hubs
 - [SPSS Analysis Service](https://www.kutupakademi.com/en/spss-analizi-yaptirma)
 - [SPSS Analysis Pricing 2026](https://www.kutupakademi.com/en/blog/spss-analiz-ucretleri)
@@ -68,6 +72,8 @@
 - [Health Psychology SPSS Analysis (SF-36 & HADS)](https://www.kutupakademi.com/en/blog/spss-ile-saglik-psikolojisi-testleri-analizleri)
 - [Social Skills Scale SPSS & MANOVA](https://www.kutupakademi.com/en/blog/spss-ile-sosyal-beceriler-ve-etkilesim-analizi)
 - [Item Analysis SPSS (Difficulty, KR-20 & Z/T Norms)](https://www.kutupakademi.com/en/blog/spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir)
+- [Neurological Rehabilitation SPSS Analysis (Barthel, BBS, Friedman & ICC)](https://www.kutupakademi.com/en/blog/norolojik-rehabilitasyon-arastirmalarinda-spss-analizi-yaptirmak)
+- [Orthopedic Research SPSS Analysis (VAS, ODI, WOMAC, ROC & MCID)](https://www.kutupakademi.com/en/blog/ortopedi-arastirmalarinda-spss-analizi-yaptirmak)
 
 ## Free Downloadable Academic Resources
 - [AMOS DFA Uyum İndeksleri & APA 7 Özet Kartı (PDF)](https://www.kutupakademi.com/resources/amos-dfa-apa7-ozet-karti.pdf): Single-page printable Turkish reference card covering CFA fit indices, CR/AVE/MSV/ASV thresholds, modification index rules, and an APA 7 reporting template.

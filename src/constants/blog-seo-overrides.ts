@@ -203,9 +203,24 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
     },
   },
   'norolojik-rehabilitasyon-arastirmalarinda-spss-analizi-yaptirmak': {
+    tr: {
+      seoTitle: 'Barthel İndeksi, Berg Denge Ölçeği ve SPSS FTR Analizi',
+      description: 'Barthel indeksi, Berg Denge Ölçeği (BBS), Modifiye Ashworth (1+ kodlama), SPSS Friedman/Wilcoxon, ICC güvenirlik ve APA 7 raporlama rehberi.',
+    },
     en: {
-      description: 'In neurological rehabilitation research, evaluate your data reliably with SPSS analysis support and reach meaningful results.',
+      seoTitle: 'Neurological Rehabilitation SPSS Analysis: BBS & ICC Guide',
+      description: 'Master neurological rehabilitation SPSS analysis for Barthel Index, Berg Balance Scale, Modified Ashworth, Friedman/Wilcoxon, and ICC reliability.',
       summaryReplacements: [['Kutup Academy', 'Kutup Akademi']],
+    },
+  },
+  'ortopedi-arastirmalarinda-spss-analizi-yaptirmak': {
+    tr: {
+      seoTitle: 'VAS Ağrı Skalası, ODI, WOMAC ve Ortopedi SPSS Analizi',
+      description: 'VAS ağrı skalası, Oswestry (ODI), WOMAC, SPSS ROC analizi (AUC ve Youden J kesme), MCID klinik anlamlı fark ve APA 7 raporlama rehberi.',
+    },
+    en: {
+      seoTitle: 'Orthopedic Research SPSS Analysis: VAS, ODI & ROC Guide',
+      description: 'Learn orthopedic research SPSS analysis for VAS pain scores, Oswestry (ODI), WOMAC, ROC curve AUC cutoffs, MCID interpretation, and APA 7 tables.',
     },
   },
   'spss-ile-saglik-psikolojisi-testleri-analizleri': {
