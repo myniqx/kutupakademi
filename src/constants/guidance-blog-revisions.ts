@@ -2943,6 +2943,412 @@ Explore full deliverables on our [SPSS analysis service](/en/spss-analizi-yaptir
     },
   },
   {
+    slug: 'tuketici-arastirmalari-icin-spss-analizi',
+    keywords: 'çoklu regresyon analizi, regresyon analizi nedir, çoklu doğrusal regresyon, servqual nedir, servqual ölçeği, hizmet kalitesi ölçeği, müşteri memnuniyeti analizi, tüketici araştırmaları, VIF, APA 7, multiple regression SPSS analysis',
+    lastModified: '2026-12-30T11:25:00.000Z',
+    coverImage: 'coklu-regresyon-servqual-ipa-tuketici-spss-kapak-tr.webp',
+    coverImageEn: 'multiple-regression-spss-servqual-ipa-cover-en.webp',
+    tr: {
+      title: 'Tüketici Araştırmalarında Çoklu Regresyon Analizi, SERVQUAL Ölçeği ve IPA Rehberi',
+      description: 'Çoklu regresyon analizi (VIF, Durbin-Watson, R²), SERVQUAL hizmet kalitesi ölçeği, Önem-Performans (IPA) matrisi ve tüketici SPSS rehberi.',
+      summary: '- Tüketici araştırmaları ve hizmet pazarlamasında SERVQUAL (5 boyut, 22 madde) ile SERVPERF puanlama ayrımını netleştirir.\n- SPSS çoklu regresyon analizi adımlarını, VIF (< 5), Tolerance (> .20) ve Durbin-Watson (1.5–2.5) varsayım denetimleriyle açıklar.\n- Önem-Performans Analizi (IPA) 4 kadran matrisini ve N=312 tüketici memnuniyeti APA 7 regresyon tablosunu sunar.',
+      coverAlt: 'Çoklu regresyon analizi, SERVQUAL 5 boyut, VIF, Durbin-Watson ve Önem-Performans (IPA) tüketici SPSS kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Tüketici Araştırmalarında Çoklu Regresyon Analizi, SERVQUAL Ölçeği ve IPA Rehberi
+
+Pazarlama ve tüketici araştırmalarında **çoklu regresyon analizi**, hizmet kalitesi alt boyutlarının müşteri memnuniyeti ve marka sadakati üzerindeki eşzamanlı etkisini [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile modelleme, **VIF** ve **Durbin-Watson** varsayımlarını denetleme ve bulguları **SERVQUAL** ile Önem–Performans Analizi (**IPA**) çerçevesinde APA 7 biçiminde raporlama sürecidir. İşletme ve turizm dergilerinde yüksek açıklanan varyans kadar varsayım şeffaflığı da aranır.
+
+## 1. SERVQUAL Nedir? Hizmet Kalitesi Ölçeği (5 Boyut) ve SERVPERF Farkı
+
+Hizmet pazarlaması, turizm, sağlık yönetimi ve bankacılık alanındaki **tüketici araştırmaları** çalışmalarında en yaygın kullanılan araç **servqual ölçeği** modelidir (Parasuraman vd., 1988). Peki **servqual nedir**? Katılımcının hizmetten beklentisi (B) ile algıladığı performans (A) arasındaki boşluk skorunu (A − B) beş temel boyut altında 22 maddeyle ölçen çok boyutlu **hizmet kalitesi ölçeği** yapısıdır.
+
+| Hizmet Kalitesi Boyutu | Madde Sayısı | Ölçülen Tüketici Algısı | Analizde Dikkat Edilecek Nokta |
+| :--- | :---: | :--- | :--- |
+| **Fiziksel Özellikler (Tangibles)** | 4 | Ekipman, mekân, dijital arayüz ve personel görünümü | Sektöre göre dijital UX maddeleriyle uyarlanabilir |
+| **Güvenilirlik (Reliability)** | 5 | Söz verilen hizmetin ilk seferde ve hatasız sunulması | Regresyon modellerinde çoğu zaman en güçlü β yordayıcısıdır |
+| **Heveslilik (Responsiveness)** | 4 | Hızlı geri dönüş ve müşteriye yardım istekliliği | Bekleme süresi yüksek sektörlerde kritik ayrıştırıcıdır |
+| **Güven / Yeterlilik (Assurance)** | 4 | Personel bilgisi, nezaket ve işlem güvenliği | Finans, sağlık ve e-ticaret çalışmalarında belirleyicidir |
+| **Empati (Empathy)** | 5 | Bireyselleştirilmiş ilgi ve çalışma saatleri esnekliği | Sadakat ve yeniden satın alma niyetiyle güçlü ilişkilidir |
+
+Bununla birlikte Cronin ve Taylor (1992), aynı katılımcıya hem 22 beklenti hem 22 algı maddesi (toplam 44 soru) sormanın yanıt yorgunluğu yarattığını ve yalnızca algılanan performansı ölçen **SERVPERF** yaklaşımının **müşteri memnuniyeti analizi** modellerinde daha yüksek açıklanan varyans (R²) ürettiğini göstermiştir. Tez ve makalelerde yalnızca performans skoru (SERVPERF) kullanıldığında bu tercih yöntem bölümünde açıkça gerekçelendirilmelidir.
+
+## 2. Regresyon Analizi Nedir? SPSS Çoklu Regresyon Analizi ve Varsayım Denetimi
+
+Peki **regresyon analizi nedir** ve **çoklu doğrusal regresyon** SPSS'te nasıl kurulur? Regresyon analizi, bir sürekli bağımlı değişkenin (ör. müşteri sadakati) bir veya birden fazla bağımsız değişken (ör. 5 SERVQUAL boyutu) tarafından ne ölçüde yordandığını ölçer. SPSS'te standart doğrusal model şu beş adımda yürütülür:
+
+1. **Model Kurulumu:** **Analyze > Regression > Linear** penceresinde bağımlı değişkeni (Sadakat) **Dependent**, beş SERVQUAL boyut ortalamasını **Independent(s)** kutusuna aktarın (Method = **Enter**).
+2. **Çoklu Doğrusallık ve Otokorelasyon:** **Statistics** penceresinden **Estimates**, **Confidence intervals (%95)**, **Model fit**, **Collinearity diagnostics** (VIF ve Tolerance) ve **Durbin-Watson** seçeneklerini işaretleyin.
+3. **Artık ve Uç Değer Kontrolleri:** **Plots** altından Y eksenine *ZRESID*, X eksenine *ZPRED* koyup **Normal probability plot** kutusunu açın; **Save** altından **Cook's Distance** kaydedin (Cook's D < 1.00 olmalıdır).
+4. **VIF ve Tolerance Eşiği (O'Brien, 2007):** Yordayıcılar arasında yüksek korelasyon (multicollinearity) katsayıları kararsızlaştırır. Güvenli akademik eşikler **VIF < 5** (sıkı kriterde < 3) ve **Tolerance > .20** düzeyidir; O'Brien (2007), yalnızca mekanik eşiklere bakmak yerine kuramsal örtüşmenin de incelenmesini önerir.
+5. **Durbin-Watson Bağımsızlık Kuralı:** Hata terimlerinin bağımsızlığı için Durbin-Watson istatistiği **1.50 – 2.50** aralığında (ideali 2.00'a yakın) olmalıdır.
+
+## 3. Önem–Performans Analizi (IPA) Matrisi: 4 Stratejik Kadran
+
+Regresyon katsayılarını yöneticiler ve dergi okuyucuları için eyleme dönüştüren en etkili tamamlayıcı araç Martilla ve James (1977) tarafından geliştirilen **Önem–Performans Analizi (IPA)** matrisidir. Her boyutun ortalama performans puanı (X ekseni) ile tüketici önem düzeyi veya standardize β ağırlığı (Y ekseni) kesiştirilerek dört kadran elde edilir:
+
+- **Öncelikli İyileştir (Kadran I — Yüksek Önem, Düşük Performans):** Tüketici için kritik olduğu hâlde performansı geride kalan alanlar; acil yatırım önceliğidir.
+- **İyi İşi Sürdür (Kadran II — Yüksek Önem, Yüksek Performans):** Rekabet üstünlüğü sağlayan çekirdek güçlü yönlerdir.
+- **Düşük Öncelik (Kadran III — Düşük Önem, Düşük Performans):** Sınırlı etki yaratır; ek bütçe ayrılması gerekmez.
+- **Aşırı Kaynak (Kadran IV — Düşük Önem, Yüksek Performans):** Kaynakların Kadran I'e kaydırılabileceği alanlardır.
+
+## 4. Örnek Tüketici Memnuniyeti Araştırması (N = 312) ve APA 7 Tablosu
+
+Aşağıdaki gösterim amaçlı hizmet sektörü çalışması (N = 312 müşteri), beş SERVQUAL boyutunun müşteri sadakati üzerindeki etkisini **çoklu regresyon analizi** ile test etmektedir. Tüm varsayımlar sağlanmıştır (Durbin-Watson = 1.94, maksimum VIF = 2.08, Cook's D ≤ 0.09).
+
+| Yordayıcı Değişken (N = 312) | B | SH | Standardize β | t | p | Tolerance | VIF |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | ---: |
+| **(Sabit / Intercept)** | 0.48 | 0.19 | — | 2.53 | .012 | — | — |
+| **Güvenilirlik** | 0.36 | 0.05 | **.34** | 7.20 | < .001 | .54 | 1.85 |
+| **Empati** | 0.25 | 0.05 | **.26** | 5.42 | < .001 | .59 | 1.69 |
+| **Heveslilik** | 0.21 | 0.05 | **.21** | 4.38 | < .001 | .48 | 2.08 |
+| **Güven / Yeterlilik** | 0.18 | 0.05 | **.18** | 3.74 | < .001 | .61 | 1.64 |
+| **Fiziksel Özellikler** | 0.07 | 0.04 | .07 | 1.62 | .106 | .72 | 1.39 |
+
+*Not.* Model özeti: R = .76, R² = .58, Düzeltilmiş R² = .57, F(5, 306) = 84.52, p < .001, Durbin-Watson = 1.94.
+
+**APA 7 Örnek Raporlama Cümlesi:** Beş SERVQUAL hizmet kalitesi boyutunun müşteri sadakatini yordama gücü standart çoklu doğrusal regresyon ile sınanmıştır (Appelbaum vd., 2018). Çoklu doğrusallık (VIF = 1.39–2.08; O'Brien, 2007) ve artık bağımsızlığı (Durbin-Watson = 1.94) varsayımları karşılanmıştır. Model istatistiksel olarak anlamlıdır ve müşteri sadakatindeki toplam varyansın %58'ini açıklamaktadır, R² = .58, Düzeltilmiş R² = .57, F(5, 306) = 84.52, p < .001. Güvenilirlik (β = .34, p < .001) en güçlü yordayıcı olurken, onu Empati (β = .26), Heveslilik (β = .21) ve Güven (β = .18) izlemiş; Fiziksel Özellikler anlamlı katkı sağlamamıştır (β = .07, p = .106).
+
+Müşteri gruplarını segmentlere ayırmak için [kümeleme analizi (K-Means ve Ward) SPSS rehberi](/blog/piyasa-arastirmasi-icin-spss-analizi), Likert anket veri hazırlığı için [Likert ölçeği ve SPSS veri girişi](/blog/spss-anket-verisi-analizi), gizil değişkenli çok aşamalı modeller için [doğrulayıcı faktör analizi (DFA)](/blog/dogrulayici-faktor-analizi) rehberlerimize göz atabilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### Tüketici araştırmalarında SERVQUAL mı yoksa SERVPERF mi tercih edilmelidir?
+
+Hizmetteki beklenti–algı boşluğunu (gap) özel olarak tanılamak istiyorsanız SERVQUAL uygundur; ancak anket uzunluğunu yarıya indirmek ve daha yüksek açıklanan varyans elde etmek için hakemli pazarlama dergilerinde SERVPERF sıklıkla tercih edilir (Cronin & Taylor, 1992).
+
+### Çoklu regresyonda VIF değeri 5 veya 10'u aşarsa ne yapılmalıdır?
+
+Yüksek VIF, iki yordayıcı boyutun neredeyse aynı yapıyı ölçtüğünü gösterir; korelasyon matrisinden yüksek örtüşen boyutlar belirlenir, kuramsal olarak tek faktörde birleştirilir, bileşik skor oluşturulur veya Ridge/PLS regresyon gibi alternatiflere geçilir.
+
+### Standardize Beta (β) ile standardize edilmemiş B katsayısı arasındaki fark nedir?
+
+B katsayısı bağımsız değişkendeki 1 birimlik artışın bağımlı değişkende kaç birim değişim yarattığını gösterir; standardize β ise tüm değişkenleri aynı ölçeğe (Z-skoru) çekerek hangi boyutun en güçlü yordayıcı olduğunu doğrudan kıyaslamanızı sağlar.
+
+### Müşteri memnuniyeti çalışmasında regresyon mu yoksa Yapısal Eşitlik Modellemesi (YEM) mi seçilmelidir?
+
+Tek bir bağımlı değişkeniniz varsa ve ölçek toplam puanlarıyla çalışıyorsanız çoklu regresyon yeterlidir; ancak gizil değişkenler, ölçüm hatası kontrolü ve aynı anda birden fazla aracılık yolu test ediliyorsa [Yapısal Eşitlik Modellemesi (YEM)](/yapisal-esitlik-modellemesi-analizi) kullanılmalıdır.
+
+## 6. Pazarlama ve Tüketici Araştırmalarınız İçin Uzman SPSS Desteği
+
+İşletme, pazarlama ve turizm makaleleri ile lisansüstü tezlerde **çoklu regresyon analizi**, SERVQUAL/SERVPERF boyut puanlaması, VIF–Durbin-Watson varsayım testleri ve IPA strateji matrisi titiz ekonometrik özen gerektirir. Kutup Akademi doktora düzeyindeki ekibi; temizlenmiş .sav veri dosyası, tam .spv çıktısı, syntax ve hakem standartlarında APA 7 tablolarını zamanında teslim eder.
+
+Çalışmanıza özel kapsam ve net teklif için [fiyat talebi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Cronin, J. J., Jr., & Taylor, S. A. (1992). Measuring service quality: A reexamination and extension. *Journal of Marketing*, 56(3), 55–68. https://doi.org/10.1177/002224299205600304
+- Martilla, J. A., & James, J. C. (1977). Importance-performance analysis. *Journal of Marketing*, 41(1), 77–79. https://doi.org/10.1177/002224297704100112
+- O'Brien, R. M. (2007). A caution regarding rules of thumb for variance inflation factors. *Quality & Quantity*, 41(5), 673–690. https://doi.org/10.1007/s11135-006-9018-6
+- Parasuraman, A., Zeithaml, V. A., & Berry, L. L. (1988). SERVQUAL: A multiple-item scale for measuring consumer perceptions of service quality. *Journal of Retailing*, 64(1), 12–40.`,
+    },
+    en: {
+      title: 'Multiple Regression SPSS Analysis in Consumer Research: SERVQUAL & IPA Guide',
+      description: 'Master multiple regression SPSS analysis for consumer research: SERVQUAL & SERVPERF scoring, VIF & Durbin-Watson checks, IPA, and APA 7.',
+      summary: '- Clarifies SERVQUAL (5 dimensions, 22 items) gap scoring versus performance-only SERVPERF in marketing and service quality studies.\n- Walks through multiple regression SPSS analysis including VIF (< 5), Tolerance (> .20), Durbin-Watson (1.5–2.5), and Cook Distance diagnostics.\n- Combines Importance-Performance Analysis (IPA) quadrants with a worked N=312 consumer loyalty APA 7 regression table.',
+      coverAlt: 'Multiple regression SPSS analysis cover showing SERVQUAL five dimensions, VIF multicollinearity check, IPA matrix, and APA 7 table',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Multiple Regression SPSS Analysis in Consumer Research: SERVQUAL & IPA Guide
+
+Conducting a **multiple regression SPSS analysis** in marketing and service-management research enables scholars to quantify how multiple service-quality dimensions predict customer satisfaction and loyalty in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics), verify **VIF** and **Durbin-Watson** assumptions, and translate coefficients into **SERVQUAL** and Importance-Performance Analysis (**IPA**) recommendations under APA 7 standards. Rigorous assumption checks protect publication credibility.
+
+## 1. SERVQUAL Five Dimensions vs. Performance-Only SERVPERF
+
+Across hospitality, retail, banking, and healthcare consumer studies, the five-dimension, 22-item **SERVQUAL** instrument remains a foundational benchmark (Parasuraman et al., 1988). Traditional SERVQUAL computes Perceptions minus Expectations (P − E) gap scores across five dimensions:
+
+| Service Quality Dimension | Items | Consumer Perception Captured | Modeling Consideration |
+| :--- | :---: | :--- | :--- |
+| **Tangibles** | 4 | Physical facilities, digital interfaces, equipment, appearance | Adaptable to omnichannel and mobile UX contexts |
+| **Reliability** | 5 | Accurate, dependable delivery of promised service on time | Frequently emerges as the strongest β predictor of loyalty |
+| **Responsiveness** | 4 | Prompt service speed and staff willingness to assist | Critical differentiator in high-wait service environments |
+| **Assurance** | 4 | Staff competence, courtesy, and transaction security | Central in finance, healthcare, and e-commerce research |
+| **Empathy** | 5 | Individualized attention and convenient service access | Strongly linked to affective commitment and repeat purchase |
+
+However, Cronin and Taylor (1992) demonstrated that administering 44 paired expectation and perception items increases respondent fatigue, whereas performance-only **SERVPERF** scales regularly achieve superior psychometric reliability and higher explained variance (R²) in satisfaction models. Always state explicitly in your Methods section whether gap scores or SERVPERF performance composites were entered into the model.
+
+## 2. Step-by-Step Multiple Regression SPSS Analysis and Assumption Diagnostics
+
+Follow these five diagnostic steps inside IBM SPSS before interpreting standardized predictor weights:
+
+1. **Model Specification:** Navigate to **Analyze > Regression > Linear**, assign the continuous outcome (Customer_Loyalty) to **Dependent**, and enter the five SERVQUAL composite means into **Independent(s)** using Method = **Enter**.
+2. **Multicollinearity and Independence Checks:** Open **Statistics** and enable **Estimates**, **95% Confidence intervals**, **Model fit**, **Collinearity diagnostics** (Tolerance and VIF), and **Durbin-Watson**.
+3. **Residual and Influence Plots:** Under **Plots**, plot *ZRESID* (Y) against *ZPRED* (X) and enable the **Normal probability plot**; under **Save**, export **Cook's Distance** to verify no single case unduly distorts slopes (Cook's D < 1.00).
+4. **Evaluating VIF and Tolerance (O'Brien, 2007):** Multicollinearity inflates standard errors and destabilizes β weights. Standard benchmarks look for **VIF < 5** (strictly < 3) and **Tolerance > .20**, though O'Brien (2007) reminds researchers to inspect theoretical overlap alongside numerical cutoffs rather than applying rules mechanically.
+5. **Autocorrelation Check:** Confirm that **Durbin-Watson** falls between **1.50 and 2.50** (ideally near 2.00) to support independent residuals across respondents.
+
+Before interpreting statistical significance, always verify that your sample size supports stable parameter estimation across all predictors and avoid mechanical stepwise variable selection unless explicitly justified for exploratory screening. Reporting exact SPSS syntax, confidence intervals for unstandardized slopes, and visual residual plots ensures transparent reproducibility across marketing journal peer review rounds.
+
+## 3. Importance-Performance Analysis (IPA): Four Strategic Quadrants
+
+To connect statistical beta weights directly to managerial prioritization, pair your regression table with **Importance-Performance Analysis (IPA)** (Martilla & James, 1977), plotting attribute performance (X-axis) against stated or regression-derived importance (Y-axis):
+
+- **Concentrate Here (Quadrant I — High Importance, Low Performance):** Urgent improvement priorities driving customer defection.
+- **Keep Up the Good Work (Quadrant II — High Importance, High Performance):** Core competitive advantages to protect and reinforce.
+- **Low Priority (Quadrant III — Low Importance, Low Performance):** Limited strategic return; maintain baseline standards only.
+- **Possible Overkill (Quadrant IV — Low Importance, High Performance):** Excess investment that can be reallocated toward Quadrant I deficits.
+
+## 4. Worked Consumer Loyalty Study (N = 312) and APA 7 Regression Table
+
+The illustrative service-sector dataset below (N = 312 customers) models customer loyalty from the five SERVQUAL dimensions. All core assumptions were satisfied (Durbin-Watson = 1.94, maximum VIF = 2.08, maximum Cook's D = 0.09).
+
+| Predictor Variable (N = 312) | B | SE | Standardized β | t | p | Tolerance | VIF |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | ---: |
+| **(Constant)** | 0.48 | 0.19 | — | 2.53 | .012 | — | — |
+| **Reliability** | 0.36 | 0.05 | **.34** | 7.20 | < .001 | .54 | 1.85 |
+| **Empathy** | 0.25 | 0.05 | **.26** | 5.42 | < .001 | .59 | 1.69 |
+| **Responsiveness** | 0.21 | 0.05 | **.21** | 4.38 | < .001 | .48 | 2.08 |
+| **Assurance** | 0.18 | 0.05 | **.18** | 3.74 | < .001 | .61 | 1.64 |
+| **Tangibles** | 0.07 | 0.04 | .07 | 1.62 | .106 | .72 | 1.39 |
+
+*Note.* Model summary: R = .76, R² = .58, Adjusted R² = .57, F(5, 306) = 84.52, p < .001, Durbin-Watson = 1.94.
+
+**Sample APA 7 Results Paragraph:** A standard simultaneous regression evaluated how well the five SERVQUAL dimensions predicted customer loyalty (Appelbaum et al., 2018). Collinearity diagnostics (VIF = 1.39–2.08; O'Brien, 2007) and residual independence (Durbin-Watson = 1.94) confirmed model adequacy. Overall, the predictors explained 58% of variance in loyalty, R² = .58, Adjusted R² = .57, F(5, 306) = 84.52, p < .001. Reliability (β = .34, p < .001) emerged as the strongest determinant, followed by Empathy (β = .26), Responsiveness (β = .21), and Assurance (β = .18), whereas Tangibles did not reach statistical significance (β = .07, p = .106).
+
+To segment customers into distinct profiles, read our [cluster analysis SPSS guide](/en/blog/piyasa-arastirmasi-icin-spss-analizi); for survey codebook preparation, see [SPSS survey data analysis](/en/blog/spss-anket-verisi-analizi); for latent measurement validation, review [confirmatory factor analysis (CFA)](/en/blog/confirmatory-factor-analysis).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### Should marketing theses use SERVQUAL gap scores or SERVPERF?
+
+Use SERVQUAL when diagnosing explicit expectation-minus-perception gaps is your primary research goal; otherwise, SERVPERF cuts questionnaire length in half and consistently exhibits stronger predictive validity (Cronin & Taylor, 1992).
+
+### What if VIF exceeds 5 or 10 in my consumer regression model?
+
+Severe multicollinearity indicates redundant predictors; inspect bivariate correlations, consolidate overlapping constructs theoretically, or consider PLS/Ridge estimation while reporting the rationale transparently (O'Brien, 2007).
+
+### What is the difference between unstandardized B and standardized β?
+
+Unstandardized B represents raw-unit outcome change per one-unit predictor shift, whereas standardized β converts all predictors to Z-scores so you can rank relative predictor strength directly across differently scaled variables.
+
+### When should I choose Structural Equation Modeling (SEM) over regression?
+
+Standard linear regression suffices for a single composite outcome without latent measurement error; when testing simultaneous mediation paths, latent constructs, and global fit indices, transition to [Structural Equation Modeling (SEM)](/en/yapisal-esitlik-modellemesi-analizi).
+
+## 6. Expert Support for Consumer and Marketing Research
+
+Delivering publication-grade **multiple regression SPSS analysis**—from SERVQUAL/SERVPERF scoring and multicollinearity audits to IPA strategy matrices and APA 7 tables—requires specialized econometric accuracy. Kutup Akademi's doctoral team provides cleaned .sav datasets, complete .spv outputs, reproducible syntax, and journal-ready Word tables.
+
+Request a clear scope and timeline via our [price quote form](/en/fiyat-talebi), or message our research specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Cronin, J. J., Jr., & Taylor, S. A. (1992). Measuring service quality: A reexamination and extension. *Journal of Marketing*, 56(3), 55–68. https://doi.org/10.1177/002224299205600304
+- Martilla, J. A., & James, J. C. (1977). Importance-performance analysis. *Journal of Marketing*, 41(1), 77–79. https://doi.org/10.1177/002224297704100112
+- O'Brien, R. M. (2007). A caution regarding rules of thumb for variance inflation factors. *Quality & Quantity*, 41(5), 673–690. https://doi.org/10.1007/s11135-006-9018-6
+- Parasuraman, A., Zeithaml, V. A., & Berry, L. L. (1988). SERVQUAL: A multiple-item scale for measuring consumer perceptions of service quality. *Journal of Retailing*, 64(1), 12–40.`,
+    },
+  },
+  {
+    slug: 'piyasa-arastirmasi-icin-spss-analizi',
+    keywords: 'kümeleme analizi, kümeleme analizi nedir, k means nedir, k means algoritması, hiyerarşik kümeleme, dendrogram nedir, müşteri segmentasyonu, piyasa araştırması, diskriminant analizi, APA 7, cluster analysis SPSS',
+    lastModified: '2026-12-30T11:25:00.000Z',
+    coverImage: 'kumeleme-analizi-ward-kmeans-piyasa-spss-kapak-tr.webp',
+    coverImageEn: 'cluster-analysis-spss-ward-kmeans-market-cover-en.webp',
+    tr: {
+      title: 'Piyasa Araştırması ve Müşteri Segmentasyonunda SPSS Kümeleme Analizi (Ward & K-Means)',
+      description: 'Piyasa araştırması ve müşteri segmentasyonunda SPSS kümeleme analizi: Z-skoru, Ward hiyerarşik dendrogram, K-Means, diskriminant ve APA 7.',
+      summary: '- Piyasa araştırması ve müşteri segmentasyonunda Z-skoru standartlaştırma ile iki aşamalı (Ward Hiyerarşik + K-Means) kümeleme analizini açıklar.\n- SPSS dendrogram okuma, Agglomeration Schedule sıçrama noktası, K-Means küme merkezleri ve ANOVA ayrışmasını adım adım gösterir.\n- Diskriminant analizi ile çapraz doğrulama (%92,4 isabet) ve N=280 örnek 3 segmentli APA 7 profil tablosunu sunar.',
+      coverAlt: 'Kümeleme analizi, Ward hiyerarşik dendrogram, K-Means müşteri segmentasyonu ve diskriminant doğrulama SPSS kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Piyasa Araştırması ve Müşteri Segmentasyonunda SPSS Kümeleme Analizi (Ward & K-Means)
+
+Piyasa araştırması ve **müşteri segmentasyonu** çalışmalarında **kümeleme analizi**, benzer satın alma davranışına veya tutuma sahip tüketicileri [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile kendi içinde homojen, birbirinden ayrışmış hedef gruplara ayırma; önce **Ward hiyerarşik dendrogram** ile optimal küme sayısını belirleyip ardından **K-Means** ve **diskriminant analizi** ile segmentleri doğrulama sürecidir. Hakemli pazarlama dergilerinde iki aşamalı doğrulama temel kalite ölçütüdür.
+
+## 1. Kümeleme Analizi Nedir? İki Aşamalı Strateji ve Z-Skoru Zorunluluğu
+
+Peki **kümeleme analizi nedir** ve neden doğrudan K-Means ile başlamak risklidir? Kümeleme, önceden etiketlenmemiş gözlemleri çok boyutlu benzerliklerine göre doğal segmentlere ayıran denetimsiz çok değişkenli tekniktir. Punj ve Stewart (1983) ile Ketchen ve Shook (1996), akademik **piyasa araştırması** çalışmalarında tek bir algoritma yerine **iki aşamalı strateji** önerir:
+
+1. **Zorunlu Z-Skoru Standartlaştırma:** Segmentasyonda hem gelir (ör. 25.000–120.000 TL) hem de 1–5 Likert tutum puanı aynı modele girerse, yüksek varyanslı gelir değişkeni uzaklık hesabını tek başına domine eder. **Analyze > Descriptive Statistics > Descriptives** penceresinde **Save standardized values as variables** işaretlenerek tüm değişkenler Z-skoruna (Ort. = 0, SS = 1) çevrilir.
+2. **Aşama 1 (Hiyerarşik Ward):** Küme sayısını (k) önceden tahmin etmek yerine veri yapısından doğal küme sayısını ve başlangıç merkezlerini keşfetmek için uygulanır.
+3. **Aşama 2 (K-Means + Diskriminant):** Belirlenen k sayısıyla iteratif K-Means çalıştırılarak küme üyelikleri optimize edilir, ardından diskriminant analiziyle sınıflandırma tutarlılığı test edilir.
+
+| SPSS Kümeleme Yöntemi | Uygun Veri Tipi | Örneklem Boyutu | En Güçlü Kullanım Amacı |
+| :--- | :--- | :---: | :--- |
+| **Hiyerarşik (Ward Yöntemi)** | Sürekli / Z-skorlu | n ≤ 400 | Optimal küme sayısını (k) ve **dendrogram** yapısını keşfetmek |
+| **K-Means Kümeleme** | Sürekli / Z-skorlu | n ≥ 200 (büyük) | Bilinen k sayısıyla segment merkezlerini ve profillerini netleştirmek |
+| **İki Aşamalı (TwoStep Cluster)** | Sürekli + Kategorik karma | Her boyut | Demografik (cinsiyet/şehir) ve davranışsal veriyi birlikte segmentlemek |
+
+## 2. Hiyerarşik Kümeleme ve Dendrogram Nedir? SPSS Ward Adımları
+
+İlk aşamada uygulanan **hiyerarşik kümeleme**, her tüketiciyi başlangıçta ayrı bir küme sayıp en yakın çiftleri adım adım birleştirir. Ward (1963) yöntemi her birleştirme adımında küme içi hata kareleri toplamındaki artışı en aza indirdiği için dengeli pazarlama segmentleri üretir. Peki **dendrogram nedir**? Gözlemlerin hangi uzaklık düzeyinde birleştiğini gösteren ağaç diyagramıdır:
+
+1. **Analyze > Classify > Hierarchical Cluster** penceresine tüm Z-skorlu segmentasyon değişkenlerini aktarın.
+2. **Method** altından Cluster Method = **Ward's method**, Measure = **Squared Euclidean distance** seçin.
+3. **Plots** penceresinden **Dendrogram**, **Statistics** altından **Agglomeration schedule** kutusunu işaretleyin.
+4. **Optimal Küme Sayısı (k) Kararı:** Agglomeration Schedule tablosunun en alt satırlarından yukarıya doğru Coefficients sütunundaki ani sıçrama noktası ile dendrogramdaki en geniş yatay kesim aralığı optimal küme sayısını (ör. k = 3) verir.
+
+## 3. K-Means Nedir? SPSS K-Means Algoritması ve Diskriminant Doğrulaması
+
+Peki **k means nedir** ve **k means algoritması** nasıl çalışır? K-Means, araştırmacının belirlediği k adet küme merkezi etrafında her gözlemi en yakın Öklid merkezine atayıp merkezleri yakınsama sağlanana kadar güncelleyen hızlı bölümleme algoritmasıdır:
+
+1. **Analyze > Classify > K-Means Cluster** penceresine Z-skorlu değişkenleri ekleyin, **Number of Clusters** kutusuna Ward aşamasında saptanan sayıyı (ör. 3) girin ve **Iterate** altından maksimum iterasyonu 50 yapın.
+2. **Options** altından **ANOVA table** (hangi değişkenin kümeleri en güçlü ayırdığını görmek için) ve **Save** altından **Cluster membership** (QCL_1) seçeneğini işaretleyin.
+3. **Diskriminant Analizi ile Geçerlik Testi:** Oluşan QCL_1 küme değişkenini **Analyze > Classify > Discriminant** penceresinde Grouping Variable (1–3), segmentasyon değişkenlerini Independents yapın; **Classify > Leave-one-out classification** seçeneğiyle çapraz doğrulamalı isabet oranını denetleyin. %85–%90 üzeri doğru sınıflandırma, segment yapısının yüksek kararlılığını kanıtlar.
+
+Veri setinizde gelir veya harcama tutarı gibi sürekli değişkenlerin yanında şehir, cinsiyet ya da üyelik türü gibi kategorik değişkenler de bulunuyorsa, standart K-Means yerine **Analyze > Classify > TwoStep Cluster** menüsünü kullanın. TwoStep yaklaşımı, Schwarz Bayesyen Kriteri (BIC) ile optimal segment sayısını otomatik önerir ve **Silhouette** uyum ölçütünü (> 0.50 iyi ayrışma) grafiksel olarak raporlayarak karma pazarlama verilerinde hakem beklentilerini doğrudan karşılar.
+
+## 4. Örnek Piyasa Segmentasyonu Senaryosu (N = 280) ve APA 7 Profil Tablosu
+
+Aşağıdaki gösterim amaçlı e-ticaret araştırması (N = 280 tüketici), dört 5'li Likert satın alma ölçütü üzerinden iki aşamalı **kümeleme analizi** ile elde edilen üç pazar segmentini ve tek yönlü ANOVA ayrışma bulgularını özetlemektedir.
+
+| Segmentasyon Kriteri (1–5) | Küme 1: Fiyat Duyarlılar (n = 96) | Küme 2: Marka Sadıkları (n = 104) | Küme 3: Dijital Yenilikçiler (n = 80) | ANOVA F(2, 277) | p | η² |
+| :--- | :---: | :---: | :---: | :---: | :---: | ---: |
+| **Fiyat Hassasiyeti** | **4.42 (0.51)** | 2.68 (0.64) | 3.15 (0.59) | 228.40 | < .001 | .62 |
+| **Marka Güveni ve Sadakat** | 2.74 (0.66) | **4.51 (0.48)** | 3.62 (0.57) | 241.15 | < .001 | .64 |
+| **Dijital Kanal Tercihi** | 3.08 (0.62) | 3.24 (0.60) | **4.64 (0.42)** | 198.70 | < .001 | .59 |
+| **Hızlı Teslimat Önceliği** | 3.12 (0.58) | 3.85 (0.55) | **4.48 (0.46)** | 142.30 | < .001 | .51 |
+
+*Not.* Değerler Ort. (SS) biçimindedir. Çapraz doğrulamalı (leave-one-out) diskriminant analizi doğru sınıflandırma oranı: **%92,4** (Wilks' Λ = .14, p < .001).
+
+**APA 7 Örnek Raporlama Cümlesi:** Tüketici profilleri, Z-skoruna dönüştürülmüş dört satın alma boyutu üzerinden iki aşamalı kümeleme stratejisiyle incelenmiştir (Appelbaum vd., 2018; Punj & Stewart, 1983). Ward hiyerarşik analizi ve dendrogram incelemesi üç kümeli yapıyı desteklemiş (Ward, 1963), ardından yürütülen K-Means algoritması Fiyat Duyarlılar (n = 96, %34,3), Marka Sadıkları (n = 104, %37,1) ve Dijital Yenilikçiler (n = 80, %28,6) olmak üzere belirgin profiller üretmiştir. Tüm boyutlarda kümeler arası farklar büyük etki düzeyinde anlamlıdır (F(2, 277) ≥ 142.30, p < .001, η² = .51–.64) ve çapraz doğrulamalı diskriminant analizi %92,4 isabet oranı sağlamıştır.
+
+Segmentlerin müşteri sadakati yordayıcıları için [çoklu regresyon ve SERVQUAL SPSS analizi](/blog/tuketici-arastirmalari-icin-spss-analizi), anket verisinin ön temizliği için [Likert ölçeği ve SPSS veri girişi](/blog/spss-anket-verisi-analizi), boyut indirgeme için [açımlayıcı faktör analizi (AFA)](/blog/acimlayici-faktor-analizi) yazılarımıza geçebilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### Kümeleme analizinde Z-skoru standartlaştırma neden zorunludur?
+
+Farklı ölçüm birimlerine (TL, yaş, 1–5 Likert) sahip değişkenler ham hâlde girildiğinde Öklid uzaklığını yalnızca sayısal aralığı geniş değişken belirler; Z-skoru tüm kriterlere eşit ağırlık tanır (Ketchen & Shook, 1996).
+
+### Optimal küme sayısı (k) SPSS'te nasıl belirlenir?
+
+Ward hiyerarşik analizindeki Agglomeration Schedule tablosunda katsayının ani sıçrama yaptığı basamak sayısı ile dendrogramdaki en uzun yatay dal aralığı birlikte değerlendirilir ve kuramsal yorumlanabilirlik kontrol edilir.
+
+### K-Means algoritması uç değerlerden (outliers) etkilenir mi?
+
+Evet. Aşırı uç gözlemler küme merkezlerini kendi yönüne çekerek yapay tek kişilik kümeler oluşturabilir; bu yüzden analiz öncesinde Z-skoru ±3.29 dışındaki uç değerler ve Mahalanobis uzaklığı mutlaka denetlenmelidir.
+
+### Kategorik ve sürekli değişkenler aynı anda segmentasyona girecekse hangi yöntem kullanılır?
+
+Ward ve K-Means yalnızca sürekli değişkenlerle sağlıklı çalışır; cinsiyet, eğitim veya abonelik paketi gibi kategorik değişkenler sürekli verilerle birlikte analiz edilecekse SPSS **Analyze > Classify > TwoStep Cluster** (BIC/AIC ölçütlü) yöntemi seçilmelidir.
+
+## 6. Piyasa Araştırması ve Segmentasyon Çalışmalarınız İçin Uzman SPSS Desteği
+
+İşletme, pazarlama ve stratejik yönetim tezleriyle hakemli dergi makalelerinde **kümeleme analizi**, Z-skoru hazırlığı, Ward dendrogram kesimi, K-Means profil tabloları ve diskriminant doğrulaması metodolojik titizlik gerektirir. Kutup Akademi doktora düzeyindeki ekibi; temizlenmiş .sav veri dosyası, tam .spv çıktısı, syntax ve yayına hazır APA 7 tablolarını zamanında teslim eder.
+
+Uçtan uca analiz hizmetimizi incelemek için [SPSS analizi yaptırma](/spss-analizi-yaptirma) sayfamızı ziyaret edebilir, projenize özel net teklif için [fiyat talebi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Ketchen, D. J., Jr., & Shook, C. L. (1996). The application of cluster analysis in strategic management research: An analysis and critique. *Strategic Management Journal*, 17(6), 441–458. https://doi.org/10.1002/(SICI)1097-0266(199606)17:6<441::AID-SMJ819>3.0.CO;2-G
+- Punj, G., & Stewart, D. W. (1983). Cluster analysis in marketing research: Review and suggestions for application. *Journal of Marketing Research*, 20(2), 134–148. https://doi.org/10.1177/002224378302000204
+- Ward, J. H., Jr. (1963). Hierarchical grouping to optimize an objective function. *Journal of the American Statistical Association*, 58(301), 236–244. https://doi.org/10.1080/01621459.1963.10500845`,
+    },
+    en: {
+      title: 'Cluster Analysis SPSS Guide: Ward Hierarchical, K-Means & Market Segmentation',
+      description: 'Run cluster analysis SPSS workflows for market segmentation: Z-score standardization, Ward dendrogram, K-Means centroids, discriminant check.',
+      summary: '- Explains the gold-standard two-stage cluster analysis SPSS strategy combining Ward hierarchical clustering with iterative K-Means.\n- Covers mandatory Z-score standardization, Agglomeration Schedule elbow checks, dendrogram cutting, and ANOVA segment profiling.\n- Demonstrates cross-validated discriminant classification (92.4% hit ratio) with a worked N=280 three-segment APA 7 table.',
+      coverAlt: 'Cluster analysis SPSS guide cover showing Ward hierarchical dendrogram, K-Means market segmentation, and discriminant validation',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Cluster Analysis SPSS Guide: Ward Hierarchical, K-Means & Market Segmentation
+
+Applying a rigorous **cluster analysis SPSS** workflow in market research allows scholars to group consumers with similar purchasing behaviors into homogeneous segments in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics), determine optimal cluster counts via **Ward's hierarchical dendrogram**, refine centroids with **K-Means**, and validate segment stability using **discriminant analysis** under APA 7 guidelines. Two-stage validation satisfies peer-review rigor.
+
+## 1. The Two-Stage Segmentation Strategy and Z-Score Standardization
+
+Running K-Means alone forces researchers to guess the number of segments arbitrarily. Seminal marketing and management reviews (Punj & Stewart, 1983; Ketchen & Shook, 1996) establish a disciplined two-stage segmentation pipeline:
+
+1. **Mandatory Z-Score Standardization:** Whenever segmentation variables span different units (e.g., annual income in thousands vs. 1–5 Likert ratings), raw Euclidean distances become dominated by high-variance scales. Open **Analyze > Descriptive Statistics > Descriptives** and check **Save standardized values as variables** to transform every input to M = 0, SD = 1.
+2. **Stage 1 (Hierarchical Ward Clustering):** Explores the natural cluster count (k) and dendrogram structure without pre-specifying segment numbers.
+3. **Stage 2 (K-Means + Discriminant Validation):** Optimizes final cluster assignments iteratively for the chosen k, then tests classification stability via leave-one-out discriminant analysis.
+
+| SPSS Clustering Method | Eligible Data Types | Typical Sample Size | Primary Analytical Role |
+| :--- | :--- | :---: | :--- |
+| **Hierarchical (Ward's Method)** | Continuous / Z-scored | n ≤ 400 | Discover optimal cluster count (k) and inspect **dendrogram** |
+| **K-Means Clustering** | Continuous / Z-scored | n ≥ 200 (large) | Refine centroids and segment profiles for known k |
+| **TwoStep Cluster** | Mixed Continuous + Categorical | Any size | Segment joint demographic and behavioral market datasets |
+
+## 2. Hierarchical Clustering and Reading the Ward Dendrogram
+
+Ward's (1963) hierarchical algorithm starts with every respondent as an individual cluster and merges pairs iteratively to minimize within-cluster error sum of squares, producing well-balanced market segments:
+
+1. Open **Analyze > Classify > Hierarchical Cluster** and transfer all Z-scored segmentation inputs.
+2. Under **Method**, select Cluster Method = **Ward's method** and Interval Measure = **Squared Euclidean distance**.
+3. Enable **Dendrogram** under **Plots** and **Agglomeration schedule** under **Statistics**.
+4. **Selecting Optimal k:** Inspect the bottom rows of the Agglomeration Schedule for a sharp jump in the Coefficients column, then confirm the longest horizontal gap on the dendrogram to establish the optimal number of clusters (e.g., k = 3).
+
+## 3. Running K-Means in Cluster Analysis SPSS and Discriminant Validation
+
+Once Stage 1 identifies k = 3, execute iterative K-Means and cross-validate segment membership:
+
+1. Open **Analyze > Classify > K-Means Cluster**, enter the Z-scored variables, set **Number of Clusters** to 3, and raise maximum iterations to 50 under **Iterate**.
+2. Under **Options**, check **ANOVA table** (to inspect separating power per criterion); under **Save**, save **Cluster membership** (QCL_1).
+3. **Cross-Validated Discriminant Check:** Navigate to **Analyze > Classify > Discriminant**, assign QCL_1 as Grouping Variable (range 1–3) and the segmentation criteria as Independents, and enable **Classify > Leave-one-out classification**. Achieving 85%–90%+ cross-validated accuracy confirms robust segment separation.
+
+When your market survey mixes continuous spending or attitude scales with categorical demographics such as region, gender, or subscription tier, switch from standard K-Means to **Analyze > Classify > TwoStep Cluster** using log-likelihood distance. TwoStep automatically recommends the parsimonious number of segments via Schwarz's Bayesian Criterion (BIC) and reports the **Silhouette measure of cohesion and separation**, where values above 0.50 confirm strong, distinct segment boundaries. Finally, save your full SPSS syntax and verify stability across split-half subsamples so reviewers can confirm that identified buyer profiles replicate reliably beyond a single sample draw rather than reflecting random noise.
+
+## 4. Worked Market Segmentation Cohort (N = 280) and APA 7 Profile Table
+
+The illustrative e-commerce survey below (N = 280 consumers) segments buyers across four 5-point purchasing criteria using the two-stage Ward + K-Means pipeline.
+
+| Segmentation Criterion (1–5) | Cluster 1: Price Sensitive (n = 96) | Cluster 2: Brand Loyal (n = 104) | Cluster 3: Digital Innovators (n = 80) | ANOVA F(2, 277) | p | η² |
+| :--- | :---: | :---: | :---: | :---: | :---: | ---: |
+| **Price Sensitivity** | **4.42 (0.51)** | 2.68 (0.64) | 3.15 (0.59) | 228.40 | < .001 | .62 |
+| **Brand Trust & Loyalty** | 2.74 (0.66) | **4.51 (0.48)** | 3.62 (0.57) | 241.15 | < .001 | .64 |
+| **Digital Channel Preference** | 3.08 (0.62) | 3.24 (0.60) | **4.64 (0.42)** | 198.70 | < .001 | .59 |
+| **Fast Delivery Priority** | 3.12 (0.58) | 3.85 (0.55) | **4.48 (0.46)** | 142.30 | < .001 | .51 |
+
+*Note.* Values denote M (SD). Leave-one-out cross-validated discriminant classification accuracy: **92.4%** (Wilks' Λ = .14, p < .001).
+
+**Sample APA 7 Results Paragraph:** Market segments were identified using a two-stage hierarchical and iterative partitioning approach across four Z-standardized buying criteria (Appelbaum et al., 2018; Punj & Stewart, 1983). Ward's hierarchical agglomeration schedule and dendrogram supported a three-cluster solution (Ward, 1963), which K-Means refined into Price Sensitive (n = 96, 34.3%), Brand Loyal (n = 104, 37.1%), and Digital Innovators (n = 80, 28.6%). One-way ANOVA confirmed large, significant differences across all four criteria, F(2, 277) ≥ 142.30, p < .001, η² = .51–.64, and cross-validated discriminant analysis achieved 92.4% classification accuracy.
+
+To predict customer loyalty across these segments, read our [multiple regression SPSS analysis guide](/en/blog/tuketici-arastirmalari-icin-spss-analizi); for survey cleaning, see [SPSS survey data analysis](/en/blog/spss-anket-verisi-analizi); for dimension reduction prior to clustering, explore [exploratory factor analysis (EFA)](/en/blog/exploratory-factor-analysis).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### Why is Z-score standardization essential before clustering?
+
+Without standardization, variables measured on wider numeric ranges dominate Euclidean distance calculations, distorting cluster boundaries; Z-scoring gives every criterion equal statistical weight (Ketchen & Shook, 1996).
+
+### How do researchers choose the optimal number of clusters (k) in SPSS?
+
+Combine the elbow jump in Ward's Agglomeration Schedule coefficients, the widest horizontal dendrogram cut, and managerial interpretability across competing solutions.
+
+### Does K-Means clustering suffer from extreme outliers?
+
+Yes. Outliers pull cluster centroids toward extreme cases and create artificial single-case clusters; screen univariate Z-scores beyond ±3.29 and Mahalanobis distances prior to partitioning.
+
+### Which SPSS procedure handles mixed categorical and continuous market data?
+
+When combining categorical variables (region, subscription tier) with continuous metrics, run **Analyze > Classify > TwoStep Cluster** using BIC or AIC criteria rather than K-Means.
+
+## 6. Expert Support for Market Research and Segmentation Studies
+
+Delivering publication-ready **cluster analysis SPSS** projects—from Z-score preparation and Ward dendrogram cutting to K-Means segment profiles and discriminant cross-validation—requires disciplined multivariate expertise. Kutup Akademi's doctoral team provides cleaned .sav files, complete .spv outputs, reproducible syntax, and journal-ready APA 7 tables.
+
+Explore full deliverables on our [SPSS analysis service](/en/spss-analizi-yaptirma) page, submit your research scope via our [price quote form](/en/fiyat-talebi), or message our specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Ketchen, D. J., Jr., & Shook, C. L. (1996). The application of cluster analysis in strategic management research: An analysis and critique. *Strategic Management Journal*, 17(6), 441–458. https://doi.org/10.1002/(SICI)1097-0266(199606)17:6<441::AID-SMJ819>3.0.CO;2-G
+- Punj, G., & Stewart, D. W. (1983). Cluster analysis in marketing research: Review and suggestions for application. *Journal of Marketing Research*, 20(2), 134–148. https://doi.org/10.1177/002224378302000204
+- Ward, J. H., Jr. (1963). Hierarchical grouping to optimize an objective function. *Journal of the American Statistical Association*, 58(301), 236–244. https://doi.org/10.1080/01621459.1963.10500845`,
+    },
+  },
+  {
     slug: 'ingilizce-tez-yazma',
     keywords: 'İngilizce tez yazımı, akademik İngilizce, tez danışmanlığı, akademik dil, English thesis writing',
     lastModified: '2026-12-04T00:00:00.000Z',

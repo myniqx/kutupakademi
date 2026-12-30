@@ -279,6 +279,26 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
       seoTitle: 'Similarity Report Guide: iThenticate & Turnitin Ethics',
     },
   },
+  'tuketici-arastirmalari-icin-spss-analizi': {
+    tr: {
+      seoTitle: 'Çoklu Regresyon Analizi, SERVQUAL ve Tüketici SPSS',
+      description: 'Çoklu regresyon analizi (VIF, Durbin-Watson, R²), SERVQUAL hizmet kalitesi ölçeği, Önem-Performans (IPA) matrisi ve tüketici SPSS rehberi.',
+    },
+    en: {
+      seoTitle: 'Multiple Regression SPSS Analysis: SERVQUAL & IPA Guide',
+      description: 'Master multiple regression SPSS analysis for consumer research: SERVQUAL & SERVPERF scoring, VIF & Durbin-Watson checks, IPA, and APA 7.',
+    },
+  },
+  'piyasa-arastirmasi-icin-spss-analizi': {
+    tr: {
+      seoTitle: 'Kümeleme Analizi (K-Means, Ward) ve Piyasa SPSS Rehberi',
+      description: 'Piyasa araştırması ve müşteri segmentasyonunda SPSS kümeleme analizi: Z-skoru, Ward hiyerarşik dendrogram, K-Means, diskriminant ve APA 7.',
+    },
+    en: {
+      seoTitle: 'Cluster Analysis SPSS: K-Means, Ward & Market Research',
+      description: 'Run cluster analysis SPSS workflows for market segmentation: Z-score standardization, Ward dendrogram, K-Means centroids, discriminant check.',
+    },
+  },
 }
 
 function getLocalizedOverride(slug: string, locale: string): LocalizedBlogSeoOverride | undefined {
