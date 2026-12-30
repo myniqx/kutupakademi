@@ -61,6 +61,15 @@
 - [Firma Verimlilik Ölçümünde Zaman Serisi Analizi (ARIMA & KPI)](https://www.kutupakademi.com/blog/spss-ile-firmanizin-verimlilik-analizleri): KPI trend ayrıştırma, SPSS Expert Modeler, ARIMA(p,d,q), Üstel Düzeltme, Ljung-Box Q ve MAPE.
 - [İşletme Araştırmalarında Korelasyon Analizi ve İki Yönlü Faktöriyel ANOVA](https://www.kutupakademi.com/blog/spss-ile-isletmeniz-uzerine-analizler): Pearson r, Spearman rho, Kendall tau-b seçimi, 3×2 İki Yönlü ANOVA etkileşimi ve kısmi eta kare.
 
+## Turkish Academic Writing, Literature Review, Thesis Defense & AI Integrity Guides
+- [Akademik İngilizce Tez ve Makale Yazım Rehberi](https://www.kutupakademi.com/blog/ingilizce-tez-yazma): IMRaD söylemi, temkinli dil (hedging), zaman uyumu, English polishing ve APA 7.
+- [Essay Nasıl Yazılır? İngilizce Ödev ve Akademik Yazım](https://www.kutupakademi.com/blog/ingilizce-odev-yaptirma): Görev fiilleri, tez cümlesi, PEEL paragraf yapısı, etik parafraz ve APA 7.
+- [Literatür Taraması Nasıl Yapılır? Yüksek Lisans Seminer Ödevi](https://www.kutupakademi.com/blog/seminer-odevi-yaptirma): Web of Science/Scopus Boolean arama dizileri, bütünleştirici sentez matrisi ve APA 7.
+- [Tez Savunması Nasıl Yapılır? 15 Dakikalık Sunum ve Jüri Provası](https://www.kutupakademi.com/blog/tez-sunumu-hazirlama): Slayt dağılımı, bulgu görselleştirme, yedek slayt stratejisi ve zorlu jüri soruları.
+- [Akademik Makale ve Yüksek Lisans Ödev Yazım Rehberi](https://www.kutupakademi.com/blog/yuksek-lisans-odev-yaptirma): IMRaD mimarisi, değerlendirme rubriği, eleştirel sentez ve etik akademik danışmanlık.
+- [Akademide Yapay Zeka Etik Kullanımı (2024 YÖK Rehberi)](https://www.kutupakademi.com/blog/yapay-zeka-ile-odev-yaptirma): İzinli kullanım sınırları, halüsinasyon kaynak doğrulama, gizlilik ve APA 7 beyan şablonu.
+- [Yapay Zeka Tespit (Turnitin AI) ve Şeffaf Beyan Rehberi](https://www.kutupakademi.com/blog/yapay-zeka-bypass): Yanlış pozitif riski, bypass tehlikesi, sürüm geçmişiyle yazarlık kanıtı ve COPE ilkeleri.
+
 ## English Guides & Service Hubs
 - [SPSS Analysis Service](https://www.kutupakademi.com/en/spss-analizi-yaptirma)
 - [SPSS Analysis Pricing 2026](https://www.kutupakademi.com/en/blog/spss-analiz-ucretleri)
@@ -92,6 +101,13 @@
 - [Competitor Analysis SPSS (Benchmarking, PROXSCAL MDS & Correspondence Mapping)](https://www.kutupakademi.com/en/blog/spss-ile-rakip-firma-analizleri)
 - [Time Series Analysis SPSS (ARIMA, Expert Modeler, KPI, Ljung-Box Q & MAPE)](https://www.kutupakademi.com/en/blog/spss-ile-firmanizin-verimlilik-analizleri)
 - [Correlation Analysis SPSS (Pearson r, Spearman rho & Two-Way Factorial ANOVA)](https://www.kutupakademi.com/en/blog/spss-ile-isletmeniz-uzerine-analizler)
+- [English Thesis Writing Guide (IMRaD, Hedging & APA 7)](https://www.kutupakademi.com/en/blog/ingilizce-tez-yazma)
+- [English Academic Assignment & Essay Writing Guide (PEEL & APA 7)](https://www.kutupakademi.com/en/blog/ingilizce-odev-yaptirma)
+- [Graduate Seminar Paper & Integrative Literature Review Guide](https://www.kutupakademi.com/en/blog/seminer-odevi-yaptirma)
+- [Thesis Defense Presentation Guide (Slides & Viva Voce)](https://www.kutupakademi.com/en/blog/tez-sunumu-hazirlama)
+- [Graduate Research Assignment & Academic Paper Guide (IMRaD)](https://www.kutupakademi.com/en/blog/yuksek-lisans-odev-yaptirma)
+- [AI Academic Integrity Guide (Ethical Boundaries & APA 7 Disclosure)](https://www.kutupakademi.com/en/blog/yapay-zeka-ile-odev-yaptirma)
+- [AI Detection Report (Turnitin AI) & Transparent Disclosure Guide](https://www.kutupakademi.com/en/blog/yapay-zeka-bypass)
 
 ## Free Downloadable Academic Resources
 - [AMOS DFA Uyum İndeksleri & APA 7 Özet Kartı (PDF)](https://www.kutupakademi.com/resources/amos-dfa-apa7-ozet-karti.pdf): Single-page printable Turkish reference card covering CFA fit indices, CR/AVE/MSV/ASV thresholds, modification index rules, and an APA 7 reporting template.

@@ -547,52 +547,52 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
   },
   'ingilizce-tez-yazma': {
     tr: {
-      focus: 'İngilizce tez yazma',
-      secondary: ['akademik İngilizce', 'literatür taraması', 'redaksiyon', 'APA 7', 'tez danışmanlığı'],
+      focus: 'akademik ingilizce',
+      secondary: ['ingilizce tez yazma', 'ingilizce makale yazma', 'akademik yazım', 'redaksiyon', 'APA 7', 'tez danışmanlığı'],
     },
     en: {
       focus: 'English thesis writing',
-      secondary: ['academic English', 'literature review', 'editing', 'APA 7', 'thesis consulting'],
+      secondary: ['academic English', 'literature review', 'editing', 'hedging language', 'APA 7', 'thesis consulting'],
     },
   },
   'ingilizce-odev-yaptirma': {
     tr: {
-      focus: 'İngilizce akademik ödev',
-      secondary: ['akademik yazım', 'redaksiyon', 'kaynakça', 'APA 7', 'danışmanlık'],
+      focus: 'essay nasıl yazılır',
+      secondary: ['ingilizce ödev', 'ingilizce essay yazma', 'akademik yazım', 'paraphrase', 'APA 7', 'danışmanlık'],
     },
     en: {
       focus: 'English academic assignment',
-      secondary: ['academic writing', 'proofreading', 'citations', 'APA 7', 'consulting'],
+      secondary: ['essay structure', 'thesis statement', 'academic writing', 'paraphrasing', 'APA 7', 'consulting'],
     },
   },
   'seminer-odevi-yaptirma': {
     tr: {
-      focus: 'yüksek lisans seminer ödevi',
-      secondary: ['seminer çalışması', 'literatür taraması', 'akademik sunum', 'APA 7', 'danışmanlık'],
+      focus: 'literatür taraması',
+      secondary: ['literatür taraması nasıl yapılır', 'seminer nasıl hazırlanır', 'seminer ödevi', 'eleştirel sentez', 'APA 7', 'danışmanlık'],
     },
     en: {
       focus: 'graduate seminar paper',
-      secondary: ['literature review', 'academic presentation', 'research synthesis', 'APA 7', 'consulting'],
+      secondary: ['literature review', 'integrative synthesis', 'academic presentation', 'research matrix', 'APA 7', 'consulting'],
     },
   },
   'tez-sunumu-hazirlama': {
     tr: {
-      focus: 'tez sunumu hazırlama',
-      secondary: ['tez savunması', 'slayt yapısı', 'jüri soruları', 'bulgular sunumu', 'danışmanlık'],
+      focus: 'tez savunması',
+      secondary: ['tez savunması nasıl yapılır', 'tez sunumu nasıl hazırlanır', 'jüri soruları', 'savunma provası', 'slayt yapısı', 'danışmanlık'],
     },
     en: {
       focus: 'thesis defense presentation',
-      secondary: ['defense slides', 'committee questions', 'findings visuals', 'academic speaking', 'consulting'],
+      secondary: ['defense slides', 'committee questions', 'viva voce', 'findings visuals', 'academic speaking', 'consulting'],
     },
   },
   'yuksek-lisans-odev-yaptirma': {
     tr: {
-      focus: 'yüksek lisans ödev desteği',
-      secondary: ['lisansüstü araştırma', 'literatür taraması', 'veri analizi', 'APA 7', 'danışmanlık'],
+      focus: 'akademik makale',
+      secondary: ['akademik makale nasıl yazılır', 'yüksek lisans ödev', 'IMRaD yapısı', 'literatür taraması', 'APA 7', 'danışmanlık'],
     },
     en: {
-      focus: 'master coursework guidance',
-      secondary: ['graduate research', 'literature review', 'data analysis', 'APA 7', 'consulting'],
+      focus: 'graduate research assignment',
+      secondary: ['IMRaD structure', 'literature review', 'academic paper', 'peer review', 'APA 7', 'consulting'],
     },
   },
   'spss-odevi-yapanlar': {
@@ -607,22 +607,22 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
   },
   'yapay-zeka-ile-odev-yaptirma': {
     tr: {
-      focus: 'yapay zeka akademik etik',
-      secondary: ['akademik yazım', 'kaynak doğrulama', 'COPE', 'benzerlik raporu', 'danışmanlık'],
+      focus: 'yapay zeka etik',
+      secondary: ['yök yapay zeka rehberi', 'yapay zeka ile ödev', 'kaynak doğrulama', 'APA 7', 'akademik dürüstlük', 'danışmanlık'],
     },
     en: {
       focus: 'AI academic integrity',
-      secondary: ['academic writing', 'citation verification', 'COPE', 'similarity report', 'consulting'],
+      secondary: ['ethical AI use', 'generative AI policy', 'citation verification', 'APA 7', 'transparent disclosure', 'consulting'],
     },
   },
   'yapay-zeka-bypass': {
     tr: {
-      focus: 'yapay zeka tespit raporu',
-      secondary: ['Turnitin AI', 'akademik etik', 'özgün yazım', 'redaksiyon', 'benzerlik raporu'],
+      focus: 'yapay zeka tespit',
+      secondary: ['turnitin yapay zeka', 'yapay zeka beyanı', 'akademik etik', 'özgün yazım', 'benzerlik raporu', 'APA 7'],
     },
     en: {
       focus: 'AI detection report',
-      secondary: ['Turnitin AI', 'academic integrity', 'original writing', 'editing', 'similarity report'],
+      secondary: ['Turnitin AI', 'false positives', 'transparent AI disclosure', 'academic integrity', 'original writing', 'APA 7'],
     },
   },
 };
