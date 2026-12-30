@@ -1,11 +1,13 @@
 import { BlogPreviewTemplate } from '@/components/blog/blog-preview-template';
 import { CTASection } from '@/components/sections/cta-section';
 import Image from 'next/image';
-import { Clock, Calendar } from 'lucide-react';
+import { Clock, Calendar, RefreshCw } from 'lucide-react';
 import { ContentMetaData } from './types';
 import { extractHeadings } from '@/lib/markdown/extract-headings';
+import { extractFaqItems, buildFaqPageJsonLd } from '@/lib/markdown/extract-faq';
 import { stripLeadingH1 } from '@/lib/markdown/strip-leading-h1';
 import { JsonLd } from '@/components/seo/json-ld';
+import { EditorialTrustStrip } from '@/components/seo/editorial-trust-strip';
 import { SITE_CONFIG } from '@/constants/site';
 
 type ServiceContentTemplateProps = {
@@ -65,31 +67,44 @@ export async function ServiceContentTemplate({
     })
     : null;
 
+  const formattedUpdated = metadata.lastModified
+    ? new Date(metadata.lastModified).toLocaleDateString(locale === 'tr' ? 'tr-TR' : 'en-US', {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+    })
+    : null;
+  const showUpdated = Boolean(formattedUpdated && formattedUpdated !== formattedDate);
+
+  const faqJsonLd = buildFaqPageJsonLd(extractFaqItems(articleContent));
+  const jsonLdData: Array<Record<string, unknown>> = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      '@id': `${serviceUrl}#service`,
+      name: title,
+      description,
+      url: serviceUrl,
+      inLanguage: locale,
+      provider: { '@id': `${SITE_CONFIG.url}/#organization` },
+      areaServed: { '@type': 'Country', name: 'Türkiye' },
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: locale === 'tr' ? 'Ana Sayfa' : 'Home', item: locale === 'en' ? `${SITE_CONFIG.url}/en` : SITE_CONFIG.url },
+        { '@type': 'ListItem', position: 2, name: title, item: serviceUrl },
+      ],
+    },
+  ];
+  if (faqJsonLd) {
+    jsonLdData.push(faqJsonLd);
+  }
+
   return (
     <div className="min-h-screen bg-background">
-      <JsonLd
-        data={[
-          {
-            '@context': 'https://schema.org',
-            '@type': 'Service',
-            '@id': `${serviceUrl}#service`,
-            name: title,
-            description,
-            url: serviceUrl,
-            inLanguage: locale,
-            provider: { '@id': `${SITE_CONFIG.url}/#organization` },
-            areaServed: { '@type': 'Country', name: 'Türkiye' },
-          },
-          {
-            '@context': 'https://schema.org',
-            '@type': 'BreadcrumbList',
-            itemListElement: [
-              { '@type': 'ListItem', position: 1, name: locale === 'tr' ? 'Ana Sayfa' : 'Home', item: locale === 'en' ? `${SITE_CONFIG.url}/en` : SITE_CONFIG.url },
-              { '@type': 'ListItem', position: 2, name: title, item: serviceUrl },
-            ],
-          },
-        ]}
-      />
+      <JsonLd data={jsonLdData} />
       {/* Cover Image Section */}
       <section className="relative w-full h-[50vh] md:h-[60vh] overflow-hidden">
         <Image
@@ -117,7 +132,16 @@ export async function ServiceContentTemplate({
               {formattedDate && (
                 <div className="flex items-center gap-2">
                   <Calendar className="h-4 w-4" />
-                  <span className="text-sm">{formattedDate}</span>
+                  <time dateTime={metadata.date} className="text-sm">{formattedDate}</time>
+                </div>
+              )}
+              {showUpdated && formattedUpdated && (
+                <div className="flex items-center gap-2">
+                  <RefreshCw className="h-4 w-4" />
+                  <span className="text-sm">
+                    {locale === 'tr' ? 'Güncelleme:' : 'Updated:'}{' '}
+                    <time dateTime={metadata.lastModified}>{formattedUpdated}</time>
+                  </span>
                 </div>
               )}
               <div className="flex items-center gap-2">
@@ -138,6 +162,9 @@ export async function ServiceContentTemplate({
 
       {/* Content Section */}
       <BlogPreviewTemplate content={articleContent} headings={headings} slug={metadata.slug} locale={locale} />
+
+      {/* Academic & Methodological E-E-A-T Strip */}
+      <EditorialTrustStrip locale={locale} lastModified={metadata.lastModified || metadata.date} />
 
       {/* Premium CTA Section */}
       <CTASection locale={locale} />

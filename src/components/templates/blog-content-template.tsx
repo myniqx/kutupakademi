@@ -3,7 +3,8 @@ import { BlogGrid } from '@/components/blog/blog-grid';
 import { CTASection } from '@/components/sections/cta-section';
 import { BlogSummary } from '@/components/blog/blog-summary';
 import Image from 'next/image';
-import { Clock, Calendar, User } from 'lucide-react';
+import { Clock, Calendar, User, RefreshCw } from 'lucide-react';
+import { EditorialTrustStrip } from '@/components/seo/editorial-trust-strip';
 import { ContentMetaData } from './types';
 import type { BlogCardData } from '@/components/blog/blog-card';
 import { getTranslations } from 'next-intl/server';
@@ -60,6 +61,15 @@ export async function BlogContentTemplate({
     })
     : null;
 
+  const formattedUpdated = metadata.lastModified
+    ? new Date(metadata.lastModified).toLocaleDateString(locale === 'tr' ? 'tr-TR' : 'en-US', {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+    })
+    : null;
+  const showUpdated = Boolean(formattedUpdated && formattedUpdated !== formattedDate);
+
   const relatedPostsTitle = locale === 'tr' ? 'İlgili Blog Yazıları' : 'Related Posts';
   const authorLabel = locale === 'tr' ? 'Yazar:' : 'Author:';
 
@@ -94,7 +104,16 @@ export async function BlogContentTemplate({
                   {formattedDate && (
                     <div className="flex items-center gap-2">
                       <Calendar className="h-4 w-4" />
-                      <span className="text-sm">{formattedDate}</span>
+                      <time dateTime={metadata.date} className="text-sm">{formattedDate}</time>
+                    </div>
+                  )}
+                  {showUpdated && formattedUpdated && (
+                    <div className="flex items-center gap-2">
+                      <RefreshCw className="h-4 w-4" />
+                      <span className="text-sm">
+                        {locale === 'tr' ? 'Güncelleme:' : 'Updated:'}{' '}
+                        <time dateTime={metadata.lastModified}>{formattedUpdated}</time>
+                      </span>
                     </div>
                   )}
                   <div className="flex items-center gap-2">
@@ -130,6 +149,9 @@ export async function BlogContentTemplate({
 
       {/* Content Section */}
       <BlogPreviewTemplate content={content} headings={metadata.headings} slug={metadata.slug} locale={locale} />
+
+      {/* Academic & Methodological E-E-A-T Strip */}
+      <EditorialTrustStrip locale={locale} lastModified={metadata.lastModified || metadata.date} />
 
       {/* Premium CTA Section */}
       {!preview && <>
