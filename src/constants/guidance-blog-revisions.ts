@@ -2545,6 +2545,404 @@ Explore our workflow on the [SPSS data analysis](/en/spss-veri-analizi-yaptirma-
     },
   },
   {
+    slug: 'spss-anket-verisi-analizi',
+    keywords: 'likert ölçeği, likert ölçeği nedir, spss veri girişi, ki kare testi, ki kare testi nedir, çapraz tablo nedir, excelden spss veri aktarma, kayıp veri analizi spss, spss anket analizi, APA 7, SPSS survey data analysis',
+    lastModified: '2026-12-30T08:00:00.000Z',
+    coverImage: 'likert-olcegi-spss-veri-girisi-ki-kare-kapak-tr.webp',
+    coverImageEn: 'spss-survey-data-analysis-likert-chisquare-cover-en.webp',
+    tr: {
+      title: 'Likert Ölçeği, SPSS Veri Girişi ve Anket Verisi Analizi (Ki-Kare & Kayıp Veri)',
+      description: 'Likert ölçeği puanlama, Excelden SPSS veri girişi, Little MCAR kayıp veri, Çoklu Yanıt, Çapraz Tablo, Ki-Kare (Cramér V) ve APA 7 rehberi.',
+      summary: '- Google Forms ve Excel anketlerinin SPSS veri girişi, Measure tanımları ve 5’li Likert ölçeği aralık tablosunu adım adım açıklar.\n- Eksik veri yapısını Little MCAR testiyle denetlemeyi ve çoktan seçmeli anket sorularını Çoklu Yanıt Kümesi (Multiple Response Sets) ile analiz etmeyi gösterir.\n- Çapraz tablo, Ki-Kare testi (Fisher ve Cramér V etki büyüklüğü) ile N=264 örnek APA 7 raporlamasını sunar.',
+      coverAlt: 'Likert ölçeği, SPSS veri girişi, Little MCAR kayıp veri, Çoklu Yanıt ve Ki-Kare çapraz tablo anket analizi kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Likert Ölçeği, SPSS Veri Girişi ve Anket Verisi Analizi (Ki-Kare & Kayıp Veri)
+
+**Likert ölçeği** ve kategorik anket verilerinin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile analizi; Google Forms veya Excel çıktılarının hatasız kodlanması, eksik verilerin **Little MCAR** testiyle sınanması, çoklu yanıt kümelerinin tanımlanması ve **ki kare testi** ile gruplar arası ilişkilerin APA 7 standartlarında raporlanması sürecidir. Hakemli dergi makaleleri ve lisansüstü tezlerde temiz veri hazırlığı tüm bulguların güvenirliğini belirler.
+
+## 1. Excel'den SPSS Veri Girişi ve Likert Ölçeği Aralık Tablosu
+
+Araştırmacıların anket çalışmalarında en sık karşılaştığı sorun, çevrim içi formdan gelen metin cevaplarını doğrudan analize sokmaya çalışmaktır. Sağlıklı bir **spss veri girişi** ve **excelden spss veri aktarma** akışı şu dört kurala dayanır:
+
+1. **Sayısal Kodlama ve Variable View:** Metin yanıtları ("Kesinlikle Katılıyorum" vb.) Excel'de 1–5 sayısına dönüştürülür, SPSS'te **File > Import Data > Excel** ile aktarılır ve **Values** sütununa etiketler işlenir.
+2. **Ölçüm Düzeyi (Measure):** Cinsiyet ve fakülte gibi sınıflamalar **Nominal**, tekil **likert ölçeği** maddeleri **Ordinal**, maddelerin toplanmasıyla oluşan boyut skorları **Scale** olarak ayarlanır.
+3. **Eksik Değer Tanımı:** Boş hücrelere rastgele "0" yazılmaz; SPSS **Missing** sütununda sistem dışı bir kod (ör. 999) tanımlanır.
+4. **Ters Madde Kontrolü:** Olumsuz ifadeli maddeler toplam puan hesaplanmadan önce **Transform > Recode into Different Variables** ile ters çevrilir.
+
+Peki **likert ölçeği nedir** ve 5'li ortalama puanlar nasıl yorumlanır? Katılımcıların bir ifadeye katılım düzeyini derecelendiren bu araçta tekil maddeler sıralı kabul edilirken, geçerliği doğrulanmış çok maddeli bileşik ölçek toplamlarının parametrik analizlere uygun olduğu güçlü kanıtlarla gösterilmiştir (Norman, 2010; Sullivan & Artino, 2013). Beşli derecelendirmede 4 / 5 = 0.80 aralık genişliği esas alınır:
+
+| 5'li Likert Puan Aralığı | Katılım / Değerlendirme Düzeyi | Yorumlama Kuralı |
+| :---: | :--- | :--- |
+| **1.00 – 1.80** | Kesinlikle Katılmıyorum (Çok Düşük) | Belirgin olumsuzluk veya yetersizlik |
+| **1.81 – 2.60** | Katılmıyorum (Düşük) | Beklenenin altında algı veya tutum |
+| **2.61 – 3.40** | Kararsızım (Orta) | Nötr veya heterojen görüş dağılımı |
+| **3.41 – 4.20** | Katılıyorum (Yüksek) | Olumlu eğilim ve güçlü onay |
+| **4.21 – 5.00** | Kesinlikle Katılıyorum (Çok Yüksek) | Üst düzey uzlaşı veya memnuniyet |
+
+## 2. Kayıp Veri Kontrolü (Little MCAR) ve Çoklu Yanıt Kümeleri
+
+Anketlerde boş bırakılan yanıtları incelemeden doğrudan ortalama atamak veya tüm satırları silmek ciddi yanlılık üretir. Bilimsel **kayıp veri analizi spss** uygulamasında ilk adım eksikliğin rastlantısal olup olmadığını test etmektir (Little, 1988):
+
+- **Little MCAR Testi:** **Analyze > Missing Value Analysis** penceresine sürekli/ölçek değişkenlerini aktarın ve **EM** kutusunu işaretleyin. Çıktıdaki Little's MCAR testi **p > .05** çıkarsa kayıplar tamamen rastlantısaldır (MCAR); eksik oranı %5'in altındaysa EM tahmini veya çiftli silme güvenle uygulanır.
+- **Çoklu Yanıt Kümeleri (Multiple Response Sets):** Katılımcıların birden fazla seçenek işaretleyebildiği sorular ("Hangi istatistik yazılımlarını kullanıyorsunuz?") tek sütuna virgüle ayrılmış metin olarak girilmez. Her seçenek ayrı bir **0 = Hayır, 1 = Evet** ikili (dichotomous) değişken olarak kodlanır; ardından **Analyze > Multiple Response > Define Variable Sets** üzerinden Counted Value = 1 tanımlanıp **Frequencies** veya **Crosstabs** tablosu alınır.
+
+## 3. Çapraz Tablo ve Ki-Kare Testi Nedir? SPSS Adımları ve Cramér's V
+
+Akademik **spss anket analizi** raporlarında iki kategorik değişken arasında anlamlı bir ilişki bulunup bulunmadığını sınamak için çapraz tablolar kullanılır. Peki **çapraz tablo nedir** ve **ki kare testi nedir**? Çapraz tablo, iki sınıflama değişkeninin kesişim hücrelerindeki gözlenen ve beklenen frekansları özetler; Pearson **ki kare testi** ise gözlenen dağılımın bağımsızlık varsayımından anlamlı biçimde sapıp sapmadığını ölçer (McHugh, 2013).
+
+1. **Analyze > Descriptive Statistics > Crosstabs** menüsünü açın; bağımsız kategorik değişkeni **Row(s)**, bağımlı kategorik değişkeni **Column(s)** kutusuna yerleştirin.
+2. **Statistics** penceresinden **Chi-square** ile etki büyüklüğü için **Phi and Cramer's V** kutularını işaretleyin.
+3. **Cells** penceresinden **Observed**, **Expected**, **Row Percentages** ve hangi hücrenin fark yarattığını görmek için **Adjusted Standardized Residuals** seçeneğini açın.
+4. **Varsayım ve Fisher Kuralı:** Beklenen frekansı 5'ten küçük hücre oranı **%20'yi aşıyorsa** Pearson Ki-Kare yerine 2×2 tablolarda **Fisher's Exact Test**, daha büyük tablolarda **Fisher-Freeman-Halton** kesin testi raporlanır (McHugh, 2013).
+5. **Hücre Yorumu:** Mutlak değeri **±1.96'yı aşan** düzeltilmiş standartlaştırılmış artıklar, istatistiksel farkın hangi kategoriden kaynaklandığını netleştirir.
+
+## 4. Örnek Kurumsal ve Eğitim Anketi Senaryosu (N = 264) ve APA 7 Tablosu
+
+Aşağıdaki gösterim amaçlı üniversite araştırması (N = 264 lisansüstü araştırmacı), akademik kariyer kademesi ile birincil veri analizi yaklaşımı arasındaki ilişkiyi ve ölçek tutumlarını incelemektedir. Veri setinde eksik veri oranı %1,8 olup Little MCAR testi eksikliğin tamamen rastlantısal olduğunu doğrulamıştır (χ² = 14.20, p = .41).
+
+| Akademik Kademe (N = 264) | Temel Tanımlayıcı n (%) | Regresyon & ANOVA n (%) | YEM & İleri Modelleme n (%) | Toplam n (%) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Yüksek Lisans (n = 112)** | 48 (%42,9)* | 44 (%39,3) | 20 (%17,9)* | 112 (%100) |
+| **Doktora (n = 88)** | 19 (%21,6) | 38 (%43,2) | 31 (%35,2) | 88 (%100) |
+| **Akademisyen / Dr. Öğr. Üyesi (n = 64)** | 12 (%18,8)* | 24 (%37,5) | 28 (%43,8)* | 64 (%100) |
+
+*Not.* Pearson χ²(4, N = 264) = 18.42, p < .001, Cramér's V = .26 (orta–geniş etki). * işaretli hücrelerde düzeltilmiş standartlaştırılmış artık |z| > 1.96'dır.
+
+**APA 7 Örnek Raporlama Cümlesi:** Akademik kademe ile tercih edilen istatistiksel analiz düzeyi arasındaki ilişki Pearson Ki-Kare bağımsızlık testi ile incelenmiştir (Appelbaum vd., 2018; McHugh, 2013). Beklenen frekansı 5'ten küçük hücre bulunmamış ve iki değişken arasında istatistiksel olarak anlamlı, orta–geniş düzeyde bir ilişki saptanmıştır, χ²(4, N = 264) = 18.42, p < .001, Cramér's V = .26. Artık incelemesi, yüksek lisans grubunda temel tanımlayıcı analizlerin (z = 2.84), akademisyen grubunda ise YEM ve ileri modelleme tercihinin (z = 2.61) anlamlı biçimde yoğunlaştığını göstermiştir.
+
+Anket ölçeğinizin güvenirlik katsayısını hesaplamak için [Cronbach alfa rehberi](/blog/cronbach-alfa), yapı geçerliği için [geçerlik ve güvenirlik analizi](/blog/gecerlik-ve-guvenirlik-analizi), ön-test son-test deneysel eğitim verileri için [eğitimde öğrenme düzeyi ANCOVA analizi](/blog/spss-ile-egitimde-ogrenme-duzeylerini-analiz-etme) yazılarımıza geçebilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### Likert ölçeği verileri parametrik testlerle mi yoksa non-parametrik testlerle mi analiz edilir?
+
+Tek bir maddeden oluşan sıralı ölçümlerde Mann-Whitney U veya Kruskal-Wallis tercih edilir; ancak geçerlik-güvenirliği kanıtlanmış çok maddeli **likert ölçeği** toplam puanları normallik koşullarını sağladığında t-testi, ANOVA ve regresyon gibi parametrik testlerle güvenle analiz edilebilir (Norman, 2010).
+
+### Anket verisinde kayıp veri %5'in altındaysa nasıl bir yol izlenmelidir?
+
+Önce Little MCAR testiyle eksikliğin sistematik olmadığı doğrulanır (p > .05); oran %5'in altındaysa Expectation-Maximization (EM) ataması veya analiz bazlı çiftli silme tercih edilerek yöntem bölümünde şeffafça belirtilir.
+
+### Ki-Kare testinde beklenen frekansı 5'ten küçük hücreler %20'yi aşarsa ne yapılır?
+
+2×2 çapraz tablolarda doğrudan **Fisher's Exact Test** p değeri raporlanır; 2×2'den büyük tablolarda ise benzer alt kategoriler kuramsal olarak birleştirilir veya Fisher-Freeman-Halton kesin testi çalıştırılır.
+
+### Birden fazla seçenek işaretlenebilen anket soruları SPSS'e nasıl girilir?
+
+Her seçenek için ayrı bir 0/1 ikili sütun açılır ve **Analyze > Multiple Response > Define Variable Sets** menüsüyle tek bir çoklu yanıt kümesi altında birleştirilerek hem yanıt yüzdesi (% of Responses) hem katılımcı yüzdesi (% of Cases) birlikte raporlanır.
+
+## 6. Makale ve Tez Anketleriniz İçin Uzman SPSS Desteği
+
+Hakemli dergi makaleleri, doçentlik dosyaları ve lisansüstü tezlerde **likert ölçeği** ters madde kontrolü, temiz **spss veri girişi**, Little MCAR kayıp veri denetimi, çoklu yanıt tabloları ve Cramér's V destekli Ki-Kare analizleri yüksek yöntemsel özen gerektirir. Kutup Akademi doktora düzeyindeki ekibi; etiketlenmiş temiz .sav dosyası, tam .spv çıktısı, tekrarlanabilir syntax ve yayıma hazır APA 7 tablolarını zamanında teslim eder.
+
+Uçtan uca teknik akışımızı görmek için [SPSS veri analizi](/spss-veri-analizi-yaptirma-2) sayfamızı inceleyebilir, projenize özel net teklif için [fiyat talebi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Little, R. J. A. (1988). A test of missing completely at random for multivariate data with missing values. *Journal of the American Statistical Association*, 83(404), 1198–1202. https://doi.org/10.1080/01621459.1988.10478722
+- McHugh, M. L. (2013). The chi-square test of independence. *Biochemia Medica*, 23(2), 143–149. https://doi.org/10.11613/BM.2013.018
+- Norman, G. (2010). Likert scales, levels of measurement and the "laws" of statistics. *Advances in Health Sciences Education*, 15(5), 625–632. https://doi.org/10.1007/s10459-010-9222-y
+- Sullivan, G. M., & Artino, A. R. (2013). Analyzing and interpreting data from Likert-type scales. *Journal of Graduate Medical Education*, 5(4), 541–542. https://doi.org/10.4300/JGME-5-4-18`,
+    },
+    en: {
+      title: 'SPSS Survey Data Analysis: Likert Scales, Missing Data & Chi-Square Guide',
+      description: 'Master SPSS survey data analysis: Excel import, Likert scale scoring, Little MCAR missing data, Multiple Response sets, Chi-Square & APA 7.',
+      summary: '- Guides researchers from Excel/Google Forms import and Variable View coding to 5-point Likert composite scoring and interval cutoffs.\n- Demonstrates Little MCAR missing-data diagnostics and Multiple Response Sets for check-all-that-apply survey questions.\n- Walks through Crosstabs, Pearson Chi-Square vs. Fisher Exact rules, Cramér V effect sizes, adjusted residuals, and APA 7 tables.',
+      coverAlt: 'SPSS survey data analysis guide cover showing Likert scale coding, Little MCAR test, Multiple Response sets, and Chi-Square table',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# SPSS Survey Data Analysis: Likert Scales, Missing Data & Chi-Square Guide
+
+Rigorous **SPSS survey data analysis** for peer-reviewed articles and graduate theses begins with structured Excel-to-SPSS import and codebook setup in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics), continues through **Little's MCAR** missing-data checks and **Multiple Response Sets**, and concludes with **Chi-Square** crosstabulation, Cramér's V effect sizes, and APA 7 reporting. Clean preparation protects every downstream hypothesis test.
+
+## 1. Excel-to-SPSS Data Entry and 5-Point Likert Scale Scoring Rules
+
+Importing raw online questionnaire spreadsheets directly as text strings is the most common bottleneck in survey projects. Follow four preparation rules before computing any inferential statistics:
+
+1. **Numeric Import and Value Labels:** Convert verbal anchors ("Strongly Agree") to numeric codes (1–5) in Excel, import via **File > Import Data > Excel**, and document exact wording under **Variable View > Values**.
+2. **Measurement Levels:** Assign categorical demographics to **Nominal**, single Likert items to **Ordinal**, and validated multi-item composite scores to **Scale**.
+3. **Explicit Missing Codes:** Never replace blank cells with zero; declare a distinct out-of-range value (such as 999) in the **Missing** column.
+4. **Reverse-Scored Items:** Recode negatively worded statements via **Transform > Recode into Different Variables** before creating dimension totals.
+
+While single Likert-type items remain ordinal, psychometric evidence confirms that parametric procedures are robust for validated multi-item Likert composite scores (Norman, 2010; Sullivan & Artino, 2013). For descriptive interpretation of 5-point means, apply the standard 0.80 interval width:
+
+| 5-Point Likert Mean Interval | Agreement / Evaluation Level | Analytical Interpretation |
+| :---: | :--- | :--- |
+| **1.00 – 1.80** | Strongly Disagree (Very Low) | Pronounced negative perception or deficit |
+| **1.81 – 2.60** | Disagree (Low) | Below-benchmark endorsement |
+| **2.61 – 3.40** | Neutral (Moderate) | Indecisive or polarized response pattern |
+| **3.41 – 4.20** | Agree (High) | Favorable endorsement across respondents |
+| **4.21 – 5.00** | Strongly Agree (Very High) | Strong consensus or high satisfaction |
+
+## 2. Missing Data Diagnostics (Little's MCAR) and Multiple Response Sets
+
+Imputing blanks blindly or running listwise deletion without auditing missingness patterns can bias survey estimates (Little, 1988):
+
+- **Little's MCAR Test:** Open **Analyze > Missing Value Analysis**, transfer quantitative scale items, and check **EM**. A non-significant Little's MCAR result (**p > .05**) supports Missing Completely at Random; when missingness stays below 5%, EM estimation or pairwise deletion is defensible and transparent. Always document exact case exclusions, missing-value percentages per variable, and any imputation method in the Methods section so reviewers can verify reproducibility.
+- **Multiple Response Sets:** Check-all-that-apply questions ("Which statistical tools do you use?") must never be stored as comma-separated strings. Encode each option as a separate binary column (**0 = No, 1 = Yes**), then group them under **Analyze > Multiple Response > Define Variable Sets** (Counted Value = 1) to generate clean percentage-of-responses and percentage-of-cases tables alongside frequency counts. Save the exact SPSS Syntax script for every recode and variable-set step to ensure full auditability across journal revision rounds.
+
+## 3. SPSS Survey Data Analysis for Crosstabs, Chi-Square, and Cramér's V
+
+To test independence between two categorical survey variables, apply Pearson's Chi-Square procedure alongside effect sizes and cell-level diagnostics (McHugh, 2013):
+
+1. Navigate to **Analyze > Descriptive Statistics > Crosstabs**, placing the grouping factor in **Row(s)** and the categorical outcome in **Column(s)**.
+2. Under **Statistics**, enable **Chi-square** and **Phi and Cramer's V**.
+3. Under **Cells**, select **Observed**, **Expected**, **Row Percentages**, and **Adjusted Standardized Residuals**.
+4. **Expected Count Rule:** Whenever more than **20% of cells** have expected frequencies below 5, report **Fisher's Exact Test** (for 2×2 tables) or the **Fisher-Freeman-Halton** exact test (for larger tables) rather than asymptotic Pearson Chi-Square (McHugh, 2013).
+5. **Pinpointing Cell Drivers:** Adjusted standardized residuals exceeding **±1.96** identify the exact categories driving statistical significance.
+
+## 4. Worked Survey Dataset Example (N = 264) and APA 7 Crosstab Table
+
+The illustrative graduate-researcher survey below (N = 264) examines associations between academic rank and primary statistical workflow. Missingness was 1.8% and confirmed MCAR via Little's test (χ² = 14.20, p = .41).
+
+| Academic Stage (N = 264) | Descriptive Only n (%) | Regression & ANOVA n (%) | SEM & Advanced Models n (%) | Total n (%) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Master's Students (n = 112)** | 48 (42.9%)* | 44 (39.3%) | 20 (17.9%)* | 112 (100%) |
+| **Doctoral Candidates (n = 88)** | 19 (21.6%) | 38 (43.2%) | 31 (35.2%) | 88 (100%) |
+| **Faculty Members (n = 64)** | 12 (18.8%)* | 24 (37.5%) | 28 (43.8%)* | 64 (100%) |
+
+*Note.* Pearson χ²(4, N = 264) = 18.42, p < .001, Cramér's V = .26 (medium-to-large association). Asterisks denote cells with |adjusted standardized residual| > 1.96.
+
+**Sample APA 7 Results Paragraph:** The association between academic stage and primary analytical approach was evaluated using Pearson's chi-square test of independence (Appelbaum et al., 2018; McHugh, 2013). Zero cells exhibited expected counts below 5, and the relationship was statistically significant with a medium-to-large effect size, χ²(4, N = 264) = 18.42, p < .001, Cramér's V = .26. Residual inspection indicated that master's students relied disproportionately on descriptive methods (z = 2.84), whereas faculty members selected SEM and advanced modeling significantly more often (z = 2.61).
+
+To verify internal consistency of Likert composites, read our [Cronbach's alpha guide](/en/blog/cronbachs-alpha) and [validity and reliability analysis guide](/en/blog/validity-and-reliability-analysis); for educational pretest-posttest interventions, visit our [ANCOVA SPSS analysis guide](/en/blog/spss-ile-egitimde-ogrenme-duzeylerini-analiz-etme).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### Should Likert scale surveys be analyzed with parametric or non-parametric tests?
+
+Single ordinal survey items warrant non-parametric tests such as Mann-Whitney U or Kruskal-Wallis, whereas validated multi-item Likert composite scores meeting distributional checks support parametric t-tests, ANOVA, and regression (Norman, 2010).
+
+### How should missing survey data below 5% be handled in SPSS?
+
+Verify randomness first with Little's MCAR test (p > .05); below 5% MCAR missingness, EM imputation or pairwise deletion produces unbiased estimates when documented transparently.
+
+### What if more than 20% of Chi-Square cells have expected counts under 5?
+
+Report Fisher's Exact Test in 2×2 tables, or merge sparse categories conceptually / run the Fisher-Freeman-Halton exact test for larger contingency tables (McHugh, 2013).
+
+### How are check-all-that-apply survey questions entered into SPSS?
+
+Code each response option as its own 0/1 binary variable and combine them via **Analyze > Multiple Response > Define Variable Sets** so SPSS computes accurate response and case percentages.
+
+## 6. Expert Support for Academic Survey Research
+
+Delivering publication-grade **SPSS survey data analysis**—from clean Excel import, reverse-coded Likert composites, and Little's MCAR audits to Multiple Response tables and Chi-Square diagnostics—requires disciplined workflow control. Kutup Akademi's doctoral team provides labeled .sav files, complete .spv outputs, reproducible syntax, and journal-ready APA 7 tables.
+
+Review our technical deliverables on the [SPSS data analysis](/en/spss-veri-analizi-yaptirma-2) page, request a clear scope via our [price quote form](/en/fiyat-talebi), or message our specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Little, R. J. A. (1988). A test of missing completely at random for multivariate data with missing values. *Journal of the American Statistical Association*, 83(404), 1198–1202. https://doi.org/10.1080/01621459.1988.10478722
+- McHugh, M. L. (2013). The chi-square test of independence. *Biochemia Medica*, 23(2), 143–149. https://doi.org/10.11613/BM.2013.018
+- Norman, G. (2010). Likert scales, levels of measurement and the "laws" of statistics. *Advances in Health Sciences Education*, 15(5), 625–632. https://doi.org/10.1007/s10459-010-9222-y
+- Sullivan, G. M., & Artino, A. R. (2013). Analyzing and interpreting data from Likert-type scales. *Journal of Graduate Medical Education*, 5(4), 541–542. https://doi.org/10.4300/JGME-5-4-18`,
+    },
+  },
+  {
+    slug: 'spss-ile-egitimde-ogrenme-duzeylerini-analiz-etme',
+    keywords: 'ön test son test, kovaryans nedir, kovaryans analizi, ancova, ancova nedir, bağımlı örneklem t testi, yarı deneysel desen, eta kare, etki büyüklüğü, APA 7, ANCOVA SPSS analysis',
+    lastModified: '2026-12-30T08:00:00.000Z',
+    coverImage: 'on-test-son-test-spss-ancova-egitim-kapak-tr.webp',
+    coverImageEn: 'ancova-spss-analysis-pretest-posttest-cover-en.webp',
+    tr: {
+      title: 'Eğitim Araştırmalarında Ön Test Son Test Analizi: Yarı Deneysel Desen ve SPSS ANCOVA',
+      description: 'Ön test son test kontrol gruplu yarı deneysel desenlerde SPSS ANCOVA (kovaryans analizi), eğim homojenliği, kısmi eta kare ve APA 7 rehberi.',
+      summary: '- Eğitim bilimlerinde tek gruplu ve ön test son test kontrol gruplu yarı deneysel desenler için doğru SPSS test seçimini netleştirir.\n- Tek yönlü ANCOVA (kovaryans analizi) adımlarını, regresyon eğimleri homojenliği (p > .05) kontrolünü ve düzeltilmiş ortalamaları (EM Means) gösterir.\n- Kısmi eta kare (η²p) etki büyüklüğü yorumuyla N=68 örnek eğitim senaryosu ve APA 7 raporlama tablosunu içerir.',
+      coverAlt: 'Ön test son test, yarı deneysel desen, SPSS ANCOVA kovaryans analizi ve kısmi eta kare eğitim istatistiği kapak görseli',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# Eğitim Araştırmalarında Ön Test Son Test Analizi: Yarı Deneysel Desen ve SPSS ANCOVA
+
+Eğitim bilimlerinde **ön test son test** verilerinin [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) ile analizi; deney ve kontrol sınıflarının başlangıç başarı düzeylerini istatistiksel olarak eşitleyen **kovaryans analizi (ANCOVA)**, regresyon eğimlerinin homojenliği sınaması, düzeltilmiş son-test ortalamaları ve **kısmi eta kare (η²p)** etki büyüklüğü hesaplaması sürecidir. Hakemli eğitim dergileri ve lisansüstü tez jürileri, yarı deneysel sınıflarda yalnızca ham fark değil başlangıç kontrolü arar.
+
+## 1. Ön Test Son Test Kontrol Gruplu Desenlerde Doğru Test Seçimi
+
+Okul ortamında öğrencileri sınıflara tamamen rastgele dağıtmak çoğu zaman mümkün olmadığından eğitim tezlerinin büyük bölümü **yarı deneysel desen** ile yürütülür. Araştırma desenine göre kullanılacak temel istatistiksel testler aşağıdaki karar matrisinde özetlenmiştir:
+
+| Eğitim Araştırma Deseni | Örneklem / Varsayım Koşulu | Önerilen SPSS Analizi | Neden Tercih Edilir? |
+| :--- | :--- | :--- | :--- |
+| **Tek Gruplu Ön Test–Son Test** | Fark puanları normal dağılıyor | **Bağımlı Örneklem t-Testi** | Aynı grubun uygulama öncesi–sonrası ortalama kazanımını ölçer |
+| **Tek Gruplu (Küçük / Çarpık)** | n < 20 veya normal dağılmıyor | **Wilcoxon İşaretli Sıralar** | Sıralı veya çarpık başarı puanlarında parametrik olmayan güvenli çözüm |
+| **Deney + Kontrol (Yarı Deneysel)** | Eğim homojenliği (p > .05) sağlanıyor | **Tek Yönlü ANCOVA** | Ön-testi kovaryant olarak sabitler, istatistiksel gücü en yüksek yöntemdir |
+| **Deney + Kontrol + Kalıcılık (3+ Zaman)** | Karma desen, 3+ ölçüm dalgası | **Tekrarlı Ölçümlerde Karma ANOVA** | Grup × Zaman etkileşimini ve kalıcılık seyrini tek modelde sınar |
+
+Araştırmacıların sık yaptığı hata, iki grubun yalnızca kazanç puanlarını (Son-Test − Ön-Test) bağımsız t-testi ile karşılaştırmaktır. Metodoloji literatürü, başlangıçtaki küçük puan dengesizliklerinin ve ortalamaya gerileme (regression to the mean) etkisinin kazanç puanı analizini yanlılaştırdığını; buna karşın ön-testin kovaryant alındığı **ANCOVA** modelinin çok daha yüksek istatistiksel güç ve tarafsızlık sunduğunu kanıtlamıştır (Vickers & Altman, 2001; Dimitrov & Rumrill, 2003).
+
+## 2. Kovaryans Nedir? SPSS'te Tek Yönlü ANCOVA ve Eğim Homojenliği
+
+Peki **kovaryans nedir** ve **ancova nedir**? Kovaryans, iki sürekli değişkenin birlikte değişim yönünü ifade eder; **kovaryans analizi** (Analysis of Covariance — **ANCOVA**) ise grupların son-test başarı ortalamalarını, ön-test başarı puanının doğrusal etkisinden arındırarak karşılaştıran genel doğrusal modeldir. SPSS'te yarı deneysel sınıf verisi için tek yönlü ANCOVA şu beş adımda uygulanır:
+
+1. **Regresyon Eğimlerinin Homojenliği Ön Testi (Zorunlu):** **Analyze > General Linear Model > Univariate** penceresine SonTest'i **Dependent Variable**, Grup'u (Deney=1, Kontrol=2) **Fixed Factor(s)** ve OnTest'i **Covariate(s)** kutusuna yerleştirin. **Model > Build Terms** üzerinden **Grup**, **OnTest** ve **Grup * OnTest** etkileşimini ekleyip çalıştırın. Çıktıda **Grup * OnTest** etkileşimi anlamsız (**p > .05**) çıkarsa eğim homojenliği sağlanmıştır.
+2. **Ana ANCOVA Modelini Kurma:** Etkileşim anlamsız doğrulandıktan sonra **Model** penceresini tekrar **Full factorial** ayarına döndürün.
+3. **Düzeltilmiş Ortalamalar (EM Means):** **EM Means** penceresinde Grup değişkenini sağa aktarın, **Compare main effects** kutusunu işaretleyip **Bonferroni** düzeltmesini seçin.
+4. **Varsayım ve Etki Büyüklüğü Seçenekleri:** **Options** penceresinden **Descriptive statistics**, **Estimates of effect size** (Partial Eta Squared) ve varyans homojenliği için **Homogeneity tests** (Levene testi) kutularını işaretleyin.
+5. **Çıktı Denetimi:** Levene testinin p > .05 olduğunu doğrulayın, Tests of Between-Subjects Effects tablosundan Grup satırının F, p ve η²p değerlerini okuyun.
+
+## 3. Kısmi Eta Kare (η²p) ve Eğitim Araştırmalarında Etki Büyüklüğü
+
+Yalnızca p < .05 raporlamak uygulanan öğretim yönteminin sınıfta ne kadar güçlü bir öğrenme farkı yarattığını göstermez. Eğitim araştırmalarında ANCOVA için standart **etki büyüklüğü** ölçütü kısmi **eta kare** (η²p) katsayısıdır ve Richardson (2011) referans eşikleriyle yorumlanır:
+
+- **η²p = .01:** Küçük etki (son-test varyansının %1'i öğretim müdahalesiyle açıklanır).
+- **η²p = .06:** Orta etki (eğitim müdahalelerinde pratik olarak anlamlı kabul edilen eşik).
+- **η²p ≥ .14:** Büyük etki (güçlü pedagojik öğrenme kazanımı).
+
+Buna ek olarak, deneysel bir eğitim araştırmasının pratik değerini tartışırken yalnızca F istatistiğini değil, düzeltilmiş son-test ortalamaları arasındaki ham puan farkını ve %95 güven aralığını birlikte vermek hakemlerin çalışmanın sınıf içi etkisini doğrudan değerlendirmesini kolaylaştırır. Örneklem büyüklüğü küçük olduğunda yüksek kısmi eta kare değerleri geniş güven aralıkları taşıyabileceğinden, etki büyüklüğünü daima sınıf mevcudu ve ölçme aracının güvenirliğiyle birlikte yorumlayın.
+
+## 4. Örnek Yarı Deneysel Eğitim Senaryosu (N = 68) ve APA 7 ANCOVA Tablosu
+
+Aşağıdaki gösterim amaçlı STEM öğretim araştırması (N = 68; 34 deney, 34 kontrol öğrencisi), 8 haftalık probleme dayalı öğrenme uygulamasının 100 puanlık başarı testi üzerindeki etkisini ön-test kovaryans kontrolüyle değerlendirmektedir. Regresyon eğimleri homojenliği (F(1, 64) = 0.84, p = .36) ve Levene varyans homojenliği (p = .48) sağlanmıştır.
+
+| Grup (N = 68) | Ön-Test Ort. (SS) | Ham Son-Test Ort. (SS) | Düzeltilmiş Son-Test Ort. (SH) | F(1, 65) | p | Kısmi η² |
+| :--- | :---: | :---: | :---: | :---: | :---: | ---: |
+| **Deney Grubu (n = 34)** | 54.20 (8.90) | 78.60 (7.40) | **78.22 (1.18)** | 21.84 | < .001 | .25 |
+| **Kontrol Grubu (n = 34)** | 52.80 (9.10) | 65.40 (8.10) | **65.78 (1.18)** | — | — | — |
+
+*Not.* Kovaryant (ön-test başarı puanı) = 53.50 düzeyinde sabitlenmiştir. Düzeltilmiş ortalama farkı = 12.44 puan, %95 GA [7.12, 17.76], Bonferroni p < .001.
+
+**APA 7 Örnek Raporlama Cümlesi:** Sekiz haftalık öğretim müdahalesinin akademik başarı üzerindeki etkisi, ön-test puanlarının kovaryant olarak kontrol edildiği tek yönlü ANCOVA ile test edilmiştir (Appelbaum vd., 2018; Dimitrov & Rumrill, 2003). Regresyon eğimlerinin homojenliği (F(1, 64) = 0.84, p = .36) ve varyans eşitliği (p = .48) varsayımları karşılanmıştır. Ön-test puanları kontrol altına alındığında deney grubunun düzeltilmiş son-test ortalaması (Ort. = 78.22, SH = 1.18), kontrol grubuna (Ort. = 65.78, SH = 1.18) kıyasla istatistiksel olarak anlamlı ve büyük etki düzeyinde yüksek bulunmuştur, F(1, 65) = 21.84, p < .001, η²p = .25 (Richardson, 2011).
+
+Başarı testinizin madde güçlüğü ve KR-20 güvenirliği için [madde güçlük indeksi ve KR-20 analizi](/blog/spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir), anket veri hazırlığı için [Likert ölçeği ve SPSS veri girişi](/blog/spss-anket-verisi-analizi), motivasyon alt boyutları için [akademik motivasyon ölçeği SPSS rehberi](/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir) yazılarımızı inceleyebilirsiniz.
+
+## 5. Sık Sorulan Sorular (SSS)
+
+### Deney ve kontrol gruplarının ön-test puanları başlangıçta farklı çıkarsa ne yapılmalıdır?
+
+Yarı deneysel sınıflarda başlangıç farkı sık görülür; bu durumda kazanç puanı t-testi yerine ön-testi kovaryant alan Tek Yönlü ANCOVA uygulanarak grupların başlangıç farkı matematiksel olarak eşitlenir (Vickers & Altman, 2001).
+
+### Regresyon eğimlerinin homojenliği testi p < .05 çıkarsa ANCOVA uygulanabilir mi?
+
+Hayır. Grup × Ön-Test etkileşiminin anlamlı çıkması, öğretim müdahalesinin düşük ve yüksek ön-bilgili öğrencilerde farklı çalıştığını gösterir; bu durumda standart ANCOVA yerine Johnson–Neyman etkileşim analizi veya düzey bazlı regresyon raporlanmalıdır.
+
+### Sınıf mevcudu küçükse (n < 20) başarı puanları hangi testle analiz edilir?
+
+Normal dağılım varsayımı sağlanmıyorsa grup içi değişim için Wilcoxon İşaretli Sıralar Testi, deney ve kontrol gruplarının kazanım farkı için ise Mann–Whitney U Testi ile Medyan (IQR) ve etki büyüklüğü (r) raporlanır.
+
+### Tek Yönlü ANCOVA ile 2×2 Karma ANOVA arasındaki temel fark nedir?
+
+ANCOVA ön-testi istatistiksel kontrol değişkeni (kovaryant) olarak kullanıp düzeltilmiş son-test ortalamalarını kıyaslar; 2×2 Karma ANOVA ise ön-test ve son-testi tekrarlı ölçüm faktörü yapıp Grup × Zaman etkileşimini inceler.
+
+## 6. Eğitim Bilimleri Tez ve Makaleleriniz İçin Uzman SPSS Desteği
+
+Eğitim bilimleri makaleleri, yüksek lisans ve doktora tezlerinde **ön test son test** yarı deneysel desenleri, regresyon eğimi homojenliği sınaması, SPSS ANCOVA düzeltilmiş ortalamaları ve kısmi eta kare raporlaması metodolojik hassasiyet ister. Kutup Akademi doktora düzeyindeki ekibi; temizlenmiş .sav veri dosyası, tam .spv çıktısı, syntax ve hakem standartlarında APA 7 tablolarını zamanında teslim eder.
+
+Uçtan uca analiz kapsamımız için [SPSS analizi yaptırma](/spss-analizi-yaptirma) sayfamızı ziyaret edebilir, çalışmanıza özel net teklif için [fiyat talebi formunu](/fiyat-talebi) doldurabilir veya doğrudan [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize ulaşabilirsiniz.
+
+## Kaynakça
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Dimitrov, D. M., & Rumrill, P. D. (2003). Pretest-posttest designs and measurement of change. *Work*, 20(2), 159–165. https://doi.org/10.3233/WOR-2003-00285
+- Richardson, J. T. E. (2011). Eta squared and partial eta squared as measures of effect size in educational research. *Educational Research Review*, 6(2), 135–147. https://doi.org/10.1016/j.edurev.2010.12.001
+- Vickers, A. J., & Altman, D. G. (2001). Statistics notes: Analysing controlled trials with baseline and follow up measurements. *BMJ*, 323(7321), 1123–1124. https://doi.org/10.1136/bmj.323.7321.1123`,
+    },
+    en: {
+      title: 'ANCOVA SPSS Analysis for Pretest-Posttest & Quasi-Experimental Education Studies',
+      description: 'Run ANCOVA SPSS analysis for pretest-posttest quasi-experimental education studies: slope homogeneity, adjusted means, partial eta squared.',
+      summary: '- Clarifies test selection across single-group and pretest-posttest control-group quasi-experimental designs in education research.\n- Details one-way ANCOVA SPSS analysis steps including homogeneity of regression slopes (p > .05), Levene checks, and Bonferroni EM Means.\n- Presents Richardson (2011) partial eta squared benchmarks alongside a worked N=68 STEM classroom dataset and APA 7 table.',
+      coverAlt: 'ANCOVA SPSS analysis guide cover showing pretest-posttest adjusted means, regression slope homogeneity, and partial eta squared',
+      introduction: '',
+      goal: '',
+      steps: [],
+      checks: [],
+      mistakes: [],
+      faq: [],
+      customContent: `# ANCOVA SPSS Analysis for Pretest-Posttest & Quasi-Experimental Education Studies
+
+Executing a rigorous **ANCOVA SPSS analysis** in [IBM SPSS Statistics](https://www.ibm.com/products/spss-statistics) allows educational researchers to evaluate quasi-experimental pretest-posttest interventions while statistically controlling baseline achievement differences, verifying **homogeneity of regression slopes**, extracting **adjusted posttest means**, and reporting **partial eta squared (η²p)** under APA 7 guidelines. Peer reviewers routinely prefer baseline-adjusted ANCOVA over raw gain scores.
+
+## 1. Choosing the Right Test for Pretest-Posttest Educational Designs
+
+Because intact school classrooms rarely permit true random assignment, most educational evaluations use quasi-experimental designs. Match your design and sample conditions to the appropriate procedure below:
+
+| Educational Research Design | Sample / Assumption Profile | Recommended SPSS Test | Methodological Rationale |
+| :--- | :--- | :--- | :--- |
+| **Single-Group Pretest–Posttest** | Normal difference scores | **Paired-Samples t-Test** | Evaluates within-group mean learning gain |
+| **Single-Group (Small / Skewed)** | n < 20 or non-normal | **Wilcoxon Signed-Rank Test** | Robust non-parametric alternative for skewed scores |
+| **Control-Group Quasi-Experimental** | Parallel slopes (p > .05) | **One-Way ANCOVA** | Adjusts posttest for baseline score; highest statistical power |
+| **Control-Group + Retention (3+ Waves)** | Multi-wave longitudinal | **Mixed Repeated-Measures ANOVA** | Evaluates Group × Time interaction and long-term retention |
+
+Comparing simple gain scores (Posttest − Pretest) via an independent t-test suffers from regression-to-the-mean artifacts whenever groups differ slightly at baseline. Methodological benchmarks demonstrate that one-way ANCOVA using pretest scores as a covariate yields greater power and unbiased treatment estimates (Vickers & Altman, 2001; Dimitrov & Rumrill, 2003).
+
+## 2. Step-by-Step ANCOVA SPSS Analysis and Slope Homogeneity Testing
+
+Follow these five steps inside IBM SPSS to verify every core assumption before interpreting group differences:
+
+1. **Test Homogeneity of Regression Slopes (Mandatory First Step):** Navigate to **Analyze > General Linear Model > Univariate**, move Posttest to **Dependent Variable**, Group (Treatment=1, Control=2) to **Fixed Factor(s)**, and Pretest to **Covariate(s)**. Under **Model > Build Terms**, include **Group**, **Pretest**, and the interaction **Group * Pretest**. A non-significant interaction (**p > .05**) confirms parallel slopes across groups.
+2. **Fit the Main ANCOVA Model:** Return to **Model** and switch back to **Full factorial** so the interaction term is dropped from the final adjusted estimate.
+3. **Request Adjusted Means (EM Means):** Open **EM Means**, transfer Group to Display Means for, check **Compare main effects**, and choose **Bonferroni** adjustment.
+4. **Enable Effect Size and Variance Diagnostics:** Under **Options**, check **Descriptive statistics**, **Estimates of effect size** (Partial Eta Squared), and **Homogeneity tests** (Levene's test).
+5. **Inspect Core Output Tables:** Verify Levene's test (p > .05), then extract the Group row F-ratio, exact p-value, and η²p from Tests of Between-Subjects Effects alongside adjusted means from Estimated Marginal Means.
+
+## 3. Interpreting Partial Eta Squared (η²p) in Educational Research
+
+Statistical significance alone does not convey instructional impact. Under Richardson's (2011) guidelines for educational research, interpret partial eta squared (η²p) as the proportion of unexplained posttest variance accounted for by the intervention:
+
+- **η²p = .01:** Small practical learning effect.
+- **η²p = .06:** Medium effect—commonly regarded as educationally meaningful in classroom trials.
+- **η²p ≥ .14:** Large instructional effect indicating substantial achievement gain.
+
+## 4. Worked Quasi-Experimental Classroom Dataset (N = 68) and APA 7 Table
+
+The illustrative STEM classroom study below (N = 68; 34 experimental, 34 control students) evaluates an 8-week problem-based curriculum on a 100-point achievement test. Homogeneity of regression slopes (F(1, 64) = 0.84, p = .36) and Levene's variance equality (p = .48) were satisfied.
+
+| Classroom Group (N = 68) | Pretest M (SD) | Raw Posttest M (SD) | Adjusted Posttest M (SE) | F(1, 65) | p | Partial η² |
+| :--- | :---: | :---: | :---: | :---: | :---: | ---: |
+| **Experimental (n = 34)** | 54.20 (8.90) | 78.60 (7.40) | **78.22 (1.18)** | 21.84 | < .001 | .25 |
+| **Control (n = 34)** | 52.80 (9.10) | 65.40 (8.10) | **65.78 (1.18)** | — | — | — |
+
+*Note.* Covariate (pretest achievement score) evaluated at M = 53.50. Adjusted mean difference = 12.44 points, 95% CI [7.12, 17.76], Bonferroni p < .001.
+
+**Sample APA 7 Results Paragraph:** The instructional effect on posttest achievement was evaluated using a one-way ANCOVA controlling for baseline pretest scores (Appelbaum et al., 2018; Dimitrov & Rumrill, 2003). Both homogeneity of regression slopes (F(1, 64) = 0.84, p = .36) and Levene's test of variance equality (p = .48) were met. After adjusting for pretest scores, students in the experimental group achieved significantly higher posttest scores (Adjusted M = 78.22, SE = 1.18) than control students (Adjusted M = 65.78, SE = 1.18), with a large effect size, F(1, 65) = 21.84, p < .001, η²p = .25 (Richardson, 2011).
+
+For achievement test item difficulty and KR-20 reliability, review our [item analysis SPSS guide](/en/blog/spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir); for questionnaire preparation, see our [SPSS survey data analysis guide](/en/blog/spss-anket-verisi-analizi); for student motivation subscales, read our [academic motivation scale SPSS guide](/en/blog/spss-ile-psikolojik-motivasyon-testi-veri-analizi-nasil-yapilir).
+
+## 5. Frequently Asked Questions (FAQ)
+
+### What if experimental and control groups differ slightly on the pretest?
+
+Baseline imbalance is common in quasi-experimental classrooms; entering the pretest as a covariate in one-way ANCOVA adjusts posttest means mathematically and delivers higher statistical power than gain-score t-tests (Vickers & Altman, 2001).
+
+### Can I still run ANCOVA if homogeneity of regression slopes is violated (p < .05)?
+
+No. A significant Group × Pretest interaction means the treatment effect depends on students' prior achievement level; report a Johnson–Neyman moderated regression instead of standard ANCOVA.
+
+### Which test fits small classrooms (n < 20) with non-normal achievement scores?
+
+Use the Wilcoxon Signed-Rank Test for within-group pre–post change and the Mann–Whitney U Test on change scores between groups, reporting Medians (IQR) and effect size r.
+
+### How does one-way ANCOVA differ from a 2×2 Mixed ANOVA?
+
+One-way ANCOVA treats pretest as a covariate to compare baseline-adjusted posttest means, whereas 2×2 Mixed ANOVA treats pretest and posttest as repeated measures to test the Group × Time interaction.
+
+## 6. Expert Support for Educational Research and Dissertations
+
+Delivering a publication-ready **ANCOVA SPSS analysis**—from slope homogeneity verification and Bonferroni adjusted means to partial eta squared and APA 7 classroom tables—demands careful statistical oversight. Kutup Akademi's doctoral team provides cleaned .sav files, complete .spv outputs, reproducible syntax, and journal-ready Word tables.
+
+Explore full deliverables on our [SPSS analysis service](/en/spss-analizi-yaptirma) page, submit your research scope via our [price quote form](/en/fiyat-talebi), or message our specialists directly on [WhatsApp](https://wa.me/905078334417).
+
+## References
+
+- Appelbaum, M., Cooper, H., Kline, R. B., Mayo-Wilson, E., Nezu, A. M., & Rao, S. M. (2018). Journal article reporting standards for quantitative research in psychology: The APA Publications and Communications Board task force report. *American Psychologist*, 73(1), 3–25. https://doi.org/10.1037/amp0000191
+- Dimitrov, D. M., & Rumrill, P. D. (2003). Pretest-posttest designs and measurement of change. *Work*, 20(2), 159–165. https://doi.org/10.3233/WOR-2003-00285
+- Richardson, J. T. E. (2011). Eta squared and partial eta squared as measures of effect size in educational research. *Educational Research Review*, 6(2), 135–147. https://doi.org/10.1016/j.edurev.2010.12.001
+- Vickers, A. J., & Altman, D. G. (2001). Statistics notes: Analysing controlled trials with baseline and follow up measurements. *BMJ*, 323(7321), 1123–1124. https://doi.org/10.1136/bmj.323.7321.1123`,
+    },
+  },
+  {
     slug: 'ingilizce-tez-yazma',
     keywords: 'İngilizce tez yazımı, akademik İngilizce, tez danışmanlığı, akademik dil, English thesis writing',
     lastModified: '2026-12-04T00:00:00.000Z',

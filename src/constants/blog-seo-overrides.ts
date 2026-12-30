@@ -90,8 +90,24 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
     },
   },
   'spss-anket-verisi-analizi': {
-    tr: { seoTitle: 'SPSS Anket Verisi Analizi: Veri Girişi, Analiz ve Yorum' },
-    en: { seoTitle: 'SPSS Survey Data Analysis: Entry, Testing and Interpretation' },
+    tr: {
+      seoTitle: 'Likert Ölçeği, SPSS Veri Girişi ve Ki-Kare Anket Analizi',
+      description: 'Likert ölçeği puanlama, Excelden SPSS veri girişi, Little MCAR kayıp veri, Çoklu Yanıt, Çapraz Tablo, Ki-Kare (Cramér V) ve APA 7 rehberi.',
+    },
+    en: {
+      seoTitle: 'SPSS Survey Data Analysis: Likert, Missing Data & Chi-Sq',
+      description: 'Master SPSS survey data analysis: Excel import, Likert scale scoring, Little MCAR missing data, Multiple Response sets, Chi-Square & APA 7.',
+    },
+  },
+  'spss-ile-egitimde-ogrenme-duzeylerini-analiz-etme': {
+    tr: {
+      seoTitle: 'Ön Test Son Test, ANCOVA (Kovaryans Analizi) ve SPSS',
+      description: 'Ön test son test kontrol gruplu yarı deneysel desenlerde SPSS ANCOVA (kovaryans analizi), eğim homojenliği, kısmi eta kare ve APA 7 rehberi.',
+    },
+    en: {
+      seoTitle: 'ANCOVA SPSS Analysis: Pretest-Posttest & Education Guide',
+      description: 'Run ANCOVA SPSS analysis for pretest-posttest quasi-experimental education studies: slope homogeneity, adjusted means, partial eta squared.',
+    },
   },
   'spss-ile-duygularin-analizi': {
     tr: {
