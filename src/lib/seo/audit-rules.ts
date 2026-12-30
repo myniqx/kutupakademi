@@ -437,22 +437,22 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
   },
   'spss-ile-sosyal-beceriler-ve-etkilesim-analizi': {
     tr: {
-      focus: 'sosyal beceri ölçeği SPSS',
-      secondary: ['empati ölçeği', 'iletişim becerileri', 'MANOVA', 'korelasyon', 'alt boyut', 'SPSS', 'APA 7'],
+      focus: 'sosyal beceri ölçeği',
+      secondary: ['iletişim becerileri ölçeği', 'empati ölçeği', 'manova nedir', 'manova analizi', 'box m testi', 'Pillai', 'SPSS', 'APA 7'],
     },
     en: {
       focus: 'social skills scale SPSS',
-      secondary: ['empathy scale', 'communication skills', 'MANOVA', 'correlation', 'subscales', 'SPSS', 'APA 7'],
+      secondary: ['Social Skills Inventory', 'Empathy Quotient', 'MANOVA', 'Box M test', 'Pillai trace', 'Bonferroni', 'APA 7'],
     },
   },
   'spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir': {
     tr: {
-      focus: 'zeka ve yetenek testi SPSS',
-      secondary: ['madde güçlüğü', 'ayırt edicilik', 'KR-20', 'norm puanı', 'psikometri', 'SPSS', 'APA 7'],
+      focus: 'madde güçlük indeksi',
+      secondary: ['madde ayırt edicilik indeksi', 'z puanı hesaplama', 't puanı hesaplama', 'z ve t puanı', 'KR-20', 'Kuder Richardson', 'madde analizi', 'APA 7'],
     },
     en: {
-      focus: 'intelligence aptitude test SPSS',
-      secondary: ['item difficulty', 'discrimination', 'KR-20', 'standardized norms', 'psychometrics', 'SPSS', 'APA 7'],
+      focus: 'item analysis SPSS',
+      secondary: ['item difficulty', 'item discrimination', 'KR-20', 'point-biserial', 'Z score', 'T score', 'aptitude test', 'APA 7'],
     },
   },
   'norolojik-rehabilitasyon-arastirmalarinda-spss-analizi-yaptirmak': {

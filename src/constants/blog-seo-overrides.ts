@@ -163,13 +163,25 @@ const BLOG_SEO_OVERRIDES: Record<string, BlogSeoOverride> = {
       description: "Competitor analysis with SPSS helps businesses examine their competitors' strengths and weaknesses with data and make informed decisions.",
     },
   },
-  'spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir': {
-    tr: { seoTitle: 'SPSS ile Zeka ve Yetenek Testi Verisi Nasıl Analiz Edilir?' },
+  'spss-ile-sosyal-beceriler-ve-etkilesim-analizi': {
+    tr: {
+      seoTitle: 'Sosyal Beceri Ölçeği, Empati ve SPSS MANOVA Analizi',
+      description: "Sosyal beceri ölçeği (SSI), İBDÖ, Empati Ölçeği (EQ), SPSS MANOVA, Box's M, Pillai's Trace ve APA 7 raporlama rehberini hemen inceleyin.",
+    },
     en: {
-      seoTitle: 'How to Analyze Intelligence and Aptitude Test Data in SPSS',
-      // Çeviri hatası: "yetenek testi" = aptitude test; "Zeka" çevrilmemişti.
-      title: 'How to Perform Data Analysis in Intelligence and Aptitude Test Research Using SPSS',
-      description: 'Learn how to analyze data from intelligence and aptitude test research using SPSS. Contact us for detailed information.',
+      seoTitle: 'Social Skills Scale SPSS: Empathy & MANOVA Guide',
+      description: "Master social skills scale SPSS analysis for SSI and Empathy Quotient: Box's M, Pillai's Trace MANOVA, Bonferroni follow-ups, and APA 7 tables.",
+    },
+  },
+  'spss-ile-zeka-ve-yetenek-testleri-arastirmalarinda-veri-analizi-nasil-yapilir': {
+    tr: {
+      seoTitle: 'Madde Güçlük İndeksi, KR-20, Z/T Puanı ve SPSS Analizi',
+      description: 'Madde güçlük indeksi (p), madde ayırt edicilik (r), KR-20 güvenirlik, SPSS Z/T puanı hesaplama ve zeka-yetenek testi APA 7 analiz rehberi.',
+    },
+    en: {
+      seoTitle: 'Item Analysis SPSS: Difficulty, KR-20 & Z/T Score Guide',
+      title: 'Item Analysis SPSS: Cognitive & Aptitude Test Difficulty, KR-20 and Z/T Guide',
+      description: 'Learn item analysis SPSS workflows for aptitude and cognitive tests: difficulty (p), point-biserial r, KR-20 reliability, Z/T norms, and APA 7.',
       contentReplacements: [
         ['intelligence and talent', 'intelligence and aptitude'],
         ['Intelligence and Talent', 'Intelligence and Aptitude'],
