@@ -527,22 +527,22 @@ export const DEFAULT_PAGE_KEYWORDS: Record<
   },
   'piyasa-arastirmasi-icin-spss-analizi': {
     tr: {
-      focus: 'piyasa araştırması SPSS analizi',
-      secondary: ['pazar araştırması', 'segmentasyon', 'anket analizi', 'ki-kare', 'regresyon', 'SPSS'],
+      focus: 'kümeleme analizi',
+      secondary: ['kümeleme analizi nedir', 'k means nedir', 'k means algoritması', 'hiyerarşik kümeleme', 'dendrogram nedir', 'müşteri segmentasyonu', 'piyasa araştırması', 'diskriminant analizi', 'APA 7'],
     },
     en: {
-      focus: 'market research SPSS analysis',
-      secondary: ['segmentation', 'survey analysis', 'chi-square', 'regression', 'consumer insights', 'SPSS'],
+      focus: 'cluster analysis SPSS',
+      secondary: ['K-Means clustering', 'hierarchical cluster', 'Ward method', 'dendrogram', 'market segmentation', 'Z-score standardization', 'discriminant analysis', 'APA 7'],
     },
   },
   'tuketici-arastirmalari-icin-spss-analizi': {
     tr: {
-      focus: 'tüketici araştırmaları SPSS analizi',
-      secondary: ['tüketici davranışı', 'müşteri memnuniyeti', 'regresyon', 'faktör analizi', 'SPSS'],
+      focus: 'çoklu regresyon analizi',
+      secondary: ['regresyon analizi nedir', 'çoklu doğrusal regresyon', 'servqual nedir', 'servqual ölçeği', 'hizmet kalitesi ölçeği', 'müşteri memnuniyeti analizi', 'tüketici araştırmaları', 'VIF', 'APA 7'],
     },
     en: {
-      focus: 'consumer research SPSS analysis',
-      secondary: ['consumer behavior', 'customer satisfaction', 'regression', 'factor analysis', 'SPSS'],
+      focus: 'multiple regression SPSS analysis',
+      secondary: ['SERVQUAL', 'SERVPERF', 'service quality', 'VIF multicollinearity', 'Durbin-Watson', 'Importance-Performance Analysis', 'consumer research', 'APA 7'],
     },
   },
   'ingilizce-tez-yazma': {
