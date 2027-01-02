@@ -78,6 +78,8 @@ Evet. Gözlenen değişkenlerle aracılık/moderasyon için [SPSS PROCESS makro 
 
 ## 4. Uzman Ekiple SPSS Veri Analizi Desteği
 
+**Ücretsiz Yazdırılabilir Karar Kartı:** Parametrik ve non-parametrik test matrisini, 4 varsayım kapısını ve hazır APA 7 örneklerini masanızda saklamak için [SPSS, Jamovi & JASP Test Seçim Karar Ağacı (PDF)](/resources/spss-test-secim-karar-agaci-apa7.pdf) kartını ve [açık erişim örnek veri / sentaks deposunu](https://github.com/kutupakademi34-coder/academic-stats-cheatsheets) ücretsiz inceleyebilirsiniz.
+
 Ters kodlanmamış tek bir madde, gözden kaçan bir varyans homojenliği ihlali veya etki büyüklüğü eklenmemiş bir ANOVA tablosu, tez savunmasında ağır düzeltmelere ve zaman kaybına yol açabilir. Kutup Akademi'de tamamı doktora derecesine sahip istatistik, biyoistatistik ve psikometri uzmanlarımızla nicel analiz sürecinizi — veri temizleme ve varsayım testlerinden hipotez analizlerine, grafiklerden APA 7 tablolarına kadar — hızlı, şeffaf ve savunulabilir biçimde tamamlıyoruz.
 
 Veri setiniz, hipotezleriniz ve teslim tarihiniz hazırsa 24 saat içinde size özel teklif almak için hemen [ücretsiz fiyat teklifi alın](/fiyat-talebi). Veri dosyanızın durumu, uygulanacak testler veya teslim süresi hakkında hızlı bilgi almak isterseniz [WhatsApp hattımızdan](https://wa.me/905078334417) uzman ekibimize doğrudan yazabilirsiniz.
