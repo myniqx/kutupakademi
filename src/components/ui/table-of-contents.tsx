@@ -65,12 +65,15 @@ export function TableOfContents({ headings }: TableOfContentsProps) {
   }
 
   return (
-    <nav className="sticky top-24 hidden lg:block">
+    <nav
+      aria-label={locale === 'tr' ? 'İçindekiler' : 'Table of contents'}
+      className="sticky top-24 hidden lg:block"
+    >
       <div className="space-y-2">
         <div className="flex items-center gap-2 mb-4 pb-2 border-b border-border/50">
-          <div className="h-1 w-1 rounded-full bg-primary animate-pulse" />
+          <div className="h-1 w-1 rounded-full bg-primary animate-pulse" aria-hidden="true" />
           <p className="text-xs font-semibold text-foreground/90 uppercase tracking-wide">
-            {locale === 'tr' ? 'İçindekiler' : 'Contents'}
+            {locale === 'tr' ? 'İçindekiler' : 'Contents'}
           </p>
         </div>
         <ul className="space-y-1 max-h-[75vh] overflow-y-auto pr-2 scrollbar-thin scrollbar-thumb-border scrollbar-track-transparent">

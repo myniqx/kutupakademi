@@ -51,12 +51,14 @@ export function ServiceCard({
         {href !== '#' && (
           <Link
             href={href}
+            aria-label={`${title} — Detayları İncele`}
             className="inline-flex items-center text-sm font-medium text-primary hover:text-primary/80 transition-colors group"
           >
-            Daha Fazla Bilgi
+            {title} Detayları
             <ArrowRight
               size={16}
               className="ml-1 transition-transform group-hover:translate-x-1"
+              aria-hidden="true"
             />
           </Link>
         )}

@@ -32,8 +32,13 @@ export function LanguageSwitcher() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <Button variant="ghost" size="sm" className="gap-2">
-          <Globe className="h-4 w-4" />
+        <Button
+          variant="ghost"
+          size="sm"
+          className="gap-2"
+          aria-label={locale === 'tr' ? 'Dil değiştir (Türkçe)' : 'Change language (English)'}
+        >
+          <Globe className="h-4 w-4" aria-hidden="true" />
           <span className="hidden sm:inline">
             {currentLanguage?.label}
           </span>

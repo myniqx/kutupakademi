@@ -121,6 +121,7 @@ export default async function LocaleLayout({
         <DeferredAnalytics />
         <noscript>
           <iframe
+            title="Google Tag Manager"
             src="https://www.googletagmanager.com/ns.html?id=GTM-W7TS48WD"
             height="0"
             width="0"
@@ -134,9 +135,15 @@ export default async function LocaleLayout({
             enableSystem
             disableTransitionOnChange
           >
+            <a
+              href="#main-content"
+              className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-primary-foreground"
+            >
+              {locale === 'tr' ? 'Ana içeriğe atla' : 'Skip to main content'}
+            </a>
             <div className="flex min-h-screen flex-col">
               <Header />
-              <main className="flex-1 -mt-16">{children}</main>
+              <main id="main-content" className="flex-1 -mt-16">{children}</main>
               <Footer />
             </div>
           </ThemeProvider>

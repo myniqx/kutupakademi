@@ -23,7 +23,11 @@ export function BlogCard({ blog, locale }: BlogCardProps) {
   const isTurkish = locale === 'tr'
 
   return (
-    <Link href={getBlogPostPath(blog.slug, locale)} className="block h-full group">
+    <Link
+      href={getBlogPostPath(blog.slug, locale)}
+      aria-label={blog.title}
+      className="block h-full group"
+    >
       <GlowCard
         mode="border"
         intensity="medium"
@@ -51,7 +55,7 @@ export function BlogCard({ blog, locale }: BlogCardProps) {
             {/* Meta Information */}
             <div className="flex items-center gap-4 text-xs text-muted-foreground mb-4">
               <div className="flex items-center gap-1.5">
-                <Calendar className="h-3.5 w-3.5" />
+                <Calendar className="h-3.5 w-3.5" aria-hidden="true" />
                 <time dateTime={blog.createdAt.toISOString()}>
                   {new Date(blog.createdAt).toLocaleDateString(
                     isTurkish ? 'tr-TR' : 'en-US',
@@ -75,7 +79,7 @@ export function BlogCard({ blog, locale }: BlogCardProps) {
 
             {/* Summary */}
             {blog.summary && (
-              <p className="text-sm text-muted-foreground/80 mb-4 line-clamp-2 leading-relaxed">
+              <p className="text-sm text-muted-foreground mb-4 line-clamp-2 leading-relaxed">
                 {blog.summary}
               </p>
             )}
@@ -84,9 +88,12 @@ export function BlogCard({ blog, locale }: BlogCardProps) {
             <div className="flex-1 min-h-4" />
 
             {/* Read More Link */}
-            <div className="flex items-center gap-2 text-sm font-medium text-primary group-hover:gap-3 transition-all pt-4 border-t border-border/50">
-              <span>{isTurkish ? 'Devamını Oku' : 'Read More'}</span>
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            <div
+              aria-hidden="true"
+              className="flex items-center gap-2 text-sm font-medium text-primary group-hover:gap-3 transition-all pt-4 border-t border-border/50"
+            >
+              <span>{isTurkish ? 'Yazıyı İncele' : 'Read Article'}</span>
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
             </div>
           </div>
         </div>
