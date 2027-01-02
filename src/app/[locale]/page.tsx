@@ -30,7 +30,6 @@ export async function generateMetadata({
 export default async function Home({ params }: HomeProps) {
   const { locale } = await params;
   const t = await getTranslations("home");
-  const tCommon = await getTranslations("common");
 
   const recentBlogs = await getBlogCards({ locale, max: 3 });
 
@@ -131,8 +130,8 @@ export default async function Home({ params }: HomeProps) {
                   href="/blog"
                   className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-medium hover:bg-primary/90 transition-colors"
                 >
-                  <span>{tCommon("viewAll")}</span>
-                  <ArrowRight className="h-4 w-4" />
+                  <span>{t("blog.viewAll")}</span>
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
             </div>

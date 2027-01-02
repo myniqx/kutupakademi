@@ -27,9 +27,12 @@ export async function TechnologyPartners({ className }: TechnologyPartnersProps)
 
         <div className="relative overflow-hidden py-2">
           <div className="flex gap-8 md:gap-12 w-max animate-partner-marquee hover:[animation-play-state:paused]">
-            {duplicatedPartners.map((partner, index) => (
+            {duplicatedPartners.map((partner, index) => {
+              const isDuplicate = index >= HOMEPAGE.partners.list.length;
+              return (
               <div
                 key={`${partner.name}-${index}`}
+                aria-hidden={isDuplicate ? true : undefined}
                 className="shrink-0 w-48 md:w-52 aspect-3/2 transition-transform duration-300 ease-out hover:scale-110"
               >
                 <div
@@ -41,14 +44,15 @@ export async function TechnologyPartners({ className }: TechnologyPartnersProps)
                 >
                   <Image
                     src={partner.logo}
-                    alt={partner.name}
+                    alt={isDuplicate ? '' : partner.name}
                     fill
                     className="object-contain p-2 dark:invert"
                     sizes="160px"
                   />
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>

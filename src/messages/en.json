@@ -59,6 +59,7 @@
     "blog": {
       "title": "Blog & News",
       "subtitle": "Latest developments and useful information from the academic world",
+      "viewAll": "View All Blog Articles",
       "comingSoon": "Our blog section will be available soon"
     }
   },

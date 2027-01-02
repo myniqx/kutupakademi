@@ -65,6 +65,7 @@
     "blog": {
       "title": "Blog & Haberler",
       "subtitle": "Akademik dünyadan son gelişmeler ve faydalı bilgiler",
+      "viewAll": "Tüm Blog Yazılarını Gör",
       "comingSoon": "Blog bölümümüz yakında yayında olacak"
     }
   },

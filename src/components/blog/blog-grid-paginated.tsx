@@ -72,13 +72,20 @@ export function BlogGridPaginated({
 
       {totalPages > 1 && (
         <nav aria-label={locale === 'tr' ? 'Blog sayfaları' : 'Blog pages'} className="flex items-center justify-center gap-2 pt-8">
-          <Button asChild={safeCurrentPage > 1} variant="outline" size="icon" disabled={safeCurrentPage === 1} className="h-9 w-9">
+          <Button
+            asChild={safeCurrentPage > 1}
+            variant="outline"
+            size="icon"
+            disabled={safeCurrentPage === 1}
+            aria-label={safeCurrentPage === 1 ? (locale === 'tr' ? 'Önceki sayfa' : 'Previous page') : undefined}
+            className="h-9 w-9"
+          >
             {safeCurrentPage > 1 ? (
               <Link href={pageHref(safeCurrentPage - 1)} aria-label={locale === 'tr' ? 'Önceki sayfa' : 'Previous page'}>
-                <ChevronLeft className="h-4 w-4" />
+                <ChevronLeft className="h-4 w-4" aria-hidden="true" />
               </Link>
             ) : (
-              <span><ChevronLeft className="h-4 w-4" /></span>
+              <span><ChevronLeft className="h-4 w-4" aria-hidden="true" /></span>
             )}
           </Button>
 
@@ -102,13 +109,20 @@ export function BlogGridPaginated({
             })}
           </div>
 
-          <Button asChild={safeCurrentPage < totalPages} variant="outline" size="icon" disabled={safeCurrentPage === totalPages} className="h-9 w-9">
+          <Button
+            asChild={safeCurrentPage < totalPages}
+            variant="outline"
+            size="icon"
+            disabled={safeCurrentPage === totalPages}
+            aria-label={safeCurrentPage === totalPages ? (locale === 'tr' ? 'Sonraki sayfa' : 'Next page') : undefined}
+            className="h-9 w-9"
+          >
             {safeCurrentPage < totalPages ? (
               <Link href={pageHref(safeCurrentPage + 1)} aria-label={locale === 'tr' ? 'Sonraki sayfa' : 'Next page'}>
-                <ChevronRight className="h-4 w-4" />
+                <ChevronRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             ) : (
-              <span><ChevronRight className="h-4 w-4" /></span>
+              <span><ChevronRight className="h-4 w-4" aria-hidden="true" /></span>
             )}
           </Button>
         </nav>

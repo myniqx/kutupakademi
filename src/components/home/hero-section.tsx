@@ -70,7 +70,7 @@ export function HeroSection({
 
           {/* Optional description */}
           {description && (
-            <p className="text-base md:text-lg text-muted-foreground/80 max-w-2xl text-center lg:text-left">
+            <p className="text-base md:text-lg text-muted-foreground max-w-2xl text-center lg:text-left">
               {description}
             </p>
           )}
@@ -97,8 +97,8 @@ export function HeroSection({
                 mode="both"
                 size="lg"
                 asChild
-                glowColor="37, 211, 102"
-                className="bg-[#25D366] hover:bg-[#22c55e] text-white border-none"
+                glowColor="21, 128, 61"
+                className="bg-[#15803d] hover:bg-[#166534] text-white border-none"
               >
                 <a
                   href={secondaryCta.href}
@@ -106,7 +106,7 @@ export function HeroSection({
                   rel="noopener noreferrer"
                   className="group"
                 >
-                  <WhatsappLogo size={20} className="mr-2" weight="duotone" />
+                  <WhatsappLogo size={20} className="mr-2" weight="duotone" aria-hidden="true" />
                   {secondaryCta.label}
                 </a>
               </GlowButton>
