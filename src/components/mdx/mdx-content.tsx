@@ -11,6 +11,21 @@ type MDXContentProps = {
   locale?: 'tr' | 'en'
 }
 
+function sanitizeMdxSource(source: string): string {
+  // Split out fenced code blocks and inline code spans so code examples stay untouched.
+  const parts = source.split(/(```[\s\S]*?```|`[^`\n]+`)/g)
+  return parts
+    .map((part, index) => {
+      if (index % 2 === 1) return part
+      return part
+        .replace(/(?<!<)(https?:\/\/[^\s"'`]*<[^\s"'`>]*>)/g, (url) =>
+          url.replace(/</g, '%3C').replace(/>/g, '%3E')
+        )
+        .replace(/<(?=[0-9=.])/g, '&lt;')
+    })
+    .join('')
+}
+
 export function MDXContent({ source, slug, locale = 'tr' }: MDXContentProps) {
   const components = {
     ...mdxComponents,
@@ -18,12 +33,14 @@ export function MDXContent({ source, slug, locale = 'tr' }: MDXContentProps) {
     img: (props: object) => <MDXImage {...props} slug={slug} />
   }
 
+  const safeSource = sanitizeMdxSource(source)
+
   // Only invoke Shiki/rehype-pretty-code when the article actually contains a fenced code block.
-  const hasCodeFence = /```/.test(source)
+  const hasCodeFence = /```/.test(safeSource)
 
   return (
     <MDXRemote
-      source={source}
+      source={safeSource}
       components={components}
       options={{
         mdxOptions: {
