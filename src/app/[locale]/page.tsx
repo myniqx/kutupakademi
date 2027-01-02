@@ -1,4 +1,4 @@
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { HeroSection } from "@/components/home/hero-section";
 import { TechnologyPartners } from "@/components/home/technology-partners";
 import { CategoryServiceCard } from "@/components/home/category-service-card";
@@ -11,6 +11,8 @@ import { ArrowRight } from "lucide-react";
 import { generateMeta } from "@/constants/seo";
 import { SITE_CONFIG } from "@/constants/site";
 import type { Metadata } from "next";
+
+export const revalidate = 86400;
 
 type HomeProps = {
   params: Promise<{ locale: string }>;
@@ -29,6 +31,7 @@ export async function generateMetadata({
 
 export default async function Home({ params }: HomeProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations("home");
   const tCommon = await getTranslations("common");
 

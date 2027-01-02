@@ -2,7 +2,10 @@ import { PriceRequestForm } from '@/components/forms/price-request-form';
 import { HeroMiddle } from '@/components/sections/hero-middle';
 import { CheckCircle2, Clock, Shield, Zap } from 'lucide-react';
 import { generateMeta } from '@/constants/seo';
+import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
+
+export const revalidate = 86400;
 
 type PriceRequestPageProps = {
   params: Promise<{ locale: string }>;
@@ -26,6 +29,7 @@ export async function generateMetadata({
 
 export default async function PriceRequestPage({ params }: PriceRequestPageProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
 
   const content = {
     tr: {

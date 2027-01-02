@@ -2,9 +2,11 @@ import { ContactForm } from '@/components/forms/contact-form';
 import { HeroMiddle } from '@/components/sections/hero-middle';
 import { SITE_CONFIG } from '@/constants/site';
 import { Mail, Phone, MapPin } from 'lucide-react';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { generateMeta } from '@/constants/seo';
 import type { Metadata } from 'next';
+
+export const revalidate = 86400;
 
 type ContactPageProps = {
   params: Promise<{ locale: string }>;
@@ -27,6 +29,7 @@ export async function generateMetadata({
 
 export default async function ContactPage({ params }: ContactPageProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations('contact');
 
   return (

@@ -1,10 +1,11 @@
+import { cache } from 'react';
 import { readFile } from 'fs/promises';
 import { join } from 'path';
 import { existsSync } from 'fs';
 import { ContentMetaData } from '../types';
 
 
-export async function getContentMetadata(slug: string): Promise<ContentMetaData | null> {
+export const getContentMetadata = cache(async (slug: string): Promise<ContentMetaData | null> => {
   try {
     const metadataPath = join(process.cwd(), 'src', 'components', 'templates', 'data', slug, 'metadata.json');
 
@@ -19,9 +20,9 @@ export async function getContentMetadata(slug: string): Promise<ContentMetaData 
     console.error('Failed to fetch metadata:', error);
     return null;
   }
-}
+});
 
-export async function getContentMarkdown(slug: string, locale: 'tr' | 'en'): Promise<string | null> {
+export const getContentMarkdown = cache(async (slug: string, locale: 'tr' | 'en'): Promise<string | null> => {
   try {
     const filename = locale === 'tr' ? 'content.md' : 'content.en.md';
     const contentPath = join(process.cwd(), 'src', 'components', 'templates', 'data', slug, filename);
@@ -36,4 +37,4 @@ export async function getContentMarkdown(slug: string, locale: 'tr' | 'en'): Pro
     console.error('Failed to fetch content:', error);
     return null;
   }
-}
+});
