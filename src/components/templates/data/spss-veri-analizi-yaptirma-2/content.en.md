@@ -78,6 +78,8 @@ Yes. Observed-variable mediation and moderation follow the models detailed in ou
 
 ## 4. Expert SPSS Data Analysis Support
 
+**Free Printable Decision Card:** Keep our one-page [SPSS, Jamovi & JASP Statistical Test Selection & APA 7 Card (PDF)](/resources/spss-test-secim-karar-agaci-apa7.pdf) and [open-access synthetic dataset & syntax repository](https://github.com/kutupakademi34-coder/academic-stats-cheatsheets) handy during assumption checks and reporting.
+
 A single unrecoded reverse item, an overlooked variance-homogeneity violation, or an ANOVA table missing effect sizes can trigger avoidable delays during thesis defense or peer review. At Kutup Akademi, our all-doctoral team of statistics, biostatistics, and psychometrics specialists executes your quantitative workflow—from cleaning and assumption screening to hypothesis testing, visuals, and APA 7 tables—quickly, transparently, and seamlessly.
 
 If your dataset, hypotheses, and deadline are ready, share your scope to receive a tailored quote within 24 hours via our [free price quote form](/en/fiyat-talebi). For quick guidance on dataset readiness, test selection, or timelines, message our specialists directly on [WhatsApp](https://wa.me/905078334417).

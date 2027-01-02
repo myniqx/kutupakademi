@@ -111,6 +111,9 @@
 
 ## Free Downloadable Academic Resources
 - [AMOS DFA Uyum İndeksleri & APA 7 Özet Kartı (PDF)](https://www.kutupakademi.com/resources/amos-dfa-apa7-ozet-karti.pdf): Single-page printable Turkish reference card covering CFA fit indices, CR/AVE/MSV/ASV thresholds, modification index rules, and an APA 7 reporting template.
+- [G*Power Örneklem Büyüklüğü & Etik Kurul Raporlama Kartı (PDF)](https://www.kutupakademi.com/resources/gpower-etik-kurul-orneklem-sablonu.pdf): Single-page printable reference card covering G*Power 3.1.9.7 a priori parameters for 5 core tests, attrition adjustment formula, IRB checklist, and TR/EN APA 7 templates.
+- [SPSS, Jamovi & JASP Test Seçim Karar Ağacı & APA 7 Kartı (PDF)](https://www.kutupakademi.com/resources/spss-test-secim-karar-agaci-apa7.pdf): Single-page printable decision matrix covering parametric vs. non-parametric tests, 4 assumption gates, effect size benchmarks, and copy-paste APA 7 reporting examples.
+- [Open-Science Cheatsheets, Synthetic Dataset (N=240), SPSS Syntax & R Script (GitHub)](https://github.com/kutupakademi34-coder/academic-stats-cheatsheets): CC BY 4.0 open-access repository with reproducible scripts and anonymized survey data.
 
 ## Contact & Quote
 - Price Quote Form (TR): https://www.kutupakademi.com/fiyat-talebi

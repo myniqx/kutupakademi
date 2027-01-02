@@ -80,6 +80,8 @@ Adapt the template below with your exact test family, effect-size citation, and 
 
 > *"The minimum required sample size was calculated via an a priori statistical power analysis in G\*Power 3.1.9.7 (Faul et al., 2007, 2009). Assuming a medium effect size (Cohen's d = 0.50) for a two-tailed independent-samples t-test with α = 0.05 and statistical power of 0.80 (1 − β), the minimum sample size was determined as 128 participants (64 per group). Accounting for an anticipated 15% attrition and incomplete-response rate, a target sample of at least 151 participants was planned."*
 
+**Free Printable Reference Sheet:** Download our one-page [G\*Power A Priori Parameters & IRB / APA 7 Template Card (PDF)](/resources/gpower-etik-kurul-orneklem-sablonu.pdf) for quick menu paths, attrition formulas, and ready-to-adapt English and Turkish ethics board wording.
+
 ## 7. Best Practices for Ethics Committees and Thesis Proposals
 
 - **Justify your effect size empirically:** Rather than writing *"a medium effect was assumed"* without citation, derive your effect size from prior literature means/SDs, meta-analyses, or pilot findings.

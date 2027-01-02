@@ -80,6 +80,8 @@ Aşağıdaki şablonu kendi test ailenize, etki büyüklüğünüze ve referans 
 
 > *"Araştırmanın minimum örneklem büyüklüğü, G\*Power 3.1.9.7 yazılımı kullanılarak a priori istatistiksel güç analiziyle hesaplanmıştır (Faul vd., 2007, 2009). İki bağımsız grubun karşılaştırılması (çift yönlü bağımsız örneklemler t-testi) için orta düzey etki büyüklüğü (Cohen's d = 0,50), α = 0,05 anlamlılık düzeyi ve %80 istatistiksel güç (1 − β = 0,80) parametreleriyle gereken minimum örneklem büyüklüğü 128 katılımcı (her grupta 64) olarak belirlenmiştir. Olası veri kayıpları ve uç değerler dikkate alınarak %15 yedek pay eklenmiş ve araştırmanın en az 151 katılımcı ile yürütülmesi planlanmıştır."*
 
+**Ücretsiz Yazdırılabilir Başvuru Kartı:** 5 temel testin menü yollarını, kayıp payı formülünü ve kopyala-yapıştır TR/EN etik kurul şablonlarını tek sayfada saklamak için [G\*Power Örneklem & Etik Kurul Raporlama Kartı (PDF)](/resources/gpower-etik-kurul-orneklem-sablonu.pdf) dosyasını ücretsiz indirebilirsiniz.
+
 ## 7. Etik Kurul ve Tez Raporlaması İçin Kritik Noktalar
 
 - **Rastgele etki büyüklüğü girmeyin:** Yalnızca *"orta etki büyüklüğü alındı"* yazmak yerine, benzer bir çalışmanın ortalama/standart sapma değerlerinden veya pilot uygulamadan hesaplanan etki büyüklüğünü kaynak göstererek raporlayın.
