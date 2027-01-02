@@ -2,7 +2,10 @@ import { LegalDocument } from '@/components/legal/legal-document';
 import { LEGAL_CONTENT } from '@/constants/legal';
 import { replacePlaceholders } from '@/lib/utils/replace-placeholders';
 import { generateMeta } from '@/constants/seo';
+import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
+
+export const revalidate = 86400;
 
 type TermsOfServicePageProps = {
   params: Promise<{ locale: string }>;
@@ -26,6 +29,7 @@ export async function generateMetadata({
 
 export default async function TermsOfServicePage({ params }: TermsOfServicePageProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const localeKey = (locale === 'en' ? 'en' : 'tr') as 'tr' | 'en';
 
   const content = replacePlaceholders(

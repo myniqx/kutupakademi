@@ -44,9 +44,10 @@ export async function deleteBlog(id: string) {
     // Revalidate dashboard
     revalidatePath('/dashboard')
 
-    // If published, revalidate blog listing pages
+    // If published, revalidate blog listing and homepage
     if (blog?.published) {
       revalidatePath('/[locale]/blog', 'layout')
+      revalidatePath('/[locale]', 'page')
     }
 
     return { success: true }
@@ -71,8 +72,9 @@ export async function togglePublish(id: string, currentStatus: boolean) {
     // Revalidate dashboard
     revalidatePath('/dashboard')
 
-    // Always revalidate blog listing (published status changed)
+    // Always revalidate blog listing and homepage (published status changed)
     revalidatePath('/[locale]/blog', 'layout')
+    revalidatePath('/[locale]', 'page')
 
     return { success: true }
   } catch {

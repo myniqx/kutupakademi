@@ -1,10 +1,13 @@
 import { notFound } from 'next/navigation';
+import { setRequestLocale } from 'next-intl/server';
 import { generateMeta } from '@/constants/seo';
 import { ServiceContentTemplate } from '@/components/templates/service-content-template';
 import { getContentMetadata, getContentMarkdown } from '@/components/templates/libs/content';
 import type { Metadata } from 'next';
 import { generateMetadata as blogMetadata } from "../../blog/[slug]/page"
 import BlogPostPage from '../../blog/[slug]/page';
+
+export const revalidate = 86400;
 
 type ServicePageProps = {
   params: Promise<{ locale: 'tr' | 'en'; service: string }>;
@@ -65,6 +68,7 @@ export async function generateMetadata({
 
 export default async function ServicePage({ params }: ServicePageProps) {
   const { locale, service } = await params;
+  setRequestLocale(locale);
 
   if (BLOG_SLUGS.includes(service)) {
     return <BlogPostPage params={Promise.resolve({ locale: locale, slug: service })} />

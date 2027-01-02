@@ -3,8 +3,11 @@ import { HeroMiddle } from '@/components/sections/hero-middle';
 import { GlowCard } from '@/components/ui/glow-card';
 import { Users, CheckCircle2, TrendingUp } from 'lucide-react';
 import { generateMeta } from '@/constants/seo';
+import { setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+
+export const revalidate = 86400;
 
 type AboutPageProps = {
   params: Promise<{ locale: string }>;
@@ -28,6 +31,7 @@ export async function generateMetadata({
 
 export default async function AboutPage({ params }: AboutPageProps) {
   const { locale } = await params;
+  setRequestLocale(locale);
 
   const content = {
     tr: {

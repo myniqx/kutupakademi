@@ -1,3 +1,4 @@
+import { cache } from 'react'
 import { db } from '@/db'
 import { blogs } from '@/db/schema'
 import { eq, desc, ne, and, sql } from 'drizzle-orm'
@@ -14,12 +15,12 @@ type GetBlogCardsParams = {
   orderBy?: 'latest' | 'random'
 }
 
-export async function getBlogCards({
-  locale,
-  max = -1,
-  exceptId = null,
-  orderBy = 'latest',
-}: GetBlogCardsParams): Promise<BlogCardData[]> {
+const fetchBlogCards = cache(async (
+  locale: string,
+  max: number,
+  exceptId: string | null,
+  orderBy: 'latest' | 'random',
+): Promise<BlogCardData[]> => {
   const isTurkish = locale === 'tr'
 
   let query = db
@@ -113,4 +114,13 @@ export async function getBlogCards({
     combined.sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime())
   }
   return max > 0 ? combined.slice(0, max) : combined
+})
+
+export async function getBlogCards({
+  locale,
+  max = -1,
+  exceptId = null,
+  orderBy = 'latest',
+}: GetBlogCardsParams): Promise<BlogCardData[]> {
+  return fetchBlogCards(locale, max, exceptId, orderBy)
 }

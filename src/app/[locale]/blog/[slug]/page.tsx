@@ -1,3 +1,5 @@
+import { cache } from 'react'
+import { setRequestLocale } from 'next-intl/server'
 import { db } from '@/db'
 import { blogs } from '@/db/schema'
 import { eq, and } from 'drizzle-orm'
@@ -25,9 +27,21 @@ import { SITE_CONFIG } from '@/constants/site'
 import { getBlogUrlSlug, getLocalizedBlogPostPath, resolveBlogUrlSlug } from '@/constants/blog-paths'
 import { getBlogAuthorName } from '@/constants/blog-author'
 
+export const revalidate = 86400
+
 type BlogPostPageProps = {
   params: Promise<{ locale: "tr" | "en"; slug: string }>
 }
+
+const getPublishedBlog = cache(async (slug: string): Promise<Blog | null> => {
+  const [dbBlog] = await db
+    .select()
+    .from(blogs)
+    .where(and(eq(blogs.slug, slug), eq(blogs.published, true)))
+    .limit(1)
+
+  return dbBlog ?? buildFallbackBlogFromRevision(slug)
+})
 
 function buildFallbackBlogFromRevision(slug: string): Blog | null {
   const revision = getGuidanceBlogRevision(slug)
@@ -80,13 +94,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
   if (!slug) {
     return {}
   }
-  const [dbBlog] = await db
-    .select()
-    .from(blogs)
-    .where(and(eq(blogs.slug, slug), eq(blogs.published, true)))
-    .limit(1)
-
-  const blog = dbBlog ?? buildFallbackBlogFromRevision(slug)
+  const blog = await getPublishedBlog(slug)
   if (!blog) {
     return {}
   }
@@ -140,18 +148,13 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const { locale, slug: urlSlug } = await params
+  setRequestLocale(locale)
   // Database slug (Turkish). Null when this address must return 404.
   const slug = resolveBlogUrlSlug(urlSlug, locale === 'en' ? 'en' : 'tr')
   if (!slug) {
     notFound()
   }
-  const [dbBlog] = await db
-    .select()
-    .from(blogs)
-    .where(and(eq(blogs.slug, slug), eq(blogs.published, true)))
-    .limit(1)
-
-  const blog = dbBlog ?? buildFallbackBlogFromRevision(slug)
+  const blog = await getPublishedBlog(slug)
   if (!blog) {
     notFound()
   }
@@ -160,7 +163,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
     locale,
     max: 3,
     exceptId: blog.id,
-    orderBy: 'random'
+    orderBy: 'latest'
   })
 
 

@@ -12,12 +12,14 @@ type MDXContentProps = {
 }
 
 export function MDXContent({ source, slug, locale = 'tr' }: MDXContentProps) {
-
   const components = {
     ...mdxComponents,
     a: createContentLink(locale),
     img: (props: object) => <MDXImage {...props} slug={slug} />
   }
+
+  // Only invoke Shiki/rehype-pretty-code when the article actually contains a fenced code block.
+  const hasCodeFence = /```/.test(source)
 
   return (
     <MDXRemote
@@ -26,15 +28,17 @@ export function MDXContent({ source, slug, locale = 'tr' }: MDXContentProps) {
       options={{
         mdxOptions: {
           remarkPlugins: [remarkGfm],
-          rehypePlugins: [
-            [
-              rehypePrettyCode,
-              {
-                theme: 'github-dark',
-                keepBackground: false,
-              },
-            ],
-          ],
+          rehypePlugins: hasCodeFence
+            ? [
+                [
+                  rehypePrettyCode,
+                  {
+                    theme: 'github-dark',
+                    keepBackground: false,
+                  },
+                ],
+              ]
+            : [],
         },
       }}
     />

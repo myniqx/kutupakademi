@@ -5,11 +5,22 @@ import { updateSession } from '@/lib/supabase/middleware';
 
 const intlMiddleware = createMiddleware(routing);
 
-export async function proxy(request: NextRequest) {
-  const supabaseResponse = await updateSession(request);
+function isDashboardRequest(pathname: string): boolean {
+  return (
+    pathname === '/dashboard' ||
+    pathname.startsWith('/dashboard/') ||
+    pathname === '/en/dashboard' ||
+    pathname.startsWith('/en/dashboard/')
+  );
+}
 
-  if (supabaseResponse.status === 307 || supabaseResponse.status === 308) {
-    return supabaseResponse;
+export async function proxy(request: NextRequest) {
+  if (isDashboardRequest(request.nextUrl.pathname)) {
+    const supabaseResponse = await updateSession(request);
+
+    if (supabaseResponse.status === 307 || supabaseResponse.status === 308) {
+      return supabaseResponse;
+    }
   }
 
   return intlMiddleware(request);

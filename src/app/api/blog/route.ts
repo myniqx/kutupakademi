@@ -60,9 +60,10 @@ export async function POST(request: NextRequest) {
       published: body.published ?? false,
     }).returning()
 
-    // If published, revalidate blog listing pages
+    // If published, revalidate blog listing and homepage
     if (body.published) {
       revalidatePath('/[locale]/blog', 'layout')
+      revalidatePath('/[locale]', 'page')
     }
 
     return NextResponse.json({ success: true, blog: newBlog })
@@ -119,6 +120,7 @@ export async function PUT(request: NextRequest) {
 
     if (wasPublished || isPublished) {
       revalidatePath('/[locale]/blog', 'layout')
+      revalidatePath('/[locale]', 'page')
     }
 
     return NextResponse.json({ success: true, blog: updatedBlog })

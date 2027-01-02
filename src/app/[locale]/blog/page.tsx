@@ -1,12 +1,14 @@
 import { BlogGridPaginated } from '@/components/blog/blog-grid-paginated'
 import { HeroMiddle } from '@/components/sections/hero-middle'
-import { getTranslations } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { getBlogCards } from '@/lib/query/blog'
 import { generateMeta } from '@/constants/seo'
 import { JsonLd } from '@/components/seo/json-ld'
 import { SITE_CONFIG } from '@/constants/site'
 import { getBlogUrlSlug } from '@/constants/blog-paths'
 import type { Metadata } from 'next'
+
+export const revalidate = 86400
 
 const ITEMS_PER_PAGE = 9
 
@@ -108,6 +110,7 @@ export async function generateMetadata({
 
 export default async function BlogPage({ params, searchParams }: BlogPageProps) {
   const { locale } = await params
+  setRequestLocale(locale)
   const { page: pageParam } = await searchParams
   const t = await getTranslations('blog')
 
